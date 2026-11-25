@@ -2460,12 +2460,15 @@ Fields and items:
              Factory defaults: tap = CALL PRESET, hold = ENTER LIVE MODE and press again = BANK UP.
              A notice on the card tells you whether your foot can change presets.
 - The actions (list)
-  Description: CALL PRESET, PREVIEW (STANDBY) (shows the destination on screen without changing the
-             sound, and you confirm afterward), BANK UP/DOWN (also IN PREVIEW), PRESET UP/DOWN,
-             ENTER LIVE MODE (only on the active preset’s footswitch) and NONE. The SETLIST: …
-             actions (NEXT/PREVIOUS PART, NEXT/PREVIOUS SONG and CALL PART) control the Extended
-             Screen setlist — CALL PART counts as changing presets. On HOLD and PRESS AGAIN there’s
-             also FAVORITE: go straight to a fixed bank and preset, arriving in PRESET or LIVE.
+  Description: CALL PRESET (pressing again on the preset already playing goes up a bank), CALL
+             PRESET (CURRENT BANK) (pressing again does nothing), CALL PRESET (CURRENT BANK) RELOAD
+             (pressing again reloads the same preset), PREVIEW (STANDBY) (shows the destination on
+             screen without changing the sound, and you confirm afterward), BANK UP/DOWN (also IN
+             PREVIEW), PRESET UP/DOWN, ENTER LIVE MODE (only on the active preset’s footswitch) and
+             NONE. The SETLIST: … actions (NEXT/PREVIOUS PART, NEXT/PREVIOUS SONG and CALL PART)
+             control the Extended Screen setlist — CALL PART counts as changing presets. On HOLD and
+             PRESS AGAIN there’s also FAVORITE: go straight to a fixed bank and preset, arriving in
+             PRESET or LIVE.
              At least one gesture must change presets (CALL PRESET or BANK UP/DOWN IN PREVIEW) —
              otherwise there’d be no way left to change presets with your foot. That’s why, when
              only one gesture does it, the list shows the other actions locked, with the reason: put

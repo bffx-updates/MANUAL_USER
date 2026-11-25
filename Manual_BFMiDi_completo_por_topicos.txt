@@ -2426,9 +2426,11 @@ Campos e itens:
              De fábrica: toque = CHAMAR PRESET, segurar = ENTRAR EM MODO LIVE e pisar de novo =
              SUBIR BANCO. Um aviso no card diz se o pé consegue trocar de preset.
 - As ações (lista)
-  Descrição: CHAMAR PRESET, PRÉVIA (STANDBY) (mostra o destino na tela sem trocar o som, e você
-             confirma depois), SUBIR/DESCER BANCO (também EM PRÉVIA), SUBIR/DESCER PRESET, ENTRAR EM
-             MODO LIVE (só no footswitch do preset ativo) e NENHUM. As ações SETLIST: …
+  Descrição: CHAMAR PRESET (pisar de novo no preset que já toca sobe de banco), CHAMAR PRESET (BANCO
+             ATUAL) (pisar de novo não faz nada), CHAMAR PRESET (BANCO ATUAL) RELOAD (pisar de novo
+             recarrega o mesmo preset), PRÉVIA (STANDBY) (mostra o destino na tela sem trocar o som,
+             e você confirma depois), SUBIR/DESCER BANCO (também EM PRÉVIA), SUBIR/DESCER PRESET,
+             ENTRAR EM MODO LIVE (só no footswitch do preset ativo) e NENHUM. As ações SETLIST: …
              (PRÓXIMA/ANTERIOR PARTE, PRÓXIMA/ANTERIOR MÚSICA e CHAMAR PARTE) controlam o setlist da
              Tela Estendida — CHAMAR PARTE conta como trocar de preset. Em SEGURAR e em PISAR DE
              NOVO existe ainda o FAVORITO: ir direto para um banco e preset fixos, chegando em

@@ -2516,13 +2516,15 @@ Campos e ítems:
              De fábrica: toque = LLAMAR PRESET, mantener = ENTRAR EN MODO LIVE y pisar de nuevo =
              SUBIR BANCO. Un aviso en la tarjeta dice si el pie puede cambiar de preset.
 - Las acciones (lista)
-  Descripción: LLAMAR PRESET, VISTA PREVIA (STANDBY) (muestra el destino en pantalla sin cambiar el
-             sonido, y confirmas después), SUBIR/BAJAR BANCO (también EN VISTA PREVIA), SUBIR/BAJAR
-             PRESET, ENTRAR EN MODO LIVE (solo en el footswitch del preset activo) y NINGUNO. Las
-             acciones SETLIST: … (PRÓXIMA/ANTERIOR PARTE, PRÓXIMA/ANTERIOR CANCIÓN y LLAMAR PARTE)
-             controlan el setlist de la Pantalla Extendida — LLAMAR PARTE cuenta como cambiar de
-             preset. En MANTENER y en PISAR DE NUEVO existe además el FAVORITO: ir directo a un
-             banco y preset fijos, llegando en PRESET o en LIVE.
+  Descripción: LLAMAR PRESET (pisar de nuevo en el preset que ya suena sube de banco), LLAMAR PRESET
+             (BANCO ACTUAL) (pisar de nuevo no hace nada), LLAMAR PRESET (BANCO ACTUAL) RELOAD
+             (pisar de nuevo recarga el mismo preset), VISTA PREVIA (STANDBY) (muestra el destino en
+             pantalla sin cambiar el sonido, y confirmas después), SUBIR/BAJAR BANCO (también EN
+             VISTA PREVIA), SUBIR/BAJAR PRESET, ENTRAR EN MODO LIVE (solo en el footswitch del
+             preset activo) y NINGUNO. Las acciones SETLIST: … (PRÓXIMA/ANTERIOR PARTE,
+             PRÓXIMA/ANTERIOR CANCIÓN y LLAMAR PARTE) controlan el setlist de la Pantalla Extendida
+             — LLAMAR PARTE cuenta como cambiar de preset. En MANTENER y en PISAR DE NUEVO existe
+             además el FAVORITO: ir directo a un banco y preset fijos, llegando en PRESET o en LIVE.
              Al menos un gesto tiene que cambiar de preset (LLAMAR PRESET o SUBIR/BAJAR BANCO EN
              VISTA PREVIA) — si no, no quedaría forma de cambiar de preset con el pie. Por eso,
              cuando solo un gesto lo hace, la lista muestra las otras acciones bloqueadas, con el
