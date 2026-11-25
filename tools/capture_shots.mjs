@@ -455,7 +455,7 @@ async function main() {
 }
 
 function readVersion() {
-  try { return /BFMIDI_FW_VERSION\s+"([^"]+)"/.exec(fs.readFileSync(path.join(REPO, 'BFMiDi_v15.ino'), 'utf8'))[1]; }
+  try { return /BFMIDI_FW_VERSION\s+"([^"]+)"/.exec(fs.readFileSync(path.join(REPO, 'BFMiDi_v16.ino'), 'utf8'))[1]; }
   catch { return '?'; }
 }
 

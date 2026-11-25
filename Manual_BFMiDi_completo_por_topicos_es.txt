@@ -44,8 +44,8 @@ SUMARIO
    6.15. ONDA — el CC se mueve solo
    6.16. MUTE — solo en presets antiguos
    6.17. La apariencia de cada footswitch
-7. Modo Escenario
-   7.1. Abrir el Modo Escenario y el ESCENARIO BFMIDI
+7. Pantalla Extendida
+   7.1. Abrir la Pantalla Extendida y el ESCENARIO BFMIDI
    7.2. Editar un footswitch sin salir del escenario
    7.3. La barra de controles
    7.4. ESCENARIO ESPECIAL — el pedal dedicado
@@ -86,7 +86,7 @@ SUMARIO
    9.8. BANCOS — bancos activos y cómo arranca la controladora
    9.9. LLAMADA — qué hace cada footswitch en el modo PRESET
    9.10. COMBOS — dos footswitches juntos
-   9.11. PANTALLA — Gig View, BPM, cambio de preset y giro de los íconos
+   9.11. PANTALLA — diseño minimalista, Gig View, BPM, cambio de preset y giro de los íconos
    9.12. LEDS — brillo y colores de los anillos
    9.13. IMÁGENES — tus propios fondos e íconos
    9.14. HARDWARE — modelo, tiempos de envío y memoria
@@ -251,7 +251,7 @@ Campos e ítems:
              ahí ya estás conectado por Wi-Fi. Safari tampoco da acceso al puerto USB, y en el
              celular y en la tablet la conexión es siempre por Wi-Fi.
 - El editor online (dirección)
-  Descripción: La dirección https://bffx-updates.github.io/Editor_BFMiDi_v15/ funciona solo por
+  Descripción: La dirección https://bffx-updates.github.io/Editor_BFMiDi_v16/ funciona solo por
              cable: como es un sitio seguro (https), el navegador no lo deja hablar con el pedal por
              el Wi-Fi local.
 - Cuándo conviene el cable (cuándo usar)
@@ -557,7 +557,7 @@ Campos e ítems:
   Descripción: Cada toque agrega un envío extra: un mensaje más que sale junto con el PC (empieza
              como PC en el mismo canal del preset). Con al menos un extra, la lista aparece justo
              abajo. Mira la tarjeta siguiente.
-- MODO ESCENARIO (atajo)
+- PANTALLA EXTENDIDA (atajo)
   Descripción: Siempre el primero de la fila: abre la pantalla completa de escenario. Tiene su
              propio tema en este manual.
 - Editores de los equipos (atajos automáticos)
@@ -567,8 +567,8 @@ Campos e ítems:
              tus atajos.
 - Tus atajos (atajos)
   Descripción: Botones para las pantallas de configuración que más usas — solo en el editor abierto
-             desde la controladora (en las aplicaciones y en el sitio, la fila tiene el MODO
-             ESCENARIO y los editores de los equipos). Eliges cuáles aparecen en CONFIGURACIÓN ›
+             desde la controladora (en las aplicaciones y en el sitio, la fila tiene la PANTALLA
+             EXTENDIDA y los editores de los equipos). Eliges cuáles aparecen en CONFIGURACIÓN ›
              EDITOR › ATAJOS. En la computadora el atajo abre la configuración en la tercera
              columna, junto al preset; en el celular te lleva a la pantalla de configuración.
 - CANAL (selección)
@@ -782,7 +782,7 @@ Campos e ítems:
              antiguo, por ejemplo), el campo de ese comando aparece y la tarjeta avisa arriba, con
              USAR EL CANAL n (pasa todo a tu canal) y AGREGAR EL CANAL n (pasa a usar los dos). Lo
              mismo vale en las tarjetas SW GLOBAL y External SW y en el editor que se abre al
-             mantener un footswitch en el MODO ESCENARIO.
+             mantener un footswitch en la PANTALLA EXTENDIDA.
 Observaciones:
 - Configurar LIVE es opcional: un preset que solo llama el sonido ya es útil y ya suena.
 
@@ -905,9 +905,9 @@ Campos e ítems:
              tiempo se queda y si muestra el promedio o los dos últimos toques se ajusta en
              CONFIGURACIÓN › PANTALLA › GENERAL. Apagar la tarjeta no borra el tempo.
 - Quién más usa el pulso (integración)
-  Descripción: El STEPS en A TEMPO sigue el tempo marcado, y el MODO ESCENARIO muestra el BPM en la
-             barra de arriba. Con una Valeton GP-5 conectada al USB Host y en el Modo Amigable, un
-             destino CC 119 le envía directamente el tiempo del delay en milisegundos.
+  Descripción: El STEPS en A TEMPO sigue el tempo marcado, y la PANTALLA EXTENDIDA muestra el BPM en
+             la barra de arriba. Con una Valeton GP-5 conectada al USB Host y en el Modo Amigable,
+             un destino CC 119 le envía directamente el tiempo del delay en milisegundos.
 
 6.6. SINGLE — un comando por gesto
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
@@ -1093,7 +1093,7 @@ Observaciones:
 - En el SW GLOBAL y en los footswitches externos no sale nada al llamar un preset: la primera pisada
    envía el inicio. Para volver al inicio en cada cambio de preset, activa VOLVER AL INICIO AL
    CAMBIAR DE PRESET.
-- En el Modo Escenario, tocar el ícono sube el número, como una pisada.
+- En la Pantalla Extendida, tocar el ícono sube el número, como una pisada.
 
 6.14. RETORNO — acción al pisar, reposo al soltar
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
@@ -1121,7 +1121,7 @@ Campos e ítems:
 Observaciones:
 - Cambiar de preset con el pie todavía encima envía el REPOSO antes — el equipo nunca queda trabado
    en la ACCIÓN.
-- En el Modo Escenario, tocar el ícono no acciona el RETORNO: depende de pisar y soltar.
+- En la Pantalla Extendida, tocar el ícono no acciona el RETORNO: depende de pisar y soltar.
 
 6.15. ONDA — el CC se mueve solo
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
@@ -1151,7 +1151,7 @@ Campos e ítems:
 Observaciones:
 - La onda sigue corriendo en la pantalla de PRESET. Envía como máximo un mensaje cada 15 ms, y solo
    cuando cambia el valor.
-- En el Modo Escenario, tocar el ícono enciende y apaga la onda (en On/Off).
+- En la Pantalla Extendida, tocar el ícono enciende y apaga la onda (en On/Off).
 
 6.16. MUTE — solo en presets antiguos
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
@@ -1197,39 +1197,40 @@ Observaciones:
 
 ========================================================================================
 
-TEMA 7 - MODO ESCENARIO
+TEMA 7 - PANTALLA EXTENDIDA
 ----------------------------------------------------------------------------------------
 Página: 4
 Resumen: Una pantalla completa, en horizontal y con letras grandes para dejar el celular o la tablet
         en el atril durante el show: el preset que está sonando, los footswitches y el aparato
         conectado.
-Introducción: El MODO ESCENARIO convierte el editor en un panel para el show. Son tres pantallas: el
-        ESCENARIO BFMIDI muestra la BFMiDi — el nombre del preset en letras enormes, la imagen de
-        fondo y los footswitches, que puedes encender y apagar con el dedo — y el ESCENARIO ESPECIAL
-        muestra el pedal dedicado conectado a la controladora — la cadena de efectos y los knobs de
-        la GP-5, la TONEX ONE, la Nano Cortex o el rig del Kemper, editables en vivo — y el SETLIST
-        muestra la canción del show, sus partes y los acordes o notas de cada una.
-        El Modo Escenario existe en las apps de la BFMiDi (Android, iPhone/iPad, Mac y Windows) y en
-        el editor del sitio web, también instalado como icono. El único lugar donde no aparece es el
-        editor abierto desde la propia controladora (http://192.168.4.1 o http://bfmidi.local). En
-        el sitio, el escenario habla con el pedal por el cable USB (Chrome o Edge en la
-        computadora); sin cable, abre en modo offline.
+Introducción: La PANTALLA EXTENDIDA convierte el editor en un panel para el show. Son tres
+        pantallas: el ESCENARIO BFMIDI muestra la BFMiDi — el nombre del preset en letras enormes,
+        la imagen de fondo y los footswitches, que puedes encender y apagar con el dedo — y el
+        ESCENARIO ESPECIAL muestra el pedal dedicado conectado a la controladora — la cadena de
+        efectos y los knobs de la GP-5, la TONEX ONE, la Nano Cortex o el rig del Kemper, editables
+        en vivo — y el SETLIST muestra la canción del show, sus partes y los acordes o notas de cada
+        una.
+        La Pantalla Extendida existe en las apps de la BFMiDi (Android, iPhone/iPad, Mac y Windows)
+        y en el editor del sitio web, también instalado como icono. El único lugar donde no aparece
+        es el editor abierto desde la propia controladora (http://192.168.4.1 o
+        http://bfmidi.local). En el sitio, el escenario habla con el pedal por el cable USB (Chrome
+        o Edge en la computadora); sin cable, abre en modo offline.
         La configuración del escenario (colores, fuente, imágenes) queda solo en el aparato donde lo
         abriste: nada de esto va a la controladora.
 
-7.1. Abrir el Modo Escenario y el ESCENARIO BFMIDI
-~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+7.1. Abrir la Pantalla Extendida y el ESCENARIO BFMIDI
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 Pantalla/vista relacionada: ESCENARIO BFMIDI
 Objetivo: El ESCENARIO BFMIDI es el panel general: el preset de la BFMiDi en letras grandes, la
           imagen del preset y los íconos de los footswitches — iguales a los de la pantalla de la
           controladora.
 Cómo hacerlo:
-1. En la pantalla PRESET, toca MODO ESCENARIO — siempre es el primer botón de la fila de atajos de
-   la tarjeta PRINCIPAL.
+1. En la pantalla PRESET, toca PANTALLA EXTENDIDA — siempre es el primer botón de la fila de atajos
+   de la tarjeta PRINCIPAL.
 2. El escenario abre preguntando qué mostrar: ESCENARIO o SETLIST (ESC se queda en el ESCENARIO).
    Para abrir siempre en la misma pantalla — ESCENARIO BFMIDI, ESCENARIO ESPECIAL, SETLIST o el
-   último usado — ve a CONFIGURACIÓN › EDITOR › GENERAL, tarjeta MODO ESCENARIO. En el celular ocupa
-   toda la pantalla y queda en horizontal.
+   último usado — ve a CONFIGURACIÓN › EDITOR › GENERAL, tarjeta PANTALLA EXTENDIDA. En el celular
+   ocupa toda la pantalla y queda en horizontal.
 3. Toca un ícono de footswitch para encender o apagar el efecto; toca un preset de la fila de abajo
    para cambiar de canción.
 Campos e ítems:
@@ -1270,7 +1271,7 @@ Observaciones:
 
 7.2. Editar un footswitch sin salir del escenario
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
-Pantalla/vista relacionada: MODO ESCENARIO — EDITAR FOOTSWITCH
+Pantalla/vista relacionada: PANTALLA EXTENDIDA — EDITAR FOOTSWITCH
 Objetivo: Mantén el ícono de un footswitch y su configuración MIDI se abre en un panel al lado del
           escenario — la misma tarjeta del modo LIVE del editor. El escenario queda reducido al lado
           y sigue funcionando.
@@ -1571,8 +1572,8 @@ Campos e ítems:
   Descripción: Fondos listos (acero, luces, humo, galaxia, reflectores, neón, atardecer, tarima) que
              vienen con el editor, en las apps y en el sitio.
 - Fuera de la controladora (limitación)
-  Descripción: El Modo Escenario no aparece en el editor abierto desde la propia controladora. En
-             las apps y en el sitio está completo, con la galería y tus fotos.
+  Descripción: La Pantalla Extendida no aparece en el editor abierto desde la propia controladora.
+             En las apps y en el sitio está completo, con la galería y tus fotos.
 - Recorte (ajuste)
   Descripción: Cada imagen guarda su propio encuadre: arrastra para elegir el punto, usa el zoom
              (100 a 300%) y CENTRAR para volver al centro.
@@ -1661,12 +1662,12 @@ Campos e ítems:
 7.15. SETLIST: la canción, las partes y los acordes
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 Pantalla/vista relacionada: SETLIST — LA PANTALLA DEL ESCENARIO
-Objetivo: La tercera pantalla del Modo Escenario: la canción actual en letras grandes, sus partes en
-          orden (INTRO, ESTROFA, ESTRIBILLO…) con el preset que llama cada una, y los acordes o las
-          notas de la parte que está sonando.
+Objetivo: La tercera pantalla de la Pantalla Extendida: la canción actual en letras grandes, sus
+          partes en orden (INTRO, ESTROFA, ESTRIBILLO…) con el preset que llama cada una, y los
+          acordes o las notas de la parte que está sonando.
 Cómo hacerlo:
-1. En la tarjeta PRINCIPAL, toca SETLIST (al lado del MODO ESCENARIO). Con el escenario ya abierto,
-   elige SETLIST en el selector BFMIDI · ESPECIAL · SETLIST de la barra superior.
+1. En la tarjeta PRINCIPAL, toca SETLIST (al lado de la PANTALLA EXTENDIDA). Con el escenario ya
+   abierto, elige SETLIST en el selector BFMIDI · ESPECIAL · SETLIST de la barra superior.
 2. ¿Primera vez? El escenario muestra dos bloques grandes, SETLISTS y MIS CANCIONES. En MIS
    CANCIONES, NUEVA CANCIÓN abre el asistente (próxima tarjeta), que crea el setlist Mi setlist. Si
    ya tienes setlists, elige uno.
@@ -1885,7 +1886,7 @@ Cómo hacerlo:
    en MANTENER.
 2. En un footswitch del LIVE, del SW GLOBAL o externo: en las listas de CC, después de los comandos
    de navegación, viene el grupo ── SETLIST ──.
-3. En el mismo grupo, STAGE / SETLIST SCREEN cambia la pantalla del Modo Escenario entre el
+3. En el mismo grupo, STAGE / SETLIST SCREEN cambia la pantalla de la Pantalla Extendida entre el
    ESCENARIO y el SETLIST con cada toque — para ir de las letras y acordes a los knobs sin soltar el
    instrumento.
 Campos e ítems:
@@ -2059,8 +2060,8 @@ Cómo hacerlo:
 1. Conecta el aparato y espera unos segundos.
 2. En la pantalla PRESET, toca el botón del aparato en la fila de atajos (GP-5 o GP-50, TONEX ONE,
    NANO CORTEX o KEMPER).
-3. O: CONFIGURACIÓN › HOST › APARATOS → tarjeta del aparato → EDITAR PRESET. En el Modo Escenario,
-   el botón EDITOR del ESCENARIO ESPECIAL.
+3. O: CONFIGURACIÓN › HOST › APARATOS → tarjeta del aparato → EDITAR PRESET. En la Pantalla
+   Extendida, el botón EDITOR del ESCENARIO ESPECIAL.
 Campos e ítems:
 - Los botones de los aparatos (atajos automáticos)
   Descripción: Aparecen antes de tus atajos, en el color de cada marca, y no quitan ninguno de su
@@ -2519,9 +2520,9 @@ Campos e ítems:
              sonido, y confirmas después), SUBIR/BAJAR BANCO (también EN VISTA PREVIA), SUBIR/BAJAR
              PRESET, ENTRAR EN MODO LIVE (solo en el footswitch del preset activo) y NINGUNO. Las
              acciones SETLIST: … (PRÓXIMA/ANTERIOR PARTE, PRÓXIMA/ANTERIOR CANCIÓN y LLAMAR PARTE)
-             controlan el setlist del Modo Escenario — LLAMAR PARTE cuenta como cambiar de preset.
-             En MANTENER y en PISAR DE NUEVO existe además el FAVORITO: ir directo a un banco y
-             preset fijos, llegando en PRESET o en LIVE.
+             controlan el setlist de la Pantalla Extendida — LLAMAR PARTE cuenta como cambiar de
+             preset. En MANTENER y en PISAR DE NUEVO existe además el FAVORITO: ir directo a un
+             banco y preset fijos, llegando en PRESET o en LIVE.
              Al menos un gesto tiene que cambiar de preset (LLAMAR PRESET o SUBIR/BAJAR BANCO EN
              VISTA PREVIA) — si no, no quedaría forma de cambiar de preset con el pie. Por eso,
              cuando solo un gesto lo hace, la lista muestra las otras acciones bloqueadas, con el
@@ -2551,14 +2552,23 @@ Observaciones:
 - Los combos vienen vacíos de fábrica: ENCENDER/APAGAR WI-FI, por ejemplo, tiene que configurarse
    aquí.
 
-9.11. PANTALLA — Gig View, BPM, cambio de preset y giro de los íconos
-~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+9.11. PANTALLA — diseño minimalista, Gig View, BPM, cambio de preset y giro de los íconos
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 Pantalla/vista relacionada: CONFIGURACIÓN › PANTALLA
 Objetivo: Lo que la pantalla de la controladora muestra en cualquier preset: las pantallas de cada
           modo, la tarjeta de BPM, el aviso de cambio de preset y el giro de los íconos. El layout,
           las posiciones, la forma de los íconos y los nombres de los presets en los íconos están en
           el CONFIGURAR PANTALLA de cada preset.
 Campos e ítems:
+- DISEÑO MINIMALISTA (PANTALLA)
+  Descripción: Cambia la pantalla del pedal por bloques lisos: cada footswitch muestra el dibujo del
+             modo, el nombre y lo que está haciendo. Las opciones están en tres pestañas — COLORES
+             (tema, color de acento, incluso el COLOR DEL LED de cada footswitch, y color de la
+             barra), BLOQUES (bloque encendido, barra, ícono, leyenda, esquinas, tamaño del ícono y
+             del texto) y PANTALLA (encabezado y pantalla PRESET) —, cada una con un ejemplo del
+             resultado. El mismo grupo aparece en CONFIGURAR PANTALLA, en VISUAL DE LA PANTALLA:
+             ESTÁNDAR, MINIMALISTA o HÍBRIDO (el minimalista con el ícono que elegiste para cada
+             footswitch).
 - GIG VIEW (PANTALLA)
   Descripción: ESTÁNDAR (las dos pantallas), SOLO PRESET o SOLO LIVE. El nombre del preset en
              pantalla se activa por preset, en CONFIGURAR PANTALLA.
@@ -2791,16 +2801,18 @@ Campos e ítems:
   Descripción: Activado (el predeterminado), el editor graba solo menos de un segundo después de
              cada cambio. Desactivado, nada se graba hasta que tocas guardar — y salir del preset
              descarta el cambio.
-- MODO ESCENARIO (pestaña GENERAL)
-  Descripción: En las apps y en el sitio: en qué escenario abre el Modo Escenario — ESCENARIO BFMIDI
-             (el predeterminado), ESCENARIO ESPECIAL o EL ÚLTIMO USADO.
+- PANTALLA EXTENDIDA (pestaña GENERAL)
+  Descripción: En las apps y en el sitio. ABRIR EN: PREGUNTAR AL ABRIR (el predeterminado: cada vez
+             eliges ESCENARIO o SETLIST), ESCENARIO BFMIDI, ESCENARIO ESPECIAL, SETLIST o EL ÚLTIMO
+             USADO. INICIAR PANTALLA EXTENDIDA AUTOMÁTICAMENTE: encendido, la app abre directo en la
+             Pantalla Extendida; para volver al editor, solo sal del escenario.
 - TEMA (pestaña APARIENCIA)
   Descripción: CLARO u OSCURO.
 - IDIOMA DE LA INTERFAZ (pestaña APARIENCIA)
   Descripción: Português, English o Español. La pantalla de la controladora permanece en inglés.
 - ATAJOS (pestaña ATAJOS)
   Descripción: Un interruptor para cada destino del menú: los activados se convierten en botones en
-             la tarjeta PRINCIPAL. El MODO ESCENARIO y los editores de los equipos conectados
+             la tarjeta PRINCIPAL. La PANTALLA EXTENDIDA y los editores de los equipos conectados
              aparecen siempre, antes de tus atajos.
 
 9.19. ACTUALIZAR — la controladora
@@ -3008,19 +3020,20 @@ Campos e ítems:
              con la Layer 2 activada.
 - » SETLIST (NEXT/PREV PART, NEXT/PREV SONG, PART 1–8) (comando)
   Descripción: Al final de la lista, bajo ── SETLIST ──: avanzan por las partes y canciones del
-             setlist abierto en el Modo Escenario de la app. Sin setlist abierto, no hacen nada. No
-             necesitan canal. Mira Controlar el setlist con el pie en el capítulo Modo Escenario.
+             setlist abierto en la Pantalla Extendida de la app. Sin setlist abierto, no hacen nada.
+             No necesitan canal. Mira Controlar el setlist con el pie en el capítulo Pantalla
+             Extendida.
 - » SETLIST NEXT PAGE / PREV PAGE (comando)
   Descripción: Pasan las pantallas de la parte que está en la pantalla del setlist de la app (la
              hoja de acordes del estribillo en 3 pantallas, por ejemplo). La controladora solo avisa
-             a la app; sin el Modo Escenario abierto en el setlist, no hacen nada. No necesitan
+             a la app; sin la Pantalla Extendida abierta en el setlist, no hacen nada. No necesitan
              canal. En la última pantalla, SIGUIENTE PANTALLA llama a la parte siguiente; en la
              primera, PANTALLA ANTERIOR vuelve a la parte anterior.
 - » STAGE / SETLIST SCREEN (comando)
-  Descripción: También bajo ── SETLIST ──: cambia la pantalla del Modo Escenario entre el ESCENARIO
-             y el SETLIST — cada toque alterna. Con el Modo Escenario cerrado, no hace nada. No
-             necesita canal. Requiere la controladora y la app actualizadas; con firmware antiguo la
-             opción aparece desactivada.
+  Descripción: También bajo ── SETLIST ──: cambia la pantalla de la Pantalla Extendida entre el
+             ESCENARIO y el SETLIST — cada toque alterna. Con la Pantalla Extendida cerrada, no hace
+             nada. No necesita canal. Requiere la controladora y la app actualizadas; con firmware
+             antiguo la opción aparece desactivada.
 - Navegación en vista previa (footswitches externos) (comando)
   Descripción: Los footswitches externos tienen dos comandos exclusivos, » UP BANK PREVIEW y » DOWN
              BANK PREVIEW: suben y bajan de banco en vista previa, sin cambiar el sonido, y esperan
@@ -3050,16 +3063,17 @@ Campos e ítems:
              la BFMiDi, canal propio para cada TONEX (hasta dos en el hub) y el editor de preset.
 - Neural DSP Nano Cortex (integración)
   Descripción: Conectada sola al USB Host: el afinador en la pantalla de la controladora (un
-             footswitch enviando CC 43 en el canal de la Nano) y en el Modo Escenario, el nombre del
-             preset de la Nano en la pantalla (GET NAMES, activado en la tarjeta del Modo Amigable)
-             y el editor de preset. Los knobs de la Nano (amp, volumen de la captura, gate y
-             parámetros de los FX) también aparecen por nombre en la lista de comandos de cualquier
-             modo, marcados con ◇ — el footswitch mueve el knob en vivo, sin grabar en la Nano. Con
-             el Cortex Cloud conectado por Bluetooth, la Nano rechaza la comunicación por USB.
+             footswitch enviando CC 43 en el canal de la Nano) y en la Pantalla Extendida, el nombre
+             del preset de la Nano en la pantalla (GET NAMES, activado en la tarjeta del Modo
+             Amigable) y el editor de preset. Los knobs de la Nano (amp, volumen de la captura, gate
+             y parámetros de los FX) también aparecen por nombre en la lista de comandos de
+             cualquier modo, marcados con ◇ — el footswitch mueve el knob en vivo, sin grabar en la
+             Nano. Con el Cortex Cloud conectado por Bluetooth, la Nano rechaza la comunicación por
+             USB.
 - Hotone Ampero II Stomp (integración)
   Descripción: Conectada al USB Host: el editor de preset (cambiar efectos, encender y apagar
-             bloques, mover los knobs, guardar) y el escenario especial de la Ampero en el Modo
-             Escenario. Los parámetros de cada efecto aparecen en la lista de comandos de cualquier
+             bloques, mover los knobs, guardar) y el escenario especial de la Ampero en la Pantalla
+             Extendida. Los parámetros de cada efecto aparecen en la lista de comandos de cualquier
              modo, agrupados por tipo de efecto (DRIVE, DELAY, REVERB…) y con el nombre de cada
              knob; el footswitch actúa sobre el primer efecto de ese tipo en la cadena del preset.
              En CONFIGURACIÓN › MODO AMIGABLE › AVANZADO, GET NAMES · AMPERO muestra el nombre del

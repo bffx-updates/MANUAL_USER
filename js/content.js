@@ -1,4 +1,4 @@
-/* BFMiDi · Manual do Usuário — conteúdo (v15.0)
+/* BFMiDi · Manual do Usuário — conteúdo (v16.0)
    ------------------------------------------------------------------
    Escrito PARA a versão atual: descreve a controladora como ela é hoje,
    sem comparar com versões anteriores.
@@ -37,9 +37,9 @@ const MN_CONTENT = {
   "es": "Manual del Usuario"
  },
  "tagline": {
-  "pt": "Tudo o que você precisa para configurar e tocar com a sua controladora BFMiDi (versão 15.0) — do primeiro acesso ao editor até os footswitches, o Modo Palco e os editores de preset da Valeton GP-5 e GP-50, IK TONEX ONE, Neural DSP Nano Cortex e Kemper Player. Os prints deste manual são da tela real do editor; os números neles casam com a lista de campos logo abaixo.",
-  "en": "Everything you need to set up and play with your BFMiDi controller (version 15.0) — from first access to the editor through the footswitches, Stage Mode and the preset editors for the Valeton GP-5 and GP-50, IK TONEX ONE, Neural DSP Nano Cortex and Kemper Player. The screenshots in this manual are the editor's real screen; their numbers match the field list right below.",
-  "es": "Todo lo que necesitas para configurar y tocar con tu controladora BFMiDi (versión 15.0) — desde el primer acceso al editor hasta los footswitches, el Modo Escenario y los editores de preset de la Valeton GP-5 y GP-50, IK TONEX ONE, Neural DSP Nano Cortex y Kemper Player. Las capturas de este manual son la pantalla real del editor; sus números coinciden con la lista de campos justo abajo."
+  "pt": "Tudo o que você precisa para configurar e tocar com a sua controladora BFMiDi (versão 16.0) — do primeiro acesso ao editor até os footswitches, a Tela Estendida e os editores de preset da Valeton GP-5 e GP-50, IK TONEX ONE, Neural DSP Nano Cortex e Kemper Player. Os prints deste manual são da tela real do editor; os números neles casam com a lista de campos logo abaixo.",
+  "en": "Everything you need to set up and play with your BFMiDi controller (version 16.0) — from first access to the editor through the footswitches, Extended Screen and the preset editors for the Valeton GP-5 and GP-50, IK TONEX ONE, Neural DSP Nano Cortex and Kemper Player. The screenshots in this manual are the editor's real screen; their numbers match the field list right below.",
+  "es": "Todo lo que necesitas para configurar y tocar con tu controladora BFMiDi (versión 16.0) — desde el primer acceso al editor hasta los footswitches, la Pantalla Extendida y los editores de preset de la Valeton GP-5 y GP-50, IK TONEX ONE, Neural DSP Nano Cortex y Kemper Player. Las capturas de este manual son la pantalla real del editor; sus números coinciden con la lista de campos justo abajo."
  },
  "sections": [
   {
@@ -535,9 +535,9 @@ const MN_CONTENT = {
      },
      "howto": [
       {
-       "pt": "Use o <strong>aplicativo de Mac ou de Windows</strong>, ou abra o <a href=\"https://bffx-updates.github.io/Editor_BFMiDi_v15/\" target=\"_blank\" rel=\"noopener\">editor online</a> no <strong>Chrome</strong> ou no <strong>Edge</strong>.",
-       "en": "Use the <strong>Mac or Windows app</strong>, or open the <a href=\"https://bffx-updates.github.io/Editor_BFMiDi_v15/\" target=\"_blank\" rel=\"noopener\">online editor</a> in <strong>Chrome</strong> or <strong>Edge</strong>.",
-       "es": "Usa la <strong>aplicación de Mac o de Windows</strong>, o abre el <a href=\"https://bffx-updates.github.io/Editor_BFMiDi_v15/\" target=\"_blank\" rel=\"noopener\">editor online</a> en <strong>Chrome</strong> o en <strong>Edge</strong>."
+       "pt": "Use o <strong>aplicativo de Mac ou de Windows</strong>, ou abra o <a href=\"https://bffx-updates.github.io/Editor_BFMiDi_v16/\" target=\"_blank\" rel=\"noopener\">editor online</a> no <strong>Chrome</strong> ou no <strong>Edge</strong>.",
+       "en": "Use the <strong>Mac or Windows app</strong>, or open the <a href=\"https://bffx-updates.github.io/Editor_BFMiDi_v16/\" target=\"_blank\" rel=\"noopener\">online editor</a> in <strong>Chrome</strong> or <strong>Edge</strong>.",
+       "es": "Usa la <strong>aplicación de Mac o de Windows</strong>, o abre el <a href=\"https://bffx-updates.github.io/Editor_BFMiDi_v16/\" target=\"_blank\" rel=\"noopener\">editor online</a> en <strong>Chrome</strong> o en <strong>Edge</strong>."
       },
       {
        "pt": "Ligue o cabo USB na porta <strong>DEVICE</strong> da controladora.",
@@ -581,9 +581,9 @@ const MN_CONTENT = {
         "es": "dirección"
        },
        "desc": {
-        "pt": "<p>O endereço <code>https://bffx-updates.github.io/Editor_BFMiDi_v15/</code> funciona <strong>só pelo cabo</strong>: por ser um site seguro (https), o navegador não deixa ele falar com o Wi-Fi local do pedal.</p>",
-        "en": "<p>The address <code>https://bffx-updates.github.io/Editor_BFMiDi_v15/</code> works <strong>over the cable only</strong>: because it's a secure site (https), the browser won't let it talk to the pedal over the local Wi-Fi.</p>",
-        "es": "<p>La dirección <code>https://bffx-updates.github.io/Editor_BFMiDi_v15/</code> funciona <strong>solo por cable</strong>: como es un sitio seguro (https), el navegador no lo deja hablar con el pedal por el Wi-Fi local.</p>"
+        "pt": "<p>O endereço <code>https://bffx-updates.github.io/Editor_BFMiDi_v16/</code> funciona <strong>só pelo cabo</strong>: por ser um site seguro (https), o navegador não deixa ele falar com o Wi-Fi local do pedal.</p>",
+        "en": "<p>The address <code>https://bffx-updates.github.io/Editor_BFMiDi_v16/</code> works <strong>over the cable only</strong>: because it's a secure site (https), the browser won't let it talk to the pedal over the local Wi-Fi.</p>",
+        "es": "<p>La dirección <code>https://bffx-updates.github.io/Editor_BFMiDi_v16/</code> funciona <strong>solo por cable</strong>: como es un sitio seguro (https), el navegador no lo deja hablar con el pedal por el Wi-Fi local.</p>"
        }
       },
       {
@@ -1805,9 +1805,9 @@ const MN_CONTENT = {
        "n": 4,
        "sel": ".bf-np-shortcut.is-accent",
        "label": {
-        "pt": "MODO PALCO",
-        "en": "STAGE MODE",
-        "es": "MODO ESCENARIO"
+        "pt": "TELA ESTENDIDA",
+        "en": "EXTENDED SCREEN",
+        "es": "PANTALLA EXTENDIDA"
        }
       },
       {
@@ -1883,9 +1883,9 @@ const MN_CONTENT = {
       },
       {
        "name": {
-        "pt": "MODO PALCO",
-        "en": "STAGE MODE",
-        "es": "MODO ESCENARIO"
+        "pt": "TELA ESTENDIDA",
+        "en": "EXTENDED SCREEN",
+        "es": "PANTALLA EXTENDIDA"
        },
        "type": {
         "pt": "atalho",
@@ -1927,9 +1927,9 @@ const MN_CONTENT = {
         "es": "atajos"
        },
        "desc": {
-        "pt": "<p>Botões para as telas de configuração que você mais usa — só no editor aberto pela controladora (nos aplicativos e no site, a fileira tem o MODO PALCO e os editores dos aparelhos). Você escolhe quais aparecem em <strong>CONFIGURAÇÕES › EDITOR › ATALHOS</strong>. No computador o atalho abre a configuração na terceira coluna, ao lado do preset; no celular ele leva à tela de configuração.</p>",
-        "en": "<p>Buttons for the settings screens you use most — only in the editor opened from the controller (in the apps and on the website, the row has STAGE MODE and the device editors). You choose which ones appear in <strong>SETTINGS › EDITOR › SHORTCUTS</strong>. On a computer the shortcut opens the settings in the third column, next to the preset; on a phone it takes you to the settings screen.</p>",
-        "es": "<p>Botones para las pantallas de configuración que más usas — solo en el editor abierto desde la controladora (en las aplicaciones y en el sitio, la fila tiene el MODO ESCENARIO y los editores de los equipos). Eliges cuáles aparecen en <strong>CONFIGURACIÓN › EDITOR › ATAJOS</strong>. En la computadora el atajo abre la configuración en la tercera columna, junto al preset; en el celular te lleva a la pantalla de configuración.</p>"
+        "pt": "<p>Botões para as telas de configuração que você mais usa — só no editor aberto pela controladora (nos aplicativos e no site, a fileira tem a TELA ESTENDIDA e os editores dos aparelhos). Você escolhe quais aparecem em <strong>CONFIGURAÇÕES › EDITOR › ATALHOS</strong>. No computador o atalho abre a configuração na terceira coluna, ao lado do preset; no celular ele leva à tela de configuração.</p>",
+        "en": "<p>Buttons for the settings screens you use most — only in the editor opened from the controller (in the apps and on the website, the row has EXTENDED SCREEN and the device editors). You choose which ones appear in <strong>SETTINGS › EDITOR › SHORTCUTS</strong>. On a computer the shortcut opens the settings in the third column, next to the preset; on a phone it takes you to the settings screen.</p>",
+        "es": "<p>Botones para las pantallas de configuración que más usas — solo en el editor abierto desde la controladora (en las aplicaciones y en el sitio, la fila tiene la PANTALLA EXTENDIDA y los editores de los equipos). Eliges cuáles aparecen en <strong>CONFIGURACIÓN › EDITOR › ATAJOS</strong>. En la computadora el atajo abre la configuración en la tercera columna, junto al preset; en el celular te lleva a la pantalla de configuración.</p>"
        }
       },
       {
@@ -2721,9 +2721,9 @@ const MN_CONTENT = {
         "es": "canal"
        },
        "desc": {
-        "pt": "<p>Com um aparelho só no Modo Amigável (ou nenhum, e aí vale o canal 1), os editores dos modos <strong>não mostram o campo CANAL</strong>: escolher o comando já o manda no canal desse aparelho, e <strong>NENHUM</strong>, no topo da lista do comando, deixa o gesto sem função. Com dois ou mais canais em uso, o campo CANAL aparece em cada comando.</p><p>Se um footswitch manda num canal que não está no Modo Amigável (de um preset antigo, por exemplo), o campo daquele comando aparece e o card avisa no topo, com <strong>USAR O CANAL n</strong> (passa tudo para o seu canal) e <strong>ADICIONAR O CANAL n</strong> (passa a usar os dois). O mesmo vale nos cards SW GLOBAL e External SW e no editor que abre ao segurar um footswitch no MODO PALCO.</p>",
-        "en": "<p>With a single device in Friendly Mode (or none, and then channel 1 applies), the mode editors <strong>don't show the CHANNEL field</strong>: choosing the command already sends it on that device's channel, and <strong>NONE</strong>, at the top of the command list, leaves the gesture with no function. With two or more channels in use, the CHANNEL field shows up on each command.</p><p>If a footswitch sends on a channel that isn't in Friendly Mode (from an older preset, for example), that command's field shows up and the card warns at the top, with <strong>USE CHANNEL n</strong> (moves everything to your channel) and <strong>ADD CHANNEL n</strong> (starts using both). The same goes for the SW GLOBAL and External SW cards and for the editor that opens when you hold a footswitch in STAGE MODE.</p>",
-        "es": "<p>Con un solo equipo en el Modo Amigable (o ninguno, y entonces vale el canal 1), los editores de los modos <strong>no muestran el campo CANAL</strong>: elegir el comando ya lo envía en el canal de ese equipo, y <strong>NINGUNO</strong>, arriba en la lista del comando, deja el gesto sin función. Con dos o más canales en uso, el campo CANAL aparece en cada comando.</p><p>Si un footswitch envía en un canal que no está en el Modo Amigable (de un preset antiguo, por ejemplo), el campo de ese comando aparece y la tarjeta avisa arriba, con <strong>USAR EL CANAL n</strong> (pasa todo a tu canal) y <strong>AGREGAR EL CANAL n</strong> (pasa a usar los dos). Lo mismo vale en las tarjetas SW GLOBAL y External SW y en el editor que se abre al mantener un footswitch en el MODO ESCENARIO.</p>"
+        "pt": "<p>Com um aparelho só no Modo Amigável (ou nenhum, e aí vale o canal 1), os editores dos modos <strong>não mostram o campo CANAL</strong>: escolher o comando já o manda no canal desse aparelho, e <strong>NENHUM</strong>, no topo da lista do comando, deixa o gesto sem função. Com dois ou mais canais em uso, o campo CANAL aparece em cada comando.</p><p>Se um footswitch manda num canal que não está no Modo Amigável (de um preset antigo, por exemplo), o campo daquele comando aparece e o card avisa no topo, com <strong>USAR O CANAL n</strong> (passa tudo para o seu canal) e <strong>ADICIONAR O CANAL n</strong> (passa a usar os dois). O mesmo vale nos cards SW GLOBAL e External SW e no editor que abre ao segurar um footswitch na TELA ESTENDIDA.</p>",
+        "en": "<p>With a single device in Friendly Mode (or none, and then channel 1 applies), the mode editors <strong>don't show the CHANNEL field</strong>: choosing the command already sends it on that device's channel, and <strong>NONE</strong>, at the top of the command list, leaves the gesture with no function. With two or more channels in use, the CHANNEL field shows up on each command.</p><p>If a footswitch sends on a channel that isn't in Friendly Mode (from an older preset, for example), that command's field shows up and the card warns at the top, with <strong>USE CHANNEL n</strong> (moves everything to your channel) and <strong>ADD CHANNEL n</strong> (starts using both). The same goes for the SW GLOBAL and External SW cards and for the editor that opens when you hold a footswitch in EXTENDED SCREEN.</p>",
+        "es": "<p>Con un solo equipo en el Modo Amigable (o ninguno, y entonces vale el canal 1), los editores de los modos <strong>no muestran el campo CANAL</strong>: elegir el comando ya lo envía en el canal de ese equipo, y <strong>NINGUNO</strong>, arriba en la lista del comando, deja el gesto sin función. Con dos o más canales en uso, el campo CANAL aparece en cada comando.</p><p>Si un footswitch envía en un canal que no está en el Modo Amigable (de un preset antiguo, por ejemplo), el campo de ese comando aparece y la tarjeta avisa arriba, con <strong>USAR EL CANAL n</strong> (pasa todo a tu canal) y <strong>AGREGAR EL CANAL n</strong> (pasa a usar los dos). Lo mismo vale en las tarjetas SW GLOBAL y External SW y en el editor que se abre al mantener un footswitch en la PANTALLA EXTENDIDA.</p>"
        }
       }
      ],
@@ -3138,9 +3138,9 @@ const MN_CONTENT = {
         "es": "integración"
        },
        "desc": {
-        "pt": "<p>O STEPS em <strong>NO TEMPO</strong> segue o tempo batido, e o <strong>MODO PALCO</strong> mostra o BPM na barra de cima. Com uma Valeton GP-5 plugada no USB Host e no Modo Amigável, um destino <strong>CC 119</strong> manda o tempo do delay em milissegundos direto para ela.</p>",
-        "en": "<p>STEPS in <strong>IN TIME</strong> follows the tapped tempo, and <strong>STAGE MODE</strong> shows the BPM on the top bar. With a Valeton GP-5 plugged into the USB Host and set up in Friendly Mode, a <strong>CC 119</strong> target sends the delay time in milliseconds straight to it.</p>",
-        "es": "<p>El STEPS en <strong>A TEMPO</strong> sigue el tempo marcado, y el <strong>MODO ESCENARIO</strong> muestra el BPM en la barra de arriba. Con una Valeton GP-5 conectada al USB Host y en el Modo Amigable, un destino <strong>CC 119</strong> le envía directamente el tiempo del delay en milisegundos.</p>"
+        "pt": "<p>O STEPS em <strong>NO TEMPO</strong> segue o tempo batido, e a <strong>TELA ESTENDIDA</strong> mostra o BPM na barra de cima. Com uma Valeton GP-5 plugada no USB Host e no Modo Amigável, um destino <strong>CC 119</strong> manda o tempo do delay em milissegundos direto para ela.</p>",
+        "en": "<p>STEPS in <strong>IN TIME</strong> follows the tapped tempo, and <strong>EXTENDED SCREEN</strong> shows the BPM on the top bar. With a Valeton GP-5 plugged into the USB Host and set up in Friendly Mode, a <strong>CC 119</strong> target sends the delay time in milliseconds straight to it.</p>",
+        "es": "<p>El STEPS en <strong>A TEMPO</strong> sigue el tempo marcado, y la <strong>PANTALLA EXTENDIDA</strong> muestra el BPM en la barra de arriba. Con una Valeton GP-5 conectada al USB Host y en el Modo Amigable, un destino <strong>CC 119</strong> le envía directamente el tiempo del delay en milisegundos.</p>"
        }
       }
      ]
@@ -3811,9 +3811,9 @@ const MN_CONTENT = {
        "es": "En el SW GLOBAL y en los footswitches externos no sale nada al llamar un preset: la primera pisada envía el inicio. Para volver al inicio en cada cambio de preset, activa VOLVER AL INICIO AL CAMBIAR DE PRESET."
       },
       {
-       "pt": "No Modo Palco, tocar no ícone sobe o número, como uma pisada.",
-       "en": "In Stage Mode, tapping the icon raises the number, like a press.",
-       "es": "En el Modo Escenario, tocar el ícono sube el número, como una pisada."
+       "pt": "Na Tela Estendida, tocar no ícone sobe o número, como uma pisada.",
+       "en": "In Extended Screen, tapping the icon raises the number, like a press.",
+       "es": "En la Pantalla Extendida, tocar el ícono sube el número, como una pisada."
       }
      ]
     },
@@ -3912,9 +3912,9 @@ const MN_CONTENT = {
        "es": "Cambiar de preset con el pie todavía encima envía el REPOSO antes — el equipo nunca queda trabado en la ACCIÓN."
       },
       {
-       "pt": "No Modo Palco, tocar no ícone não aciona o RETORNO: ele depende de pisar e soltar.",
-       "en": "In Stage Mode, tapping the icon doesn't trigger RETORNO: it depends on pressing and releasing.",
-       "es": "En el Modo Escenario, tocar el ícono no acciona el RETORNO: depende de pisar y soltar."
+       "pt": "Na Tela Estendida, tocar no ícone não aciona o RETORNO: ele depende de pisar e soltar.",
+       "en": "In Extended Screen, tapping the icon doesn't trigger RETORNO: it depends on pressing and releasing.",
+       "es": "En la Pantalla Extendida, tocar el ícono no acciona el RETORNO: depende de pisar y soltar."
       }
      ]
     },
@@ -4035,9 +4035,9 @@ const MN_CONTENT = {
        "es": "La onda sigue corriendo en la pantalla de PRESET. Envía como máximo un mensaje cada 15 ms, y solo cuando cambia el valor."
       },
       {
-       "pt": "No Modo Palco, tocar no ícone liga e desliga a onda (no On/Off).",
-       "en": "In Stage Mode, tapping the icon starts and stops the wave (in On/Off).",
-       "es": "En el Modo Escenario, tocar el ícono enciende y apaga la onda (en On/Off)."
+       "pt": "Na Tela Estendida, tocar no ícone liga e desliga a onda (no On/Off).",
+       "en": "In Extended Screen, tapping the icon starts and stops the wave (in On/Off).",
+       "es": "En la Pantalla Extendida, tocar el ícono enciende y apaga la onda (en On/Off)."
       }
      ]
     },
@@ -4220,9 +4220,9 @@ const MN_CONTENT = {
    "icon": "palco",
    "page": 4,
    "title": {
-    "pt": "Modo Palco",
-    "en": "Stage Mode",
-    "es": "Modo Escenario"
+    "pt": "Tela Estendida",
+    "en": "Extended Screen",
+    "es": "Pantalla Extendida"
    },
    "summary": {
     "pt": "Uma tela cheia, deitada e de letra grande para deixar o celular ou o tablet na estante durante o show: o preset que está tocando, os footswitches e o aparelho plugado.",
@@ -4230,17 +4230,17 @@ const MN_CONTENT = {
     "es": "Una pantalla completa, en horizontal y con letras grandes para dejar el celular o la tablet en el atril durante el show: el preset que está sonando, los footswitches y el aparato conectado."
    },
    "intro": {
-    "pt": "<p>O <strong>MODO PALCO</strong> transforma o editor num painel para o show. São três telas: o <strong>PALCO BFMIDI</strong> mostra a BFMiDi — o nome do preset em letra enorme, a imagem de fundo e os footswitches, que você pode ligar e desligar com o dedo — e o <strong>PALCO ESPECIAL</strong> mostra o pedal dedicado plugado na controladora — a cadeia de efeitos e os knobs da GP-5, da TONEX ONE, da Nano Cortex ou do rig do Kemper, editáveis ao vivo — e o <strong>SETLIST</strong> mostra a música do show, as partes dela e as cifras ou anotações de cada uma.</p><p>O Modo Palco existe nos <strong>aplicativos</strong> da BFMiDi (Android, iPhone/iPad, Mac e Windows) e no <strong>editor do site</strong>, inclusive instalado como ícone. O único lugar onde ele não aparece é o editor aberto pela própria controladora (<code>http://192.168.4.1</code> ou <code>http://bfmidi.local</code>). No site, o palco fala com o pedal pelo <strong>cabo USB</strong> (Chrome ou Edge no computador); sem cabo, abre no modo offline.</p><p>As configurações do palco (cores, fonte, imagens) ficam só no aparelho onde você abriu: nada disso vai para a controladora.</p>",
-    "en": "<p><strong>STAGE MODE</strong> turns the editor into a panel for the show. There are three screens: the <strong>BFMIDI STAGE</strong> shows the BFMiDi — the preset name in huge letters, the background image and the footswitches, which you can turn on and off with your finger — and the <strong>SPECIAL STAGE</strong> shows the dedicated pedal plugged into the controller — the effect chain and the knobs of the GP-5, the TONEX ONE, the Nano Cortex or the Kemper rig, editable live — and the <strong>SETLIST</strong> shows the song of the show, its parts and the chords or notes of each one.</p><p>Stage Mode exists in the BFMiDi <strong>apps</strong> (Android, iPhone/iPad, Mac and Windows) and in the <strong>website editor</strong>, installed as an icon or not. The only place it does not appear is the editor opened from the controller itself (<code>http://192.168.4.1</code> or <code>http://bfmidi.local</code>). On the website, the stage talks to the pedal over the <strong>USB cable</strong> (Chrome or Edge on a computer); without the cable, it opens in offline mode.</p><p>The stage settings (colors, font, images) stay only on the device where you opened it: none of it goes to the controller.</p>",
-    "es": "<p>El <strong>MODO ESCENARIO</strong> convierte el editor en un panel para el show. Son tres pantallas: el <strong>ESCENARIO BFMIDI</strong> muestra la BFMiDi — el nombre del preset en letras enormes, la imagen de fondo y los footswitches, que puedes encender y apagar con el dedo — y el <strong>ESCENARIO ESPECIAL</strong> muestra el pedal dedicado conectado a la controladora — la cadena de efectos y los knobs de la GP-5, la TONEX ONE, la Nano Cortex o el rig del Kemper, editables en vivo — y el <strong>SETLIST</strong> muestra la canción del show, sus partes y los acordes o notas de cada una.</p><p>El Modo Escenario existe en las <strong>apps</strong> de la BFMiDi (Android, iPhone/iPad, Mac y Windows) y en el <strong>editor del sitio web</strong>, también instalado como icono. El único lugar donde no aparece es el editor abierto desde la propia controladora (<code>http://192.168.4.1</code> o <code>http://bfmidi.local</code>). En el sitio, el escenario habla con el pedal por el <strong>cable USB</strong> (Chrome o Edge en la computadora); sin cable, abre en modo offline.</p><p>La configuración del escenario (colores, fuente, imágenes) queda solo en el aparato donde lo abriste: nada de esto va a la controladora.</p>"
+    "pt": "<p>A <strong>TELA ESTENDIDA</strong> transforma o editor num painel para o show. São três telas: o <strong>PALCO BFMIDI</strong> mostra a BFMiDi — o nome do preset em letra enorme, a imagem de fundo e os footswitches, que você pode ligar e desligar com o dedo — e o <strong>PALCO ESPECIAL</strong> mostra o pedal dedicado plugado na controladora — a cadeia de efeitos e os knobs da GP-5, da TONEX ONE, da Nano Cortex ou do rig do Kemper, editáveis ao vivo — e o <strong>SETLIST</strong> mostra a música do show, as partes dela e as cifras ou anotações de cada uma.</p><p>A Tela Estendida existe nos <strong>aplicativos</strong> da BFMiDi (Android, iPhone/iPad, Mac e Windows) e no <strong>editor do site</strong>, inclusive instalado como ícone. O único lugar onde ele não aparece é o editor aberto pela própria controladora (<code>http://192.168.4.1</code> ou <code>http://bfmidi.local</code>). No site, o palco fala com o pedal pelo <strong>cabo USB</strong> (Chrome ou Edge no computador); sem cabo, abre no modo offline.</p><p>As configurações do palco (cores, fonte, imagens) ficam só no aparelho onde você abriu: nada disso vai para a controladora.</p>",
+    "en": "<p><strong>EXTENDED SCREEN</strong> turns the editor into a panel for the show. There are three screens: the <strong>BFMIDI STAGE</strong> shows the BFMiDi — the preset name in huge letters, the background image and the footswitches, which you can turn on and off with your finger — and the <strong>SPECIAL STAGE</strong> shows the dedicated pedal plugged into the controller — the effect chain and the knobs of the GP-5, the TONEX ONE, the Nano Cortex or the Kemper rig, editable live — and the <strong>SETLIST</strong> shows the song of the show, its parts and the chords or notes of each one.</p><p>Extended Screen exists in the BFMiDi <strong>apps</strong> (Android, iPhone/iPad, Mac and Windows) and in the <strong>website editor</strong>, installed as an icon or not. The only place it does not appear is the editor opened from the controller itself (<code>http://192.168.4.1</code> or <code>http://bfmidi.local</code>). On the website, the stage talks to the pedal over the <strong>USB cable</strong> (Chrome or Edge on a computer); without the cable, it opens in offline mode.</p><p>The stage settings (colors, font, images) stay only on the device where you opened it: none of it goes to the controller.</p>",
+    "es": "<p>La <strong>PANTALLA EXTENDIDA</strong> convierte el editor en un panel para el show. Son tres pantallas: el <strong>ESCENARIO BFMIDI</strong> muestra la BFMiDi — el nombre del preset en letras enormes, la imagen de fondo y los footswitches, que puedes encender y apagar con el dedo — y el <strong>ESCENARIO ESPECIAL</strong> muestra el pedal dedicado conectado a la controladora — la cadena de efectos y los knobs de la GP-5, la TONEX ONE, la Nano Cortex o el rig del Kemper, editables en vivo — y el <strong>SETLIST</strong> muestra la canción del show, sus partes y los acordes o notas de cada una.</p><p>La Pantalla Extendida existe en las <strong>apps</strong> de la BFMiDi (Android, iPhone/iPad, Mac y Windows) y en el <strong>editor del sitio web</strong>, también instalado como icono. El único lugar donde no aparece es el editor abierto desde la propia controladora (<code>http://192.168.4.1</code> o <code>http://bfmidi.local</code>). En el sitio, el escenario habla con el pedal por el <strong>cable USB</strong> (Chrome o Edge en la computadora); sin cable, abre en modo offline.</p><p>La configuración del escenario (colores, fuente, imágenes) queda solo en el aparato donde lo abriste: nada de esto va a la controladora.</p>"
    },
    "cards": [
     {
      "id": "palco-abrir",
      "title": {
-      "pt": "Abrir o Modo Palco e o PALCO BFMIDI",
-      "en": "Opening Stage Mode and the BFMIDI STAGE",
-      "es": "Abrir el Modo Escenario y el ESCENARIO BFMIDI"
+      "pt": "Abrir a Tela Estendida e o PALCO BFMIDI",
+      "en": "Opening Extended Screen and the BFMIDI STAGE",
+      "es": "Abrir la Pantalla Extendida y el ESCENARIO BFMIDI"
      },
      "purpose": {
       "pt": "O PALCO BFMIDI é o painel genérico: o preset da BFMiDi em letra grande, a imagem do preset e os ícones dos footswitches — iguais aos da tela da controladora.",
@@ -4249,14 +4249,14 @@ const MN_CONTENT = {
      },
      "howto": [
       {
-       "pt": "Na tela PRESET, toque em <strong>MODO PALCO</strong> — é sempre o primeiro botão da fileira de atalhos do card PRINCIPAL.",
-       "en": "On the PRESET screen, tap <strong>STAGE MODE</strong> — it's always the first button in the shortcut row of the MAIN card.",
-       "es": "En la pantalla PRESET, toca <strong>MODO ESCENARIO</strong> — siempre es el primer botón de la fila de atajos de la tarjeta PRINCIPAL."
+       "pt": "Na tela PRESET, toque em <strong>TELA ESTENDIDA</strong> — é sempre o primeiro botão da fileira de atalhos do card PRINCIPAL.",
+       "en": "On the PRESET screen, tap <strong>EXTENDED SCREEN</strong> — it's always the first button in the shortcut row of the MAIN card.",
+       "es": "En la pantalla PRESET, toca <strong>PANTALLA EXTENDIDA</strong> — siempre es el primer botón de la fila de atajos de la tarjeta PRINCIPAL."
       },
       {
-       "pt": "O palco abre perguntando o que mostrar: <strong>PALCO</strong> ou <strong>SETLIST</strong> (ESC fica no PALCO). Para abrir sempre na mesma tela — PALCO BFMIDI, PALCO ESPECIAL, SETLIST ou o último usado — vá em <strong>CONFIGURAÇÕES › EDITOR › GERAL</strong>, card <strong>MODO PALCO</strong>. No celular ele ocupa a tela inteira e fica deitado.",
-       "en": "The stage opens asking what to show: <strong>STAGE</strong> or <strong>SETLIST</strong> (ESC stays on the STAGE). To always open on the same screen — BFMIDI STAGE, SPECIAL STAGE, SETLIST or the last one used — go to <strong>SETTINGS › EDITOR › GENERAL</strong>, <strong>STAGE MODE</strong> card. On a phone it fills the whole screen in landscape.",
-       "es": "El escenario abre preguntando qué mostrar: <strong>ESCENARIO</strong> o <strong>SETLIST</strong> (ESC se queda en el ESCENARIO). Para abrir siempre en la misma pantalla — ESCENARIO BFMIDI, ESCENARIO ESPECIAL, SETLIST o el último usado — ve a <strong>CONFIGURACIÓN › EDITOR › GENERAL</strong>, tarjeta <strong>MODO ESCENARIO</strong>. En el celular ocupa toda la pantalla y queda en horizontal."
+       "pt": "O palco abre perguntando o que mostrar: <strong>PALCO</strong> ou <strong>SETLIST</strong> (ESC fica no PALCO). Para abrir sempre na mesma tela — PALCO BFMIDI, PALCO ESPECIAL, SETLIST ou o último usado — vá em <strong>CONFIGURAÇÕES › EDITOR › GERAL</strong>, card <strong>TELA ESTENDIDA</strong>. No celular ele ocupa a tela inteira e fica deitado.",
+       "en": "The stage opens asking what to show: <strong>STAGE</strong> or <strong>SETLIST</strong> (ESC stays on the STAGE). To always open on the same screen — BFMIDI STAGE, SPECIAL STAGE, SETLIST or the last one used — go to <strong>SETTINGS › EDITOR › GENERAL</strong>, <strong>EXTENDED SCREEN</strong> card. On a phone it fills the whole screen in landscape.",
+       "es": "El escenario abre preguntando qué mostrar: <strong>ESCENARIO</strong> o <strong>SETLIST</strong> (ESC se queda en el ESCENARIO). Para abrir siempre en la misma pantalla — ESCENARIO BFMIDI, ESCENARIO ESPECIAL, SETLIST o el último usado — ve a <strong>CONFIGURACIÓN › EDITOR › GENERAL</strong>, tarjeta <strong>PANTALLA EXTENDIDA</strong>. En el celular ocupa toda la pantalla y queda en horizontal."
       },
       {
        "pt": "Toque num ícone de footswitch para ligar ou desligar o efeito; toque num preset da fileira de baixo para trocar de música.",
@@ -4449,9 +4449,9 @@ const MN_CONTENT = {
      ],
      "shot": "stage-swedit",
      "mockTitle": {
-      "pt": "MODO PALCO — EDITAR FOOTSWITCH",
-      "en": "STAGE MODE — EDIT FOOTSWITCH",
-      "es": "MODO ESCENARIO — EDITAR FOOTSWITCH"
+      "pt": "TELA ESTENDIDA — EDITAR FOOTSWITCH",
+      "en": "EXTENDED SCREEN — EDIT FOOTSWITCH",
+      "es": "PANTALLA EXTENDIDA — EDITAR FOOTSWITCH"
      },
      "fields": [
       {
@@ -5581,9 +5581,9 @@ const MN_CONTENT = {
         "es": "limitación"
        },
        "desc": {
-        "pt": "<p>O Modo Palco não aparece no editor aberto pela própria controladora. Nos aplicativos e no site ele está completo, com a galeria e as suas fotos.</p>",
-        "en": "<p>Stage Mode does not appear in the editor opened from the controller itself. In the apps and on the website it is complete, with the gallery and your photos.</p>",
-        "es": "<p>El Modo Escenario no aparece en el editor abierto desde la propia controladora. En las apps y en el sitio está completo, con la galería y tus fotos.</p>"
+        "pt": "<p>A Tela Estendida não aparece no editor aberto pela própria controladora. Nos aplicativos e no site ele está completo, com a galeria e as suas fotos.</p>",
+        "en": "<p>Extended Screen does not appear in the editor opened from the controller itself. In the apps and on the website it is complete, with the gallery and your photos.</p>",
+        "es": "<p>La Pantalla Extendida no aparece en el editor abierto desde la propia controladora. En las apps y en el sitio está completo, con la galería y tus fotos.</p>"
        }
       },
       {
@@ -5909,15 +5909,15 @@ const MN_CONTENT = {
       "es": "SETLIST: la canción, las partes y los acordes"
      },
      "purpose": {
-      "pt": "A terceira tela do Modo Palco: a música atual em letra grande, as partes dela em ordem (INTRO, VERSO, REFRÃO…) com o preset que cada uma chama, e as cifras ou as anotações da parte que está tocando.",
-      "en": "The third Stage Mode screen: the current song in big letters, its parts in order (INTRO, VERSE, CHORUS…) with the preset each one calls, and the chords or notes of the part that is playing.",
-      "es": "La tercera pantalla del Modo Escenario: la canción actual en letras grandes, sus partes en orden (INTRO, ESTROFA, ESTRIBILLO…) con el preset que llama cada una, y los acordes o las notas de la parte que está sonando."
+      "pt": "A terceira tela da Tela Estendida: a música atual em letra grande, as partes dela em ordem (INTRO, VERSO, REFRÃO…) com o preset que cada uma chama, e as cifras ou as anotações da parte que está tocando.",
+      "en": "The third Extended Screen screen: the current song in big letters, its parts in order (INTRO, VERSE, CHORUS…) with the preset each one calls, and the chords or notes of the part that is playing.",
+      "es": "La tercera pantalla de la Pantalla Extendida: la canción actual en letras grandes, sus partes en orden (INTRO, ESTROFA, ESTRIBILLO…) con el preset que llama cada una, y los acordes o las notas de la parte que está sonando."
      },
      "howto": [
       {
-       "pt": "No card PRINCIPAL, toque em <strong>SETLIST</strong> (ao lado do MODO PALCO). Com o palco já aberto, escolha <strong>SETLIST</strong> no seletor <strong>BFMIDI · ESPECIAL · SETLIST</strong> da barra de cima.",
-       "en": "On the MAIN card, tap <strong>SETLIST</strong> (next to STAGE MODE). With the stage already open, choose <strong>SETLIST</strong> in the <strong>BFMIDI · SPECIAL · SETLIST</strong> selector on the top bar.",
-       "es": "En la tarjeta PRINCIPAL, toca <strong>SETLIST</strong> (al lado del MODO ESCENARIO). Con el escenario ya abierto, elige <strong>SETLIST</strong> en el selector <strong>BFMIDI · ESPECIAL · SETLIST</strong> de la barra superior."
+       "pt": "No card PRINCIPAL, toque em <strong>SETLIST</strong> (ao lado da TELA ESTENDIDA). Com o palco já aberto, escolha <strong>SETLIST</strong> no seletor <strong>BFMIDI · ESPECIAL · SETLIST</strong> da barra de cima.",
+       "en": "On the MAIN card, tap <strong>SETLIST</strong> (next to EXTENDED SCREEN). With the stage already open, choose <strong>SETLIST</strong> in the <strong>BFMIDI · SPECIAL · SETLIST</strong> selector on the top bar.",
+       "es": "En la tarjeta PRINCIPAL, toca <strong>SETLIST</strong> (al lado de la PANTALLA EXTENDIDA). Con el escenario ya abierto, elige <strong>SETLIST</strong> en el selector <strong>BFMIDI · ESPECIAL · SETLIST</strong> de la barra superior."
       },
       {
        "pt": "Primeira vez? O palco mostra dois blocos grandes, <strong>SETLISTS</strong> e <strong>MINHAS MÚSICAS</strong>. Em MINHAS MÚSICAS, <strong>NOVA MÚSICA</strong> abre o assistente (próximo card), que cria o setlist <strong>Meu setlist</strong>. Se você já tem setlists, escolha um.",
@@ -6833,9 +6833,9 @@ const MN_CONTENT = {
        "es": "En un footswitch del LIVE, del SW GLOBAL o externo: en las listas de CC, después de los comandos de navegación, viene el grupo <strong>── SETLIST ──</strong>."
       },
       {
-       "pt": "No mesmo grupo, <strong>STAGE / SETLIST SCREEN</strong> troca a tela do Modo Palco entre o PALCO e o SETLIST a cada toque — pra ir das letras e cifras aos knobs sem tirar a mão do instrumento.",
-       "en": "In the same group, <strong>STAGE / SETLIST SCREEN</strong> switches the Stage Mode screen between the STAGE and the SETLIST with each tap — to go from lyrics and chords to the knobs without taking your hands off the instrument.",
-       "es": "En el mismo grupo, <strong>STAGE / SETLIST SCREEN</strong> cambia la pantalla del Modo Escenario entre el ESCENARIO y el SETLIST con cada toque — para ir de las letras y acordes a los knobs sin soltar el instrumento."
+       "pt": "No mesmo grupo, <strong>STAGE / SETLIST SCREEN</strong> troca a tela da Tela Estendida entre o PALCO e o SETLIST a cada toque — pra ir das letras e cifras aos knobs sem tirar a mão do instrumento.",
+       "en": "In the same group, <strong>STAGE / SETLIST SCREEN</strong> switches the Extended Screen screen between the STAGE and the SETLIST with each tap — to go from lyrics and chords to the knobs without taking your hands off the instrument.",
+       "es": "En el mismo grupo, <strong>STAGE / SETLIST SCREEN</strong> cambia la pantalla de la Pantalla Extendida entre el ESCENARIO y el SETLIST con cada toque — para ir de las letras y acordes a los knobs sin soltar el instrumento."
       }
      ],
      "shot": "stage-sl-pe",
@@ -7370,9 +7370,9 @@ const MN_CONTENT = {
        "es": "En la pantalla PRESET, toca el botón del aparato en la fila de atajos (<strong>GP-5</strong> o <strong>GP-50</strong>, <strong>TONEX ONE</strong>, <strong>NANO CORTEX</strong> o <strong>KEMPER</strong>)."
       },
       {
-       "pt": "Ou: <strong>CONFIGURAÇÕES › HOST › APARELHOS</strong> → card do aparelho → <strong>EDITAR PRESET</strong>. No Modo Palco, o botão <strong>EDITOR</strong> do PALCO ESPECIAL.",
-       "en": "Or: <strong>SETTINGS › HOST › DEVICES</strong> → the device's card → <strong>EDIT PRESET</strong>. In Stage Mode, the <strong>EDITOR</strong> button on the SPECIAL STAGE.",
-       "es": "O: <strong>CONFIGURACIÓN › HOST › APARATOS</strong> → tarjeta del aparato → <strong>EDITAR PRESET</strong>. En el Modo Escenario, el botón <strong>EDITOR</strong> del ESCENARIO ESPECIAL."
+       "pt": "Ou: <strong>CONFIGURAÇÕES › HOST › APARELHOS</strong> → card do aparelho → <strong>EDITAR PRESET</strong>. Na Tela Estendida, o botão <strong>EDITOR</strong> do PALCO ESPECIAL.",
+       "en": "Or: <strong>SETTINGS › HOST › DEVICES</strong> → the device's card → <strong>EDIT PRESET</strong>. In Extended Screen, the <strong>EDITOR</strong> button on the SPECIAL STAGE.",
+       "es": "O: <strong>CONFIGURACIÓN › HOST › APARATOS</strong> → tarjeta del aparato → <strong>EDITAR PRESET</strong>. En la Pantalla Extendida, el botón <strong>EDITOR</strong> del ESCENARIO ESPECIAL."
       }
      ],
      "shot": "preset-atalhos",
@@ -8959,9 +8959,9 @@ const MN_CONTENT = {
         "es": "lista"
        },
        "desc": {
-        "pt": "<p><strong>CHAMAR PRESET</strong>, <strong>PRÉVIA (STANDBY)</strong> (mostra o destino na tela sem trocar o som, e você confirma depois), <strong>SUBIR/DESCER BANCO</strong> (também <strong>EM PRÉVIA</strong>), <strong>SUBIR/DESCER PRESET</strong>, <strong>ENTRAR EM MODO LIVE</strong> (só no footswitch do preset ativo) e <strong>NENHUM</strong>. As ações <strong>SETLIST: …</strong> (PRÓXIMA/ANTERIOR PARTE, PRÓXIMA/ANTERIOR MÚSICA e CHAMAR PARTE) controlam o setlist do Modo Palco — CHAMAR PARTE conta como trocar de preset. Em SEGURAR e em PISAR DE NOVO existe ainda o <strong>FAVORITO</strong>: ir direto para um banco e preset fixos, chegando em PRESET ou LIVE.</p><p>Pelo menos um gesto precisa trocar de preset (CHAMAR PRESET ou SUBIR/DESCER BANCO EM PRÉVIA) — senão não sobraria como trocar de preset com o pé. Por isso, quando só um gesto faz isso, a lista mostra as outras ações bloqueadas, com o motivo: ponha CHAMAR PRESET em outro gesto antes.</p>",
-        "en": "<p><strong>CALL PRESET</strong>, <strong>PREVIEW (STANDBY)</strong> (shows the destination on screen without changing the sound, and you confirm afterward), <strong>BANK UP/DOWN</strong> (also <strong>IN PREVIEW</strong>), <strong>PRESET UP/DOWN</strong>, <strong>ENTER LIVE MODE</strong> (only on the active preset’s footswitch) and <strong>NONE</strong>. The <strong>SETLIST: …</strong> actions (NEXT/PREVIOUS PART, NEXT/PREVIOUS SONG and CALL PART) control the Stage Mode setlist — CALL PART counts as changing presets. On HOLD and PRESS AGAIN there’s also <strong>FAVORITE</strong>: go straight to a fixed bank and preset, arriving in PRESET or LIVE.</p><p>At least one gesture must change presets (CALL PRESET or BANK UP/DOWN IN PREVIEW) — otherwise there’d be no way left to change presets with your foot. That’s why, when only one gesture does it, the list shows the other actions locked, with the reason: put CALL PRESET on another gesture first.</p>",
-        "es": "<p><strong>LLAMAR PRESET</strong>, <strong>VISTA PREVIA (STANDBY)</strong> (muestra el destino en pantalla sin cambiar el sonido, y confirmas después), <strong>SUBIR/BAJAR BANCO</strong> (también <strong>EN VISTA PREVIA</strong>), <strong>SUBIR/BAJAR PRESET</strong>, <strong>ENTRAR EN MODO LIVE</strong> (solo en el footswitch del preset activo) y <strong>NINGUNO</strong>. Las acciones <strong>SETLIST: …</strong> (PRÓXIMA/ANTERIOR PARTE, PRÓXIMA/ANTERIOR CANCIÓN y LLAMAR PARTE) controlan el setlist del Modo Escenario — LLAMAR PARTE cuenta como cambiar de preset. En MANTENER y en PISAR DE NUEVO existe además el <strong>FAVORITO</strong>: ir directo a un banco y preset fijos, llegando en PRESET o en LIVE.</p><p>Al menos un gesto tiene que cambiar de preset (LLAMAR PRESET o SUBIR/BAJAR BANCO EN VISTA PREVIA) — si no, no quedaría forma de cambiar de preset con el pie. Por eso, cuando solo un gesto lo hace, la lista muestra las otras acciones bloqueadas, con el motivo: pon LLAMAR PRESET en otro gesto antes.</p>"
+        "pt": "<p><strong>CHAMAR PRESET</strong>, <strong>PRÉVIA (STANDBY)</strong> (mostra o destino na tela sem trocar o som, e você confirma depois), <strong>SUBIR/DESCER BANCO</strong> (também <strong>EM PRÉVIA</strong>), <strong>SUBIR/DESCER PRESET</strong>, <strong>ENTRAR EM MODO LIVE</strong> (só no footswitch do preset ativo) e <strong>NENHUM</strong>. As ações <strong>SETLIST: …</strong> (PRÓXIMA/ANTERIOR PARTE, PRÓXIMA/ANTERIOR MÚSICA e CHAMAR PARTE) controlam o setlist da Tela Estendida — CHAMAR PARTE conta como trocar de preset. Em SEGURAR e em PISAR DE NOVO existe ainda o <strong>FAVORITO</strong>: ir direto para um banco e preset fixos, chegando em PRESET ou LIVE.</p><p>Pelo menos um gesto precisa trocar de preset (CHAMAR PRESET ou SUBIR/DESCER BANCO EM PRÉVIA) — senão não sobraria como trocar de preset com o pé. Por isso, quando só um gesto faz isso, a lista mostra as outras ações bloqueadas, com o motivo: ponha CHAMAR PRESET em outro gesto antes.</p>",
+        "en": "<p><strong>CALL PRESET</strong>, <strong>PREVIEW (STANDBY)</strong> (shows the destination on screen without changing the sound, and you confirm afterward), <strong>BANK UP/DOWN</strong> (also <strong>IN PREVIEW</strong>), <strong>PRESET UP/DOWN</strong>, <strong>ENTER LIVE MODE</strong> (only on the active preset’s footswitch) and <strong>NONE</strong>. The <strong>SETLIST: …</strong> actions (NEXT/PREVIOUS PART, NEXT/PREVIOUS SONG and CALL PART) control the Extended Screen setlist — CALL PART counts as changing presets. On HOLD and PRESS AGAIN there’s also <strong>FAVORITE</strong>: go straight to a fixed bank and preset, arriving in PRESET or LIVE.</p><p>At least one gesture must change presets (CALL PRESET or BANK UP/DOWN IN PREVIEW) — otherwise there’d be no way left to change presets with your foot. That’s why, when only one gesture does it, the list shows the other actions locked, with the reason: put CALL PRESET on another gesture first.</p>",
+        "es": "<p><strong>LLAMAR PRESET</strong>, <strong>VISTA PREVIA (STANDBY)</strong> (muestra el destino en pantalla sin cambiar el sonido, y confirmas después), <strong>SUBIR/BAJAR BANCO</strong> (también <strong>EN VISTA PREVIA</strong>), <strong>SUBIR/BAJAR PRESET</strong>, <strong>ENTRAR EN MODO LIVE</strong> (solo en el footswitch del preset activo) y <strong>NINGUNO</strong>. Las acciones <strong>SETLIST: …</strong> (PRÓXIMA/ANTERIOR PARTE, PRÓXIMA/ANTERIOR CANCIÓN y LLAMAR PARTE) controlan el setlist de la Pantalla Extendida — LLAMAR PARTE cuenta como cambiar de preset. En MANTENER y en PISAR DE NUEVO existe además el <strong>FAVORITO</strong>: ir directo a un banco y preset fijos, llegando en PRESET o en LIVE.</p><p>Al menos un gesto tiene que cambiar de preset (LLAMAR PRESET o SUBIR/BAJAR BANCO EN VISTA PREVIA) — si no, no quedaría forma de cambiar de preset con el pie. Por eso, cuando solo un gesto lo hace, la lista muestra las otras acciones bloqueadas, con el motivo: pon LLAMAR PRESET en otro gesto antes.</p>"
        }
       },
       {
@@ -9036,9 +9036,9 @@ const MN_CONTENT = {
     {
      "id": "cfg-tela",
      "title": {
-      "pt": "TELA — Gig View, BPM, troca de preset e giro dos ícones",
-      "en": "DISPLAY — Gig View, BPM, preset change and icon rotation",
-      "es": "PANTALLA — Gig View, BPM, cambio de preset y giro de los íconos"
+      "pt": "TELA — design minimalista, Gig View, BPM, troca de preset e giro dos ícones",
+      "en": "DISPLAY — minimalist design, Gig View, BPM, preset change and icon rotation",
+      "es": "PANTALLA — diseño minimalista, Gig View, BPM, cambio de preset y giro de los íconos"
      },
      "purpose": {
       "pt": "O que a tela da controladora mostra em qualquer preset: as telas de cada modo, o card de BPM, o aviso de troca de preset e o giro dos ícones. O layout, as posições, o formato dos ícones e os nomes dos presets nos ícones ficam no <strong>CONFIGURAR DISPLAY</strong> de cada preset.",
@@ -9052,6 +9052,23 @@ const MN_CONTENT = {
       "es": "CONFIGURACIÓN › PANTALLA"
      },
      "fields": [
+      {
+       "name": {
+        "pt": "DESIGN MINIMALISTA",
+        "en": "MINIMALIST DESIGN",
+        "es": "DISEÑO MINIMALISTA"
+       },
+       "type": {
+        "pt": "TELA",
+        "en": "DISPLAY",
+        "es": "PANTALLA"
+       },
+       "desc": {
+        "pt": "<p>Troca o visual da tela do pedal por blocos lisos: cada footswitch mostra o desenho do modo, o nome e o que ele está fazendo. As opções ficam em três abas — <strong>CORES</strong> (tema, cor de destaque, inclusive a <strong>COR DO LED</strong> de cada footswitch, e cor da barra), <strong>BLOCOS</strong> (bloco aceso, barra, ícone, legenda, cantos, tamanho do ícone e do texto) e <strong>TELA</strong> (cabeçalho e tela PRESET) —, cada uma com um exemplo do resultado. O mesmo grupo aparece no <strong>CONFIGURAR DISPLAY</strong>, em VISUAL DA TELA: <strong>PADRÃO</strong>, <strong>MINIMALISTA</strong> ou <strong>HÍBRIDO</strong> (o minimalista com o ícone que você escolheu para cada footswitch).</p>",
+        "en": "<p>Switches the pedal screen to flat blocks: each footswitch shows its mode drawing, its name and what it is doing. The options are in three tabs — <strong>COLORS</strong> (theme, accent color, including each footswitch's <strong>LED COLOR</strong>, and bar color), <strong>BLOCKS</strong> (lit block, bar, icon, caption, corners, icon and text size) and <strong>SCREEN</strong> (header and PRESET screen) —, each with a preview of the result. The same group is in <strong>CONFIGURE DISPLAY</strong>, under SCREEN LOOK: <strong>DEFAULT</strong>, <strong>MINIMALIST</strong> or <strong>HYBRID</strong> (minimalist with the icon you chose for each footswitch).</p>",
+        "es": "<p>Cambia la pantalla del pedal por bloques lisos: cada footswitch muestra el dibujo del modo, el nombre y lo que está haciendo. Las opciones están en tres pestañas — <strong>COLORES</strong> (tema, color de acento, incluso el <strong>COLOR DEL LED</strong> de cada footswitch, y color de la barra), <strong>BLOQUES</strong> (bloque encendido, barra, ícono, leyenda, esquinas, tamaño del ícono y del texto) y <strong>PANTALLA</strong> (encabezado y pantalla PRESET) —, cada una con un ejemplo del resultado. El mismo grupo aparece en <strong>CONFIGURAR PANTALLA</strong>, en VISUAL DE LA PANTALLA: <strong>ESTÁNDAR</strong>, <strong>MINIMALISTA</strong> o <strong>HÍBRIDO</strong> (el minimalista con el ícono que elegiste para cada footswitch).</p>"
+       }
+      },
       {
        "name": {
         "pt": "GIG VIEW",
@@ -9820,9 +9837,9 @@ const MN_CONTENT = {
       },
       {
        "name": {
-        "pt": "MODO PALCO",
-        "en": "STAGE MODE",
-        "es": "MODO ESCENARIO"
+        "pt": "TELA ESTENDIDA",
+        "en": "EXTENDED SCREEN",
+        "es": "PANTALLA EXTENDIDA"
        },
        "type": {
         "pt": "aba GERAL",
@@ -9830,9 +9847,9 @@ const MN_CONTENT = {
         "es": "pestaña GENERAL"
        },
        "desc": {
-        "pt": "<p>Nos aplicativos e no site: em qual palco o Modo Palco abre — <strong>PALCO BFMIDI</strong> (o padrão), <strong>PALCO ESPECIAL</strong> ou <strong>O ÚLTIMO USADO</strong>.</p>",
-        "en": "<p>In the apps and on the website: which stage Stage Mode opens on — <strong>BFMIDI STAGE</strong> (the default), <strong>SPECIAL STAGE</strong> or <strong>LAST USED</strong>.</p>",
-        "es": "<p>En las apps y en el sitio: en qué escenario abre el Modo Escenario — <strong>ESCENARIO BFMIDI</strong> (el predeterminado), <strong>ESCENARIO ESPECIAL</strong> o <strong>EL ÚLTIMO USADO</strong>.</p>"
+        "pt": "<p>Nos aplicativos e no site. <strong>ABRIR EM</strong>: <strong>PERGUNTAR AO ABRIR</strong> (o padrão: a cada abertura você escolhe PALCO ou SETLIST), <strong>PALCO BFMIDI</strong>, <strong>PALCO ESPECIAL</strong>, <strong>SETLIST</strong> ou <strong>O ÚLTIMO USADO</strong>. <strong>INICIAR TELA ESTENDIDA AUTOMATICAMENTE</strong>: ligado, o app já abre na Tela Estendida; para voltar ao editor, é só sair do palco.</p>",
+        "en": "<p>In the apps and on the website. <strong>OPEN ON</strong>: <strong>ASK WHEN OPENING</strong> (the default: each time you choose STAGE or SETLIST), <strong>BFMIDI STAGE</strong>, <strong>SPECIAL STAGE</strong>, <strong>SETLIST</strong> or <strong>LAST USED</strong>. <strong>START EXTENDED SCREEN AUTOMATICALLY</strong>: when on, the app opens straight on the Extended Screen; to get back to the editor, just leave the stage.</p>",
+        "es": "<p>En las apps y en el sitio. <strong>ABRIR EN</strong>: <strong>PREGUNTAR AL ABRIR</strong> (el predeterminado: cada vez eliges ESCENARIO o SETLIST), <strong>ESCENARIO BFMIDI</strong>, <strong>ESCENARIO ESPECIAL</strong>, <strong>SETLIST</strong> o <strong>EL ÚLTIMO USADO</strong>. <strong>INICIAR PANTALLA EXTENDIDA AUTOMÁTICAMENTE</strong>: encendido, la app abre directo en la Pantalla Extendida; para volver al editor, solo sal del escenario.</p>"
        }
       },
       {
@@ -9881,9 +9898,9 @@ const MN_CONTENT = {
         "es": "pestaña ATAJOS"
        },
        "desc": {
-        "pt": "<p>Um interruptor para cada destino do menu: os ligados viram botões no card PRINCIPAL. O MODO PALCO e os editores dos aparelhos plugados aparecem sempre, antes dos seus atalhos.</p>",
-        "en": "<p>One switch for each menu destination: the ones that are on become buttons on the MAIN card. STAGE MODE and the editors for plugged-in devices always appear, before your shortcuts.</p>",
-        "es": "<p>Un interruptor para cada destino del menú: los activados se convierten en botones en la tarjeta PRINCIPAL. El MODO ESCENARIO y los editores de los equipos conectados aparecen siempre, antes de tus atajos.</p>"
+        "pt": "<p>Um interruptor para cada destino do menu: os ligados viram botões no card PRINCIPAL. A TELA ESTENDIDA e os editores dos aparelhos plugados aparecem sempre, antes dos seus atalhos.</p>",
+        "en": "<p>One switch for each menu destination: the ones that are on become buttons on the MAIN card. EXTENDED SCREEN and the editors for plugged-in devices always appear, before your shortcuts.</p>",
+        "es": "<p>Un interruptor para cada destino del menú: los activados se convierten en botones en la tarjeta PRINCIPAL. La PANTALLA EXTENDIDA y los editores de los equipos conectados aparecen siempre, antes de tus atajos.</p>"
        }
       }
      ]
@@ -10012,9 +10029,9 @@ const MN_CONTENT = {
      ],
      "notes": [
       {
-       "pt": "Também dá para atualizar pelo site de atualização (<a href=\"https://bffx-updates.github.io/Update_BFMiDi_v15/\" target=\"_blank\" rel=\"noopener\">Update BFMiDi</a>), com o mesmo backup automático.",
-       "en": "You can also update through the update site (<a href=\"https://bffx-updates.github.io/Update_BFMiDi_v15/\" target=\"_blank\" rel=\"noopener\">Update BFMiDi</a>), with the same automatic backup.",
-       "es": "También puedes actualizar desde el sitio de actualización (<a href=\"https://bffx-updates.github.io/Update_BFMiDi_v15/\" target=\"_blank\" rel=\"noopener\">Update BFMiDi</a>), con la misma copia automática."
+       "pt": "Também dá para atualizar pelo site de atualização (<a href=\"https://bffx-updates.github.io/Update_BFMiDi_v16/\" target=\"_blank\" rel=\"noopener\">Update BFMiDi</a>), com o mesmo backup automático.",
+       "en": "You can also update through the update site (<a href=\"https://bffx-updates.github.io/Update_BFMiDi_v16/\" target=\"_blank\" rel=\"noopener\">Update BFMiDi</a>), with the same automatic backup.",
+       "es": "También puedes actualizar desde el sitio de actualización (<a href=\"https://bffx-updates.github.io/Update_BFMiDi_v16/\" target=\"_blank\" rel=\"noopener\">Update BFMiDi</a>), con la misma copia automática."
       }
      ]
     },
@@ -10513,9 +10530,9 @@ const MN_CONTENT = {
         "es": "comando"
        },
        "desc": {
-        "pt": "<p>No fim da lista, sob <strong>── SETLIST ──</strong>: andam pelas partes e músicas do setlist aberto no Modo Palco do app. Sem setlist aberto, não fazem nada. Não precisam de canal. Veja <strong>Controlar o setlist com o pé</strong> no capítulo Modo Palco.</p>",
-        "en": "<p>At the end of the list, under <strong>── SETLIST ──</strong>: move through the parts and songs of the setlist open in the app’s Stage Mode. With no setlist open, they do nothing. They don’t need a channel. See <strong>Controlling the setlist with your foot</strong> in the Stage Mode chapter.</p>",
-        "es": "<p>Al final de la lista, bajo <strong>── SETLIST ──</strong>: avanzan por las partes y canciones del setlist abierto en el Modo Escenario de la app. Sin setlist abierto, no hacen nada. No necesitan canal. Mira <strong>Controlar el setlist con el pie</strong> en el capítulo Modo Escenario.</p>"
+        "pt": "<p>No fim da lista, sob <strong>── SETLIST ──</strong>: andam pelas partes e músicas do setlist aberto na Tela Estendida do app. Sem setlist aberto, não fazem nada. Não precisam de canal. Veja <strong>Controlar o setlist com o pé</strong> no capítulo Tela Estendida.</p>",
+        "en": "<p>At the end of the list, under <strong>── SETLIST ──</strong>: move through the parts and songs of the setlist open in the app’s Extended Screen. With no setlist open, they do nothing. They don’t need a channel. See <strong>Controlling the setlist with your foot</strong> in the Extended Screen chapter.</p>",
+        "es": "<p>Al final de la lista, bajo <strong>── SETLIST ──</strong>: avanzan por las partes y canciones del setlist abierto en la Pantalla Extendida de la app. Sin setlist abierto, no hacen nada. No necesitan canal. Mira <strong>Controlar el setlist con el pie</strong> en el capítulo Pantalla Extendida.</p>"
        }
       },
       {
@@ -10530,9 +10547,9 @@ const MN_CONTENT = {
         "es": "comando"
        },
        "desc": {
-        "pt": "<p>Passam as <strong>telas</strong> da parte que está na tela do setlist do app (a folha de cifra do refrão em 3 telas, por exemplo). A controladora só avisa o app; sem o Modo Palco aberto no setlist, não fazem nada. Não precisam de canal. Na última tela, PRÓXIMA TELA chama a parte seguinte; na primeira, TELA ANTERIOR volta à parte anterior.</p>",
-        "en": "<p>Turn the <strong>screens</strong> of the part shown on the app’s setlist screen (the chorus chord sheet in 3 screens, for example). The controller only tells the app; without Stage Mode open on the setlist, they do nothing. They don’t need a channel. On the last screen, NEXT PAGE calls the next part; on the first, PREVIOUS PAGE goes back to the previous part.</p>",
-        "es": "<p>Pasan las <strong>pantallas</strong> de la parte que está en la pantalla del setlist de la app (la hoja de acordes del estribillo en 3 pantallas, por ejemplo). La controladora solo avisa a la app; sin el Modo Escenario abierto en el setlist, no hacen nada. No necesitan canal. En la última pantalla, SIGUIENTE PANTALLA llama a la parte siguiente; en la primera, PANTALLA ANTERIOR vuelve a la parte anterior.</p>"
+        "pt": "<p>Passam as <strong>telas</strong> da parte que está na tela do setlist do app (a folha de cifra do refrão em 3 telas, por exemplo). A controladora só avisa o app; sem a Tela Estendida aberta no setlist, não fazem nada. Não precisam de canal. Na última tela, PRÓXIMA TELA chama a parte seguinte; na primeira, TELA ANTERIOR volta à parte anterior.</p>",
+        "en": "<p>Turn the <strong>screens</strong> of the part shown on the app’s setlist screen (the chorus chord sheet in 3 screens, for example). The controller only tells the app; without Extended Screen open on the setlist, they do nothing. They don’t need a channel. On the last screen, NEXT PAGE calls the next part; on the first, PREVIOUS PAGE goes back to the previous part.</p>",
+        "es": "<p>Pasan las <strong>pantallas</strong> de la parte que está en la pantalla del setlist de la app (la hoja de acordes del estribillo en 3 pantallas, por ejemplo). La controladora solo avisa a la app; sin la Pantalla Extendida abierta en el setlist, no hacen nada. No necesitan canal. En la última pantalla, SIGUIENTE PANTALLA llama a la parte siguiente; en la primera, PANTALLA ANTERIOR vuelve a la parte anterior.</p>"
        }
       },
       {
@@ -10547,9 +10564,9 @@ const MN_CONTENT = {
         "es": "comando"
        },
        "desc": {
-        "pt": "<p>Também sob <strong>── SETLIST ──</strong>: troca a tela do Modo Palco entre o <strong>PALCO</strong> e o <strong>SETLIST</strong> — cada toque alterna. Com o Modo Palco fechado, não faz nada. Não precisa de canal. Pede a controladora e o app atualizados; com firmware antigo a opção aparece desabilitada.</p>",
-        "en": "<p>Also under <strong>── SETLIST ──</strong>: switches the Stage Mode screen between the <strong>STAGE</strong> and the <strong>SETLIST</strong> — each tap toggles. With Stage Mode closed, it does nothing. It doesn’t need a channel. It needs an updated controller and app; with older firmware the option appears disabled.</p>",
-        "es": "<p>También bajo <strong>── SETLIST ──</strong>: cambia la pantalla del Modo Escenario entre el <strong>ESCENARIO</strong> y el <strong>SETLIST</strong> — cada toque alterna. Con el Modo Escenario cerrado, no hace nada. No necesita canal. Requiere la controladora y la app actualizadas; con firmware antiguo la opción aparece desactivada.</p>"
+        "pt": "<p>Também sob <strong>── SETLIST ──</strong>: troca a tela da Tela Estendida entre o <strong>PALCO</strong> e o <strong>SETLIST</strong> — cada toque alterna. Com a Tela Estendida fechada, não faz nada. Não precisa de canal. Pede a controladora e o app atualizados; com firmware antigo a opção aparece desabilitada.</p>",
+        "en": "<p>Also under <strong>── SETLIST ──</strong>: switches the Extended Screen screen between the <strong>STAGE</strong> and the <strong>SETLIST</strong> — each tap toggles. With Extended Screen closed, it does nothing. It doesn’t need a channel. It needs an updated controller and app; with older firmware the option appears disabled.</p>",
+        "es": "<p>También bajo <strong>── SETLIST ──</strong>: cambia la pantalla de la Pantalla Extendida entre el <strong>ESCENARIO</strong> y el <strong>SETLIST</strong> — cada toque alterna. Con la Pantalla Extendida cerrada, no hace nada. No necesita canal. Requiere la controladora y la app actualizadas; con firmware antiguo la opción aparece desactivada.</p>"
        }
       },
       {
@@ -10655,9 +10672,9 @@ const MN_CONTENT = {
         "es": "integración"
        },
        "desc": {
-        "pt": "<p>Plugada sozinha no USB Host: o <strong>afinador</strong> na tela da controladora (um footswitch mandando CC 43 no canal da Nano) e no Modo Palco, o <strong>nome do preset</strong> da Nano na tela (GET NAMES, ligado no card do Modo Amigável) e o <strong>editor de preset</strong>. Os <strong>knobs</strong> da Nano (amp, volume da captura, gate e os parâmetros dos FX) também aparecem por nome na lista de comandos de qualquer modo, marcados com ◇ — o footswitch mexe no knob ao vivo, sem gravar na Nano. Com o Cortex Cloud conectado por Bluetooth, a Nano recusa a conversa pelo USB.</p>",
-        "en": "<p>Plugged into the USB Host on its own: the <strong>tuner</strong> on the controller's screen (a footswitch sending CC 43 on the Nano's channel) and in Stage Mode, the Nano's <strong>preset name</strong> on the screen (GET NAMES, turned on in the Friendly Mode card) and the <strong>preset editor</strong>. The Nano's <strong>knobs</strong> (amp, capture volume, gate and FX parameters) also appear by name in the command list of any mode, marked with ◇ — the footswitch moves the knob live, without saving on the Nano. With Cortex Cloud connected over Bluetooth, the Nano refuses to talk over USB.</p>",
-        "es": "<p>Conectada sola al USB Host: el <strong>afinador</strong> en la pantalla de la controladora (un footswitch enviando CC 43 en el canal de la Nano) y en el Modo Escenario, el <strong>nombre del preset</strong> de la Nano en la pantalla (GET NAMES, activado en la tarjeta del Modo Amigable) y el <strong>editor de preset</strong>. Los <strong>knobs</strong> de la Nano (amp, volumen de la captura, gate y parámetros de los FX) también aparecen por nombre en la lista de comandos de cualquier modo, marcados con ◇ — el footswitch mueve el knob en vivo, sin grabar en la Nano. Con el Cortex Cloud conectado por Bluetooth, la Nano rechaza la comunicación por USB.</p>"
+        "pt": "<p>Plugada sozinha no USB Host: o <strong>afinador</strong> na tela da controladora (um footswitch mandando CC 43 no canal da Nano) e na Tela Estendida, o <strong>nome do preset</strong> da Nano na tela (GET NAMES, ligado no card do Modo Amigável) e o <strong>editor de preset</strong>. Os <strong>knobs</strong> da Nano (amp, volume da captura, gate e os parâmetros dos FX) também aparecem por nome na lista de comandos de qualquer modo, marcados com ◇ — o footswitch mexe no knob ao vivo, sem gravar na Nano. Com o Cortex Cloud conectado por Bluetooth, a Nano recusa a conversa pelo USB.</p>",
+        "en": "<p>Plugged into the USB Host on its own: the <strong>tuner</strong> on the controller's screen (a footswitch sending CC 43 on the Nano's channel) and in Extended Screen, the Nano's <strong>preset name</strong> on the screen (GET NAMES, turned on in the Friendly Mode card) and the <strong>preset editor</strong>. The Nano's <strong>knobs</strong> (amp, capture volume, gate and FX parameters) also appear by name in the command list of any mode, marked with ◇ — the footswitch moves the knob live, without saving on the Nano. With Cortex Cloud connected over Bluetooth, the Nano refuses to talk over USB.</p>",
+        "es": "<p>Conectada sola al USB Host: el <strong>afinador</strong> en la pantalla de la controladora (un footswitch enviando CC 43 en el canal de la Nano) y en la Pantalla Extendida, el <strong>nombre del preset</strong> de la Nano en la pantalla (GET NAMES, activado en la tarjeta del Modo Amigable) y el <strong>editor de preset</strong>. Los <strong>knobs</strong> de la Nano (amp, volumen de la captura, gate y parámetros de los FX) también aparecen por nombre en la lista de comandos de cualquier modo, marcados con ◇ — el footswitch mueve el knob en vivo, sin grabar en la Nano. Con el Cortex Cloud conectado por Bluetooth, la Nano rechaza la comunicación por USB.</p>"
        }
       },
       {
@@ -10672,9 +10689,9 @@ const MN_CONTENT = {
         "es": "integración"
        },
        "desc": {
-        "pt": "<p>Plugada no USB Host: o <strong>editor de preset</strong> (trocar efeito, ligar e desligar blocos, mexer nos knobs, salvar) e o <strong>palco especial</strong> da Ampero no Modo Palco. Os <strong>parâmetros de cada efeito</strong> aparecem na lista de comandos de qualquer modo, agrupados pelo tipo de efeito (DRIVE, DELAY, REVERB…) e com o nome de cada knob; o footswitch age no primeiro efeito daquele tipo que estiver na cadeia do preset. Em <strong>CONFIGURAÇÕES › MODO AMIGÁVEL › AVANÇADO</strong>, o <strong>GET NAMES · AMPERO</strong> mostra o nome do preset da Ampero na tela, e o <strong>SEGUIR A AMPERO</strong> leva a controladora ao preset cujo PC chama o preset trocado no pé da Ampero. Exige a controladora 15.18 e o USB Host 4.4.</p>",
-        "en": "<p>Plugged into the USB Host: the <strong>preset editor</strong> (change effects, turn blocks on and off, move the knobs, save) and the Ampero's <strong>special stage</strong> in Stage Mode. Each effect's <strong>parameters</strong> appear in the command list of any mode, grouped by effect type (DRIVE, DELAY, REVERB…) and with each knob's name; the footswitch acts on the first effect of that type in the preset's chain. In <strong>SETTINGS › FRIENDLY MODE › ADVANCED</strong>, <strong>GET NAMES · AMPERO</strong> shows the Ampero preset name on the screen, and <strong>FOLLOW THE AMPERO</strong> takes the controller to the preset whose PC calls the preset changed on the Ampero's footswitches. Requires controller 15.18 and USB Host 4.4.</p>",
-        "es": "<p>Conectada al USB Host: el <strong>editor de preset</strong> (cambiar efectos, encender y apagar bloques, mover los knobs, guardar) y el <strong>escenario especial</strong> de la Ampero en el Modo Escenario. Los <strong>parámetros de cada efecto</strong> aparecen en la lista de comandos de cualquier modo, agrupados por tipo de efecto (DRIVE, DELAY, REVERB…) y con el nombre de cada knob; el footswitch actúa sobre el primer efecto de ese tipo en la cadena del preset. En <strong>CONFIGURACIÓN › MODO AMIGABLE › AVANZADO</strong>, <strong>GET NAMES · AMPERO</strong> muestra el nombre del preset de la Ampero en la pantalla, y <strong>SEGUIR LA AMPERO</strong> lleva la controladora al preset cuyo PC llama al preset cambiado en el pie de la Ampero. Requiere la controladora 15.18 y el USB Host 4.4.</p>"
+        "pt": "<p>Plugada no USB Host: o <strong>editor de preset</strong> (trocar efeito, ligar e desligar blocos, mexer nos knobs, salvar) e o <strong>palco especial</strong> da Ampero na Tela Estendida. Os <strong>parâmetros de cada efeito</strong> aparecem na lista de comandos de qualquer modo, agrupados pelo tipo de efeito (DRIVE, DELAY, REVERB…) e com o nome de cada knob; o footswitch age no primeiro efeito daquele tipo que estiver na cadeia do preset. Em <strong>CONFIGURAÇÕES › MODO AMIGÁVEL › AVANÇADO</strong>, o <strong>GET NAMES · AMPERO</strong> mostra o nome do preset da Ampero na tela, e o <strong>SEGUIR A AMPERO</strong> leva a controladora ao preset cujo PC chama o preset trocado no pé da Ampero. Exige a controladora 15.18 e o USB Host 4.4.</p>",
+        "en": "<p>Plugged into the USB Host: the <strong>preset editor</strong> (change effects, turn blocks on and off, move the knobs, save) and the Ampero's <strong>special stage</strong> in Extended Screen. Each effect's <strong>parameters</strong> appear in the command list of any mode, grouped by effect type (DRIVE, DELAY, REVERB…) and with each knob's name; the footswitch acts on the first effect of that type in the preset's chain. In <strong>SETTINGS › FRIENDLY MODE › ADVANCED</strong>, <strong>GET NAMES · AMPERO</strong> shows the Ampero preset name on the screen, and <strong>FOLLOW THE AMPERO</strong> takes the controller to the preset whose PC calls the preset changed on the Ampero's footswitches. Requires controller 15.18 and USB Host 4.4.</p>",
+        "es": "<p>Conectada al USB Host: el <strong>editor de preset</strong> (cambiar efectos, encender y apagar bloques, mover los knobs, guardar) y el <strong>escenario especial</strong> de la Ampero en la Pantalla Extendida. Los <strong>parámetros de cada efecto</strong> aparecen en la lista de comandos de cualquier modo, agrupados por tipo de efecto (DRIVE, DELAY, REVERB…) y con el nombre de cada knob; el footswitch actúa sobre el primer efecto de ese tipo en la cadena del preset. En <strong>CONFIGURACIÓN › MODO AMIGABLE › AVANZADO</strong>, <strong>GET NAMES · AMPERO</strong> muestra el nombre del preset de la Ampero en la pantalla, y <strong>SEGUIR LA AMPERO</strong> lleva la controladora al preset cuyo PC llama al preset cambiado en el pie de la Ampero. Requiere la controladora 15.18 y el USB Host 4.4.</p>"
        }
       },
       {

@@ -44,8 +44,8 @@ CONTENTS
    6.15. ONDA — the CC moves by itself
    6.16. MUTE — only in older presets
    6.17. How each footswitch looks
-7. Stage Mode
-   7.1. Opening Stage Mode and the BFMIDI STAGE
+7. Extended Screen
+   7.1. Opening Extended Screen and the BFMIDI STAGE
    7.2. Editing a footswitch without leaving the stage
    7.3. The control bar
    7.4. SPECIAL STAGE — the dedicated pedal
@@ -86,7 +86,7 @@ CONTENTS
    9.8. BANKS — active banks and how the controller starts
    9.9. PRESET CALL — what each footswitch does in PRESET mode
    9.10. COMBOS — two footswitches together
-   9.11. DISPLAY — Gig View, BPM, preset change and icon rotation
+   9.11. DISPLAY — minimalist design, Gig View, BPM, preset change and icon rotation
    9.12. LEDS — brightness and ring colors
    9.13. IMAGES — your own backgrounds and icons
    9.14. HARDWARE — model, send timing and memory
@@ -247,7 +247,7 @@ Fields and items:
              USB — there you're already connected over Wi-Fi. Safari doesn't give access to the USB
              port either, and on phones and tablets the connection is always over Wi-Fi.
 - The online editor (address)
-  Description: The address https://bffx-updates.github.io/Editor_BFMiDi_v15/ works over the cable
+  Description: The address https://bffx-updates.github.io/Editor_BFMiDi_v16/ works over the cable
              only: because it's a secure site (https), the browser won't let it talk to the pedal
              over the local Wi-Fi.
 - When the cable is better (when to use)
@@ -547,7 +547,7 @@ Fields and items:
   Description: Each tap adds an extra message that goes out together with the PC (it starts as a PC
              on the preset's own channel). Once there is at least one extra, the list shows up right
              below. See the next card.
-- STAGE MODE (shortcut)
+- EXTENDED SCREEN (shortcut)
   Description: Always the first in the row: opens the full-screen stage view. It has its own topic
              in this manual.
 - Device editors (automatic shortcuts)
@@ -557,7 +557,7 @@ Fields and items:
              shortcuts.
 - Your shortcuts (shortcuts)
   Description: Buttons for the settings screens you use most — only in the editor opened from the
-             controller (in the apps and on the website, the row has STAGE MODE and the device
+             controller (in the apps and on the website, the row has EXTENDED SCREEN and the device
              editors). You choose which ones appear in SETTINGS › EDITOR › SHORTCUTS. On a computer
              the shortcut opens the settings in the third column, next to the preset; on a phone it
              takes you to the settings screen.
@@ -769,7 +769,7 @@ Fields and items:
              for example), that command's field shows up and the card warns at the top, with USE
              CHANNEL n (moves everything to your channel) and ADD CHANNEL n (starts using both). The
              same goes for the SW GLOBAL and External SW cards and for the editor that opens when
-             you hold a footswitch in STAGE MODE.
+             you hold a footswitch in EXTENDED SCREEN.
 Notes:
 - Setting up LIVE is optional: a preset that just calls up the sound is already useful and ready to
    play.
@@ -892,9 +892,9 @@ Fields and items:
              stays up, and whether it shows the average or the last two taps, is set in SETTINGS ›
              DISPLAY › GENERAL. Turning the card off doesn't erase the tempo.
 - What else uses the beat (integration)
-  Description: STEPS in IN TIME follows the tapped tempo, and STAGE MODE shows the BPM on the top
-             bar. With a Valeton GP-5 plugged into the USB Host and set up in Friendly Mode, a CC
-             119 target sends the delay time in milliseconds straight to it.
+  Description: STEPS in IN TIME follows the tapped tempo, and EXTENDED SCREEN shows the BPM on the
+             top bar. With a Valeton GP-5 plugged into the USB Host and set up in Friendly Mode, a
+             CC 119 target sends the delay time in milliseconds straight to it.
 
 6.6. SINGLE — one command per gesture
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
@@ -1075,7 +1075,7 @@ Notes:
 - On SW GLOBAL and the external footswitches nothing is sent on preset call: the first press sends
    the start. To go back to the start on every preset change, turn on RETURN TO START ON PRESET
    CHANGE.
-- In Stage Mode, tapping the icon raises the number, like a press.
+- In Extended Screen, tapping the icon raises the number, like a press.
 
 6.14. RETORNO — action on press, rest on release
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
@@ -1103,7 +1103,8 @@ Fields and items:
 Notes:
 - Changing preset with your foot still down sends the REST value first — the device never gets stuck
    on the ACTION.
-- In Stage Mode, tapping the icon doesn't trigger RETORNO: it depends on pressing and releasing.
+- In Extended Screen, tapping the icon doesn't trigger RETORNO: it depends on pressing and
+   releasing.
 
 6.15. ONDA — the CC moves by itself
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
@@ -1134,7 +1135,7 @@ Fields and items:
 Notes:
 - The wave keeps running on the PRESET screen. It sends at most one message every 15 ms, and only
    when the value changes.
-- In Stage Mode, tapping the icon starts and stops the wave (in On/Off).
+- In Extended Screen, tapping the icon starts and stops the wave (in On/Off).
 
 6.16. MUTE — only in older presets
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
@@ -1177,19 +1178,19 @@ Notes:
 
 ========================================================================================
 
-TOPIC 7 - STAGE MODE
+TOPIC 7 - EXTENDED SCREEN
 ----------------------------------------------------------------------------------------
 Page: 4
 Summary: A full-screen landscape view with big lettering, so you can leave your phone or tablet on
         the stand during the show: the preset that's playing, the footswitches and the plugged-in
         device.
-Introduction: STAGE MODE turns the editor into a panel for the show. There are three screens: the
-        BFMIDI STAGE shows the BFMiDi — the preset name in huge letters, the background image and
-        the footswitches, which you can turn on and off with your finger — and the SPECIAL STAGE
+Introduction: EXTENDED SCREEN turns the editor into a panel for the show. There are three screens:
+        the BFMIDI STAGE shows the BFMiDi — the preset name in huge letters, the background image
+        and the footswitches, which you can turn on and off with your finger — and the SPECIAL STAGE
         shows the dedicated pedal plugged into the controller — the effect chain and the knobs of
         the GP-5, the TONEX ONE, the Nano Cortex or the Kemper rig, editable live — and the SETLIST
         shows the song of the show, its parts and the chords or notes of each one.
-        Stage Mode exists in the BFMiDi apps (Android, iPhone/iPad, Mac and Windows) and in the
+        Extended Screen exists in the BFMiDi apps (Android, iPhone/iPad, Mac and Windows) and in the
         website editor, installed as an icon or not. The only place it does not appear is the editor
         opened from the controller itself (http://192.168.4.1 or http://bfmidi.local). On the
         website, the stage talks to the pedal over the USB cable (Chrome or Edge on a computer);
@@ -1197,17 +1198,17 @@ Introduction: STAGE MODE turns the editor into a panel for the show. There are t
         The stage settings (colors, font, images) stay only on the device where you opened it: none
         of it goes to the controller.
 
-7.1. Opening Stage Mode and the BFMIDI STAGE
-~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+7.1. Opening Extended Screen and the BFMIDI STAGE
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 Related screen/preview: BFMIDI STAGE
 Purpose: The BFMIDI STAGE is the general-purpose panel: the BFMiDi preset in big letters, the preset
           image and the footswitch icons — the same ones shown on the controller's screen.
 How to:
-1. On the PRESET screen, tap STAGE MODE — it's always the first button in the shortcut row of the
-   MAIN card.
+1. On the PRESET screen, tap EXTENDED SCREEN — it's always the first button in the shortcut row of
+   the MAIN card.
 2. The stage opens asking what to show: STAGE or SETLIST (ESC stays on the STAGE). To always open on
    the same screen — BFMIDI STAGE, SPECIAL STAGE, SETLIST or the last one used — go to SETTINGS ›
-   EDITOR › GENERAL, STAGE MODE card. On a phone it fills the whole screen in landscape.
+   EDITOR › GENERAL, EXTENDED SCREEN card. On a phone it fills the whole screen in landscape.
 3. Tap a footswitch icon to turn the effect on or off; tap a preset in the bottom row to switch
    songs.
 Fields and items:
@@ -1247,7 +1248,7 @@ Notes:
 
 7.2. Editing a footswitch without leaving the stage
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
-Related screen/preview: STAGE MODE — EDIT FOOTSWITCH
+Related screen/preview: EXTENDED SCREEN — EDIT FOOTSWITCH
 Purpose: Hold a footswitch icon and its MIDI settings open in a panel next to the stage — the same
           card as the editor's LIVE mode. The stage shrinks beside it and keeps working.
 How to:
@@ -1539,8 +1540,8 @@ Fields and items:
   Description: Ready-made backgrounds (steel, lights, smoke, galaxy, spotlights, neon, sunset, stage
              floor) that come with the editor, in the apps and on the website.
 - Outside the controller (limitation)
-  Description: Stage Mode does not appear in the editor opened from the controller itself. In the
-             apps and on the website it is complete, with the gallery and your photos.
+  Description: Extended Screen does not appear in the editor opened from the controller itself. In
+             the apps and on the website it is complete, with the gallery and your photos.
 - Crop (adjustment)
   Description: Each image keeps its own framing: drag to choose the focus point, use the zoom (100
              to 300%) and CENTER to go back to the middle.
@@ -1625,12 +1626,12 @@ Fields and items:
 7.15. SETLIST: the song, its parts and chords
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 Related screen/preview: SETLIST — THE STAGE SCREEN
-Purpose: The third Stage Mode screen: the current song in big letters, its parts in order (INTRO,
-          VERSE, CHORUS…) with the preset each one calls, and the chords or notes of the part that
-          is playing.
+Purpose: The third Extended Screen screen: the current song in big letters, its parts in order
+          (INTRO, VERSE, CHORUS…) with the preset each one calls, and the chords or notes of the
+          part that is playing.
 How to:
-1. On the MAIN card, tap SETLIST (next to STAGE MODE). With the stage already open, choose SETLIST
-   in the BFMIDI · SPECIAL · SETLIST selector on the top bar.
+1. On the MAIN card, tap SETLIST (next to EXTENDED SCREEN). With the stage already open, choose
+   SETLIST in the BFMIDI · SPECIAL · SETLIST selector on the top bar.
 2. First time? The stage shows two big blocks, SETLISTS and MY SONGS. In MY SONGS, NEW SONG opens
    the step-by-step setup (next card), which creates the setlist My setlist. If you already have
    setlists, pick one.
@@ -1842,9 +1843,9 @@ How to:
 1. On the BANK footswitches: SETTINGS › BANKS › CALL, the SETLIST: … actions on TAP or HOLD.
 2. On a LIVE, SW GLOBAL or external footswitch: in the CC lists, after the navigation commands,
    comes the ── SETLIST ── group.
-3. In the same group, STAGE / SETLIST SCREEN switches the Stage Mode screen between the STAGE and
-   the SETLIST with each tap — to go from lyrics and chords to the knobs without taking your hands
-   off the instrument.
+3. In the same group, STAGE / SETLIST SCREEN switches the Extended Screen screen between the STAGE
+   and the SETLIST with each tap — to go from lyrics and chords to the knobs without taking your
+   hands off the instrument.
 Fields and items:
 - CALL PART (action)
   Description: In PRESET CALL: footswitch 3 calls part 3, and so on. Without a setlist open it acts
@@ -2010,8 +2011,8 @@ How to:
 1. Plug in the device and wait a few seconds.
 2. On the PRESET screen, tap the device's button in the shortcut row (GP-5 or GP-50, TONEX ONE, NANO
    CORTEX or KEMPER).
-3. Or: SETTINGS › HOST › DEVICES → the device's card → EDIT PRESET. In Stage Mode, the EDITOR button
-   on the SPECIAL STAGE.
+3. Or: SETTINGS › HOST › DEVICES → the device's card → EDIT PRESET. In Extended Screen, the EDITOR
+   button on the SPECIAL STAGE.
 Fields and items:
 - The device buttons (automatic shortcuts)
   Description: They appear before your own shortcuts, in each brand's color, and don't push any of
@@ -2462,9 +2463,9 @@ Fields and items:
   Description: CALL PRESET, PREVIEW (STANDBY) (shows the destination on screen without changing the
              sound, and you confirm afterward), BANK UP/DOWN (also IN PREVIEW), PRESET UP/DOWN,
              ENTER LIVE MODE (only on the active preset’s footswitch) and NONE. The SETLIST: …
-             actions (NEXT/PREVIOUS PART, NEXT/PREVIOUS SONG and CALL PART) control the Stage Mode
-             setlist — CALL PART counts as changing presets. On HOLD and PRESS AGAIN there’s also
-             FAVORITE: go straight to a fixed bank and preset, arriving in PRESET or LIVE.
+             actions (NEXT/PREVIOUS PART, NEXT/PREVIOUS SONG and CALL PART) control the Extended
+             Screen setlist — CALL PART counts as changing presets. On HOLD and PRESS AGAIN there’s
+             also FAVORITE: go straight to a fixed bank and preset, arriving in PRESET or LIVE.
              At least one gesture must change presets (CALL PRESET or BANK UP/DOWN IN PREVIEW) —
              otherwise there’d be no way left to change presets with your foot. That’s why, when
              only one gesture does it, the list shows the other actions locked, with the reason: put
@@ -2493,13 +2494,21 @@ Notes:
    lets you land the pair with both feet.
 - Combos come empty from the factory: WI-FI ON/OFF, for example, has to be set up here.
 
-9.11. DISPLAY — Gig View, BPM, preset change and icon rotation
-~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+9.11. DISPLAY — minimalist design, Gig View, BPM, preset change and icon rotation
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 Related screen/preview: SETTINGS › DISPLAY
 Purpose: What the controller's screen shows in any preset: the screens of each mode, the BPM card,
           the preset change notice and the icon rotation. Layout, positions, icon shape and preset
           names on the icons are in each preset's CONFIGURE DISPLAY.
 Fields and items:
+- MINIMALIST DESIGN (DISPLAY)
+  Description: Switches the pedal screen to flat blocks: each footswitch shows its mode drawing, its
+             name and what it is doing. The options are in three tabs — COLORS (theme, accent color,
+             including each footswitch's LED COLOR, and bar color), BLOCKS (lit block, bar, icon,
+             caption, corners, icon and text size) and SCREEN (header and PRESET screen) —, each
+             with a preview of the result. The same group is in CONFIGURE DISPLAY, under SCREEN
+             LOOK: DEFAULT, MINIMALIST or HYBRID (minimalist with the icon you chose for each
+             footswitch).
 - GIG VIEW (DISPLAY)
   Description: DEFAULT (both screens), ONLY PRESET or ONLY LIVE. The preset name on screen is turned
              on per preset, in CONFIGURE DISPLAY.
@@ -2725,16 +2734,18 @@ Fields and items:
 - AUTO SAVE (GENERAL tab)
   Description: On (the default), the editor saves on its own less than a second after each change.
              Off, nothing is saved until you tap save — and leaving the preset discards the change.
-- STAGE MODE (GENERAL tab)
-  Description: In the apps and on the website: which stage Stage Mode opens on — BFMIDI STAGE (the
-             default), SPECIAL STAGE or LAST USED.
+- EXTENDED SCREEN (GENERAL tab)
+  Description: In the apps and on the website. OPEN ON: ASK WHEN OPENING (the default: each time you
+             choose STAGE or SETLIST), BFMIDI STAGE, SPECIAL STAGE, SETLIST or LAST USED. START
+             EXTENDED SCREEN AUTOMATICALLY: when on, the app opens straight on the Extended Screen;
+             to get back to the editor, just leave the stage.
 - THEME (APPEARANCE tab)
   Description: LIGHT or DARK.
 - INTERFACE LANGUAGE (APPEARANCE tab)
   Description: Português, English or Español. The controller's screen stays in English.
 - SHORTCUTS (SHORTCUTS tab)
   Description: One switch for each menu destination: the ones that are on become buttons on the MAIN
-             card. STAGE MODE and the editors for plugged-in devices always appear, before your
+             card. EXTENDED SCREEN and the editors for plugged-in devices always appear, before your
              shortcuts.
 
 9.19. UPDATES — the controller
@@ -2934,19 +2945,20 @@ Fields and items:
              with Layer 2 turned on.
 - » SETLIST (NEXT/PREV PART, NEXT/PREV SONG, PART 1–8) (command)
   Description: At the end of the list, under ── SETLIST ──: move through the parts and songs of the
-             setlist open in the app’s Stage Mode. With no setlist open, they do nothing. They don’t
-             need a channel. See Controlling the setlist with your foot in the Stage Mode chapter.
+             setlist open in the app’s Extended Screen. With no setlist open, they do nothing. They
+             don’t need a channel. See Controlling the setlist with your foot in the Extended Screen
+             chapter.
 - » SETLIST NEXT PAGE / PREV PAGE (command)
   Description: Turn the screens of the part shown on the app’s setlist screen (the chorus chord
-             sheet in 3 screens, for example). The controller only tells the app; without Stage Mode
-             open on the setlist, they do nothing. They don’t need a channel. On the last screen,
-             NEXT PAGE calls the next part; on the first, PREVIOUS PAGE goes back to the previous
-             part.
+             sheet in 3 screens, for example). The controller only tells the app; without Extended
+             Screen open on the setlist, they do nothing. They don’t need a channel. On the last
+             screen, NEXT PAGE calls the next part; on the first, PREVIOUS PAGE goes back to the
+             previous part.
 - » STAGE / SETLIST SCREEN (command)
-  Description: Also under ── SETLIST ──: switches the Stage Mode screen between the STAGE and the
-             SETLIST — each tap toggles. With Stage Mode closed, it does nothing. It doesn’t need a
-             channel. It needs an updated controller and app; with older firmware the option appears
-             disabled.
+  Description: Also under ── SETLIST ──: switches the Extended Screen screen between the STAGE and
+             the SETLIST — each tap toggles. With Extended Screen closed, it does nothing. It
+             doesn’t need a channel. It needs an updated controller and app; with older firmware the
+             option appears disabled.
 - Preview navigation (external footswitches) (command)
   Description: The external footswitches have two commands of their own, » UP BANK PREVIEW and »
              DOWN BANK PREVIEW: they move up and down through banks in preview, without changing the
@@ -2977,15 +2989,15 @@ Fields and items:
              preset editor.
 - Neural DSP Nano Cortex (integration)
   Description: Plugged into the USB Host on its own: the tuner on the controller's screen (a
-             footswitch sending CC 43 on the Nano's channel) and in Stage Mode, the Nano's preset
-             name on the screen (GET NAMES, turned on in the Friendly Mode card) and the preset
-             editor. The Nano's knobs (amp, capture volume, gate and FX parameters) also appear by
-             name in the command list of any mode, marked with ◇ — the footswitch moves the knob
-             live, without saving on the Nano. With Cortex Cloud connected over Bluetooth, the Nano
-             refuses to talk over USB.
+             footswitch sending CC 43 on the Nano's channel) and in Extended Screen, the Nano's
+             preset name on the screen (GET NAMES, turned on in the Friendly Mode card) and the
+             preset editor. The Nano's knobs (amp, capture volume, gate and FX parameters) also
+             appear by name in the command list of any mode, marked with ◇ — the footswitch moves
+             the knob live, without saving on the Nano. With Cortex Cloud connected over Bluetooth,
+             the Nano refuses to talk over USB.
 - Hotone Ampero II Stomp (integration)
   Description: Plugged into the USB Host: the preset editor (change effects, turn blocks on and off,
-             move the knobs, save) and the Ampero's special stage in Stage Mode. Each effect's
+             move the knobs, save) and the Ampero's special stage in Extended Screen. Each effect's
              parameters appear in the command list of any mode, grouped by effect type (DRIVE,
              DELAY, REVERB…) and with each knob's name; the footswitch acts on the first effect of
              that type in the preset's chain. In SETTINGS › FRIENDLY MODE › ADVANCED, GET NAMES ·

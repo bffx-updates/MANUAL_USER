@@ -44,8 +44,8 @@ SUMÁRIO
    6.15. ONDA — o CC se mexe sozinho
    6.16. MUTE — só em presets antigos
    6.17. A aparência de cada footswitch
-7. Modo Palco
-   7.1. Abrir o Modo Palco e o PALCO BFMIDI
+7. Tela Estendida
+   7.1. Abrir a Tela Estendida e o PALCO BFMIDI
    7.2. Editar um footswitch sem sair do palco
    7.3. A barra de controles
    7.4. PALCO ESPECIAL — o pedal dedicado
@@ -86,7 +86,7 @@ SUMÁRIO
    9.8. BANCOS — bancos ativos e como a controladora liga
    9.9. CHAMADA — o que cada footswitch faz no modo PRESET
    9.10. COMBOS — dois footswitches juntos
-   9.11. TELA — Gig View, BPM, troca de preset e giro dos ícones
+   9.11. TELA — design minimalista, Gig View, BPM, troca de preset e giro dos ícones
    9.12. LEDS — brilho e cores dos anéis
    9.13. IMAGENS — fundos e ícones seus
    9.14. HARDWARE — modelo, tempos de disparo e memória
@@ -246,7 +246,7 @@ Campos e itens:
              você já está conectado pelo Wi-Fi. O Safari também não dá acesso à porta USB, e no
              celular e no tablet a conexão é sempre por Wi-Fi.
 - O editor online (endereço)
-  Descrição: O endereço https://bffx-updates.github.io/Editor_BFMiDi_v15/ funciona só pelo cabo: por
+  Descrição: O endereço https://bffx-updates.github.io/Editor_BFMiDi_v16/ funciona só pelo cabo: por
              ser um site seguro (https), o navegador não deixa ele falar com o Wi-Fi local do pedal.
 - Quando o cabo é melhor (quando usar)
   Descrição: Wi-Fi da casa instável, muitas mudanças de uma vez, envio de muitas imagens e ícones, e
@@ -539,7 +539,7 @@ Campos e itens:
   Descrição: Cada toque acrescenta um envio extra: uma mensagem a mais que sai junto com o PC
              (começa como PC no mesmo canal do preset). Com pelo menos um extra, a lista aparece
              logo embaixo. Veja o card seguinte.
-- MODO PALCO (atalho)
+- TELA ESTENDIDA (atalho)
   Descrição: Sempre o primeiro da fileira: abre a tela cheia de palco. Tem um tópico só para ele
              neste manual.
 - Editores dos aparelhos (atalhos automáticos)
@@ -549,8 +549,8 @@ Campos e itens:
              seus atalhos.
 - Os seus atalhos (atalhos)
   Descrição: Botões para as telas de configuração que você mais usa — só no editor aberto pela
-             controladora (nos aplicativos e no site, a fileira tem o MODO PALCO e os editores dos
-             aparelhos). Você escolhe quais aparecem em CONFIGURAÇÕES › EDITOR › ATALHOS. No
+             controladora (nos aplicativos e no site, a fileira tem a TELA ESTENDIDA e os editores
+             dos aparelhos). Você escolhe quais aparecem em CONFIGURAÇÕES › EDITOR › ATALHOS. No
              computador o atalho abre a configuração na terceira coluna, ao lado do preset; no
              celular ele leva à tela de configuração.
 - CANAL (seleção)
@@ -756,8 +756,8 @@ Campos e itens:
              Se um footswitch manda num canal que não está no Modo Amigável (de um preset antigo,
              por exemplo), o campo daquele comando aparece e o card avisa no topo, com USAR O CANAL
              n (passa tudo para o seu canal) e ADICIONAR O CANAL n (passa a usar os dois). O mesmo
-             vale nos cards SW GLOBAL e External SW e no editor que abre ao segurar um footswitch no
-             MODO PALCO.
+             vale nos cards SW GLOBAL e External SW e no editor que abre ao segurar um footswitch na
+             TELA ESTENDIDA.
 Observações:
 - Configurar o LIVE é opcional: um preset que só chama o som já é útil e já toca.
 
@@ -879,9 +879,9 @@ Campos e itens:
              e se mostra a média ou os dois últimos toques se ajusta em CONFIGURAÇÕES › TELA ›
              GERAL. Desligar o card não apaga o tempo.
 - Quem mais usa a batida (integração)
-  Descrição: O STEPS em NO TEMPO segue o tempo batido, e o MODO PALCO mostra o BPM na barra de cima.
-             Com uma Valeton GP-5 plugada no USB Host e no Modo Amigável, um destino CC 119 manda o
-             tempo do delay em milissegundos direto para ela.
+  Descrição: O STEPS em NO TEMPO segue o tempo batido, e a TELA ESTENDIDA mostra o BPM na barra de
+             cima. Com uma Valeton GP-5 plugada no USB Host e no Modo Amigável, um destino CC 119
+             manda o tempo do delay em milissegundos direto para ela.
 
 6.6. SINGLE — um comando por gesto
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
@@ -1059,7 +1059,7 @@ Campos e itens:
 Observações:
 - No SW GLOBAL e nos footswitches externos nada sai na chamada de preset: a primeira pisada manda o
    início. Para voltar ao início a cada troca de preset, ligue VOLTAR AO INÍCIO AO TROCAR DE PRESET.
-- No Modo Palco, tocar no ícone sobe o número, como uma pisada.
+- Na Tela Estendida, tocar no ícone sobe o número, como uma pisada.
 
 6.14. RETORNO — ação ao pisar, repouso ao soltar
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
@@ -1086,7 +1086,7 @@ Campos e itens:
 Observações:
 - Trocar de preset com o pé ainda em cima manda o REPOUSO antes — o aparelho nunca fica preso na
    AÇÃO.
-- No Modo Palco, tocar no ícone não aciona o RETORNO: ele depende de pisar e soltar.
+- Na Tela Estendida, tocar no ícone não aciona o RETORNO: ele depende de pisar e soltar.
 
 6.15. ONDA — o CC se mexe sozinho
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
@@ -1115,7 +1115,7 @@ Campos e itens:
 Observações:
 - A onda continua rodando na tela de PRESET. Ela manda no máximo uma mensagem a cada 15 ms, e só
    quando o valor muda.
-- No Modo Palco, tocar no ícone liga e desliga a onda (no On/Off).
+- Na Tela Estendida, tocar no ícone liga e desliga a onda (no On/Off).
 
 6.16. MUTE — só em presets antigos
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
@@ -1159,18 +1159,18 @@ Observações:
 
 ========================================================================================
 
-TÓPICO 7 - MODO PALCO
+TÓPICO 7 - TELA ESTENDIDA
 ----------------------------------------------------------------------------------------
 Página: 4
 Resumo: Uma tela cheia, deitada e de letra grande para deixar o celular ou o tablet na estante
         durante o show: o preset que está tocando, os footswitches e o aparelho plugado.
-Introdução: O MODO PALCO transforma o editor num painel para o show. São três telas: o PALCO BFMIDI
-        mostra a BFMiDi — o nome do preset em letra enorme, a imagem de fundo e os footswitches, que
-        você pode ligar e desligar com o dedo — e o PALCO ESPECIAL mostra o pedal dedicado plugado
-        na controladora — a cadeia de efeitos e os knobs da GP-5, da TONEX ONE, da Nano Cortex ou do
-        rig do Kemper, editáveis ao vivo — e o SETLIST mostra a música do show, as partes dela e as
-        cifras ou anotações de cada uma.
-        O Modo Palco existe nos aplicativos da BFMiDi (Android, iPhone/iPad, Mac e Windows) e no
+Introdução: A TELA ESTENDIDA transforma o editor num painel para o show. São três telas: o PALCO
+        BFMIDI mostra a BFMiDi — o nome do preset em letra enorme, a imagem de fundo e os
+        footswitches, que você pode ligar e desligar com o dedo — e o PALCO ESPECIAL mostra o pedal
+        dedicado plugado na controladora — a cadeia de efeitos e os knobs da GP-5, da TONEX ONE, da
+        Nano Cortex ou do rig do Kemper, editáveis ao vivo — e o SETLIST mostra a música do show, as
+        partes dela e as cifras ou anotações de cada uma.
+        A Tela Estendida existe nos aplicativos da BFMiDi (Android, iPhone/iPad, Mac e Windows) e no
         editor do site, inclusive instalado como ícone. O único lugar onde ele não aparece é o
         editor aberto pela própria controladora (http://192.168.4.1 ou http://bfmidi.local). No
         site, o palco fala com o pedal pelo cabo USB (Chrome ou Edge no computador); sem cabo, abre
@@ -1178,17 +1178,17 @@ Introdução: O MODO PALCO transforma o editor num painel para o show. São trê
         As configurações do palco (cores, fonte, imagens) ficam só no aparelho onde você abriu: nada
         disso vai para a controladora.
 
-7.1. Abrir o Modo Palco e o PALCO BFMIDI
-~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+7.1. Abrir a Tela Estendida e o PALCO BFMIDI
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 Tela/preview relacionado: PALCO BFMIDI
 Objetivo: O PALCO BFMIDI é o painel genérico: o preset da BFMiDi em letra grande, a imagem do preset
           e os ícones dos footswitches — iguais aos da tela da controladora.
 Como fazer:
-1. Na tela PRESET, toque em MODO PALCO — é sempre o primeiro botão da fileira de atalhos do card
+1. Na tela PRESET, toque em TELA ESTENDIDA — é sempre o primeiro botão da fileira de atalhos do card
    PRINCIPAL.
 2. O palco abre perguntando o que mostrar: PALCO ou SETLIST (ESC fica no PALCO). Para abrir sempre
    na mesma tela — PALCO BFMIDI, PALCO ESPECIAL, SETLIST ou o último usado — vá em CONFIGURAÇÕES ›
-   EDITOR › GERAL, card MODO PALCO. No celular ele ocupa a tela inteira e fica deitado.
+   EDITOR › GERAL, card TELA ESTENDIDA. No celular ele ocupa a tela inteira e fica deitado.
 3. Toque num ícone de footswitch para ligar ou desligar o efeito; toque num preset da fileira de
    baixo para trocar de música.
 Campos e itens:
@@ -1227,7 +1227,7 @@ Observações:
 
 7.2. Editar um footswitch sem sair do palco
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
-Tela/preview relacionado: MODO PALCO — EDITAR FOOTSWITCH
+Tela/preview relacionado: TELA ESTENDIDA — EDITAR FOOTSWITCH
 Objetivo: Segure o ícone de um footswitch e as configurações MIDI dele abrem num painel ao lado do
           palco — o mesmo card do modo LIVE do editor. O palco fica reduzido ao lado, e continua
           funcionando.
@@ -1517,8 +1517,8 @@ Campos e itens:
   Descrição: Fundos prontos (aço, luzes, fumaça, galáxia, holofotes, neon, pôr do sol, tablado) que
              vêm com o editor, nos aplicativos e no site.
 - Fora da controladora (limitação)
-  Descrição: O Modo Palco não aparece no editor aberto pela própria controladora. Nos aplicativos e
-             no site ele está completo, com a galeria e as suas fotos.
+  Descrição: A Tela Estendida não aparece no editor aberto pela própria controladora. Nos
+             aplicativos e no site ele está completo, com a galeria e as suas fotos.
 - Recorte (ajuste)
   Descrição: Cada imagem guarda o seu enquadramento: arraste para escolher o ponto, use o zoom (100
              a 300%) e CENTRALIZAR para voltar ao meio.
@@ -1604,11 +1604,11 @@ Campos e itens:
 7.15. SETLIST: a música, as partes e as cifras
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 Tela/preview relacionado: SETLIST — A TELA DO PALCO
-Objetivo: A terceira tela do Modo Palco: a música atual em letra grande, as partes dela em ordem
+Objetivo: A terceira tela da Tela Estendida: a música atual em letra grande, as partes dela em ordem
           (INTRO, VERSO, REFRÃO…) com o preset que cada uma chama, e as cifras ou as anotações da
           parte que está tocando.
 Como fazer:
-1. No card PRINCIPAL, toque em SETLIST (ao lado do MODO PALCO). Com o palco já aberto, escolha
+1. No card PRINCIPAL, toque em SETLIST (ao lado da TELA ESTENDIDA). Com o palco já aberto, escolha
    SETLIST no seletor BFMIDI · ESPECIAL · SETLIST da barra de cima.
 2. Primeira vez? O palco mostra dois blocos grandes, SETLISTS e MINHAS MÚSICAS. Em MINHAS MÚSICAS,
    NOVA MÚSICA abre o assistente (próximo card), que cria o setlist Meu setlist. Se você já tem
@@ -1822,7 +1822,7 @@ Como fazer:
    SEGURAR.
 2. Num footswitch do LIVE, do SW GLOBAL ou num externo: nas listas de CC, depois dos comandos de
    navegação, vem o grupo ── SETLIST ──.
-3. No mesmo grupo, STAGE / SETLIST SCREEN troca a tela do Modo Palco entre o PALCO e o SETLIST a
+3. No mesmo grupo, STAGE / SETLIST SCREEN troca a tela da Tela Estendida entre o PALCO e o SETLIST a
    cada toque — pra ir das letras e cifras aos knobs sem tirar a mão do instrumento.
 Campos e itens:
 - CHAMAR PARTE (ação)
@@ -1987,8 +1987,8 @@ Como fazer:
 1. Plugue o aparelho e espere alguns segundos.
 2. Na tela PRESET, toque no botão do aparelho na fileira de atalhos (GP-5 ou GP-50, TONEX ONE, NANO
    CORTEX ou KEMPER).
-3. Ou: CONFIGURAÇÕES › HOST › APARELHOS → card do aparelho → EDITAR PRESET. No Modo Palco, o botão
-   EDITOR do PALCO ESPECIAL.
+3. Ou: CONFIGURAÇÕES › HOST › APARELHOS → card do aparelho → EDITAR PRESET. Na Tela Estendida, o
+   botão EDITOR do PALCO ESPECIAL.
 Campos e itens:
 - Os botões dos aparelhos (atalhos automáticos)
   Descrição: Aparecem antes dos seus atalhos, na cor de cada marca, e não tiram nenhum deles do
@@ -2429,10 +2429,10 @@ Campos e itens:
   Descrição: CHAMAR PRESET, PRÉVIA (STANDBY) (mostra o destino na tela sem trocar o som, e você
              confirma depois), SUBIR/DESCER BANCO (também EM PRÉVIA), SUBIR/DESCER PRESET, ENTRAR EM
              MODO LIVE (só no footswitch do preset ativo) e NENHUM. As ações SETLIST: …
-             (PRÓXIMA/ANTERIOR PARTE, PRÓXIMA/ANTERIOR MÚSICA e CHAMAR PARTE) controlam o setlist do
-             Modo Palco — CHAMAR PARTE conta como trocar de preset. Em SEGURAR e em PISAR DE NOVO
-             existe ainda o FAVORITO: ir direto para um banco e preset fixos, chegando em PRESET ou
-             LIVE.
+             (PRÓXIMA/ANTERIOR PARTE, PRÓXIMA/ANTERIOR MÚSICA e CHAMAR PARTE) controlam o setlist da
+             Tela Estendida — CHAMAR PARTE conta como trocar de preset. Em SEGURAR e em PISAR DE
+             NOVO existe ainda o FAVORITO: ir direto para um banco e preset fixos, chegando em
+             PRESET ou LIVE.
              Pelo menos um gesto precisa trocar de preset (CHAMAR PRESET ou SUBIR/DESCER BANCO EM
              PRÉVIA) — senão não sobraria como trocar de preset com o pé. Por isso, quando só um
              gesto faz isso, a lista mostra as outras ações bloqueadas, com o motivo: ponha CHAMAR
@@ -2462,13 +2462,21 @@ Observações:
 - Os combos vêm vazios de fábrica: o LIGAR/DESLIGAR WI-FI, por exemplo, precisa ser configurado
    aqui.
 
-9.11. TELA — Gig View, BPM, troca de preset e giro dos ícones
-~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+9.11. TELA — design minimalista, Gig View, BPM, troca de preset e giro dos ícones
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 Tela/preview relacionado: CONFIGURAÇÕES › TELA
 Objetivo: O que a tela da controladora mostra em qualquer preset: as telas de cada modo, o card de
           BPM, o aviso de troca de preset e o giro dos ícones. O layout, as posições, o formato dos
           ícones e os nomes dos presets nos ícones ficam no CONFIGURAR DISPLAY de cada preset.
 Campos e itens:
+- DESIGN MINIMALISTA (TELA)
+  Descrição: Troca o visual da tela do pedal por blocos lisos: cada footswitch mostra o desenho do
+             modo, o nome e o que ele está fazendo. As opções ficam em três abas — CORES (tema, cor
+             de destaque, inclusive a COR DO LED de cada footswitch, e cor da barra), BLOCOS (bloco
+             aceso, barra, ícone, legenda, cantos, tamanho do ícone e do texto) e TELA (cabeçalho e
+             tela PRESET) —, cada uma com um exemplo do resultado. O mesmo grupo aparece no
+             CONFIGURAR DISPLAY, em VISUAL DA TELA: PADRÃO, MINIMALISTA ou HÍBRIDO (o minimalista
+             com o ícone que você escolheu para cada footswitch).
 - GIG VIEW (TELA)
   Descrição: PADRÃO (as duas telas), SÓ PRESET ou SÓ LIVE. O nome do preset na tela se liga por
              preset, no CONFIGURAR DISPLAY.
@@ -2687,16 +2695,18 @@ Campos e itens:
   Descrição: Ligado (o padrão), o editor grava sozinho menos de um segundo depois de cada alteração.
              Desligado, nada é gravado até você tocar em salvar — e sair do preset descarta a
              alteração.
-- MODO PALCO (aba GERAL)
-  Descrição: Nos aplicativos e no site: em qual palco o Modo Palco abre — PALCO BFMIDI (o padrão),
-             PALCO ESPECIAL ou O ÚLTIMO USADO.
+- TELA ESTENDIDA (aba GERAL)
+  Descrição: Nos aplicativos e no site. ABRIR EM: PERGUNTAR AO ABRIR (o padrão: a cada abertura você
+             escolhe PALCO ou SETLIST), PALCO BFMIDI, PALCO ESPECIAL, SETLIST ou O ÚLTIMO USADO.
+             INICIAR TELA ESTENDIDA AUTOMATICAMENTE: ligado, o app já abre na Tela Estendida; para
+             voltar ao editor, é só sair do palco.
 - TEMA (aba APARÊNCIA)
   Descrição: CLARO ou ESCURO.
 - IDIOMA DA INTERFACE (aba APARÊNCIA)
   Descrição: Português, English ou Español. A tela da controladora permanece em inglês.
 - ATALHOS (aba ATALHOS)
-  Descrição: Um interruptor para cada destino do menu: os ligados viram botões no card PRINCIPAL. O
-             MODO PALCO e os editores dos aparelhos plugados aparecem sempre, antes dos seus
+  Descrição: Um interruptor para cada destino do menu: os ligados viram botões no card PRINCIPAL. A
+             TELA ESTENDIDA e os editores dos aparelhos plugados aparecem sempre, antes dos seus
              atalhos.
 
 9.19. ATUALIZAR — a controladora
@@ -2888,18 +2898,19 @@ Campos e itens:
   Descrição: Alterna entre a Layer 1 e a Layer 2 do preset. Só faz sentido dentro do LIVE, com a
              Layer 2 ligada.
 - » SETLIST (NEXT/PREV PART, NEXT/PREV SONG, PART 1–8) (comando)
-  Descrição: No fim da lista, sob ── SETLIST ──: andam pelas partes e músicas do setlist aberto no
-             Modo Palco do app. Sem setlist aberto, não fazem nada. Não precisam de canal. Veja
-             Controlar o setlist com o pé no capítulo Modo Palco.
+  Descrição: No fim da lista, sob ── SETLIST ──: andam pelas partes e músicas do setlist aberto na
+             Tela Estendida do app. Sem setlist aberto, não fazem nada. Não precisam de canal. Veja
+             Controlar o setlist com o pé no capítulo Tela Estendida.
 - » SETLIST NEXT PAGE / PREV PAGE (comando)
   Descrição: Passam as telas da parte que está na tela do setlist do app (a folha de cifra do refrão
-             em 3 telas, por exemplo). A controladora só avisa o app; sem o Modo Palco aberto no
+             em 3 telas, por exemplo). A controladora só avisa o app; sem a Tela Estendida aberta no
              setlist, não fazem nada. Não precisam de canal. Na última tela, PRÓXIMA TELA chama a
              parte seguinte; na primeira, TELA ANTERIOR volta à parte anterior.
 - » STAGE / SETLIST SCREEN (comando)
-  Descrição: Também sob ── SETLIST ──: troca a tela do Modo Palco entre o PALCO e o SETLIST — cada
-             toque alterna. Com o Modo Palco fechado, não faz nada. Não precisa de canal. Pede a
-             controladora e o app atualizados; com firmware antigo a opção aparece desabilitada.
+  Descrição: Também sob ── SETLIST ──: troca a tela da Tela Estendida entre o PALCO e o SETLIST —
+             cada toque alterna. Com a Tela Estendida fechada, não faz nada. Não precisa de canal.
+             Pede a controladora e o app atualizados; com firmware antigo a opção aparece
+             desabilitada.
 - Navegação em prévia (footswitches externos) (comando)
   Descrição: Os footswitches externos têm dois comandos exclusivos — » UP BANK PREVIEW e » DOWN BANK
              PREVIEW —: sobem e descem banco em prévia, sem trocar o som, esperando um footswitch do
@@ -2929,17 +2940,18 @@ Campos e itens:
              BFMiDi, canal próprio para cada TONEX (até duas no hub) e o editor de preset.
 - Neural DSP Nano Cortex (integração)
   Descrição: Plugada sozinha no USB Host: o afinador na tela da controladora (um footswitch mandando
-             CC 43 no canal da Nano) e no Modo Palco, o nome do preset da Nano na tela (GET NAMES,
-             ligado no card do Modo Amigável) e o editor de preset. Os knobs da Nano (amp, volume da
-             captura, gate e os parâmetros dos FX) também aparecem por nome na lista de comandos de
-             qualquer modo, marcados com ◇ — o footswitch mexe no knob ao vivo, sem gravar na Nano.
-             Com o Cortex Cloud conectado por Bluetooth, a Nano recusa a conversa pelo USB.
+             CC 43 no canal da Nano) e na Tela Estendida, o nome do preset da Nano na tela (GET
+             NAMES, ligado no card do Modo Amigável) e o editor de preset. Os knobs da Nano (amp,
+             volume da captura, gate e os parâmetros dos FX) também aparecem por nome na lista de
+             comandos de qualquer modo, marcados com ◇ — o footswitch mexe no knob ao vivo, sem
+             gravar na Nano. Com o Cortex Cloud conectado por Bluetooth, a Nano recusa a conversa
+             pelo USB.
 - Hotone Ampero II Stomp (integração)
   Descrição: Plugada no USB Host: o editor de preset (trocar efeito, ligar e desligar blocos, mexer
-             nos knobs, salvar) e o palco especial da Ampero no Modo Palco. Os parâmetros de cada
-             efeito aparecem na lista de comandos de qualquer modo, agrupados pelo tipo de efeito
-             (DRIVE, DELAY, REVERB…) e com o nome de cada knob; o footswitch age no primeiro efeito
-             daquele tipo que estiver na cadeia do preset. Em CONFIGURAÇÕES › MODO AMIGÁVEL ›
+             nos knobs, salvar) e o palco especial da Ampero na Tela Estendida. Os parâmetros de
+             cada efeito aparecem na lista de comandos de qualquer modo, agrupados pelo tipo de
+             efeito (DRIVE, DELAY, REVERB…) e com o nome de cada knob; o footswitch age no primeiro
+             efeito daquele tipo que estiver na cadeia do preset. Em CONFIGURAÇÕES › MODO AMIGÁVEL ›
              AVANÇADO, o GET NAMES · AMPERO mostra o nome do preset da Ampero na tela, e o SEGUIR A
              AMPERO leva a controladora ao preset cujo PC chama o preset trocado no pé da Ampero.
              Exige a controladora 15.18 e o USB Host 4.4.

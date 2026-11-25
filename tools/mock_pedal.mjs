@@ -67,6 +67,9 @@ export function buildDemoSeed(seedPath = path.join(REPO, 'production', 'backup_p
     ampero_get_names: '0', ampero_follow: '0',
     // idem no card GIRAR ÍCONES (GLOBAL > TELA)
     icon_rotation: '0',
+    // DESIGN MINIMALISTA (v64): desligado, opcoes no padrao.
+    min_ui: '0', min_theme: '0', min_accent: '0', min_bar_color: '0', min_bar: '0', min_on: '0',
+    min_icon: '0', min_caption: '0', min_header: '0', min_corners: '1', min_preset_label: '0',
     // idem no AJUSTE FINO do card BPM NO DISPLAY (GLOBAL > TELA)
     bpm_card_trim: '0',
     exp_enabled: '1', exp_cc: '7', exp_channel: '1',
