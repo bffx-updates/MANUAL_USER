@@ -122,7 +122,9 @@ function niceValue(name, min, max, step, ctx, seed) {
 // ─── TONEX ONE (kind 0) ──────────────────────────────────────────────────────
 // idx = TONEX_PARAM_* (0..108); faixas do TONEX_EDITOR_SCHEMA.
 function buildTonexValues(variant = 0) {
-  const v = new Array(DT.TONEX_EDITOR_SCHEMA.count).fill(0);
+  // +1: o idx 116 = VOLUME MASTER, que o host novo (03/dez/2026) manda depois
+  // de ler o volume da One. Fica fora do schema (o editor decide pelo tamanho).
+  const v = new Array(DT.TONEX_EDITOR_SCHEMA.count + 1).fill(0);
   const set = (o) => { for (const [k, x] of Object.entries(o)) v[Number(k)] = x; };
   set({
     0: 0, 1: 1, 2: -62, 3: 40, 4: -55,            // NOISE GATE (on)
@@ -139,6 +141,7 @@ function buildTonexValues(variant = 0) {
     // AJUSTES DO PEDAL (bloco GLOBAL): BPM, input trim (dB), cab sim bypass,
     // fonte do tempo (0 = global), referencia do afinador (Hz), bypass.
     110: 120, 111: 0, 112: 0, 113: 0, 114: 440, 115: 0,
+    116: 7.5,                                     // volume master (0..10)
   });
   for (let m = 0; m < 6; m++) {                   // os 6 reverbs
     v[39 + m * 4] = Number((3 + m * 0.4).toFixed(1));

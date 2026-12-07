@@ -64,7 +64,7 @@ export function buildDemoSeed(seedPath = path.join(REPO, 'production', 'backup_p
     auto_live: '0', auto_live_ms: '2000',
     // idem no card BANK NA TROCA DE PRESET (GLOBAL > TELA > GERAL)
     preset_card: '0', preset_card_ms: '2000', usb_thru: '0',
-    ampero_get_names: '0', ampero_follow: '0',
+    ampero_get_names: '0', ampero_follow: '0', nano_cortex_follow: '0',
     // idem no card GIRAR ÍCONES (GLOBAL > TELA)
     icon_rotation: '0',
     // DESIGN MINIMALISTA (v64): desligado, opcoes no padrao.
@@ -75,6 +75,7 @@ export function buildDemoSeed(seedPath = path.join(REPO, 'production', 'backup_p
     exp_enabled: '1', exp_cc: '7', exp_channel: '1',
     // idem na RESPOSTA DO PEDAL (curva do EXP, blob v58)
     exp_curve: '0', exp_curve_pts: '0,25,50,75,100',
+    exp_rest: '0', exp_rest_ch: '1', exp_rest_cc: '10', exp_rest_off: '0', exp_rest_on: '127', exp_rest_ms: '500',
   });
   return b;
 }

@@ -3511,6 +3511,23 @@ const MN_CONTENT = {
         "en": "<p><strong>LINEAR</strong> at constant speed, <strong>EXP</strong> slow at the start, <strong>LOG</strong> fast at the start, <strong>SINE</strong> smooth at both ends. It makes a real difference on volume and filter.</p>",
         "es": "<p><strong>LINEAR</strong> a velocidad constante, <strong>EXP</strong> lento al principio, <strong>LOG</strong> rápido al principio, <strong>SINE</strong> suave en los dos extremos. Marca una diferencia real en volumen y filtro.</p>"
        }
+      },
+      {
+       "name": {
+        "pt": "LIGAR EFEITO",
+        "en": "TURN EFFECT ON",
+        "es": "ENCENDER EFECTO"
+       },
+       "type": {
+        "pt": "opcional",
+        "en": "optional",
+        "es": "opcional"
+       },
+       "desc": {
+        "pt": "<p>Liga um efeito junto com a rampa: escolha o <strong>CC do efeito</strong> e o canal, e antes de a rampa subir a controladora manda esse CC com <strong>127</strong> (ou o valor que você definir em <strong>AJUSTES</strong>). Em <strong>DESLIGAR O EFEITO</strong> você escolhe quando ele desliga: <strong>NO FIM DA SUBIDA</strong> (ao chegar no máximo) ou <strong>NO FIM DA DESCIDA</strong> (ao voltar ao mínimo). Voltar ao mínimo e parar o LOOP sempre desligam. Com o canal em OFF (NENHUM), nada é enviado. Exemplo: ligar o wah, abrir com a rampa e desligá-lo quando ela volta.</p>",
+        "en": "<p>Turns an effect on together with the ramp: choose the <strong>effect CC</strong> and channel, and before the ramp goes up the controller sends that CC with <strong>127</strong> (or the value you set in <strong>ADJUST</strong>). In <strong>TURN THE EFFECT OFF</strong> you choose when it turns off: <strong>AT THE TOP</strong> (on reaching the maximum) or <strong>AT THE BOTTOM</strong> (on returning to the minimum). Returning to the minimum and stopping the LOOP always turn it off. With the channel at OFF (NONE), nothing is sent. Example: turn the wah on, open it with the ramp and turn it off when the ramp comes back.</p>",
+        "es": "<p>Enciende un efecto junto con la rampa: elige el <strong>CC del efecto</strong> y el canal, y antes de que la rampa suba la controladora envía ese CC con <strong>127</strong> (o el valor que definas en <strong>AJUSTES</strong>). En <strong>APAGAR EL EFECTO</strong> eliges cuándo se apaga: <strong>AL FINAL DE LA SUBIDA</strong> (al llegar al máximo) o <strong>AL FINAL DE LA BAJADA</strong> (al volver al mínimo). Volver al mínimo y parar el LOOP siempre lo apagan. Con el canal en OFF (NINGUNO), no se envía nada. Ejemplo: encender el wah, abrirlo con la rampa y apagarlo cuando vuelve.</p>"
+       }
       }
      ],
      "notes": [
@@ -8609,6 +8626,23 @@ const MN_CONTENT = {
         "pt": "<p>Quando você troca o rig no próprio Kemper, a controladora pula para o preset que casa.</p>",
         "en": "<p>When you change the rig on the Kemper itself, the controller jumps to the matching preset.</p>",
         "es": "<p>Cuando cambias el rig en el propio Kemper, la controladora salta al preset que coincide.</p>"
+       }
+      },
+      {
+       "name": {
+        "pt": "SEGUIR A NANO CORTEX",
+        "en": "FOLLOW THE NANO CORTEX",
+        "es": "SEGUIR LA NANO CORTEX"
+       },
+       "type": {
+        "pt": "Nano Cortex",
+        "en": "Nano Cortex",
+        "es": "Nano Cortex"
+       },
+       "desc": {
+        "pt": "<p>Quando você troca de preset no pé da Nano Cortex (no USB Host), a controladora vai para o preset cujo PC chama aquele preset da Nano. O Cortex Cloud precisa estar desconectado.</p>",
+        "en": "<p>When you change presets on the Nano Cortex's footswitches (on the USB Host), the controller goes to the preset whose PC calls that Nano preset. Cortex Cloud must be disconnected.</p>",
+        "es": "<p>Cuando cambias de preset en el pie de la Nano Cortex (en el USB Host), la controladora va al preset cuyo PC llama ese preset de la Nano. Cortex Cloud tiene que estar desconectado.</p>"
        }
       }
      ],

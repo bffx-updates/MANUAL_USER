@@ -987,6 +987,14 @@ Fields and items:
 - The curve (selection)
   Description: LINEAR at constant speed, EXP slow at the start, LOG fast at the start, SINE smooth
              at both ends. It makes a real difference on volume and filter.
+- TURN EFFECT ON (optional)
+  Description: Turns an effect on together with the ramp: choose the effect CC and channel, and
+             before the ramp goes up the controller sends that CC with 127 (or the value you set in
+             ADJUST). In TURN THE EFFECT OFF you choose when it turns off: AT THE TOP (on reaching
+             the maximum) or AT THE BOTTOM (on returning to the minimum). Returning to the minimum
+             and stopping the LOOP always turn it off. With the channel at OFF (NONE), nothing is
+             sent. Example: turn the wah on, open it with the ramp and turn it off when the ramp
+             comes back.
 Notes:
 - RAMP only works inside LIVE mode — it doesn't fire when the preset is called.
 
@@ -2351,6 +2359,10 @@ Fields and items:
 - FOLLOW THE KEMPER (Kemper)
   Description: When you change the rig on the Kemper itself, the controller jumps to the matching
              preset.
+- FOLLOW THE NANO CORTEX (Nano Cortex)
+  Description: When you change presets on the Nano Cortex's footswitches (on the USB Host), the
+             controller goes to the preset whose PC calls that Nano preset. Cortex Cloud must be
+             disconnected.
 Notes:
 - These devices' tuner (screen, speed and LEDs) is set up on the TUNER tab.
 

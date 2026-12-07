@@ -1002,6 +1002,13 @@ Campos e ítems:
 - La curva (selección)
   Descripción: LINEAR a velocidad constante, EXP lento al principio, LOG rápido al principio, SINE
              suave en los dos extremos. Marca una diferencia real en volumen y filtro.
+- ENCENDER EFECTO (opcional)
+  Descripción: Enciende un efecto junto con la rampa: elige el CC del efecto y el canal, y antes de
+             que la rampa suba la controladora envía ese CC con 127 (o el valor que definas en
+             AJUSTES). En APAGAR EL EFECTO eliges cuándo se apaga: AL FINAL DE LA SUBIDA (al llegar
+             al máximo) o AL FINAL DE LA BAJADA (al volver al mínimo). Volver al mínimo y parar el
+             LOOP siempre lo apagan. Con el canal en OFF (NINGUNO), no se envía nada. Ejemplo:
+             encender el wah, abrirlo con la rampa y apagarlo cuando vuelve.
 Observaciones:
 - El RAMP solo funciona dentro del modo LIVE — no se dispara al llamar el preset.
 
@@ -2406,6 +2413,10 @@ Campos e ítems:
 - SEGUIR EL KEMPER (Kemper)
   Descripción: Cuando cambias el rig en el propio Kemper, la controladora salta al preset que
              coincide.
+- SEGUIR LA NANO CORTEX (Nano Cortex)
+  Descripción: Cuando cambias de preset en el pie de la Nano Cortex (en el USB Host), la
+             controladora va al preset cuyo PC llama ese preset de la Nano. Cortex Cloud tiene que
+             estar desconectado.
 Observaciones:
 - El afinador de estos equipos (pantalla, velocidad y LEDs) se ajusta en la pestaña AFINADOR.
 
