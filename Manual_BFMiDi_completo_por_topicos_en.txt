@@ -493,7 +493,8 @@ Purpose: The console is the controller's map: ten banks, six presets in each. It
 How to:
 1. Tap the A1 · SET BANK readout to pick another bank.
 2. Tap one of the 1 to 6 keys to pick the preset. The controller follows along.
-3. Use the bar at the bottom of the console to switch between PRESET and LIVE.
+3. Use the PRESET and LIVE buttons on the console to switch modes. The round button between them is
+   AUTO DETECT.
 Fields and items:
 - The readout (bank)
   Description: Shows the active bank and preset (A1). Tapping it opens CHOOSE BANK, the grid with
@@ -510,6 +511,18 @@ Fields and items:
   Description: The most important switch on the screen. In PRESET you edit what the preset calls up;
              in LIVE, what each footswitch does inside it. The switch really changes the
              controller's mode, and the pedal changes screens along with it.
+- AUTO DETECT (round button)
+  Description: The round button between PRESET and LIVE. Tap it and press any footswitch on the
+             controller: the window shows in large letters which one was pressed (FS1, FS2…) and
+             what it does.
+             In PRESET you see that footswitch's preset, with the field to choose which preset of
+             your pedal it calls. In LIVE you see the footswitch mode and the display icon (tapping
+             each one opens the picker) and its options: the command, the LED, FIRES and STARTS in
+             STOMP, and the full editor in the other modes. In HYBRID mode each footswitch opens the
+             view for its own role.
+             The controller keeps working normally while the window is open: the press changes
+             preset and sends MIDI as always. Without the controller connected, tap one of the
+             footswitches drawn in the window. Needs firmware 16.6 or newer.
 - SINGLE LAYER / DUAL LAYER (layer)
   Description: In PRESET mode, it turns the second layer of LIVE functions on or off for this preset
              (the six footswitches get a second page). In LIVE mode, the same button becomes LAYER 1

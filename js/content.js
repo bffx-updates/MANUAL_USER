@@ -1553,9 +1553,9 @@ const MN_CONTENT = {
        "es": "Toca una de las teclas <strong>1 a 6</strong> para elegir el preset. La controladora cambia junto."
       },
       {
-       "pt": "Use a barra de baixo do console para trocar entre <strong>PRESET</strong> e <strong>LIVE</strong>.",
-       "en": "Use the bar at the bottom of the console to switch between <strong>PRESET</strong> and <strong>LIVE</strong>.",
-       "es": "Usa la barra de abajo de la consola para cambiar entre <strong>PRESET</strong> y <strong>LIVE</strong>."
+       "pt": "Use os botões <strong>PRESET</strong> e <strong>LIVE</strong> do console para trocar de modo. O botão redondo entre eles é o <strong>AUTO DETECT</strong>.",
+       "en": "Use the <strong>PRESET</strong> and <strong>LIVE</strong> buttons on the console to switch modes. The round button between them is <strong>AUTO DETECT</strong>.",
+       "es": "Usa los botones <strong>PRESET</strong> y <strong>LIVE</strong> de la consola para cambiar de modo. El botón redondo entre ellos es el <strong>AUTO DETECT</strong>."
       }
      ],
      "shot": "preset-console",
@@ -1678,6 +1678,23 @@ const MN_CONTENT = {
         "pt": "<p>A chave mais importante da tela. Em <strong>PRESET</strong> você edita o que o preset chama; em <strong>LIVE</strong>, o que cada footswitch faz dentro dele. A chave troca o modo da controladora de verdade, e o pedal muda de tela junto.</p>",
         "en": "<p>The most important switch on the screen. In <strong>PRESET</strong> you edit what the preset calls up; in <strong>LIVE</strong>, what each footswitch does inside it. The switch really changes the controller's mode, and the pedal changes screens along with it.</p>",
         "es": "<p>El interruptor más importante de la pantalla. En <strong>PRESET</strong> editas lo que el preset llama; en <strong>LIVE</strong>, lo que hace cada footswitch dentro de él. El interruptor cambia de verdad el modo de la controladora, y el pedal cambia de pantalla junto.</p>"
+       }
+      },
+      {
+       "name": {
+        "pt": "AUTO DETECT",
+        "en": "AUTO DETECT",
+        "es": "AUTO DETECT"
+       },
+       "type": {
+        "pt": "botão redondo",
+        "en": "round button",
+        "es": "botón redondo"
+       },
+       "desc": {
+        "pt": "<p>O botão redondo entre PRESET e LIVE. Toque nele e <strong>pise em qualquer footswitch da controladora</strong>: a janela mostra em letras grandes qual foi pisado (FS1, FS2…) e o que ele faz.</p><p>Em <strong>PRESET</strong> aparece o preset daquele footswitch, com o campo para escolher o preset do seu pedal que ele chama. Em <strong>LIVE</strong> aparecem o modo do footswitch e o ícone da tela (tocar em cada um abre a escolha) e as opções dele: o comando, o LED, DISPARA e COMEÇA no STOMP, e o editor completo nos outros modos. No modo HÍBRIDO cada footswitch abre a visão do papel dele.</p><p>A controladora continua funcionando normal com a janela aberta: a pisada troca de preset e manda MIDI como sempre. Sem a controladora conectada, toque num dos footswitches desenhados na janela. Precisa do firmware 16.6 ou mais novo.</p>",
+        "en": "<p>The round button between PRESET and LIVE. Tap it and <strong>press any footswitch on the controller</strong>: the window shows in large letters which one was pressed (FS1, FS2…) and what it does.</p><p>In <strong>PRESET</strong> you see that footswitch's preset, with the field to choose which preset of your pedal it calls. In <strong>LIVE</strong> you see the footswitch mode and the display icon (tapping each one opens the picker) and its options: the command, the LED, FIRES and STARTS in STOMP, and the full editor in the other modes. In HYBRID mode each footswitch opens the view for its own role.</p><p>The controller keeps working normally while the window is open: the press changes preset and sends MIDI as always. Without the controller connected, tap one of the footswitches drawn in the window. Needs firmware 16.6 or newer.</p>",
+        "es": "<p>El botón redondo entre PRESET y LIVE. Tócalo y <strong>pisa cualquier footswitch de la controladora</strong>: la ventana muestra en letras grandes cuál fue pisado (FS1, FS2…) y qué hace.</p><p>En <strong>PRESET</strong> aparece el preset de ese footswitch, con el campo para elegir el preset de tu pedal que llama. En <strong>LIVE</strong> aparecen el modo del footswitch y el ícono de la pantalla (al tocar cada uno se abre la elección) y sus opciones: el comando, el LED, DISPARA y EMPIEZA en el STOMP, y el editor completo en los otros modos. En el modo HÍBRIDO cada footswitch abre la vista de su papel.</p><p>La controladora sigue funcionando normal con la ventana abierta: la pisada cambia de preset y envía MIDI como siempre. Sin la controladora conectada, toca uno de los footswitches dibujados en la ventana. Necesita el firmware 16.6 o más nuevo.</p>"
        }
       },
       {

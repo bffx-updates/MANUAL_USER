@@ -103,6 +103,8 @@ function installShims(seed) {
 // STATUS / ULTIMOS MOVIMENTOS (ver /diag/status e /activity abaixo).
 const MOCK_T0 = Date.now() - 2 * 3600 * 1000;
 let mockActivity = null;
+// Teste de botoes / AUTO DETECT do pedal simulado (ver /__mock/press).
+let btnTest = { active: false, quiet: false, seq: 0, events: [] };
 // Certificado de teste do pedal simulado (ver /hardtest/cert abaixo).
 let mockSerial = process.env.BFMIDI_MOCK_NOCERT === '1' ? '' : 'BFX-261023-143207';
 let mockCert = process.env.BFMIDI_MOCK_NOCERT === '1' ? null : {
@@ -193,6 +195,17 @@ export async function startMockPedal({ port = 8932, seedPath, quiet = false } = 
         const p = new URLSearchParams(u.search);
         return send(200, await off.offlineRoute('POST', '/config/global', p));
       }
+      // TESTE DE BOTOES / AUTO DETECT: um "pe" de mentira (13/dez/2026).
+      // /__mock/press?id=sw3 = pisa e solta o FS3 (so com o teste ligado).
+      if (u.pathname === '/__mock/press') {
+        const id = String(u.searchParams.get('id') || 'sw1');
+        if (btnTest.active) {
+          btnTest.events.push({ seq: ++btnTest.seq, id, down: 1 });
+          btnTest.events.push({ seq: ++btnTest.seq, id, down: 0 });
+          btnTest.events = btnTest.events.slice(-16);
+        }
+        return send(200, { ok: true, active: btnTest.active ? 1 : 0 });
+      }
       if (u.pathname === '/__mock/reset') {
         await off.offlineResetToSeed();
         if (mock) mock.setScenario(mockState, 'default');
@@ -205,6 +218,28 @@ export async function startMockPedal({ port = 8932, seedPath, quiet = false } = 
         if (r != null) return send((mock.MOCK_STATUS && r[mock.MOCK_STATUS]) || 200, r);
       }
       if (identity[u.pathname]) return send(200, identity[u.pathname]());
+      if (u.pathname === '/hardtest' && req.method === 'POST') {
+        const a = { ...Object.fromEntries(u.searchParams), ...bodyObj };
+        const mode = String(a.mode || '').toLowerCase();
+        if (mode === 'buttons') {
+          btnTest = { active: true, quiet: Number(a.quiet) === 1, seq: 0, events: [] };
+          if (!quiet) console.log(`[pe] teste de botoes ${btnTest.quiet ? 'QUIET' : ''} ligado`);
+          return send(200, { mode: 'buttons', active: 4, pattern: 'auto', interval: 0, seq: 'pc', ch: 0, leds: 24, quiet: btnTest.quiet ? 1 : 0, v: 3 });
+        }
+        if (mode === 'stop' && btnTest.active) {
+          btnTest = { active: false, quiet: false, seq: 0, events: [] };
+          return send(200, { mode: 'stop', active: 0, pattern: 'auto', interval: 0, seq: 'pc', ch: 0, leds: 24, quiet: 0, v: 3 });
+        }
+      }
+      if (u.pathname === '/hardtest/buttons') {
+        const since = Number(u.searchParams.get('since') || 0);
+        const ids = ['sw1', 'sw2', 'sw3', 'sw4', 'sw5', 'sw6', 'live', 'global', 'ext1', 'ext2'];
+        return send(200, {
+          active: btnTest.active ? 1 : 0, quiet: btnTest.active && btnTest.quiet ? 1 : 0, seq: btnTest.seq,
+          buttons: btnTest.active ? ids.map((id) => ({ id, held: 0, ring: id.startsWith('ext') ? 0 : 1 })) : [],
+          events: btnTest.active ? btnTest.events.filter((e) => e.seq > since) : [],
+        });
+      }
       // Tela "ATUALIZANDO" pedida pelo editor (POST /update/screen, 14.9+):
       // o pedal simulado só registra no console (serve pra conferir que o
       // editor chama a rota nos momentos certos).
