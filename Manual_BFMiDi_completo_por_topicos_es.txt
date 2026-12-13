@@ -503,7 +503,7 @@ Cómo hacerlo:
 1. Toca el visor A1 · SET BANK para elegir otro banco.
 2. Toca una de las teclas 1 a 6 para elegir el preset. La controladora cambia junto.
 3. Usa los botones PRESET y LIVE de la consola para cambiar de modo. El botón redondo entre ellos es
-   el AUTO DETECT.
+   el FOCO.
 Campos e ítems:
 - El visor (banco)
   Descripción: Muestra el banco y el preset activos (A1). Al tocarlo se abre ELEGIR BANCO, la
@@ -521,7 +521,7 @@ Campos e ítems:
   Descripción: El interruptor más importante de la pantalla. En PRESET editas lo que el preset
              llama; en LIVE, lo que hace cada footswitch dentro de él. El interruptor cambia de
              verdad el modo de la controladora, y el pedal cambia de pantalla junto.
-- AUTO DETECT (botón redondo)
+- FOCO (botón redondo)
   Descripción: El botón redondo entre PRESET y LIVE. Tócalo y pisa cualquier footswitch de la
              controladora: la ventana muestra en letras grandes cuál fue pisado (FS1, FS2…) y qué
              hace.

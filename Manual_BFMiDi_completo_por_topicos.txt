@@ -486,8 +486,7 @@ Objetivo: O console é o mapa da controladora: dez bancos, seis presets em cada 
 Como fazer:
 1. Toque no mostrador A1 · SET BANK para escolher outro banco.
 2. Toque numa das teclas 1 a 6 para escolher o preset. A controladora vai junto.
-3. Use os botões PRESET e LIVE do console para trocar de modo. O botão redondo entre eles é o AUTO
-   DETECT.
+3. Use os botões PRESET e LIVE do console para trocar de modo. O botão redondo entre eles é o FOCO.
 Campos e itens:
 - O mostrador (banco)
   Descrição: Mostra o banco e o preset ativos (A1). Tocar abre ESCOLHER BANCO, a grade com as dez
@@ -504,7 +503,7 @@ Campos e itens:
   Descrição: A chave mais importante da tela. Em PRESET você edita o que o preset chama; em LIVE, o
              que cada footswitch faz dentro dele. A chave troca o modo da controladora de verdade, e
              o pedal muda de tela junto.
-- AUTO DETECT (botão redondo)
+- FOCO (botão redondo)
   Descrição: O botão redondo entre PRESET e LIVE. Toque nele e pise em qualquer footswitch da
              controladora: a janela mostra em letras grandes qual foi pisado (FS1, FS2…) e o que ele
              faz.

@@ -494,7 +494,7 @@ How to:
 1. Tap the A1 · SET BANK readout to pick another bank.
 2. Tap one of the 1 to 6 keys to pick the preset. The controller follows along.
 3. Use the PRESET and LIVE buttons on the console to switch modes. The round button between them is
-   AUTO DETECT.
+   FOCUS.
 Fields and items:
 - The readout (bank)
   Description: Shows the active bank and preset (A1). Tapping it opens CHOOSE BANK, the grid with
@@ -511,7 +511,7 @@ Fields and items:
   Description: The most important switch on the screen. In PRESET you edit what the preset calls up;
              in LIVE, what each footswitch does inside it. The switch really changes the
              controller's mode, and the pedal changes screens along with it.
-- AUTO DETECT (round button)
+- FOCUS (round button)
   Description: The round button between PRESET and LIVE. Tap it and press any footswitch on the
              controller: the window shows in large letters which one was pressed (FS1, FS2…) and
              what it does.

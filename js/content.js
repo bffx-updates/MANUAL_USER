@@ -1553,9 +1553,9 @@ const MN_CONTENT = {
        "es": "Toca una de las teclas <strong>1 a 6</strong> para elegir el preset. La controladora cambia junto."
       },
       {
-       "pt": "Use os botões <strong>PRESET</strong> e <strong>LIVE</strong> do console para trocar de modo. O botão redondo entre eles é o <strong>AUTO DETECT</strong>.",
-       "en": "Use the <strong>PRESET</strong> and <strong>LIVE</strong> buttons on the console to switch modes. The round button between them is <strong>AUTO DETECT</strong>.",
-       "es": "Usa los botones <strong>PRESET</strong> y <strong>LIVE</strong> de la consola para cambiar de modo. El botón redondo entre ellos es el <strong>AUTO DETECT</strong>."
+       "pt": "Use os botões <strong>PRESET</strong> e <strong>LIVE</strong> do console para trocar de modo. O botão redondo entre eles é o <strong>FOCO</strong>.",
+       "en": "Use the <strong>PRESET</strong> and <strong>LIVE</strong> buttons on the console to switch modes. The round button between them is <strong>FOCUS</strong>.",
+       "es": "Usa los botones <strong>PRESET</strong> y <strong>LIVE</strong> de la consola para cambiar de modo. El botón redondo entre ellos es el <strong>FOCO</strong>."
       }
      ],
      "shot": "preset-console",
@@ -1682,9 +1682,9 @@ const MN_CONTENT = {
       },
       {
        "name": {
-        "pt": "AUTO DETECT",
-        "en": "AUTO DETECT",
-        "es": "AUTO DETECT"
+        "pt": "FOCO",
+        "en": "FOCUS",
+        "es": "FOCO"
        },
        "type": {
         "pt": "botão redondo",
