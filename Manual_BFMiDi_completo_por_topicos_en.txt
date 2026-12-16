@@ -2320,6 +2320,11 @@ How to:
 3. In a preset, set up a footswitch with the device's tuner command (CC 31 on the Kemper, CC 43 on
    the Nano Cortex). Stepping on it opens the tuner; stepping on another footswitch closes it.
 Fields and items:
+- OPEN FROM THE KEMPER (on/off)
+  Description: Only with a Kemper in Friendly Mode. When on, the tuner screen also opens on the
+             controller when you turn the tuner on in the Kemper itself, and closes when it is
+             turned off there. Stepping on any footswitch also closes it. A controller whose
+             firmware lacks this option shows the switch greyed out, asking for an update.
 - TUNER SCREEN (style)
   Description: ARC, BAR or LEDS: how the tuner is drawn on the controller's screen.
 - DATA ACQUISITION (speed)
@@ -2629,7 +2634,10 @@ Fields and items:
   Description: When on, the MIDI the computer sends through the controller's USB port (Reaper,
              Ableton or another DAW) goes out on MIDI OUT (TRS/DIN5) and also reaches the USB HOST
              pedals, through each pedal's channel filter. PC, CC, notes and clock pass; SysEx does
-             not. It is off by default.
+             not. It is off by default. A burst of up to about 300 messages sent at once goes out
+             whole and in order; if the computer keeps sending faster than the MIDI cable carries
+             (about 1,000 per second), the rest waits on the USB itself, and the controller keeps
+             answering the footswitches.
              The controller only passes it along: a PC from the computer does not change its preset.
              In the DAW, do not send back to the BFMiDi what it sends itself, or messages go out
              twice. With a Kemper in FRIENDLY MODE the pass-through is paused, because the USB port
@@ -2694,9 +2702,14 @@ Fields and items:
   Description: Manufacturer, product, hub port, USB ID, status and the channel that device listens
              on. Each device has its own channel: changing the GP-5's doesn't touch another pedal's.
              The channel is kept by device model — two identical pedals share the same channel —,
-             and a pedal that never had a channel chosen follows the default filter. With a USB Host
-             older than 4.0, regular MIDI pedals share a single filter, and the card says so. GP-5,
-             TONEX ONE and Nano Cortex get the EDIT PRESET button.
+             and a pedal that never had a channel chosen follows the default filter. Since USB Host
+             4.12 the default filter is off: the pedal gets every channel, with the original
+             channel, and the pedal itself picks its channel. Turn on USB HOST FILTER in the card
+             only for devices without a MIDI channel of their own, like the GP-5, GP-50 and TONEX
+             ONE. With the filter on one channel, the MIDI that pedal sends back comes out of the
+             controller on that same channel. With a USB Host older than 4.0, regular MIDI pedals
+             share a single filter, and the card says so. GP-5, TONEX ONE and Nano Cortex get the
+             EDIT PRESET button.
              If the filter only lets one channel through and the device is on another one in
              Friendly Mode (or your commands go out on another one), the card warns that nothing
              reaches it and offers SET THE FILTER TO CHANNEL n.

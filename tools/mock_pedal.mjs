@@ -64,7 +64,7 @@ export function buildDemoSeed(seedPath = path.join(REPO, 'production', 'backup_p
     auto_live: '0', auto_live_ms: '2000',
     // idem no card BANK NA TROCA DE PRESET (GLOBAL > TELA > GERAL)
     preset_card: '0', preset_card_ms: '2000', usb_thru: '0',
-    ampero_get_names: '0', ampero_follow: '0', nano_cortex_follow: '0',
+    ampero_get_names: '0', ampero_follow: '0', nano_cortex_follow: '0', kemper_tuner_auto: '0',
     // idem no card GIRAR ÍCONES (GLOBAL > TELA)
     icon_rotation: '0',
     // DESIGN MINIMALISTA (v64): desligado, opcoes no padrao.

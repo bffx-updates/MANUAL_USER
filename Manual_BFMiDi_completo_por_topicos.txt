@@ -2286,6 +2286,11 @@ Como fazer:
 3. Num preset, configure um footswitch com o comando de afinador do aparelho (CC 31 no Kemper, CC 43
    na Nano Cortex). Pisar nele abre o afinador; pisar em outro footswitch fecha.
 Campos e itens:
+- ABRIR SOZINHO PELO KEMPER (liga/desliga)
+  Descrição: Só com um Kemper no Modo Amigável. Ligado, a tela do afinador abre na controladora
+             também quando você liga o afinador no próprio Kemper, e fecha quando ele é desligado
+             lá. Pisar em qualquer footswitch também fecha. Controladora sem esta opção no firmware
+             mostra o interruptor apagado, pedindo para atualizar.
 - TELA DO AFINADOR (estilo)
   Descrição: ARCO, BARRA ou LEDS: o desenho do afinador na tela da controladora.
 - AQUISIÇÃO DE DADOS (velocidade)
@@ -2593,7 +2598,10 @@ Campos e itens:
   Descrição: Ligado, o MIDI que o computador manda pela porta USB da controladora (Reaper, Ableton
              ou outro DAW) sai pelo MIDI OUT (TRS/DIN5) e chega também aos pedais do USB HOST, pelo
              filtro de canal de cada um. Passam PC, CC, notas e clock; SysEx não passa. Vem
-             desligado.
+             desligado. Uma rajada de até umas 300 mensagens mandadas de uma vez sai inteira, na
+             ordem; se o computador mandar sem parar mais rápido do que o fio do MIDI leva (umas
+             1.000 por segundo), o resto espera na própria USB, e a controladora continua
+             respondendo aos footswitches.
              A controladora só repassa: um PC do computador não troca o preset dela. No DAW, não
              devolva para a BFMiDi o que ela mesma envia, senão as mensagens saem em dobro. Com um
              Kemper no MODO AMIGÁVEL o repasse fica parado, porque a porta USB é do Kemper.
@@ -2655,9 +2663,13 @@ Campos e itens:
   Descrição: Fabricante, produto, porta do hub, ID USB, status e o canal que aquele aparelho escuta.
              Cada aparelho tem o seu canal: mudar o da GP-5 não mexe no de outro pedal. O canal fica
              guardado pelo modelo do aparelho — dois pedais iguais dividem o mesmo canal —, e o
-             pedal que nunca teve um canal escolhido segue o filtro padrão. Com um USB Host anterior
-             ao 4.0, os pedais MIDI comuns dividem um filtro só, e o card avisa. GP-5, TONEX ONE e
-             Nano Cortex ganham o botão EDITAR PRESET.
+             pedal que nunca teve um canal escolhido segue o filtro padrão. Desde o USB Host 4.12 o
+             filtro padrão vem desligado: o pedal recebe todos os canais, com o canal original, e
+             quem escolhe o canal é o próprio pedal. Ligue o FILTRO DO USB HOST no card só nos
+             aparelhos que não têm canal MIDI próprio, como GP-5, GP-50 e TONEX ONE. Com o filtro
+             ligado num canal, o MIDI que esse pedal devolve sai na controladora nesse mesmo canal.
+             Com um USB Host anterior ao 4.0, os pedais MIDI comuns dividem um filtro só, e o card
+             avisa. GP-5, TONEX ONE e Nano Cortex ganham o botão EDITAR PRESET.
              Se o filtro deixa passar só um canal e o aparelho está em outro no Modo Amigável (ou os
              seus comandos saem em outro), o card avisa que nada chega a ele e oferece AJUSTAR O
              FILTRO PARA O CANAL n.
