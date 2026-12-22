@@ -20,49 +20,54 @@ CONTENTS
    5.2. On a phone
    5.3. The console: bank, preset, name and mode
    5.4. Choosing the bank
-   5.5. The MAIN card
-   5.6. Extra messages
-   5.7. The pedal screen and the preset's look
-   5.8. CONFIGURE DISPLAY: layout, icons, name and background
-   5.9. The bottom bar
+   5.5. The bottom bar
+   5.6. The MAIN card
+   5.7. Extra messages
+   5.8. The pedal screen and the preset's look
+   5.9. CONFIGURE DISPLAY: layout, icons, name and background
    5.10. Copy and paste
+   5.11. Change a lot at once
 6. LIVE mode
    6.1. How to set up a footswitch
-   6.2. The twelve operating modes
-   6.3. STOMP — on and off
-   6.4. Custom values
-   6.5. TAP TEMPO — tap the tempo with your foot
-   6.6. SINGLE — one command per gesture
-   6.7. MOMENTARY — only while your foot is down
-   6.8. MACROS — several commands in one press
-   6.9. SPIN — cycle through three values
-   6.10. RAMP — sweep smoothly
-   6.11. STEPS — CC sequencer
-   6.12. CONTROL — A/B selector
-   6.13. INCREMENTO — goes up on each press
-   6.14. RETORNO — action on press, rest on release
-   6.15. ONDA — the CC moves by itself
-   6.16. MUTE — only in older presets
-   6.17. How each footswitch looks
+   6.2. AUTO CONFIG — set up the footswitch by answering questions
+   6.3. FOCUS — step and see what the footswitch does
+   6.4. Choosing the command: the list, CC, PC and PC(NB)
+   6.5. Custom values
+   6.6. SYSEX — send a message from the device's manual
+   6.7. The twelve operating modes
+   6.8. STOMP — on and off
+   6.9. TAP TEMPO — tap the tempo with your foot
+   6.10. SINGLE — one command per gesture
+   6.11. MOMENTARY — only while your foot is down
+   6.12. MACROS — several commands in one press
+   6.13. SPIN — cycle through three values
+   6.14. RAMP — sweep smoothly
+   6.15. STEPS — CC sequencer
+   6.16. CONTROL — A/B selector
+   6.17. INCREMENTO — goes up or down on each press
+   6.18. RETORNO — action on press, rest on release
+   6.19. ONDA — the CC moves by itself
+   6.20. MUTE — only in older presets
+   6.21. How each footswitch looks
 7. Extended Screen
    7.1. Opening Extended Screen and the BFMIDI STAGE
    7.2. Editing a footswitch without leaving the stage
    7.3. The control bar
-   7.4. SPECIAL STAGE — the dedicated pedal
-   7.5. SPECIAL STAGE with the Nano Cortex
-   7.6. SPECIAL STAGE with the Kemper
-   7.7. SPECIAL STAGE favorites
-   7.8. Stage settings — LOOK
-   7.9. Stage settings — BFMIDI
-   7.10. Stage settings — SPECIAL
-   7.11. Stage images
-   7.12. Stage settings — SETTINGS
-   7.13. Profiles and ready-made looks
-   7.14. On phones and tablets
+   7.4. On phones and tablets
+   7.5. SPECIAL STAGE — the dedicated pedal
+   7.6. SPECIAL STAGE with the Nano Cortex
+   7.7. SPECIAL STAGE with the Kemper
+   7.8. SPECIAL STAGE favorites
+   7.9. Stage settings — LOOK
+   7.10. Stage settings — BFMIDI
+   7.11. Stage settings — SPECIAL
+   7.12. Stage images
+   7.13. Stage settings — SETTINGS
+   7.14. Profiles and ready-made looks
    7.15. SETLIST: the song, its parts and chords
-   7.16. Creating a song (step by step)
-   7.17. The song page
-   7.18. The part screen: preset and chords
+   7.16. Creating a song
+   7.17. The Song editor: sound, chords and lyrics
+   7.18. The song page
    7.19. Setlists and my songs
    7.20. Controlling the setlist with your foot
    7.21. Adjusting the setlist screen
@@ -71,38 +76,48 @@ CONTENTS
 8. Device preset editors
    8.1. Where to open it
    8.2. Valeton GP-5 and GP-50
-   8.3. IK TONEX ONE
+   8.3. IK Multimedia TONEX ONE
    8.4. Neural DSP Nano Cortex
-   8.5. Kemper Player — EDIT RIG
-   8.6. When the editor won't open
+   8.5. Hotone Ampero II Stomp
+   8.6. BOSS GT-1000 and GT-1000CORE
+   8.7. Kemper Player and Stage — EDIT RIG
+   8.8. When the editor won't open
 9. Settings
    9.1. The settings menu
    9.2. FRIENDLY MODE — MIDI with names
-   9.3. TUNER — the on-screen tuner
-   9.4. Custom device (USER 1, 2 and 3)
-   9.5. ADVANCED — Kemper Player and Nano Cortex
-   9.6. FOOTSWITCHES — what applies in any preset
-   9.7. External expression
-   9.8. BANKS — active banks and how the controller starts
-   9.9. PRESET CALL — what each footswitch does in PRESET mode
-   9.10. COMBOS — two footswitches together
-   9.11. DISPLAY — minimalist design, Gig View, BPM, preset change and icon rotation
-   9.12. LEDS — brightness and ring colors
-   9.13. IMAGES — your own backgrounds and icons
-   9.14. HARDWARE — model, send timing and memory
-   9.15. WIFI — network and connection
-   9.16. HOST — the USB Host and plugged-in devices
-   9.17. BLUETOOTH — wireless
-   9.18. EDITOR — saving, theme, language and shortcuts
-   9.19. UPDATES — the controller
-   9.20. UPDATES — the USB Host
-   9.21. BACKUP — copy and restore
-   9.22. TESTS — diagnostics and MIDI monitor
-   9.23. FACTORY RESET — erase and go back to defaults
-10. Advanced features
+   9.3. PROFILES — one set of devices per bank
+   9.4. TUNER — the on-screen tuner
+   9.5. ADVANCED — Kemper, Nano Cortex and Ampero
+   9.6. Custom device (USER 1, 2 and 3)
+   9.7. FOOTSWITCHES — operating mode and GLOBAL FS
+   9.8. EXTERNAL — two more footswitches
+   9.9. External expression
+   9.10. BANKS — active banks and how the controller starts
+   9.11. PRESET CALL — what each footswitch does in PRESET mode
+   9.12. COMBOS — two footswitches together
+   9.13. DISPLAY — minimalist design, Gig View, BPM and icon rotation
+   9.14. LEDS — brightness and ring colors
+   9.15. IMAGES — your own backgrounds and icons
+   9.16. HARDWARE — board model and memory
+   9.17. TIMING and computer — sending, DAW and USB
+   9.18. STATUS — health and recent changes
+   9.19. WIFI — network and connection
+   9.20. HOST — the USB Host and plugged-in devices
+   9.21. HOST › ADVANCED — when the USB pedal doesn't obey
+   9.22. BLUETOOTH — wireless
+   9.23. EDITOR — saving, Extended Screen, theme and language
+   9.24. UPDATES — the controller and the USB Host
+   9.25. The update stopped halfway — and other ways out
+   9.26. BACKUP — copy and restore
+   9.27. TESTS — diagnostics and MIDI monitor
+   9.28. SUPPORT — someone adjusts the controller with you
+   9.29. FACTORY RESET — erase and go back to defaults
+10. Advanced and troubleshooting
    10.1. Navigation commands (the controller talking to itself)
    10.2. Device integrations
-   10.3. When something doesn't respond
+   10.3. Friendly Mode devices
+   10.4. Backup View — read a backup in the browser
+   10.5. When something doesn't respond
 
 ========================================================================================
 
@@ -127,8 +142,8 @@ How to:
 2. iPhone, iPad (iOS/iPadOS 17+) and Mac (macOS 14+): BFMiDi Editor on the App Store.
 3. Windows 10 and 11 (64-bit): BFMIDI Editor on the Microsoft Store. If you'd rather install without
    the store, the installer is on the downloads page.
-4. Open the app. It shows the editor right away and, at the same time, looks for the controller on
-   your network and on the controller's own network. Once it finds it, it connects by itself.
+4. Open the app. It shows the editor right away and, meanwhile, looks for the controller on your
+   network and on the controller's own network. Once it finds it, it connects by itself.
 Fields and items:
 - Opens before finding the pedal (behavior)
   Description: The app doesn't wait for the connection to show the editor: it opens in offline mode
@@ -155,7 +170,6 @@ Notes:
 
 1.2. The Conectar ao pedal (Connect to the pedal) window
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
-Related screen/preview: CONECTAR AO PEDAL
 Purpose: When the editor can't find the controller, this window opens by itself after a few seconds
           and offers the paths available on that device.
 How to:
@@ -186,12 +200,10 @@ Fields and items:
              cable. It highlights the path in use, and tapping another one switches: choosing WI-FI
              or OFFLINE while the cable is connected releases the cable first.
 Notes:
-- During an update the window doesn't open, even if the connection drops — the drop is part of the
-   flashing process.
+- Closed the window without connecting? The editor stays open in offline mode: nothing locks up.
 
 1.3. Over the controller's Wi-Fi
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
-Related screen/preview: SETTINGS › WIFI
 Purpose: The controller creates its own Wi-Fi network. It's the path that works anywhere, with no
           router and no internet.
 How to:
@@ -235,7 +247,7 @@ Notes:
 1.4. Over the USB cable (computer)
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 Purpose: On a computer you can talk to the controller over the cable, with no radio at all: it's the
-          most stable path for making lots of changes and for updating.
+          most stable path for making lots of changes.
 How to:
 1. Use the Mac or Windows app, or open the online editor in Chrome or Edge.
 2. Plug the USB cable into the controller's DEVICE port.
@@ -251,14 +263,14 @@ Fields and items:
              only: because it's a secure site (https), the browser won't let it talk to the pedal
              over the local Wi-Fi.
 - When the cable is better (when to use)
-  Description: Unstable home Wi-Fi, lots of changes at once, uploading many images and icons, and
-             whenever you update an S2 controller or the USB Host.
+  Description: Unstable home Wi-Fi, lots of changes at once and uploading many images and icons. The
+             online updater also uses this cable: it's how the controller and the USB Host are
+             flashed.
 Notes:
 - When connected over the cable, the first button on the bottom bar shows USB in blue.
 
 1.5. No pedal: offline mode
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~
-Related screen/preview: BOTTOM BAR — NO PEDAL
 Purpose: You can open the editor and build presets away from the controller. The editor works on a
           copy stored on the device itself, which responds as if it were the pedal.
 How to:
@@ -296,14 +308,16 @@ Introduction: The controller leaves the factory ready to plug in and play, but f
 2.1. Five settings before you play
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 Purpose: In order: check the model, tell it which gear you use, build your first preset, set up a
-          footswitch in LIVE and choose your shortcuts.
+          footswitch in LIVE and keep a copy.
 How to:
 1. Check the model in SETTINGS › HARDWARE › MODEL. It must match what's written on your controller.
-2. Tell it which gear you use in SETTINGS › FRIENDLY MODE: from then on, commands show up by name
-   (“Delay”, “Reverb”) instead of numbers.
+2. Tell it which gear you use. The first time you connect, the editor asks you to SELECT THE PEDAL
+   YOU WANT TO CONTROL; you can change it later in SETTINGS › FRIENDLY MODE. From then on, commands
+   show up by name (“Delay”, “Reverb”) instead of numbers.
 3. Build your first preset: the next topic shows you how.
-4. Set up a footswitch in LIVE mode, for example to turn the drive on and off.
-5. Choose your shortcuts in SETTINGS › EDITOR › SHORTCUTS: they appear as buttons on the MAIN card.
+4. Set up a footswitch in LIVE mode. The AUTO CONFIG button, next to the mode name, does it with
+   simple questions: what it does, which effect, what color.
+5. Make a backup in SETTINGS › BACKUP › FULL. It's a single file, and it brings everything back.
 Fields and items:
 - Why the model matters (attention)
   Description: The model tells the controller which pins exist: display, LEDs and footswitches. The
@@ -332,7 +346,6 @@ Introduction: Think of it this way: your effects unit already has lots of saved 
 
 3.1. The four steps
 ~~~~~~~~~~~~~~~~~~~
-Related screen/preview: PRESET SCREEN
 Purpose: Choose the preset, say which sound it calls, give it a name and step on it. Saving is
           automatic.
 How to:
@@ -362,9 +375,11 @@ Fields and items:
   Description: Up to 16 characters. It works as a label for the controller's display; your effects
              unit doesn't see this name. Usually it's the song's name.
 - Stepped on it again and the bank changed? (attention)
-  Description: By default, stepping again on the footswitch of the preset that's already playing
-             moves up one bank (A1 → B1). That's PRESS AGAIN, configurable in SETTINGS › BANKS ›
-             PRESET CALL. And holding the active preset's footswitch enters LIVE mode.
+  Description: Stepping again on the footswitch of the preset that's already playing moves up one
+             bank (A1 → B1). It's a fixed rule of the CALL PRESET action. Don't want it to move up?
+             In SETTINGS › BANKS › PRESET CALL, change the footswitch's action to CALL PRESET
+             (CURRENT BANK).
+             Holding the active preset's footswitch enters LIVE mode.
 - The sound didn't change? (help)
   Description: Check in this order: (1) the cable goes from the BFMiDi to the effects unit (MIDI OUT
              → MIDI IN); (2) the preset's channel is the one the effects unit listens to; (3) the PC
@@ -387,7 +402,6 @@ Summary: Each model's physical connections: USB and MIDI ports, expression, exte
 
 4.1. What plugs in where
 ~~~~~~~~~~~~~~~~~~~~~~~~
-Related screen/preview: PHYSICAL CONNECTIONS
 Purpose: Choose your controller's family and model to see its panel and ports. The ports vary by
           version.
 Fields and items:
@@ -403,14 +417,15 @@ Fields and items:
   Description: The panel with that model's physical ports. Each port type is explained in the items
              below.
 - USB DEVICE (port)
-  Description: The main USB port. Plugged into a computer, the controller shows up as a USB MIDI
-             device, opens the editor over the cable and receives updates. Plugged into the USB port
-             of a Kemper Player, it's what makes the rig name, the tuner and the Kemper editor work.
+  Description: The main USB port. Connected to a computer, the controller shows up as a USB MIDI
+             device, opens the editor over the cable and receives updates (its own and the USB
+             Host's). Connected to the USB port of a Kemper (Player or Stage), it's what makes the
+             rig name, the tuner and the Kemper editor work.
              On S3 boards it's USB-B (the square connector).
 - USB HOST (port)
   Description: The opposite of DEVICE: here you plug devices into the controller — USB effects units
-             like the Valeton GP-5, the IK TONEX ONE and the Neural DSP Nano Cortex, MIDI keyboards,
-             another BFMiDi.
+             like the Valeton GP-5, the IK TONEX ONE, the Neural DSP Nano Cortex, the Hotone Ampero
+             II Stomp and the BOSS GT-1000, MIDI keyboards, another BFMiDi.
              On the BFMIDI-3 and S3, it recognizes what was plugged in by itself and also includes
              Bluetooth. Setup in SETTINGS › HOST and SETTINGS › BLUETOOTH.
 - MIDI TRS and MIDI DIN5 (port)
@@ -426,8 +441,10 @@ Fields and items:
              button gets its own function in SETTINGS › FOOTSWITCHES › EXTERNAL, and can have an
              indicator on the display.
 - 9V (power) (port)
-  Description: A standard 9 V pedal power supply (center negative). The power supply is required to
-             update the USB Host, because at that point the USB cable comes out of the DEVICE port.
+  Description: A 9 V pedal power supply, center negative. On stage, always use the power supply.
+             The controller also turns on with just the USB cable, but some devices on the HOST port
+             need the power supply: the Nano Cortex, for example, may refuse editing when the
+             controller is running on the cable alone.
 Notes:
 - Ports vary by model: USB HOST with Bluetooth on the BFMIDI-3 and S3; EXP and 2SW only on the “+”
    variants.
@@ -445,18 +462,17 @@ Introduction: This is where you'll spend most of your time. On a computer it has
 
 5.1. Overview (computer and tablet)
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
-Related screen/preview: PRESET SCREEN — COMPUTER
 Purpose: In a wide window — a computer, the Mac and Windows apps, a tablet in landscape — the editor
           shows three columns: the console, the middle card and the pedal screen.
 Fields and items:
 - Column 1 — the console (navigation)
-  Description: The bank readout, the keys for the six presets, the preset name and the PRESET | LIVE
-             | LAYER bar.
-- The footswitch list (summary)
-  Description: Computer only: one row per footswitch with the icon it shows on the screen, the mode,
-             the MIDI command (with its friendly name) and the channel. The colored bar is the LED
-             color.
-             Tapping a row takes you straight to LIVE mode, with that footswitch open for editing.
+  Description: The bank readout, the keys for the six presets, the preset name with the LAYER
+             button, the PRESET · FOCUS · LIVE row and the footswitch grid.
+- The footswitch grid (summary)
+  Description: Computer only: the footswitches in the same position as on the pedal (4, 5 and 6 on
+             top; 1, 2 and 3 below). Each card shows the icon, the mode and a light in the LED
+             color: bright when it starts on, dim when it starts off.
+             Tapping a card takes you straight to LIVE mode, with that footswitch open for editing.
 - Column 2 — the middle card (editing)
   Description: In PRESET mode it's the MAIN card (what the preset sends, plus the shortcuts). In
              LIVE mode it becomes the card for the selected footswitch.
@@ -467,12 +483,11 @@ Fields and items:
 - Bottom bar (navigation)
   Description: Connection, settings, home, copy/paste and save. Details in the card The bottom bar.
 Notes:
-- The screenshots in this manual come from the real editor screen in version 15.0. Tap a screenshot
-   to see it at full size.
+- The screenshots in this manual come from the real editor screen. Tap a number to go to its
+   explanation, or Enlarge to see the screenshot bigger. They follow the page's light or dark theme.
 
 5.2. On a phone
 ~~~~~~~~~~~~~~~
-Related screen/preview: PRESET SCREEN — PHONE
 Purpose: On a phone the pieces are stacked: the console on top and the MAIN card below. The two
           round buttons at the top of the card switch between the settings and the pedal screen.
 Fields and items:
@@ -487,7 +502,6 @@ Fields and items:
 
 5.3. The console: bank, preset, name and mode
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
-Related screen/preview: CONSOLE
 Purpose: The console is the controller's map: ten banks, six presets in each. It's how you move
           through your setlist and switch between PRESET and LIVE.
 How to:
@@ -508,9 +522,10 @@ Fields and items:
 - The name pill (text)
   Description: This is the preset name field (up to 16 characters) — tap it and type.
 - PRESET | LIVE (mode)
-  Description: The most important switch on the screen. In PRESET you edit what the preset calls up;
-             in LIVE, what each footswitch does inside it. The switch really changes the
-             controller's mode, and the pedal changes screens along with it.
+  Description: The most important choice on the screen. In PRESET you edit what the preset calls; in
+             LIVE, what each footswitch does inside it. It really changes the controller's mode, and
+             the pedal's screen changes with it. The big button in the middle of the bottom bar also
+             switches between the two.
 - FOCUS (round button)
   Description: The round button between PRESET and LIVE. Tap it and press any footswitch on the
              controller: the window shows in large letters which one was pressed (FS1, FS2…) and
@@ -522,7 +537,7 @@ Fields and items:
              view for its own role.
              The controller keeps working normally while the window is open: the press changes
              preset and sends MIDI as always. Without the controller connected, tap one of the
-             footswitches drawn in the window. Needs firmware 16.6 or newer.
+             footswitches drawn in the window. See FOCUS.
 - SINGLE LAYER / DUAL LAYER (layer)
   Description: In PRESET mode, it turns the second layer of LIVE functions on or off for this preset
              (the six footswitches get a second page). In LIVE mode, the same button becomes LAYER 1
@@ -530,7 +545,6 @@ Fields and items:
 
 5.4. Choosing the bank
 ~~~~~~~~~~~~~~~~~~~~~~
-Related screen/preview: CHOOSE BANK
 Purpose: The grid with the ten letters opens when you tap the readout. One tap on a letter takes you
           straight to that bank, without stepping through the ones in between.
 Fields and items:
@@ -540,9 +554,32 @@ Fields and items:
 - Banks and setlist (tip)
   Description: A bank is usually a show, a set or a band; the six presets inside it, the songs.
 
-5.5. The MAIN card
+5.5. The bottom bar
+~~~~~~~~~~~~~~~~~~~
+Purpose: Five buttons that work across the whole editor: connection, settings, home, copy/paste and
+          save.
+Fields and items:
+- Connection (status)
+  Description: The color tells you how you're connected: green STA (home network), yellow AP (the
+             pedal's Wi-Fi), blue USB (cable) and OFFLINE with the Wi-Fi icon crossed out in red.
+             Tapping it opens the Conectar ao pedal (Connect to the pedal) window.
+- Settings (navigation)
+  Description: The gear opens the SETTINGS menu, with a search and every destination, from FRIENDLY
+             MODE to FACTORY RESET.
+- Home (navigation)
+  Description: The big blue button. Away from the home screen it's the home button: it takes you
+             back to the preset, wherever you are. On the home screen, it shows the current mode and
+             switches between PRESET and LIVE.
+- The actions menu (actions)
+  Description: The sliders button opens the menu to copy, paste, swap and erase, split into SWITCH,
+             PRESET, LAYER, BANK and MIDI CHANNEL.
+- Save (status and action)
+  Description: With auto save on (the default), the editor saves on its own less than a second after
+             each change, and the floppy disk changes color: red = there's a pending change, yellow
+             = saving, green = everything saved. With auto save turned off, tap it to save.
+
+5.6. The MAIN card
 ~~~~~~~~~~~~~~~~~~
-Related screen/preview: MAIN CARD
 Purpose: What the preset sends when it's called up — the PC and the extra messages (and the channel,
           when you use more than one device) — and the row of shortcuts to the rest of the editor.
 Fields and items:
@@ -561,19 +598,16 @@ Fields and items:
              on the preset's own channel). Once there is at least one extra, the list shows up right
              below. See the next card.
 - EXTENDED SCREEN (shortcut)
-  Description: Always the first in the row: opens the full-screen stage view. It has its own topic
-             in this manual.
+  Description: The big button, in the apps and on the website: it opens the full-screen stage view
+             (and the setlist). It has its own chapter in this manual.
 - Device editors (automatic shortcuts)
-  Description: When a Valeton GP-5, an IK TONEX ONE or a Neural DSP Nano Cortex is plugged into the
-             USB Host — or when Friendly Mode is set to KEMPER PLAYER — a button in the device's
-             color appears that opens its preset editor. These buttons don't take the place of your
-             shortcuts.
+  Description: When a Valeton GP-5 or GP-50, IK TONEX ONE, Neural DSP Nano Cortex, Hotone Ampero II
+             Stomp or BOSS GT-1000 is plugged into the USB Host — or when Friendly Mode has a Kemper
+             — a button in the device's color appears that opens its preset editor.
 - Your shortcuts (shortcuts)
-  Description: Buttons for the settings screens you use most — only in the editor opened from the
-             controller (in the apps and on the website, the row has EXTENDED SCREEN and the device
-             editors). You choose which ones appear in SETTINGS › EDITOR › SHORTCUTS. On a computer
-             the shortcut opens the settings in the third column, next to the preset; on a phone it
-             takes you to the settings screen.
+  Description: Only in the editor opened from the controller itself (bfmidi.local): buttons for the
+             settings screens you use most, chosen in SETTINGS › EDITOR › SHORTCUTS. In the apps and
+             on the website the row only has EXTENDED SCREEN and the device editors.
 - CHANNEL (selection)
   Description: Only shows up when Friendly Mode has more than one channel in use (two devices, or a
              channel added with + ADD CHANNEL). The field shows the number, or the device’s name
@@ -583,13 +617,11 @@ Fields and items:
              field, with a warning and two buttons: USE CHANNEL n moves the preset to your channel;
              ADD CHANNEL n starts using both.
 Notes:
-- At the top of the card, a sentence sums up what goes out when the preset is called: the PC and,
-   right after, the extras in list order.
+- The card title says what it does: A1 CALLS THIS PEDAL PRESET. The arrow points to the PC field.
 - Shortcuts only appear in PRESET mode. In LIVE mode the middle card is the footswitch card.
 
-5.6. Extra messages
+5.7. Extra messages
 ~~~~~~~~~~~~~~~~~~~
-Related screen/preview: EXTRA MESSAGES OPEN
 Purpose: Besides the main PC, the preset can send up to 12 more messages when it's called up —
           that's how you set up the whole scene in one tap.
 How to:
@@ -617,9 +649,8 @@ Fields and items:
              state of the LIVE footswitches; and only then the LED and the screen. Slow devices that
              miss the first messages can get a pause in SETTINGS › HARDWARE › TIMING.
 
-5.7. The pedal screen and the preset's look
+5.8. The pedal screen and the preset's look
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
-Related screen/preview: PEDAL SCREEN — PRESET
 Purpose: See exactly what the controller will show before you step on anything — when calling up the
           preset and when playing in LIVE. The screen settings are behind the CONFIGURE DISPLAY
           button.
@@ -636,12 +667,12 @@ Fields and items:
   Description: Opens the window with everything that changes this preset's screen: layout, icon
              position and size, name, font, colors, background and external switches.
 - The summary (read-only)
-  Description: Three read-only lines: the layout, the name size and style, and the background.
-             Tapping a line opens CONFIGURE DISPLAY right at that part.
+  Description: Read-only lines: the look (standard, minimalist or hybrid), the layout, the name size
+             and style, and the background. Tapping a line opens CONFIGURE DISPLAY right at that
+             part.
 
-5.8. CONFIGURE DISPLAY: layout, icons, name and background
+5.9. CONFIGURE DISPLAY: layout, icons, name and background
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
-Related screen/preview: CONFIGURE DISPLAY · PRESET
 Purpose: Everything that changes this preset's screen in a single window: the arrangement and size
           of the icons, where the name goes, the font, the colors and the background. On a computer
           it opens large and landscape.
@@ -654,6 +685,11 @@ How to:
    was when the window opened; DONE closes it. With auto-save off, nothing changes until APPLY, and
    CANCEL discards everything, asking first.
 Fields and items:
+- Screen look (cards)
+  Description: Three looks, which apply to every preset: STANDARD (with the icons, background and
+             layout you choose), MINIMALIST (flat blocks with the mode drawing, the name and what
+             the footswitch is doing) and HYBRID (the same blocks, with your icon). In minimalist
+             and hybrid, the color, block and size options appear right here.
 - The layouts (selection)
   Description: L1 to L4 are fixed icon arrangements and Custom lets you drag each icon and choose
              its size. The PRESET screen also has Nenhum (None — just the big name) and Lista (List
@@ -661,7 +697,7 @@ Fields and items:
              Dragging an icon in an L1–L4 layout turns the screen into Custom. A preset that never
              picked a layout shows lit the one the pedal draws today.
 - Icons (Custom)
-  Description: In Custom, pick the icon (on the stage or in the SW1 to G2 tiles), whether it shows
+  Description: In Custom, pick the icon (on the stage or in the FS1 to G2 tiles), whether it shows
              and its size.
              The ALL PRESETS button opens the options that apply to every preset: the icon shape
              (default, circle or octagon, one for each screen), on the PRESET screen the bank preset
@@ -673,7 +709,7 @@ Fields and items:
              tag means the preset still follows the default. Font and colors are dimmed when the
              name is hidden.
 - Screen background (backgrounds)
-  Description: The two full-screen backgrounds, PRESET and LIVE, each with its thumbnail; the orange
+  Description: The two full-screen backgrounds, PRESET and LIVE, each with its thumbnail; the lit
              outline marks the one for the screen shown. Each can be a color, a gradient or an image
              uploaded in SETTINGS › IMAGES.
 - External switches (on/off)
@@ -683,33 +719,15 @@ Fields and items:
 - Why per preset (use)
   Description: A song that needs four big effects can have its own layout while the others use the
              list. If you don't change anything here, the preset keeps following the global layout.
-
-5.9. The bottom bar
-~~~~~~~~~~~~~~~~~~~
-Related screen/preview: BOTTOM BAR
-Purpose: Five buttons that work across the whole editor: connection, settings, home, copy/paste and
-          save.
-Fields and items:
-- Connection (status)
-  Description: The color tells you how you're connected: green STA (home network), yellow AP (the
-             pedal's Wi-Fi), blue USB (cable) and OFFLINE with the Wi-Fi icon crossed out in red.
-             Tapping it opens the Conectar ao pedal (Connect to the pedal) window.
-- Settings (navigation)
-  Description: The gear opens the menu with the fifteen settings destinations, from FRIENDLY MODE to
-             FACTORY RESET.
-- Home (navigation)
-  Description: The orange pill takes you back to the preset screen, wherever you are.
-- Copy and paste (actions)
-  Description: The sliders button opens the menu to copy and paste a preset, a layer or a bank —
-             and, in LIVE mode, the settings from one footswitch to another.
-- Save (status and action)
-  Description: With auto save on (the default), the editor saves on its own less than a second after
-             each change, and the floppy disk changes color: red = there's a pending change, orange
-             = saving, green = everything saved. With auto save turned off, tap it to save.
+- BFMiDi 1 and 2: safe margin (2.4 screen)
+  Description: On 2.4-inch screens the drawing keeps a margin at the edges, so nothing ends up
+             behind the display frame. The editor preview shows the same margin.
+- FS6 as GLOBAL FS (NANO and 6SW+)
+  Description: When FS6 becomes GLOBAL FS, the screen shows the GLOBAL FS in its place. You choose
+             what appears there in FOOTSWITCHES › GLOBAL FS › DISPLAY.
 
 5.10. Copy and paste
 ~~~~~~~~~~~~~~~~~~~~
-Related screen/preview: COPY AND PASTE MENU
 Purpose: Saves you from setting up a song from scratch when it's similar to another one: copy, go to
           the destination and paste.
 How to:
@@ -723,6 +741,32 @@ Fields and items:
 - Footswitch (LIVE mode)
   Description: In LIVE mode the menu copies and pastes a footswitch's settings — mode, commands and
              look — to another footswitch.
+- Erase data (careful)
+  Description: ERASE PRESET DATA returns the current preset to its defaults: name, colors, extras
+             and the footswitches on both layers. ERASE FS DATA, in LIVE mode, does the same for the
+             chosen footswitch. Both ask for a second tap to confirm.
+
+5.11. Change a lot at once
+~~~~~~~~~~~~~~~~~~~~~~~~~~
+Purpose: Batch operations: paste a footswitch in several places, swap presets and banks, and replace
+          a MIDI channel in every preset.
+How to:
+1. Open the actions menu, on the bottom bar.
+2. Choose an option that ends in …: it opens a window where you set the destination.
+3. Check the summary and tap the confirm button.
+Fields and items:
+- PASTE FS INTO MANY (switch)
+  Description: With a footswitch copied, it writes its mode, commands and look to the footswitches,
+             banks and layers you select.
+- SWAP (switch, preset or bank)
+  Description: Two footswitches, two presets or two banks trade places. Nothing gets lost: this is
+             how you reorder your repertoire.
+- PASTE LAYER INTO MANY (layer)
+  Description: Takes the six footswitches of one layer to every preset in the chosen banks.
+- REPLACE CHANNEL (MIDI channel)
+  Description: Replaces one channel with another in the preset's PC, the extras and the
+             footswitches. PREVIEW reads the presets and counts how many messages change before
+             saving. Use it when you move a device to another channel.
 
 ========================================================================================
 
@@ -740,13 +784,14 @@ Introduction: The controller works in two modes. In PRESET mode, stepping on a f
 
 6.1. How to set up a footswitch
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
-Related screen/preview: LIVE MODE SCREEN — COMPUTER
 Purpose: Switch to LIVE, pick the footswitch and tell it what to do. Always in that order.
 How to:
 1. On the console bar, tap LIVE. (On a computer, clicking a footswitch in the list also takes you to
    LIVE.)
-2. Use keys 1 to 6 to pick the footswitch. The readout changes to FX · SWITCH n.
-3. At the top of the middle card, tap the mode name and choose one of the twelve modes.
+2. Use keys 1 to 6 to pick the footswitch. The readout changes to FX · SWITCH n and the middle card
+   shows FS n and its mode.
+3. Tap AUTO CONFIG (the lightning bolt) to set it up with simple questions, or tap the mode name to
+   choose one of the twelve modes yourself.
 4. Fill in the mode's fields. In the third column (on a phone, the round DISPLAY button), set the
    icon and the screen colors.
 Fields and items:
@@ -761,7 +806,7 @@ Fields and items:
              footswitch set to the » TO LAYER command.
 - Entering and leaving LIVE with your foot (on stage)
   Description: Out of the box, holding the footswitch of the preset that's playing enters LIVE
-             (SETTINGS › BANKS › PRESET CALL › HOLD).
+             (SETTINGS › BANKS › PRESET CALL, LONG CLICK column).
              Boards with a LIVE MODE button: one tap enters (and switches the layer), holding exits.
              Boards without that button: use a two-footswitch combo with the ENTER/EXIT LIVE action
              — and, inside LIVE, holding the combo for half a second goes straight back to PRESET
@@ -781,15 +826,125 @@ Fields and items:
              If a footswitch sends on a channel that isn't in Friendly Mode (from an older preset,
              for example), that command's field shows up and the card warns at the top, with USE
              CHANNEL n (moves everything to your channel) and ADD CHANNEL n (starts using both). The
-             same goes for the SW GLOBAL and External SW cards and for the editor that opens when
+             same goes for the GLOBAL FS and External FS cards and for the editor that opens when
              you hold a footswitch in EXTENDED SCREEN.
 Notes:
 - Setting up LIVE is optional: a preset that just calls up the sound is already useful and ready to
    play.
 
-6.2. The twelve operating modes
+6.2. AUTO CONFIG — set up the footswitch by answering questions
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+Purpose: You say what the footswitch will do, in a musician's words, and the editor sets the mode,
+          the MIDI command, the LED and the screen icon by itself.
+How to:
+1. In LIVE mode, pick the footswitch and tap the button with the lightning bolt, next to the mode
+   name.
+2. Choose what it will do: turn an effect on and off, cycle between 3 values, tap the tempo or call
+   a device preset. The others are under MORE….
+3. Choose the effect or the parameter from your device's list.
+4. Answer what's left (the values, whether it starts on), choose the LED color and tap DONE.
+Fields and items:
+- Your device's list (effects and parameters)
+  Description: It comes from the device chosen in FRIENDLY MODE: effects on one tab, parameters on
+             the other, with a search. On devices with hundreds of commands, like the BOSS GT-1000,
+             the list shows up to 150 at a time: use the search to find the others.
+- What's under MORE… (other behaviors)
+  Description: On only while you hold, go up and down gradually, switch between two effects,
+             navigate the controller, step up a number each press, one value on press and another on
+             release. OTHER… opens the full list of modes.
+- Can I adjust it later? (yes)
+  Description: AUTO CONFIG only fills in the card. Everything it sets up can still be edited:
+             command, values, color and icon.
+
+6.3. FOCUS — step and see what the footswitch does
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+Purpose: Instead of looking for the footswitch in the editor, step on it. The window shows which one
+          was pressed and what it does, with the settings right there.
+How to:
+1. On the console, tap the round button between PRESET and LIVE.
+2. Step on any footswitch on the controller.
+3. Change what you want in the window itself, or step on another one to see its settings.
+Fields and items:
+- In PRESET mode (preset)
+  Description: You see that footswitch's preset and the field to choose which preset of your pedal
+             it calls.
+- In LIVE mode (footswitch)
+  Description: You see the mode and the icon (tapping either one opens the picker), what it turns
+             on, whether it starts on and the LED options. In modes other than STOMP, the mode's
+             full editor.
+- The controller doesn't stop (live)
+  Description: With the window open it works normally: the press changes preset and sends MIDI as
+             always. In HYBRID mode, each footswitch opens the view for its own role.
+- Without the controller nearby (offline)
+  Description: Tap one of the footswitches drawn in the window.
+
+6.4. Choosing the command: the list, CC, PC and PC(NB)
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+Purpose: Every mode starts with the same question: what does this footswitch send? The list shows
+          the number, type and name of each command on your device.
+How to:
+1. Tap the blue command field.
+2. Scroll the list or type in the search: it can be the number (50), the name (delay) or the type
+   (on/off, parameter).
+3. Tap the item and confirm with ✓.
+Fields and items:
+- The list's three shortcuts (navigation)
+  Description: STANDARD MIDI goes to CCs 0 to 127. COMMANDS / NAVIGATION goes to the controller's
+             own commands: change bank, preset or layer, enter LIVE, setlist. SPECIAL goes to the
+             internal parameters of some devices (Kemper, GP-5, Nano Cortex, Ampero II Stomp, Zoom
+             and BOSS GT-1000).
+- The icons (command type)
+  Description: The drawing next to the number tells you the type: on/off, parameter (knob),
+             selection, tuner, tap tempo, expression, navigation…
+- COMMAND: CC, PC or PC(NB) (button)
+  Description: The COMMAND button switches the message type. CC turns effects on and changes
+             parameters. PC calls a sound on the device, with the Bank Select it expects. PC(NB)
+             sends only the Program Change, with no Bank Select, for devices that react badly to the
+             bank.
+- NONE (no function)
+  Description: At the top of the list. The gesture sends nothing and, on CLICK, the footswitch's
+             icon disappears from the controller's screen.
+
+6.5. Custom values
+~~~~~~~~~~~~~~~~~~
+Purpose: For devices that don't use 127 for on and 0 for off. Each value has a field, a percentage
+          and a slider — all three change the same number.
+How to:
+1. Tap ADJUST, in the row right below the command.
+2. Set VALUE OFF (top) and VALUE ON (bottom) by typing, dragging the slider or dragging the number
+   itself.
+Fields and items:
+- When to use it (use)
+  Description: Devices that turn on at 64, parameters you want at 30% and 80%, or a volume that only
+             goes as high as the solo needs. The same custom values exist in MACROS, MOMENTARY,
+             SPIN, RAMP, TAP TEMPO, SINGLE and RETORNO. Some devices come with the right values
+             already set: on the Soran pedals and the Freqlux, for example, the editor fills in the
+             on and off pair by itself.
+
+6.6. SYSEX — send a message from the device's manual
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+Purpose: For what your device only understands over SysEx: type the message and the footswitch sends
+          it instead of the CC. Works in STOMP and SINGLE.
+How to:
+1. In the command list, tap COMMANDS / NAVIGATION and choose SYSEX.
+2. Type the message in hexadecimal, starting with F0 and ending with F7.
+3. Check the line below the field: it says Valid message or what's wrong.
+Fields and items:
+- In STOMP (two messages)
+  Description: One when turning ON and another, optional, when turning OFF, for each gesture (CLICK,
+             LONG CLICK and RECLICK).
+- In SINGLE (one per command)
+  Description: Each command of each gesture can be a SysEx. It also works on the GLOBAL FS and on
+             the external footswitches.
+- Where it goes out (outputs)
+  Description: Through MIDI OUT and USB DEVICE. With USB Host 4.13 or newer, it also reaches the USB
+             MIDI pedals on the HOST port, except the Nano Cortex and the TONEX ONE, which don't
+             receive SysEx that way.
+- Limit (size)
+  Description: Up to 64 bytes per message. An invalid message is not sent.
+
+6.7. The twelve operating modes
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
-Related screen/preview: LIVE MODE · SWITCH 1
 Purpose: Each footswitch runs one mode. The mode decides what happens when you step on it — and
           changes all the other fields.
 How to:
@@ -805,7 +960,8 @@ Fields and items:
              SINGLE — one fixed command per gesture.
              STEPS — sequencer of four values in a loop.
              CONTROL — A/B selector between two targets.
-             INCREM (increment) — each press raises a number: a CC value, the CC number or the PC.
+             INCREM (increment) — each press raises (or lowers) a number: a CC value, the CC number
+             or the PC.
              RETORNO (return) — pressing sends one value, releasing sends another back, like a
              spring-loaded switch.
              ONDA (wave) — the CC moves up and down by itself, in time with the music (an LFO).
@@ -818,38 +974,33 @@ Fields and items:
              up): it sends no MIDI and disappears from the controller's screen. New footswitches
              already start that way, in STOMP with no channel.
 Notes:
-- STEPS is only for the preset's footswitches. SW GLOBAL uses all the others except CONTROL; the
+- STEPS is only for the preset's footswitches. GLOBAL FS uses all the others except CONTROL; the
    external footswitches use all the others, CONTROL included.
 
-6.3. STOMP — on and off
+6.8. STOMP — on and off
 ~~~~~~~~~~~~~~~~~~~~~~~
-Related screen/preview: SW — STOMP MODE
 Purpose: The classic mode: your foot turns an effect on and off, like a real pedal. A single STOMP
           can have up to three sections, each on a different foot gesture.
 How to:
-1. On the TAP tab, choose the effect's CC (and the CHANNEL, when you use more than one device).
-2. Want more functions on the same footswitch? Also set up HOLD and PRESS AGAIN.
+1. On the CLICK tab, choose the effect's CC (and the CHANNEL, when you use more than one device).
+2. Want more functions on the same footswitch? Also set up LONG CLICK and RECLICK.
 3. Set the LED color and the behavior in the options strip below.
 Fields and items:
-- TAP / HOLD / PRESS AGAIN (sections)
-  Description: Three functions on the same footswitch: quick press, held press and double press. The
-             behavior adapts to what you fill in: only the first section = classic stomp; two or
-             three sections = two or three effects on the same footswitch.
-             With PRESS AGAIN filled in, the tap waits a moment (about a third of a second) to see
-             whether a second press is coming.
-             The gestures sit in the Gestures box, one large block for each (the chosen one lights
-             up in blue). Below it, a notice shows when a gesture has no command yet and so sends
-             nothing. On TAP, with no channel, the footswitch’s icon disappears from the pedal
-             screen.
-- CHANGE COMMAND — CC or PC (round button)
-  Description: The CHANGE COMMAND button, in the row right below the command, switches the message
-             type (the green tag on the field shows which one is in use): CC (the usual choice for
-             turning effects on and off) or PC (to call up a sound). With Friendly Mode, the list
-             shows the name of each command.
-- ADJUST — your own values (round button)
+- CLICK / LONG CLICK / RECLICK (sections)
+  Description: Three functions on the same footswitch: quick press (CLICK), held press (LONG CLICK)
+             and double press (RECLICK). With only CLICK filled in, it's a classic stomp; with two
+             or three, it's two or three effects on the same footswitch.
+             With RECLICK filled in, the tap waits about a third of a second to see whether a second
+             one is coming.
+             Each gesture is a block in the Gestures box. The chosen one lights up in blue, and a
+             dashed one has no function yet.
+- COMMAND — CC, PC or PC(NB) (button)
+  Description: The message type: CC to turn effects on and off, PC or PC(NB) to call up a sound. See
+             Choosing the command.
+- ADJUST — your own values (button)
   Description: Normally, on sends 127 and off sends 0. The ADJUST button, in the row right below the
              command, opens CUSTOM VALUES so you can pick other values — see the next card.
-- FAVORITE (round button)
+- FAVORITE (button)
   Description: The star turns the section into a shortcut: instead of sending MIDI, stepping on it
              takes you to another bank and preset, landing in PRESET or LIVE mode (and, in LIVE, on
              layer 1 or 2). Use it to “jump to the next song” without leaving LIVE.
@@ -859,35 +1010,21 @@ Fields and items:
              step on it.
              STARTS — the effect starts on or off.
              INVERT — the LED lights when off instead of when on.
-             The HOLD and PRESS AGAIN tabs also have BACK: when turned off, the screen goes back to
-             showing the TAP icon.
-             The INFO button at the bottom of the card shows these explanations on screen, along
-             with a sentence about what the mode does.
+             TIMER — the effect turns itself off after 250 ms, 500 ms, 1 s, 2 s or 3 s, sending the
+             MIDI off message. Each tap on the button moves to the next time.
+             LONG CLICK and RECLICK also have BACK: when turned off, the screen goes back to showing
+             the CLICK icon.
+             The INFO button at the bottom of the card explains each option on screen.
 - SINGLE RING (switch)
   Description: With two or three sections, the LED ring is split — one color per section. Turning on
-             SINGLE RING (only on the TAP tab) lights all three LEDs together, in the color of the
+             SINGLE RING (only on the CLICK tab) lights all three LEDs together, in the color of the
              last section you triggered.
 Notes:
-- When in doubt, start with just TAP. You can add the other sections later without redoing anything.
+- When in doubt, start with just CLICK. You can add the other sections later without redoing
+   anything.
 
-6.4. Custom values
-~~~~~~~~~~~~~~~~~~
-Related screen/preview: CUSTOM VALUES
-Purpose: For devices that don't use 127 for on and 0 for off. Each value has a field, a percentage
-          and a slider — all three change the same number.
-How to:
-1. Tap ADJUST, in the row right below the command.
-2. Set VALUE OFF (top) and VALUE ON (bottom) by typing, dragging the slider or dragging the number
-   itself.
-Fields and items:
-- When to use it (use)
-  Description: Devices that turn on at 64, parameters you want at 30% and 80%, or a volume that only
-             goes as high as the solo needs. The same custom values exist in MACROS, MOMENTARY,
-             SPIN, RAMP, TAP TEMPO and SINGLE.
-
-6.5. TAP TEMPO — tap the tempo with your foot
+6.9. TAP TEMPO — tap the tempo with your foot
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
-Related screen/preview: SW — TAP TEMPO MODE
 Purpose: You tap the song's tempo with your foot and the controller sends it to the delay — or to up
           to three targets.
 How to:
@@ -896,26 +1033,30 @@ How to:
    on what your device expects.
 3. Tap the tempo with your foot in time with the song. The LED blinks at the tapped tempo.
 Fields and items:
-- LONG PRESS (gesture)
-  Description: Holding the footswitch can send another command, with its own CC, channel and values
-             — for example, turning on the tuner. With no command on HOLD (NONE, or channel OFF),
-             holding doesn't change the icon on the screen.
+- LONG CLICK (gesture)
+  Description: Holding the footswitch sends another command: turning on the tuner, for example. It
+             takes up to three commands, each one a CC, a PC or a controller command, with its own
+             on and off values. With no command on LONG CLICK, holding does nothing.
+- BPM instead of the icon (option)
+  Description: With BPM turned on in the options box, this footswitch's tile on the screen shows the
+             tapped tempo (BPM 120) instead of the icon.
 - BPM on the screen (visual)
   Description: When you tap the tempo, the controller shows the BPM on a temporary card. How long it
-             stays up, and whether it shows the average or the last two taps, is set in SETTINGS ›
-             DISPLAY › GENERAL. Turning the card off doesn't erase the tempo.
+             stays up, whether it shows the average or the last two taps, and the FINE TUNE (from −5
+             to +5 BPM, to match the number on your pedal) are set in SETTINGS › DISPLAY. Turning
+             the card off doesn't erase the tempo.
 - What else uses the beat (integration)
-  Description: STEPS in IN TIME follows the tapped tempo, and EXTENDED SCREEN shows the BPM on the
-             top bar. With a Valeton GP-5 plugged into the USB Host and set up in Friendly Mode, a
-             CC 119 target sends the delay time in milliseconds straight to it.
+  Description: STEPS and ONDA in IN TIME follow the tapped tempo, and EXTENDED SCREEN shows the BPM
+             on the top bar. With a Valeton GP-5 on the USB Host, a CC 119 target sends the delay
+             time in milliseconds. On the GP-50, the tap sends the BPM itself (CC 73 + CC 74), which
+             is how it receives the tempo.
 
-6.6. SINGLE — one command per gesture
-~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
-Related screen/preview: SW — SINGLE MODE
+6.10. SINGLE — one command per gesture
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 Purpose: Each gesture always sends the same thing. No on/off — it's a pure command button, with up
           to four messages per gesture.
 How to:
-1. Choose the gesture tab: TAP, HOLD or PRESS AGAIN (two quick taps).
+1. Choose the gesture tab: CLICK, LONG CLICK or RECLICK (two quick taps).
 2. Fill in up to four slots, each one CC or PC, with its value.
 Fields and items:
 - When to use it (use)
@@ -923,13 +1064,15 @@ Fields and items:
              advancing the sheet music, clearing a looper. And for the controller's own navigation
              commands (changing bank or preset without leaving LIVE), which are at the end of the CC
              list, marked with ».
-- SINGLEs work as a group (LED and screen)
+- SINGLEs work as a group — GROUP option (LED and screen)
   Description: Only the last SINGLE you stepped on stays lit, like radio buttons. On the screen, the
-             ones that weren't the last use the INACTIVE colors.
+             others use the INACTIVE colors.
+             The GROUP option (1 to 4) splits them into sets: within each group only the last one
+             stays lit. Example: FS1, FS2 and FS3 in group 1 choose the amp channel, and FS4, FS5
+             and FS6 in group 2 choose the scene.
 
-6.7. MOMENTARY — only while your foot is down
-~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
-Related screen/preview: SW — MOMENTARY MODE
+6.11. MOMENTARY — only while your foot is down
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 Purpose: On when you press, off when you let go: it's a doorbell button, not a switch. Up to four
           messages per press.
 How to:
@@ -948,14 +1091,13 @@ Fields and items:
              animation can be TOGETHER (all three LEDs at once) or BAR (filling up in sequence).
              Only the LED: MIDI and the screen change instantly.
 
-6.8. MACROS — several commands in one press
-~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
-Related screen/preview: SW — MACROS MODE
+6.12. MACROS — several commands in one press
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 Purpose: One footswitch sends several messages at once — and sends the off values when you step on
           it again.
 How to:
-1. Fill in up to four slots with the commands that should go out together, each with its own ON and
-   OFF value.
+1. Fill in up to six commands that should go out together (ADD SLOT), each with its own ON and OFF
+   value.
 2. If you like, use the three gesture sections, just like in STOMP.
 Fields and items:
 - The typical case (example)
@@ -965,14 +1107,14 @@ Fields and items:
 - Differences from STOMP (detail)
   Description: MACROS has SINGLE RING and BACK, like STOMP, but no FAVORITE.
 
-6.9. SPIN — cycle through three values
-~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
-Related screen/preview: SW — SPIN MODE
+6.13. SPIN — cycle through three values
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 Purpose: Each press moves on to the next of three values, in a cycle. The LED ring shows which one
           you're on.
 How to:
 1. Choose the CC and set the three values. Up to three slots send together on each press.
-2. If you like, use LONG PRESS to send a different command when you hold the footswitch down.
+2. If you like, use LONG CLICK to send a different command when you hold the footswitch down: CC, PC
+   or one of the controller's own commands.
 Fields and items:
 - The three states (cycle)
   Description: Each press cycles 1 → 2 → 3 → 1. Great for three gain levels, three delay times,
@@ -982,12 +1124,11 @@ Fields and items:
              on, all three LEDs light together and each position has its own color — easier to read
              from a distance.
 - When the preset is called (detail)
-  Description: With firing turned on, SPIN starts at position 1 and sends the first value right
-             away. With it off, the LED blinks while it waits for the first press.
+  Description: With FIRES turned on, SPIN starts at position 1 and sends the first value right away.
+             With it off, the LED blinks while it waits for the first press.
 
-6.10. RAMP — sweep smoothly
+6.14. RAMP — sweep smoothly
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~
-Related screen/preview: SW — RAMP MODE
 Purpose: Instead of jumping from one value to another, the controller travels the whole way — as if
           you were turning the knob by hand.
 How to:
@@ -1011,9 +1152,8 @@ Fields and items:
 Notes:
 - RAMP only works inside LIVE mode — it doesn't fire when the preset is called.
 
-6.11. STEPS — CC sequencer
+6.15. STEPS — CC sequencer
 ~~~~~~~~~~~~~~~~~~~~~~~~~~
-Related screen/preview: SW — STEPS MODE
 Purpose: When it's on, the footswitch steps through four values on the same CC, in a loop, by itself
           — as if you were turning a knob in time with the song.
 How to:
@@ -1042,9 +1182,8 @@ Notes:
 - Like RAMP, STEPS only runs in LIVE mode (or in HYBRID). Changing presets also stops the sequence.
 - The LED blinks in time with the sequence.
 
-6.12. CONTROL — A/B selector
+6.16. CONTROL — A/B selector
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~
-Related screen/preview: SW — CONTROL MODE
 Purpose: One click alternates between two targets: the one coming in gets 127, the one going out
           gets 0. They're never both on or both off.
 How to:
@@ -1063,27 +1202,27 @@ Notes:
 - The 0 for the outgoing target goes first: that way the two are never on at the same time, not even
    for an instant.
 
-6.13. INCREMENTO — goes up on each press
-~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
-Related screen/preview: SW — INCREMENTO MODE
+6.17. INCREMENTO — goes up or down on each press
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 Purpose: Each press sends the next number in a sequence: a CC value, the CC number or the PC. Use it
           to step through presets one by one, raise the volume in steps or walk through a device's
-          scenes.
+          scenes — up or down.
 How to:
 1. Choose what goes up: VALUE (a fixed CC, the value rises), CC NUMBER (the CC number rises, with a
    fixed value) or PC.
-2. In SEQUENCE, set the Start and the Step (how much it rises per press).
+2. In Sequence, set the Start and the Step: how much it changes per press. A negative step (−1, −5…)
+   makes the sequence go down to 0.
 3. In How far, choose UP TO 127 (and whether on reaching it it goes BACK TO START or STOPS AT 127)
    or N PRESSES (how many presses before going back to the start).
 4. Check the preview: it shows every number that will be sent, in order, with the current one lit.
 Fields and items:
-- HOLD and PRESS AGAIN (gestures)
+- LONG CLICK and RECLICK (gestures)
   Description: A tap always goes up. The other two gestures can get an action: BACK TO START, UP,
              DOWN, GO TO END or RESET SILENTLY (goes back to the start without sending; the next
              press sends the start).
-             With everything on NONE the number goes out the moment you press. With HOLD set it goes
-             out when you lift your foot; with PRESS AGAIN it waits about 0.35 s to see whether a
-             second press is coming.
+             With everything on NONE the number goes out the moment you press. With LONG CLICK set
+             it goes out when you lift your foot; with RECLICK it waits about 0.35 s to see whether
+             a second press is coming.
 - FIRES (option)
   Description: On (default), the start number is sent when the preset is called and the first press
              already goes up. Off, nothing is sent on preset call and the first press sends the
@@ -1092,20 +1231,27 @@ Fields and items:
   Description: The LED button cycles through three ways of showing where you are in the sequence:
              PROGRESS (lights 1, 2 or 3 points of the ring), BRIGHTNESS (the ring gets brighter as
              the number rises) and FADE (the color goes from the START color to the END color).
+- SHARE — two footswitches, the same number (option)
+  Description: When on, this footswitch starts from the current number, not from its own count. It's
+             what makes a PC + and PC − pair work: one goes up to 14, and the other, with step −1,
+             goes down from 14.
+- BANKS — the controller follows (option, PC only)
+  Description: When the PC being sent belongs to one of the controller's presets on the same
+             channel, the controller goes to that preset, in PRESET or in LIVE, whichever it's in.
+             Ideal for PC + and PC − on external footswitches.
 Notes:
-- On SW GLOBAL and the external footswitches nothing is sent on preset call: the first press sends
+- On GLOBAL FS and the external footswitches nothing is sent on preset call: the first press sends
    the start. To go back to the start on every preset change, turn on RETURN TO START ON PRESET
    CHANGE.
 - In Extended Screen, tapping the icon raises the number, like a press.
 
-6.14. RETORNO — action on press, rest on release
+6.18. RETORNO — action on press, rest on release
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
-Related screen/preview: SW — RETORNO MODE
 Purpose: A spring-loaded switch: pressing sends the ACTION value and releasing sends back the REST
           value, to a single target (CC or PC). For a solo boost while your foot is down, a freeze,
           a kill switch.
 How to:
-1. Choose the CC (or switch to PC with CHANGE COMMAND, right below).
+1. Choose the CC (or switch to PC with the COMMAND button).
 2. In Values, set Rest (sent on release) and Action (sent on press).
 3. Pick the LED color: it lights while your foot is down.
 Fields and items:
@@ -1127,9 +1273,8 @@ Notes:
 - In Extended Screen, tapping the icon doesn't trigger RETORNO: it depends on pressing and
    releasing.
 
-6.15. ONDA — the CC moves by itself
+6.19. ONDA — the CC moves by itself
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
-Related screen/preview: SW — ONDA MODE
 Purpose: While it's on, the wave sends the CC by itself between MINIMUM and MAXIMUM, in the shape
           you choose — automatic tremolo, filter or pan in time with the music.
 How to:
@@ -1158,9 +1303,8 @@ Notes:
    when the value changes.
 - In Extended Screen, tapping the icon starts and stops the wave (in On/Off).
 
-6.16. MUTE — only in older presets
+6.20. MUTE — only in older presets
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
-Related screen/preview: SW — MUTE MODE
 Purpose: MUTE no longer appears in the list of modes. A footswitch that was already in MUTE stays
           that way — no MIDI, no LED and no icon on the screen — until you pick another mode.
 Fields and items:
@@ -1170,9 +1314,8 @@ Fields and items:
              disappears from the controller's screen — but the footswitch is ready to get a function
              whenever you want. That's how new footswitches already come: STOMP with no channel.
 
-6.17. How each footswitch looks
+6.21. How each footswitch looks
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
-Related screen/preview: FOOTSWITCH APPEARANCE
 Purpose: Icon, label and colors of the little tile that represents the footswitch on the
           controller's screen — on and off.
 How to:
@@ -1221,7 +1364,6 @@ Introduction: EXTENDED SCREEN turns the editor into a panel for the show. There 
 
 7.1. Opening Extended Screen and the BFMIDI STAGE
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
-Related screen/preview: BFMIDI STAGE
 Purpose: The BFMIDI STAGE is the general-purpose panel: the BFMiDi preset in big letters, the preset
           image and the footswitch icons — the same ones shown on the controller's screen.
 How to:
@@ -1269,7 +1411,6 @@ Notes:
 
 7.2. Editing a footswitch without leaving the stage
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
-Related screen/preview: EXTENDED SCREEN — EDIT FOOTSWITCH
 Purpose: Hold a footswitch icon and its MIDI settings open in a panel next to the stage — the same
           card as the editor's LIVE mode. The stage shrinks beside it and keeps working.
 How to:
@@ -1294,7 +1435,6 @@ Notes:
 
 7.3. The control bar
 ~~~~~~~~~~~~~~~~~~~~
-Related screen/preview: BFMIDI STAGE — BAR OPEN
 Purpose: Exit, switch between the BFMIDI STAGE and the SPECIAL STAGE, see the preset, open the
           settings and keep an eye on the connection and the BPM.
 Fields and items:
@@ -1315,12 +1455,26 @@ Fields and items:
              BFMiDi and, if you turn it on, the clock. With no pedal, the connection turns into the
              OFFLINE button.
 - On the SPECIAL STAGE (extras)
-  Description: You'll also see the device selector (GP-5 or GP-50, TONEX, NANO CORTEX, KEMPER) and
-             the EDITOR button, which opens the full preset editor on top of the stage.
+  Description: You'll also see the device selector (GP-5 or GP-50, TONEX, NANO CORTEX, AMPERO,
+             KEMPER) and the EDITOR button, which opens the full preset editor on top of the stage.
 
-7.4. SPECIAL STAGE — the dedicated pedal
+7.4. On phones and tablets
+~~~~~~~~~~~~~~~~~~~~~~~~~~
+Purpose: On a phone the stage fills the whole screen in landscape, even with auto-rotate turned off.
+Fields and items:
+- Full screen (behavior)
+  Description: In the Android app the stage hides the system bars and locks the screen in landscape;
+             swiping in from the edge shows the bars for a moment.
+- Where it can't rotate (behavior)
+  Description: If the device doesn't allow locking the orientation (an iPhone, for example) and
+             you're holding it upright, the stage is drawn rotated 90° — just turn the device
+             sideways. Knob drags follow along.
+- Screen always on (behavior)
+  Description: With Keep the screen on enabled (default), the device won't turn off the screen in
+             the middle of a song.
+
+7.5. SPECIAL STAGE — the dedicated pedal
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
-Related screen/preview: SPECIAL STAGE — VALETON GP-5
 Purpose: Shows the preset of the device connected to the controller's USB Host, with the effect
           chain and the knobs — and lets you tweak them live.
 How to:
@@ -1330,18 +1484,19 @@ How to:
 4. Drag a knob up or down to change the value. The sound changes right away.
 Fields and items:
 - Which devices (compatibility)
-  Description: Valeton GP-5 or GP-50, IK TONEX ONE and Neural DSP Nano Cortex plugged into the
-             controller's USB Host. The stage opens on the first connected device; the others appear
-             in the selector as “not connected”. The Kemper Player has its own screen (next card).
+  Description: Valeton GP-5 or GP-50, IK TONEX ONE, Neural DSP Nano Cortex and Hotone Ampero II
+             Stomp plugged into the controller's USB Host. The stage opens on the first connected
+             device; the others appear in the selector as “not connected”. The Kemper has its own
+             screen (next card).
 - Only with a device in Friendly Mode (condition)
   Description: The SPECIAL STAGE is available when some FRIENDLY MODE channel has a GP-5, GP-50,
-             TONEX ONE, KEMPER PLAYER or NANO CORTEX. With none, the SPECIAL STAGE button is greyed
-             out and says what's missing. The device selector only shows the ones in Friendly Mode
-             or connected.
+             TONEX ONE, NANO CORTEX, AMPERO or a KEMPER. With none, the SPECIAL STAGE button is
+             greyed out and says what's missing. The device selector only shows the ones in Friendly
+             Mode or connected.
 - The header (device preset)
   Description: The device preset's number and name and, below them, which BFMiDi preset is playing.
-             Once you've edited something, EDITED, NOT SAVED appears. The floppy-disk icon (GP-5 and
-             Nano Cortex) saves the edit to the device; the TONEX ONE saves on its own.
+             Once you've edited something, EDITED, NOT SAVED appears. The floppy-disk icon (GP-5,
+             Nano Cortex and Ampero) saves the edit to the device; the TONEX ONE saves on its own.
 - The effect chain (blocks)
   Description: Each block has its on LED, icon and short label, in the category color. On the GP-5
              the chain follows the patch's real order. Tapping shows the knobs; holding turns it on
@@ -1357,9 +1512,8 @@ Fields and items:
 Notes:
 - In offline mode, the SPECIAL STAGE tells you it needs the pedal and offers CONNECT TO THE PEDAL.
 
-7.5. SPECIAL STAGE with the Nano Cortex
+7.6. SPECIAL STAGE with the Nano Cortex
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
-Related screen/preview: SPECIAL STAGE — NANO CORTEX
 Purpose: With the Neural DSP Nano Cortex, the effect slots change color according to the loaded
           effect, and the preset is shown in the Nano's format (A1 to H8).
 Fields and items:
@@ -1376,9 +1530,8 @@ Fields and items:
              turned on by foot or on the Nano itself. CLOSE (or ESC) turns the tuner off. Requires
              an updated controller.
 
-7.6. SPECIAL STAGE with the Kemper
+7.7. SPECIAL STAGE with the Kemper
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
-Related screen/preview: SPECIAL STAGE — KEMPER
 Purpose: With Friendly Mode set to a Kemper (Player or Stage), the SPECIAL STAGE shows the rig that
           is playing: its name, the rig's blocks and the knobs of the block you tap. The BFMiDi
           footswitches stay on the BFMIDI STAGE.
@@ -1410,9 +1563,8 @@ Notes:
    the block card to go to the next one; hold to turn it on or off) and RIG ONLY.
 - With the Kemper tuner opened by foot, the rig reading pauses and comes back when it closes.
 
-7.7. SPECIAL STAGE favorites
+7.8. SPECIAL STAGE favorites
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~
-Related screen/preview: SPECIAL STAGE — FAVORITES
 Purpose: A screen with just the controls you use most: up to eight, picked from any block of the
           device, always in the same place.
 How to:
@@ -1428,16 +1580,15 @@ Fields and items:
              that is off look dimmer, but still work.
 - One list per device (TONEX ONE, Nano Cortex, GP-5)
   Description: Each device keeps its own favorites, in this app and on this phone or tablet. They
-             apply to all profiles. The Kemper Player does not have this screen.
+             apply to all profiles. The Kemper does not have this screen.
 - When the block model changes (note)
   Description: A favorite is the position of the control inside the block. If the preset loads
              another model in that block (a different delay, for example), the knob name follows the
              new model; if the new model does not have that control, its place shows Not in this
              model and comes back by itself when the control exists again.
 
-7.8. Stage settings — LOOK
+7.9. Stage settings — LOOK
 ~~~~~~~~~~~~~~~~~~~~~~~~~~
-Related screen/preview: STAGE SETTINGS — LOOK
 Purpose: The settings open in a panel beside the stage, in seven tabs: LOOK, BFMIDI, SPECIAL,
           SETLIST, IMAGES, SETTINGS and PROFILES. Each option is a card with a drawing of the stage:
           the piece it changes is lit, with an outline, and the rest is dimmed. The preview beside
@@ -1480,9 +1631,8 @@ Notes:
    still use them, and if you had changed one of them you will find it under MORE OPTIONS, with a
    note that it is not on the default.
 
-7.9. Stage settings — BFMIDI
-~~~~~~~~~~~~~~~~~~~~~~~~~~~~
-Related screen/preview: STAGE SETTINGS — BFMIDI
+7.10. Stage settings — BFMIDI
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 Purpose: How the BFMIDI STAGE arranges the name, the image and the footswitches.
 Fields and items:
 - Screen layout (layout)
@@ -1513,9 +1663,8 @@ Notes:
 - Triggering the footswitch with a tap or by holding, and holding the icon to edit it, are in the
    SETTINGS tab, under Trigger by.
 
-7.10. Stage settings — SPECIAL
+7.11. Stage settings — SPECIAL
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
-Related screen/preview: STAGE SETTINGS — SPECIAL
 Purpose: How the SPECIAL STAGE shows the device's chain and knobs.
 Fields and items:
 - Screen layout (layout)
@@ -1540,9 +1689,8 @@ Notes:
 - The SPECIAL STAGE look (the device colors, yours or a realistic panel) is in LOOK, under Who sets
    the look. The hold time to turn a block on and off is in SETTINGS, under Trigger by.
 
-7.11. Stage images
+7.12. Stage images
 ~~~~~~~~~~~~~~~~~~
-Related screen/preview: STAGE IMAGE AND CROP
 Purpose: In the apps and on the website, the stage image can be the controller one, one from the app
           gallery or a photo of yours. Cropping works in every case. The same image is the BFMIDI
           STAGE header image, the full-screen background (LOOK › Background: IMAGE) and the Image
@@ -1571,9 +1719,8 @@ Fields and items:
              LIVE. Off, in LIVE the LIVE screen background shows. Only applies when the image comes
              from the controller display.
 
-7.12. Stage settings — SETTINGS
+7.13. Stage settings — SETTINGS
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
-Related screen/preview: STAGE SETTINGS — SETTINGS
 Purpose: How the screen behaves and how you touch it, on both stages.
 Fields and items:
 - BFMIDI preset bar (bar)
@@ -1603,9 +1750,8 @@ Notes:
 - Everything in the stage settings is saved only in this app, on this device. RESTORE DEFAULTS
    brings back the factory settings without erasing the images you chose.
 
-7.13. Profiles and ready-made looks
+7.14. Profiles and ready-made looks
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
-Related screen/preview: PROFILES AND READY-MADE LOOKS
 Purpose: Save up to six ways of setting the stage (Rehearsal, Show, Studio) and switch between them
           with one tap. The ready-made looks are in LOOK.
 How to:
@@ -1628,37 +1774,21 @@ Fields and items:
   Description: Asks for a second tap (REALLY DELETE?) and deletes the selected profile. The last
              profile cannot be deleted.
 
-7.14. On phones and tablets
-~~~~~~~~~~~~~~~~~~~~~~~~~~~
-Related screen/preview: BFMIDI STAGE — PHONE IN LANDSCAPE
-Purpose: On a phone the stage fills the whole screen in landscape, even with auto-rotate turned off.
-Fields and items:
-- Full screen (behavior)
-  Description: In the Android app the stage hides the system bars and locks the screen in landscape;
-             swiping in from the edge shows the bars for a moment.
-- Where it can't rotate (behavior)
-  Description: If the device doesn't allow locking the orientation (an iPhone, for example) and
-             you're holding it upright, the stage is drawn rotated 90° — just turn the device
-             sideways. Knob drags follow along.
-- Screen always on (behavior)
-  Description: With Keep the screen on enabled (default), the device won't turn off the screen in
-             the middle of a song.
-
 7.15. SETLIST: the song, its parts and chords
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
-Related screen/preview: SETLIST — THE STAGE SCREEN
-Purpose: The third Extended Screen screen: the current song in big letters, its parts in order
-          (INTRO, VERSE, CHORUS…) with the preset each one calls, and the chords or notes of the
-          part that is playing.
+Purpose: The third Extended Screen: the current song in big letters, its parts in order (INTRO,
+          VERSE, CHORUS…) with the preset each one calls, and the chords or notes of the part that
+          is playing.
 How to:
-1. On the MAIN card, tap SETLIST (next to EXTENDED SCREEN). With the stage already open, choose
-   SETLIST in the BFMIDI · SPECIAL · SETLIST selector on the top bar.
-2. First time? The stage shows two big blocks, SETLISTS and MY SONGS. In MY SONGS, NEW SONG opens
-   the step-by-step setup (next card), which creates the setlist My setlist. If you already have
-   setlists, pick one.
+1. Open the EXTENDED SCREEN and choose SETLIST. Already on the stage? Use the STAGE ↔ SETLIST button
+   in the right corner.
+2. First time? The screen shows two big blocks, SETLISTS and MY SONGS. In MY SONGS, NEW SONG opens
+   the song ready to build and creates the My setlist setlist. If you already have setlists, pick
+   one.
 3. Tap a part to see its chords (or notes) and call its preset, if it has one. The footer arrows
    change songs without calling a preset — on screen you may just be looking at the next one.
-4. EDIT, in the header, opens this song’s page in the editor, beside the stage.
+4. EDIT, in the header, opens the Song editor on the part shown on screen. The ☰ button next to it
+   takes you to MY SONGS and MY SETLISTS, or creates a song or a setlist.
 Fields and items:
 - The bar badge (status)
   Description: ON THE CONTROLLER: the controller received the song’s parts and the foot commands
@@ -1689,148 +1819,125 @@ Fields and items:
              also when two parts use the same preset. The name goes without accents and with up to
              12 letters.
 
-7.16. Creating a song (step by step)
-~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
-Related screen/preview: SETLIST — NEW SONG
-Purpose: Every new song starts in a short step-by-step setup — the name, what shows on stage, the
-          key, the parts, the preset of each one and the backing-track trigger — and it takes about
-          a minute. Only the name is required.
+7.16. Creating a song
+~~~~~~~~~~~~~~~~~~~~~
+Purpose: Every new song opens straight in the Song editor, with one empty block: give it a name,
+          choose the key and keep adding blocks (INTRO, VERSE, CHORUS…). Only the name is required.
 How to:
-1. Open it from the stage (CREATE SONG, in an empty setlist) or from the editor: + ADD SONG inside a
-   setlist, or the NEW SONG block in MY SONGS.
-2. Give it a name and choose what shows on stage: CHORDS (the chords in big boxes) or PERSONAL NOTES
-   (free text). You can change it later; both are kept.
-3. With chords, choose the key — or DON’T KNOW · SKIP. With the key, the song’s chords come first
-   when you build it.
-4. The parts come already set up by the TEMPLATE. Remove (×), add (+ VERSE, + CHORUS…) or drag by
-   the handle to change the order.
-5. Then, part by part: the BFMIDI PRESET (the preset the controller calls when the part starts: tap
-   CHOOSE PRESET; it is optional) and the chords, by tapping the blocks. Repeated parts (two
-   choruses) are filled in only once.
-6. The last step is the EXTERNAL TRIGGER: if the song plays with backing tracks (VS), tap YES,
-   TRIGGER and choose the message (PC or CC), the channel and the output (host BLUETOOTH or ALL
-   OUTPUTS). On each part, the box turns the trigger on or off and the − + buttons change the
-   number; NUMBER IN ORDER numbers the parts one after another. Without backing tracks, tap NO.
-7. At the end, check which setlist it went into (CHANGE moves it) and choose SEE ON STAGE, CREATE
-   ANOTHER SONG or ADJUST DETAILS.
+1. On the stage, tap ☰ › NEW SONG. In the setlist editor, tap + ADD SONG or NEW SONG.
+2. The name comes already selected: just type over it.
+3. In Key, tap CHOOSE. With the key set, the song’s own chords come first when you build it.
+4. Build the first block: write the chords and lyrics in lines, or change Shows to chords only or
+   notes only.
+5. In Sound, choose the preset the controller calls when the block starts. It’s optional.
+6. + NEW BLOCK adds the next one: choose the type. A block of the same type as another starts as a
+   copy of it, so two identical choruses are filled in only once.
+7. Tap DONE. Everything was already saved while you were building.
 Fields and items:
-- Templates (4 options)
-  Description: WITH PRE-CHORUS (intro, verse, pre-chorus, chorus, outro) comes selected; on
-             4-footswitch boards, SIMPLE (intro, verse, chorus, outro). WITH SOLO AND BRIDGE has 8
-             parts and BLANK starts from scratch. Switching templates after filling in a part asks
-             before removing it.
-- Stopping halfway (rule)
-  Description: The song exists from the first NEXT. Closing the setup after that keeps what was
-             done, and the rest is finished on the song page (EDIT). With no setlist yet, the first
-             song creates My setlist.
+- Each block is one screen (rule)
+  Description: Whatever is in a block appears on stage whole, all at once, in the biggest type that
+             fits. Chorus lyrics too long? Split them into two blocks: the type gets bigger and your
+             foot moves from one to the next.
+- Which setlist it goes into (automatic)
+  Description: The setlist that was open, or the one on stage. If you don’t have any yet, the first
+             song creates My setlist. Created in MY SONGS, it stays there until you add it to a
+             setlist.
+- Playing with backing tracks (MIDI per block)
+  Description: Each block can send messages to another device when it starts. See ALSO SEND in The
+             Song editor.
 
-7.17. The song page
+7.17. The Song editor: sound, chords and lyrics
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+Purpose: One block at a time, with the stage preview beside it: the preset it calls, what appears on
+          screen and the chords.
+How to:
+1. On the stage, tap EDIT. In the setlist editor, tap the song.
+2. In the Block strip, choose the part. The + at the end adds one.
+3. Set the sound, the key and what the block shows; below, write the sheet, tap the chords or type
+   the notes.
+4. Check the preview. On a phone, the VIEW button opens its settings.
+5. DONE takes you back where you came from. There is no save button: every change is stored right
+   away.
+Fields and items:
+- The block strip (navigation)
+  Description: The song’s parts in order, each with its number and color; the one you are editing is
+             lit. SONG, at the top, opens the song sheet: the order of the blocks, the key on stage
+             and the details.
+- Sound, Key, Lyrics, Block and Shows (block card)
+  Description: Sound is the controller preset the block calls. It starts as NO CHANGE: the sound
+             stays as it was. Key applies to the whole song.
+             Lyrics holds one line that marks where the block starts: it appears big above the
+             chords and is your cue (it doesn’t exist in CHORDS + NOTES, where the lyrics are
+             already on screen). Block adds another or deletes this one. Shows chooses between
+             CHORDS, CHORDS + NOTES and NOTES.
+- The chords (in CHORDS)
+  Description: Tap the chords in Tap to add, already the ones in the song’s key, to put them at the
+             end of the list. To change, move or remove one, tap a chord in Your chords; ⌫ deletes
+             the last one. More chords has the types (m, 7, 7M, sus4…), the 12 notes and a field to
+             type any chord: D/F#, N.C., %.
+- The stage preview (PHONE or TABLET)
+  Description: Shows the block just as it will look on stage. If the type shrinks to fit or gets too
+             small to read from a distance, a warning appears below.
+- Preview settings (stage screen, chords and helper lines)
+  Description: Stage screen compares the LYRICS & CHORDS and FULL layouts. The helper lines appear
+             only here, never on stage.
+             Chords changes how the sheet is drawn: with FREE, the type grows until it fills the
+             screen; with ON THE GRID, the size is fixed and each chord is locked to a slot above
+             the lyrics. On a phone in landscape, a block on the grid switches to the LYRICS &
+             CHORDS layout by itself.
+- MORE OPTIONS (type, name, repeats, color)
+  Description: The block’s type, its name on screen (left blank, the automatic one is used), the
+             repeats (the ×2 shows on stage), the color, −½ / +½ to rewrite this block’s chords in
+             another key, ALSO SEND and DUPLICATE.
+- Chord and lyric sheet (in CHORDS + NOTES)
+  Description: The way to write the song like a chord sheet. Each line has an icon on the left: the
+             music note is a chord line, the text lines are lyrics; tap the icon to switch. Enter
+             creates the next line, + CHORDS AND LYRICS adds a pair, and tapping a line shows the
+             buttons to move and delete it.
+             In TEXT you type or paste everything at once, with the chord line above the lyric line.
+             You can paste straight from a chord site: the invisible characters that come along are
+             removed. On stage, each chord becomes a tag above the syllable where it falls.
+- ALSO SEND (up to 3 messages)
+  Description: PC or CC messages the controller sends along with the block, for backing tracks,
+             lights or another device. They go out every time the block is called. Each one chooses
+             its output: HOST BLUETOOTH (on boards with USB host) or ALL OUTPUTS.
+
+7.18. The song page
 ~~~~~~~~~~~~~~~~~~~
-Related screen/preview: SETLIST — THE SONG PAGE
 Purpose: Where you change a finished song: the name, what shows on stage and the parts, each one in
           a block with its chords and preset.
 How to:
-1. On stage, tap EDIT in the song header. In the editor, tap the song (in a setlist or in MY SONGS).
-2. Tap the name to rename it. Under ON STAGE, CHORDS or PERSONAL NOTES applies to the whole song —
-   nothing is erased when you switch.
-3. Tap a block to open the part (next card). + PART adds one; ARRANGE shows the handles to change
-   the order and the × to remove.
-4. DETAILS holds the rest: artist, key (with the whole-song TRANSPOSE), BPM, tags and the song
-   notes.
+1. In the Song editor, tap SONG at the top.
+2. Tap the name to rename it. In ON STAGE, CHORDS, CHORDS + NOTES or NOTES applies to the whole
+   song. Nothing is erased when you switch.
+3. Tap a block to open it in the editor. + PART adds one; ARRANGE shows the handles to change the
+   order.
+4. DETAILS holds the rest: artist, key (with TRANSPOSE for the whole song), key on stage, BPM, tags
+   and the song’s notes.
 Fields and items:
 - The part number (order)
   Description: It’s the part’s position in the song (1, 2, 3…), and it’s what the PART N and CALL
              PART commands use. Change the order and the numbers follow the new order. Repeated
              parts get a number on screen (CHORUS 1, CHORUS 2). Up to 32 parts per song.
 - Icon before the preset (extra MIDI)
-  Description: It shows on a part that also sends MIDI messages to another device (ALSO SEND, in the
-             next card).
+  Description: Appears on a block that also sends MIDI messages to another device: ALSO SEND in the
+             Song editor.
 - A song with chords and notes (notice)
-  Description: If the parts are set differently, ON STAGE shows nothing selected and says so: pick
-             one side to make the whole song the same (nothing is erased), or change part by part
-             under MORE OPTIONS.
+  Description: If the parts differ, ON STAGE has nothing selected and tells you so: pick one to make
+             the whole song the same (nothing is erased), or change it block by block under Shows in
+             the Song editor.
 - The song’s ⋯ menu (options)
   Description: EXPORT SONG (a file with just this song), DUPLICATE and DELETE SONG. Deleting tells
              you which setlists it is in, and the header’s UNDO (the curved arrow) brings it back.
 
-7.18. The part screen: preset and chords
-~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
-Related screen/preview: SETLIST — THE PART SCREEN
-Purpose: One part at a time: the preset it calls and the chords that show on stage, built with taps
-          — no typing.
-How to:
-1. On the song page, tap a block. At the top, a strip shows every part of the song in order, with
-   the one you are editing lit and each one's preset; tap another to jump straight to it. The ‹ ›
-   arrows next to the name move to the previous and the next part.
-2. The screen has three numbered cards. 1 · Sound is the controller preset the part calls: it starts
-   as NO CHANGE (the sound stays as it was); tap CHOOSE to point to a preset — the card gets a ✓ and
-   shows A2 · CRUNCH · CHANGE.
-3. 2 · Lyrics holds one line of the lyrics marking where the part starts. On stage it shows big, on
-   a light band above the chords — your cue. Optional.
-4. 3 · Chords: tap the chords under Tap to add (the ones in the song’s key) to put them at the end
-   of the list. To replace, move or remove a chord, tap it under Your chords. ⌫ deletes the last
-   one.
-5. More chords has the types (m, 7, 7M, sus4…), the 12 notes and a field to type any chord — with a
-   bass note (D/F#), N.C. or %.
-Fields and items:
-- SHEET (lyrics and chords in lines) (text)
-  Description: Under MORE OPTIONS › This part shows (or on the song page, under ON STAGE, for the
-             whole song) choose SHEET. Card 3 becomes a fixed-width text field: type or paste the
-             part in lines, with the chord line above the lyric line, like a chord sheet. You can
-             paste straight from a chord website: the invisible characters that come along are
-             removed. On stage the lyrics are large and each chord becomes a tag above the syllable
-             it falls on (the first one on the screen, filled); only the chord lines follow the key
-             change. A line with only --- starts another screen.
-             Coming from CHORDS, the part’s chords are already at the top of the sheet; the chord
-             boxes stay saved.
-- EDIT ON SCREEN (sheet studio) (button)
-  Description: On the sheet card, EDIT ON SCREEN opens the studio: at the top, a preview of the
-             sheet as it will look on stage, on a PHONE or a TABLET (the VIEW button, which also
-             picks the screen layout and the guide lines); below, the sheets of the block, numbered
-             like the stage screens. Each line has an icon on the left: the music note is a chord
-             line, the text lines are lyrics (tap the icon to switch). Tap a line to move, split or
-             delete it; + CHORDS AND LYRICS adds a pair, NEW SHEET starts another screen and each
-             sheet's ⋯ menu moves or deletes it. The preview tells how much still fits on the sheet.
-             The strip at the top switches blocks, and Next block, at the end of the list, goes to
-             the next one. If you prefer typing, use TEXT.
-             Chords ON THE GRID pins each chord to a slot above the lyrics and keeps the lyrics at a
-             fixed size per block (3 chord and lyric pairs per screen at size M). On a phone held
-             sideways, when the stage part is a sheet on the grid, the setlist screen switches by
-             itself to the LYRICS AND CHORDS layout so the lyrics stay readable.
-- Lines per screen (option)
-  Description: How many lines of the sheet show at a time on stage: 2, 3, 4, 6, 8, 10, 12 or 16. The
-             text fills the height of the area, so fewer lines = bigger text and more screens. A
-             12-line chorus at 4 per screen becomes 3 screens, the same on every device. The editor
-             shows how many screens the part has. AUTO uses the number from the stage settings
-             (SETLIST › Lines per screen).
-             A chord line is never separated from the lyric line right below it, and the text
-             shrinks by itself if a line is too long for the width.
-- Chords per screen (option)
-  Description: On a part set to CHORDS, under MORE OPTIONS: 4, 8, 12, 16 or 24 boxes per screen
-             (AUTO = up to 24). Fewer chords = bigger boxes and more screens to turn. A part with
-             more chords than fit on a screen no longer scrolls: it becomes screens.
-- Personal notes (text)
-  Description: On a part set to PERSONAL NOTES, the chord keyboard gives way to a free-text field:
-             lyrics, a reminder, a cue.
-- MORE OPTIONS (the part)
-  Description: The part type, the name on screen (left blank, the automatic one is used), the
-             repeats (the ×2 shows on stage), the color, what this part shows (chords or notes, only
-             for it), TRANSPOSE these chords (−½ +½), ALSO SEND, DUPLICATE and DELETE PART. The
-             whole song is transposed on the song page, under DETAILS.
-- ALSO SEND (PC / CC)
-  Description: Up to 3 PC or CC messages the controller sends along with the part — for a backing
-             track/VS, lights or another device. They go out every time the part is called. Each one
-             picks the output: HOST BLUETOOTH (on boards with a USB host) or ALL OUTPUTS.
-
 7.19. Setlists and my songs
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~
-Related screen/preview: SETLIST — THE EDITOR BESIDE THE STAGE
 Purpose: Each song is stored once, in MY SONGS; a setlist is a list of those songs in show order.
           Everything stays on the device, with no pedal needed.
 How to:
 1. On the SETLIST screen, open the top bar and tap EDIT SETLIST: the editor opens beside the stage,
    on the setlist that is on screen.
-2. Tap a song to open its page; drag by the handle to change the order; the × removes the song from
+2. Tap a song to open its editor; drag the handle to change the order; the × removes the song from
    the setlist (it stays in MY SONGS).
 3. + ADD SONG creates a new song or picks one you already have.
 4. The header’s ‹ arrow goes back one step; the start of the editor has two big blocks, SETLISTS and
@@ -1857,16 +1964,16 @@ Fields and items:
 
 7.20. Controlling the setlist with your foot
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
-Related screen/preview: SETTINGS › BANKS › PRESET CALL
 Purpose: The footswitches never change on their own: you choose which gesture of which footswitch
           gets each setlist command — or none at all.
 How to:
-1. On the BANK footswitches: SETTINGS › BANKS › CALL, the SETLIST: … actions on TAP or HOLD.
-2. On a LIVE, SW GLOBAL or external footswitch: in the CC lists, after the navigation commands,
+1. On the BANK footswitches: SETTINGS › BANKS › PRESET CALL, the SETLIST: … actions on CLICK or LONG
+   CLICK.
+2. On a LIVE, GLOBAL FS or external footswitch: in the CC lists, after the navigation commands,
    comes the ── SETLIST ── group.
-3. In the same group, STAGE / SETLIST SCREEN switches the Extended Screen screen between the STAGE
-   and the SETLIST with each tap — to go from lyrics and chords to the knobs without taking your
-   hands off the instrument.
+3. In the same group, STAGE / SETLIST SCREEN switches the Extended Screen between the STAGE and the
+   SETLIST with each tap — to go from lyrics and chords to the knobs without taking your hands off
+   the instrument.
 Fields and items:
 - CALL PART (action)
   Description: In PRESET CALL: footswitch 3 calls part 3, and so on. Without a setlist open it acts
@@ -1882,7 +1989,6 @@ Fields and items:
 
 7.21. Adjusting the setlist screen
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
-Related screen/preview: STAGE SETTINGS — SETLIST
 Purpose: In the stage settings, the SETLIST category changes the arrangement and the size of the
           setlist screen pieces, with the preview beside it.
 How to:
@@ -1891,16 +1997,13 @@ How to:
 2. The LYRICS · CUE band (the lyrics line above the chords) has its own size, band color (light,
    part color, accent, dark or none) and, under MORE OPTIONS, the text color.
 Fields and items:
-- Screens of the part (‹ 2/3 ›) (button)
-  Description: When the part does not fit on one screen (a long sheet, many chords), a strip with
-             arrows, dots and the screen number appears below the notes. Turn the screens with the
-             arrows, with the Page Down / Page Up or → / ← keys (a Bluetooth page-turner pedal sends
-             these keys) or with your foot: in PRESET CALLING (BANKS › CALLING) or in the COMBOS,
-             pick SETLIST: NEXT PAGE and SETLIST: PREVIOUS PAGE for a gesture; on a footswitch in
-             LIVE, GLOBAL FS or external, the special commands SETLIST NEXT PAGE and SETLIST PREV
-             PAGE (at the end of the CC list). On a part set to PERSONAL NOTES the same command
-             scrolls the text.
-             Changing parts goes back to the first screen.
+- NEXT PAGE and PREVIOUS PAGE (foot or keyboard)
+  Description: Each block is one screen, so NEXT PAGE calls the next block, with its sound, and
+             PREVIOUS PAGE goes back. In a NOTES block with long text, the same command scrolls the
+             text before moving on. With your foot, pick the action in PRESET CALL (SETTINGS ›
+             BANKS) or in COMBOS; on a LIVE footswitch, the SETLIST NEXT PAGE and SETLIST PREV PAGE
+             commands. On the keyboard, Page Down / Page Up or → / ←: a Bluetooth page-turner pedal
+             sends those keys.
 - KEY (key on stage) (button)
   Description: In the header, the − KEY + capsule: each tap on − or + moves what the screen shows a
              half step up or down (the chord boxes, the chord lines of the sheet and the key in the
@@ -1908,16 +2011,10 @@ Fields and items:
              is for the night the band plays in another key. Tapping KEY opens the window with BACK
              TO ORIGINAL, which undoes it. The same setting is on the song page, under DETAILS › Key
              on stage; −½ and +½, which rewrite the song for good, are there too.
-- Sheet card: lyrics, chords and lines per screen (option)
-  Description: In the stage settings, SETLIST category, Sheet card. Lyrics size (sheet): PP to GG;
-             bigger puts fewer lines on each screen (the lyrics grow and the part gets more
-             screens). Chord size (sheet): PP to GG, only the chord tags. Lines per screen (sheet):
-             4 to 16, used by the parts set to AUTO.
-             NEXT PAGE on the footswitch walks the whole song: it turns the part's screens and, on
-             the last one, calls the next part. PREVIOUS PAGE on the first screen goes back to the
-             previous part (on its last screen).
-             Each sheet screen fills the whole height of the area; a very long line stops growing
-             when it reaches the width.
+- Sheet card (lyrics and chord size)
+  Description: In the SETLIST category of the stage settings. Lyrics size and Chord size go from XS
+             to XL and apply to sheets with FREE chords. The type already grows to fill the screen;
+             a very long line stops growing when it reaches the width.
 - Screen layout (5 options)
   Description: FULL (song, parts strip, notes and footer), PARTS ON THE SIDE (the parts in a column,
              the notes on the right — needs a wide screen), BIG NOTES (the song on a single line and
@@ -1941,7 +2038,6 @@ Fields and items:
 
 7.22. Setlist backup
 ~~~~~~~~~~~~~~~~~~~~
-Related screen/preview: SETLIST — BACKUP
 Purpose: Your songs and setlists live only on the device, so they have their own backup, separate
           from the controller backup.
 How to:
@@ -1973,13 +2069,13 @@ Fields and items:
 Purpose: The same setlist editor, in the browser: build your songs and setlists with a keyboard and
           a big screen and take them to the app with a file — and the other way around.
 How to:
-1. Open bfmidi.com.br/setlist in any browser (computer, tablet or phone). No account and no
-   controller needed. With nothing saved, the page offers CREATE THE FIRST SONG (the same
-   step-by-step setup as the app) and SEE AN EXAMPLE.
+1. Open bfmidi.com.br/setlist in any browser (computer, tablet or phone). You don’t need an account
+   or the controller. With nothing saved yet, the page offers CREATE THE FIRST SONG (opens the same
+   Song editor as the app) and SEE AN EXAMPLE.
 2. To bring what is already in the app: in the app, SETTINGS › BACKUP › SETLIST › FULL BACKUP; on
    the site, OPEN FILE, check the summary and tap RESTORE NOW.
-3. Edit as in the app: setlists, songs, parts, chords and ALSO SEND. On a computer the list stays on
-   the left and the open song on the right.
+3. Edit just like in the app: setlists, songs, blocks, chords and ALSO SEND. On a computer the list
+   is on the left and the open song on the right.
 4. To take it to the app: on the site, DOWNLOAD (on a phone, SHARE); in the app, SETTINGS › BACKUP ›
    SETLIST › OPEN FILE. With ADD TO WHAT I HAVE, the newest version of each song and each setlist
    stays.
@@ -2009,9 +2105,9 @@ Fields and items:
 TOPIC 8 - DEVICE PRESET EDITORS
 ----------------------------------------------------------------------------------------
 Page: 4
-Summary: Edit the tone of the Valeton GP-5 and GP-50, the IK TONEX ONE, the Neural DSP Nano Cortex
-        and the Kemper Player live — right from the BFMiDi, without the manufacturer's computer
-        software.
+Summary: Edit the tone of the Valeton GP-5 and GP-50, the IK TONEX ONE, the Neural DSP Nano Cortex,
+        the Hotone Ampero II Stomp, the BOSS GT-1000 and the Kemper live — right from the BFMiDi,
+        without the manufacturer's computer software.
 Introduction: With the device connected to the controller, the BFMiDi editor shows the preset
         playing on the device — blocks, models and parameters — and sends each change instantly,
         just like the manufacturers' apps.
@@ -2019,19 +2115,18 @@ Introduction: With the device connected to the controller, the BFMiDi editor sho
         LEDs (lit = on) and each effect on its own plate. On a computer or tablet it opens in a
         window, with the display and the chain on the left and the effects on the right; on a phone
         it fills the whole screen.
-        The GP-5, the TONEX ONE and the Nano Cortex plug into the controller's USB HOST port
-        (BFMIDI-3 and BFMIDI-S3). The Kemper Player connects the other way around: the controller's
-        DEVICE port goes into the Player's USB port.
+        The GP-5, the TONEX ONE, the Nano Cortex, the Ampero II Stomp and the GT-1000 plug into the
+        controller's USB HOST port (BFMIDI-3 and BFMIDI-S3). The Kemper connects the other way
+        around: the controller's DEVICE port goes into the Kemper's USB port.
 
 8.1. Where to open it
 ~~~~~~~~~~~~~~~~~~~~~
-Related screen/preview: SHORTCUTS WITH THE DEVICES PLUGGED IN
 Purpose: Once the device is plugged in and recognized, its editor shows up on its own as a colored
           button in the MAIN card.
 How to:
 1. Plug in the device and wait a few seconds.
-2. On the PRESET screen, tap the device's button in the shortcut row (GP-5 or GP-50, TONEX ONE, NANO
-   CORTEX or KEMPER).
+2. On the PRESET screen, tap the device's button on the MAIN card (GP-5 or GP-50, TONEX ONE, NANO
+   CORTEX, AMPERO, GT-1000 or KEMPER).
 3. Or: SETTINGS › HOST › DEVICES → the device's card → EDIT PRESET. In Extended Screen, the EDITOR
    button on the SPECIAL STAGE.
 Fields and items:
@@ -2045,13 +2140,13 @@ Fields and items:
              device). With an older USB Host, the EDIT PRESET button is grayed out and tells you to
              update.
 - Two devices at once (limit)
-  Description: A USB hub fits two devices — for example GP-5 + TONEX ONE. The Nano Cortex needs more
-             USB channels and works on its own on the USB Host. In SETTINGS › HOST › STATUS, a bar
-             shows how many channels each device takes.
+  Description: A USB hub fits two devices — for example GP-5 + TONEX ONE. The Hotone Ampero II Stomp
+             can go straight into the HOST port or into the hub. The Nano Cortex needs more USB
+             channels and works on its own on the USB Host. In SETTINGS › HOST › STATUS, a bar shows
+             how many channels each device takes.
 
 8.2. Valeton GP-5 and GP-50
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~
-Related screen/preview: PRESET EDITOR — VALETON GP-5
 Purpose: The ten blocks of the GP-5 patch — noise gate, pre, drive, amp, cab, EQ, modulation, delay,
           reverb and NS — with model switching and every parameter. The edit is only stored when you
           save. The GP-50 uses the same editor: the model list gains the ones only it has (AC Sim,
@@ -2085,36 +2180,46 @@ Notes:
    SETTINGS › HOST › STATUS warns you and has the button to turn it off. From USB Host 4.0 on, that
    mode no longer exists.
 
-8.3. IK TONEX ONE
-~~~~~~~~~~~~~~~~~
-Related screen/preview: PRESET EDITOR — IK TONEX ONE
-Purpose: The preset playing on the TONEX ONE: amp, cabinet, noise gate, compressor, EQ, modulation,
-          delay and reverb. The TONEX saves every change on its own.
+8.3. IK Multimedia TONEX ONE
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+Purpose: The preset playing on the TONEX ONE, in blocks: noise gate, amp, EQ, cabinet, compressor,
+          modulation, delay and reverb. The TONEX saves every change on its own.
+How to:
+1. Tap a block in the chain to open its controls below. The block's light turns the effect on and
+   off.
+2. Drag the knob up and down. On a computer, the mouse wheel and the arrow keys move it too, and
+   Shift makes it finer.
+3. Don't like it? REVERT TO ORIGINAL, at the top, undoes everything you've changed since you opened
+   the editor.
 Fields and items:
 - Saves on its own (heads-up)
   Description: The TONEX ONE has no “save”: every change is already stored in the pedal. That's why
              there's REVERT TO ORIGINAL, which takes the preset back to how it was when you opened
              the editor.
 - The blocks (chain)
-  Description: AMP (gain, presence, depth, volume, mix), CAB (tone model, VIR or off), NOISE GATE,
-             COMPRESSOR, a three-band EQ and the MODULATION, DELAY and REVERB effects — some with
-             their position in the chain (before or after the amp).
+  Description: NOISE GATE, AMP (gain, presence, depth, volume, mix), a three-band EQ, CAB (tone
+             model, VIR or off), COMPRESSOR, MODULATION, DELAY and REVERB — some with their position
+             in the chain (before or after the amp).
+- SYNC: delay and modulation in time (option)
+  Description: On the delay and the modulation, turn on SYNC and choose the NOTA (note: from 1/32 to
+             1/1, with dotted notes and triplets): the effect now follows the BPM. It's what lets
+             the controller's TAP TEMPO change the TONEX delay, with Tempo set to GLOBAL.
 - Two TONEX units (hub)
   Description: With two TONEX ONE units plugged in, each one has its own editor and its own MIDI
              channel (SETTINGS › HOST › DEVICES). TONEX 1 is the one on the hub's lowest-numbered
              port.
-- Pedal settings (GLOBAL block) (block)
-  Description: At the end of the chain is the GLOBAL block, with the settings that apply to every
-             preset on the TONEX ONE: Cab Sim (cabinet simulator on or off), Input Trim (input gain,
-             from −15 to +15 dB), Tempo (GLOBAL or per PRESET), BPM and Tuning Ref (the tuner
-             reference, from 415 to 465 Hz). With Tempo set to PRESET, the BPM here is the one of
-             the preset that is playing. REVERT TO ORIGINAL does not touch these settings. It needs
-             USB Host 4.5 or newer; before that, the block appears greyed out and says what's
-             missing.
+- Pedal settings (top strip)
+  Description: At the top of the editor are the settings that apply to every preset: overall Volume,
+             Input Trim (from −15 to +15 dB), Tuning (the tuner reference, from 415 to 465 Hz), Cab
+             Sim (cabinet simulator), Tempo (GLOBAL or per PRESET), TAP and the BPM.
+             REVERT TO ORIGINAL does not touch them. If they appear greyed out, update the USB Host.
+- Footswitch commands (CC)
+  Description: Besides turning effects on, the TONEX ONE takes navigation commands: previous and
+             next preset (CC 86 and 87), previous and next bank (89 and 90), load a preset into A or
+             B without switching (120 and 121) and the overall volume (122).
 
 8.4. Neural DSP Nano Cortex
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~
-Related screen/preview: PRESET EDITOR — NANO CORTEX
 Purpose: Gate, two effects before the capture, the capture itself (with gain, level and EQ) and
           three effects after it — switching models and adjusting every parameter.
 Fields and items:
@@ -2124,6 +2229,9 @@ Fields and items:
              The capture has two frames: AMP (Gain, Bass, Mid, Treble and Amp volume) and CAPTURE
              (Capture volume). The capture list shows each capture's number and name, as in Cortex
              Cloud.
+- Effect turned off (turn it on to see)
+  Description: The settings of an effect that's off only appear when you turn it on: while it's off,
+             the Nano Cortex doesn't report them. Needs USB Host 4.15.
 - Saving (actions)
   Description: Same as the GP-5: SAVE TO PEDAL stores, DISCARD goes back to what's stored. The name
              takes up to 32 characters (minimum 4).
@@ -2137,14 +2245,62 @@ Notes:
 - The Nano Cortex also shows the tuner and the preset name on the controller's screen — see Device
    integrations.
 
-8.5. Kemper Player — EDIT RIG
-~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
-Related screen/preview: RIG EDITOR — KEMPER PLAYER
-Purpose: Edit the rig playing on the Kemper Player live: stomps, amp, EQ, cabinet, effects and the
-          Fixed FX — over the controller's own USB cable.
+8.5. Hotone Ampero II Stomp
+~~~~~~~~~~~~~~~~~~~~~~~~~~~
+Purpose: The whole Ampero preset: the twelve slots, the scene, the chain order and every knob. You
+          need to save to keep the changes.
 How to:
-1. Connect the controller's DEVICE port to the Kemper Player's USB port and choose KEMPER PLAYER in
-   SETTINGS › FRIENDLY MODE.
+1. Connect the Ampero to the USB HOST port, directly or through a hub.
+2. Tap a slot in the chain to go to it. The switch turns it on and off; tapping the name changes the
+   effect.
+3. Finished? SAVE TO PEDAL. To go back to what was saved, DISCARD.
+Fields and items:
+- Scenes (1 to 3)
+  Description: Choose the scene at the top and set its volume and tempo. Scenes 4 and 5 can only be
+             reached with the Ampero's footswitch: if the pedal is on one of them, the editor waits
+             for you to go back to 1, 2 or 3.
+- Knobs on the footswitch (commands)
+  Description: The effect parameters also appear in the LIVE command list, under SPECIAL, split by
+             type (DRIVE, DELAY, REVERB…). The footswitch acts on the first effect of that type in
+             the chain.
+- Preset name and changes (FRIENDLY MODE › ADVANCED)
+  Description: GET NAMES · AMPERO shows the Ampero preset name on the controller's screen. FOLLOW
+             THE AMPERO takes the controller to the matching preset when you change presets with the
+             Ampero's footswitches.
+Notes:
+- If the reading doesn't arrive, the screen shows a diagnostic line: send it to support.
+
+8.6. BOSS GT-1000 and GT-1000CORE
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+Purpose: The 31 blocks of the patch that's playing — compressor, distortions, preamps, EQs, FX 1 to
+          3, delays, reverb, pedal, dividers, speakers and master — with every change heard right
+          away.
+How to:
+1. Connect the GT-1000 to the USB HOST port.
+2. In the list, tap the block. Its controls appear next to it.
+3. To keep the patch, use WRITE on the GT-1000 itself.
+Fields and items:
+- Saving is done on the pedal (WRITE)
+  Description: BOSS has no command for saving the patch from here. The changes last until you change
+             patches; REVERT TO ORIGINAL undoes what has changed since you opened the editor.
+- The controls follow the type (behavior)
+  Description: When you change a block's TYPE, only that type's controls appear, with the values
+             written as on the GT's display.
+- On the footswitch (commands)
+  Description: With the GT-1000 in Friendly Mode, the command list gains every patch parameter under
+             SPECIAL — more than a thousand, with a search — and PATCH NUMBER. They go out as SysEx
+             through MIDI OUT, USB DEVICE and, with USB Host 4.13 or newer, the HOST port.
+Notes:
+- Needs USB Host 4.14 or newer. This is the first version of this editor: if a value doesn't match
+   the pedal's display, let support know.
+
+8.7. Kemper Player and Stage — EDIT RIG
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+Purpose: Edit the rig playing on the Kemper live: stomps, amp, EQ, cabinet, effects and the Fixed FX
+          — over the controller's own USB cable. Works with the Player and the Stage (MK1 and MK2).
+How to:
+1. Connect the controller's DEVICE port to the Kemper's USB port and choose KEMPER PLAYER, KEMPER
+   STAGE MK1 or MK2 in SETTINGS › FRIENDLY MODE.
 2. Connect the editor to the controller over Wi-Fi (its USB cable is busy with the Player).
 3. Tap the KEMPER button in the MAIN card, or EDIT RIG in the Kemper Player card.
 Fields and items:
@@ -2155,10 +2311,10 @@ Fields and items:
              the controller, the editor waits for it to close and then sends what you changed.
              Closing the editor (or leaving it 20 seconds without talking to the controller) doesn't
              change the rig or send a PC or CC.
-- Saving on the Player (heads-up)
-  Description: The Kemper doesn't accept “save” over MIDI. To keep the edit, on the Player: hold the
-             rig button until the LEDs blink, then press the same button. Changing rigs before that
-             discards the edit.
+- Saving on the Kemper (heads-up)
+  Description: The Kemper doesn't accept “save” over MIDI. On the Player, hold the rig button until
+             the LEDs blink, then press the same button. On the Stage, use the STORE button.
+             Changing rigs before that discards the edit.
 - RE-READ and REVERT TO ORIGINAL (actions)
   Description: A knob turned on the Player itself doesn't show up in the editor on its own — tap
              RE-READ. REVERT TO ORIGINAL undoes whatever you changed since you opened it. Changed
@@ -2169,11 +2325,15 @@ Fields and items:
 - Values in the Kemper's own text (detail)
   Description: The value box shows the text the Kemper itself uses (“2.5 dB”, “361 ms”). Until it
              arrives, an estimate is shown in italics.
+- Turned everything on together? (at power-on)
+  Description: The controller waits for the Kemper to finish starting up (up to 20 seconds) before
+             sending commands over USB, so it doesn't freeze. Whatever you press during that time is
+             sent when it's ready.
 Notes:
 - The Kemper editor doesn't open from the online editor (https website) or with the editor connected
    to the computer by cable: the screen explains what's missing and shows you the way.
 
-8.6. When the editor won't open
+8.8. When the editor won't open
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 Purpose: A short checklist, from the most common case to the rarest.
 Fields and items:
@@ -2184,8 +2344,8 @@ Fields and items:
              BFMIDI-S3; (5) for the GP-5 with an older USB Host, Transmit-only mode is off (SETTINGS
              › HOST › STATUS warns you).
 - It stays on “reading” and won't load (checklist)
-  Description: Update the USB Host (SETTINGS › UPDATES › USB HOST). On the Nano Cortex, disconnect
-             Cortex Cloud.
+  Description: Update the USB Host with the online updater. Check that the controller is on the 9 V
+             power supply. On the Nano Cortex, disconnect Cortex Cloud.
 - The preset changed by itself in the editor (normal)
   Description: If you change presets (from the BFMiDi or on the device), the editor reads the new
              preset and lets you know. On the GP-5 and the Nano, an unsaved edit is lost when that
@@ -2196,57 +2356,63 @@ Fields and items:
 TOPIC 9 - SETTINGS
 ----------------------------------------------------------------------------------------
 Page: 5
-Summary: Fifteen destinations, from Friendly Mode to factory reset. What's here applies to the whole
-        controller — not to a single preset.
-Introduction: The gear on the bottom bar opens the SETTINGS menu, and each square takes you to a
-        screen. Almost every screen is split into icon tabs at the top — for example, FRIENDLY MODE
-        · TUNER · ADVANCED — and always opens on the first tab. The same destinations can become
-        shortcuts on the MAIN card (SETTINGS › EDITOR › SHORTCUTS).
+Summary: From Friendly Mode to factory reset. What's here applies to the whole controller — not to a
+        single preset.
+Introduction: The gear on the bottom bar opens the SETTINGS menu. Each square takes you to a screen,
+        and almost all of them are split into tabs at the top. Don't know where something is? The
+        menu has a search.
         In this manual, the path to each setting is written like this: SETTINGS › BANKS › COMBOS
         means the BANKS item on the menu, COMBOS tab.
         Almost everything here is stored in a protected memory on the controller that survives
-        updates. The exceptions are the editor's own preferences (theme, language, auto save,
-        shortcuts and the Kemper Player level), which stay on the device where you opened the
-        editor.
+        updates. The editor's own preferences (theme, language, auto save and shortcuts) stay on the
+        device where you opened the editor.
 
 9.1. The settings menu
 ~~~~~~~~~~~~~~~~~~~~~~
-Related screen/preview: SETTINGS MENU
-Purpose: Know where to look for each thing. The menu shows the fifteen destinations in three rows of
-          five; here they are grouped by topic, with each screen's tabs in parentheses.
+Purpose: Know where to look for each thing. Here the destinations are grouped by topic, with each
+          screen's tabs in parentheses.
 How to:
-1. Tap the gear on the bottom bar, on any screen.
-2. Inside each screen, tap the tabs at the top to switch pages.
+1. Tap the gear, on the bottom bar, on any screen.
+2. Choose the destination or type what you're looking for in the search: “tuner”, “channel”,
+   “brightness”.
+3. Inside each screen, tap the tabs at the top to change pages.
 Fields and items:
+- The search (field at the top)
+  Description: Type a word and the menu shows the cards that match, with the path. Tapping a result
+             opens the screen on the right tab and flashes the card.
 - Sound and behavior (group)
-  Description: FRIENDLY MODE (FRIENDLY MODE · TUNER · ADVANCED) — which device you have, so the
-             editor can speak in names; the on-screen tuner; each device's extra features.
-             FOOTSWITCHES (OPERATION · GLOBAL SW · EXTERNAL) — what doesn't belong to a preset:
-             operating mode, SW GLOBAL, expression and external footswitches.
+  Description: FRIENDLY MODE (FRIENDLY · PROFILES · TUNER · ADVANCED) — which device you have, so
+             the editor can speak in names; sets of devices per bank; the on-screen tuner; the extra
+             features.
+             FOOTSWITCHES (OPERATION · GLOBAL FS · EXTERNAL) — what doesn't belong to a preset:
+             operating mode, GLOBAL FS, expression and external footswitches.
              BANKS (BANKS · PRESET CALL · COMBOS) — how the controller starts up, what each
              footswitch does in PRESET mode, and the combos.
 - Appearance (group)
-  Description: DISPLAY — Gig View, the BPM card and the preset change notice (each preset's layout
-             is in CONFIGURE DISPLAY). LEDS (BRIGHTNESS · COLORS · LIVE) — brightness and ring
-             colors. IMAGES (IMAGES · ICONS · MEMORY) — your own backgrounds and icons and the
-             memory they take up.
+  Description: DISPLAY — minimalist design, Gig View, the BPM card, the preset change notice and
+             icon rotation (each preset's layout is in CONFIGURE DISPLAY).
+             LEDS (BRIGHTNESS · COLORS · LIVE) — brightness and ring colors.
+             IMAGES (IMAGES · ICONS · MEMORY) — your own backgrounds and icons and the memory they
+             take up.
 - Machine and connections (group)
-  Description: HARDWARE (MODEL · TIMING · MEMORY) — model, send timing and memory. WIFI (STATUS ·
-             CONNECT · NETWORKS), HOST (STATUS · DEVICES · MIDI — the USB Host and the devices
-             plugged into it) and BLUETOOTH (STATUS · FUNCTION · FILTER) — each connection with its
-             own screen.
+  Description: HARDWARE (MODEL · TIMING · MEMORY · STATUS) — the board, send timing, the computer
+             and the controller's health.
+             WIFI (STATUS · CONNECT · NETWORKS), HOST (STATUS · DEVICES · MIDI) and BLUETOOTH
+             (STATUS · FUNCTION · FILTER) — each connection with its own screen.
 - Maintenance (group)
-  Description: EDITOR (GENERAL · APPEARANCE · SHORTCUTS) — auto save, theme, language and shortcuts.
-             UPDATES — firmware for the controller and the USB Host (tabs 1 BFMiDi and 2 USB HOST).
-             BACKUP (FULL · BANK · PRESET) — copies to a file. TESTS (HARDWARE · SEND · MONITOR) —
-             diagnostics and MIDI monitor. FACTORY RESET (PRESETS · GLOBAL) — erase and go back to
-             defaults (that's why it's in red).
+  Description: EDITOR — auto save, Extended Screen, theme and language.
+             UPDATES — checks the versions and opens the online updater.
+             BACKUP (FULL · BANK · PRESET · SETLIST) — copies to a file.
+             TESTS (HARDWARE · SEND · MONITOR) — diagnostics and MIDI monitor.
+             SUPPORT (apps and website) — let support adjust the controller with you.
+             FACTORY RESET (PRESETS · GLOBAL) — erase and go back to defaults, that's why it's in
+             red.
 - The tabs (navigation)
   Description: The tab bar sits at the top of the screen: tap an icon to switch pages. When you come
              in from a menu item or a shortcut, the screen always opens on the first tab.
              Tabs show up even when there's nothing to display: a tab that depends on another
              setting or on the board model explains what's missing instead of disappearing — for
-             example, TUNER without a Kemper Player or Nano Cortex, or EXTERNAL on a board without
+             example, TUNER without any device that has a tuner, or EXTERNAL on a board without
              those inputs.
 - How to read a card (guide)
   Description: Every card starts with its title and a sentence about what it does. In the corner, a
@@ -2259,7 +2425,6 @@ Fields and items:
 
 9.2. FRIENDLY MODE — MIDI with names
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
-Related screen/preview: SETTINGS › FRIENDLY MODE
 Purpose: Tell the editor which device is on each channel, so it shows “Delay”, “Reverb” and the
           names of your sounds instead of numbers.
 How to:
@@ -2268,10 +2433,10 @@ How to:
 3. From then on, every PC and CC selector in the editor shows that device's names, based on the
    command's channel.
 Fields and items:
-- The three tabs (tabs)
-  Description: FRIENDLY MODE is the per-channel device map (this tab). TUNER sets up the tuner on
-             the controller's screen, when some channel has a Kemper Player or a Nano Cortex.
-             ADVANCED gathers those devices' extra features and the custom device.
+- The four tabs (tabs)
+  Description: FRIENDLY is the per-channel device map (this tab). PROFILES stores up to four maps
+             and sets which one applies in each bank. TUNER sets up the tuner on the controller's
+             screen. ADVANCED gathers each device's extra features and the custom device.
 - One device per channel (map)
   Description: Each row is a MIDI channel (CH 1 to CH 16) with the device that listens on it. GLOBAL
              means “no device”: commands show up by number only.
@@ -2289,13 +2454,14 @@ Fields and items:
              you already have keep sending on the old channel, and the card tells you so. MOVE
              PRESETS TO CHANNEL n opens a window that counts how many messages change and, once you
              confirm, moves the presets' PC, the extras and the footswitches of every bank to the
-             new channel. The expression pedal and the footswitches outside the presets (SW GLOBAL,
+             new channel. The expression pedal and the footswitches outside the presets (GLOBAL FS,
              external), if they sent on the old channel, move along as soon as you tap MOVE. NOT NOW
              leaves everything as it is.
 - The device list (selection)
   Description: Organized by brand (Valeton, Hotone, Line 6, Fractal, IK, Neural DSP, Kemper, BOSS,
-             Strymon, ZOOM…), with search by brand or model. The devices you registered yourself
-             (USER 1 to 3) are right below GLOBAL.
+             Strymon, Universal Audio, Soran, ZOOM…), with search by brand or model. The devices you
+             registered yourself (USER 1 to 3) are right below GLOBAL. The full list is in Friendly
+             Mode devices.
 - LIVE CC (gear)
   Description: The gear at the end of each row sends a CC on that channel when entering (ON ENTER)
              and leaving (ON EXIT) LIVE mode (adjustable values). It lets devices with a “scene
@@ -2309,16 +2475,36 @@ Notes:
 - Can't find your device? Tap CREATE DEVICE at the end of the card: it takes you to the ADVANCED
    tab, where the CUSTOM DEVICE card is.
 
-9.3. TUNER — the on-screen tuner
-~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
-Related screen/preview: SETTINGS › FRIENDLY MODE › TUNER
-Purpose: With a Kemper Player or a Nano Cortex on a Friendly Mode channel, the controller shows the
-          device's tuner on its screen and on the LED rings. This tab decides how it looks.
+9.3. PROFILES — one set of devices per bank
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+Purpose: Do you use the controller with different rigs? Store up to four friendly modes and set
+          which one applies in each bank. Example: A, B and C for the Kemper; D, E and F for the
+          GP-5.
 How to:
-1. On the FRIENDLY MODE tab, choose KEMPER PLAYER or NANO CORTEX on a channel.
+1. In FRIENDLY MODE › PROFILES, turn on USE PROFILES.
+2. Give each profile a name and tap EDIT to choose its devices.
+3. Under Each bank’s profile, tap the profile number below the letter.
+Fields and items:
+- What changes on stage (behavior)
+  Description: Entering a bank that belongs to another profile switches the whole set: names,
+             channels, tuner and device features. Going up and down banks by foot stays inside the
+             profile.
+- Changing profiles by foot (combo)
+  Description: Choose LOAD (the profile name) on a pair in BANKS › COMBOS. The screen shows the
+             profile name, and the controller goes back to the last preset you used in it. Calling a
+             preset from another profile, with a FAVORITE for example, also switches.
+- Profiles off (default)
+  Description: A single friendly mode applies to every bank, as it always has.
+
+9.4. TUNER — the on-screen tuner
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+Purpose: With a Kemper, the Nano Cortex or WillTone on a Friendly Mode channel, the controller shows
+          the tuner on its screen and on the LED rings. This tab decides how it looks.
+How to:
+1. On the FRIENDLY tab, choose the Kemper, the NANO CORTEX or WILLTONE on a channel.
 2. Open the TUNER tab and choose the screen, the speed and the LEDs.
-3. In a preset, set up a footswitch with the device's tuner command (CC 31 on the Kemper, CC 43 on
-   the Nano Cortex). Stepping on it opens the tuner; stepping on another footswitch closes it.
+3. In a preset, set up a footswitch with the tuner command (CC 31 on the Kemper and WillTone, CC 43
+   on the Nano Cortex). Stepping on it opens the tuner; stepping on another footswitch closes it.
 Fields and items:
 - OPEN FROM THE KEMPER (on/off)
   Description: Only with a Kemper in Friendly Mode. When on, the tuner screen also opens on the
@@ -2332,15 +2518,43 @@ Fields and items:
              everything).
 - LED INDICATOR (rings)
   Description: Lights the rings while the tuner is on screen. INDICATOR SCOPE: ALL LEDS or only the
-             TUNER SW (the footswitch that opened the tuner). INDICATOR COLORS: one color for IN
+             TUNER FS (the footswitch that opened the tuner). INDICATOR COLORS: one color for IN
              TUNE, CLOSE and FAR.
-- No Kemper or Nano (notice)
-  Description: With neither of them in Friendly Mode, the tab shows TUNER · NO DEVICE and the PICK A
-             DEVICE button, which goes back to the first tab.
+- No device with a tuner (notice)
+  Description: With none of these devices in Friendly Mode, the tab shows TUNER · NO DEVICE and the
+             PICK A DEVICE button, which goes back to the first tab.
+- WillTone (tuner app)
+  Description: WillTone is an app for Mac, iPad and iPhone. When it's connected to the controller's
+             USB DEVICE port and chosen on a Friendly Mode channel, its tuner appears on the BFMiDi
+             screen, even when you open it from the app.
 
-9.4. Custom device (USER 1, 2 and 3)
+9.5. ADVANCED — Kemper, Nano Cortex and Ampero
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+Purpose: With one of these devices in Friendly Mode, the ADVANCED tab gets a card with features that
+          only exist for it, right above the custom device.
+Fields and items:
+- EDIT RIG and PLAYER LEVEL (Kemper)
+  Description: Opens the editor for the rig that's playing (see EDIT RIG). On the Player, the level
+             (I, II or III) decides which modules the editor shows; the Stage has no levels.
+- GET NAMES (on-screen name)
+  Description: Shows the Kemper rig name, or the Nano Cortex or Ampero II Stomp preset name, on the
+             controller's screen instead of the BFMiDi preset name. On the Nano, Cortex Cloud must
+             be disconnected.
+- FOLLOW THE KEMPER (Kemper)
+  Description: When you change the rig on the Kemper itself, the controller jumps to the matching
+             preset.
+- FOLLOW THE NANO CORTEX (Nano Cortex)
+  Description: When you change presets on the Nano Cortex's footswitches (on the USB Host), the
+             controller goes to the preset whose PC calls that Nano preset. Cortex Cloud must be
+             disconnected.
+- FOLLOW THE AMPERO (Ampero II Stomp)
+  Description: Changed presets on the Ampero's footswitches (on the USB Host)? The controller goes
+             to the preset whose PC calls that number.
+Notes:
+- These devices' tuner (screen, speed and LEDs) is set up on the TUNER tab.
+
+9.6. Custom device (USER 1, 2 and 3)
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
-Related screen/preview: SETTINGS › FRIENDLY MODE › ADVANCED
 Purpose: For gear that isn't on the list: give a name to the device, its commands and its presets,
           and the editor starts using those names.
 How to:
@@ -2359,82 +2573,66 @@ Fields and items:
   Description: In the controller's memory, saved with the save button (or by auto save). It's
              included in the full backup when you include the global settings.
 
-9.5. ADVANCED — Kemper Player and Nano Cortex
-~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
-Related screen/preview: FRIENDLY MODE › ADVANCED — KEMPER PLAYER CARD
-Purpose: When you choose KEMPER PLAYER or NANO CORTEX on a channel, the ADVANCED tab gets a card
-          with features that only exist for them (marked EXCLUSIVE), right above the custom device.
-Fields and items:
-- EDIT RIG and PLAYER LEVEL (Kemper)
-  Description: Opens the editor for the rig that's playing (see Device preset editors). The Player
-             level (I, II or III) decides which modules the editor shows.
-- GET NAMES (on-screen name)
-  Description: Shows the Kemper rig name (or the Nano Cortex preset name) on the controller's screen
-             instead of the BFMiDi preset name. On the Nano, Cortex Cloud must be disconnected. With
-             the Hotone Ampero II Stomp on the USB Host, the Ampero II Stomp card has GET NAMES ·
-             AMPERO and FOLLOW THE AMPERO, which takes the controller to the preset that calls the
-             preset changed on the Ampero's footswitches.
-- FOLLOW THE KEMPER (Kemper)
-  Description: When you change the rig on the Kemper itself, the controller jumps to the matching
-             preset.
-- FOLLOW THE NANO CORTEX (Nano Cortex)
-  Description: When you change presets on the Nano Cortex's footswitches (on the USB Host), the
-             controller goes to the preset whose PC calls that Nano preset. Cortex Cloud must be
-             disconnected.
-Notes:
-- These devices' tuner (screen, speed and LEDs) is set up on the TUNER tab.
-
-9.6. FOOTSWITCHES — what applies in any preset
-~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
-Related screen/preview: SETTINGS › FOOTSWITCHES › GLOBAL SW
-Purpose: The controls that don't belong to any preset, in three tabs: OPERATION (the operating
-          mode), GLOBAL SW (the LIVE button, SW6 and the SW GLOBAL) and EXTERNAL (the expression
-          pedal and the external footswitches).
+9.7. FOOTSWITCHES — operating mode and GLOBAL FS
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+Purpose: The controls that don't belong to any preset: how your feet are split between PRESET and
+          LIVE, and the GLOBAL FS, a footswitch that does the same thing everywhere.
 Fields and items:
 - OPERATING MODE (OPERATION tab)
   Description: PRESET–LIVE is the default: in PRESET mode your feet pick presets; in LIVE, they
              control functions. In HYBRID the controller splits the footswitches: some always call
              presets and the rest always control effects, with no mode switching.
-- LIVE BUTTON (GLOBAL SW tab)
-  Description: On boards with a dedicated LIVE button, Use as GLOBAL SW 2 retires that button's LIVE
-             function and turns it into a second SW GLOBAL.
-- SW6 = GLOBAL SW (GLOBAL SW tab)
-  Description: On the NANO and 6SW+ boards (which have no dedicated GLOBAL SW) and on the BFMIDI-2
-             6S, turns SW6 into a GLOBAL SW. It stops calling preset 6 and is also removed from
-             preset call and from the combos. The controller restarts when you save.
-- SW GLOBAL (GLOBAL SW tab)
+- LIVE BUTTON (GLOBAL FS tab)
+  Description: On boards with a dedicated LIVE button, Use as GLOBAL FS 2 retires that button's LIVE
+             function and turns it into a second GLOBAL FS.
+- FS6 = GLOBAL FS (GLOBAL FS tab)
+  Description: On the NANO and 6SW+ boards (which have no dedicated GLOBAL FS) and on the BFMIDI-2
+             6S, turns FS6 into a GLOBAL FS. It stops calling preset 6 and is also removed from
+             preset call and from the combos. The controller restarts when you save. On the screen,
+             the GLOBAL FS appears in place of FS6.
+- GLOBAL FS (GLOBAL FS tab)
   Description: A footswitch that works in any bank, preset or mode, with the same modes as the
-             preset footswitches — except STEPS and CONTROL. The classic use is a global tap tempo,
-             the tuner or a mute. Closed, the card says in one sentence what the button does and
-             where it sends; with no channel, it warns that it doesn’t send anything yet. Tap EDIT
-             to open it.
+             preset footswitches, except STEPS and CONTROL. The classic use is a global tap tempo,
+             the tuner or a mute.
              RETURN TO START ON PRESET CHANGE returns the LED and the screen to their initial state
-             on every preset change, without sending MIDI.
-             In SINGLE it has all three gestures, like the preset footswitches: CLICK, LONG CLICK
-             and RECLICK, each with its own commands and ring color.
-- EXTERNAL SW1 and SW2 (EXTERNAL tab)
-  Description: The two external footswitches (2SW input), with no LED, with the GLOBAL SW modes plus
-             CONTROL and working in any preset. Each one can have an on-screen indicator (label,
-             colors and position) and the same return to start on preset change. They also have two
-             exclusive commands for browsing banks in preview. In SINGLE they have CLICK, LONG CLICK
-             and RECLICK.
+             on every change, without sending MIDI.
+             In SINGLE it has all three gestures — CLICK, LONG CLICK and RECLICK —, each with its
+             own commands and ring color.
+
+9.8. EXTERNAL — two more footswitches
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+Purpose: A dual footswitch pedal plugged into the 2SW input gets two functions that work in any
+          preset. This is also the expression pedal's tab.
+Fields and items:
+- EXTERNAL FS1 and FS2 (one card for each)
+  Description: The two external footswitches, with no LED, have the GLOBAL FS modes plus CONTROL. In
+             SINGLE they have CLICK, LONG CLICK and RECLICK.
+- On-screen indicator (optional)
+  Description: Each one can have a small box on the controller's screen, with its own label, colors
+             and position. In each preset you can hide both, in CONFIGURE DISPLAY.
+- Navigating with them (common uses)
+  Description: PC + and PC − with the INCREMENTO mode (SHARE and BANKS on), bank up and down, or the
+             two commands that only they have: bank up and down in preview, without changing the
+             sound.
+- Return to start (option)
+  Description: RETURN TO START ON PRESET CHANGE resets the indicator on every change, without
+             sending MIDI.
 Notes:
 - The cards that depend on hardware (LIVE button, expression, external footswitches) only show up on
    models that have those inputs; on a board without them, the EXTERNAL tab says so.
 
-9.7. External expression
+9.9. External expression
 ~~~~~~~~~~~~~~~~~~~~~~~~
-Related screen/preview: FOOTSWITCHES › EXTERNAL — EXTERNAL EXPRESSION
-Purpose: The expression pedal in three steps: turn it on, choose where it sends and calibrate it.
+Purpose: The expression pedal in steps: turn it on, choose where it sends, calibrate it and, if you
+          want, adjust the response and the rest position.
 How to:
-1. In FOOTSWITCHES › EXTERNAL, tap EDIT on the EXTERNAL EXPRESSION card. Closed, the card already
-   says in one sentence where the pedal sends and shows the live value.
-2. Step 1 Turn on: turn the pedal on and save — the BFMiDi only starts reading after you save. Step
-   2 Where it goes: choose the parameter (volume, wah, delay mix…). When you use a single channel,
-   the card already knows the device; with more than one device, choose the device (the channel)
-   first.
-3. Step 3 CALIBRATION: rock the pedal back and tap SAVE HEEL; push it all the way and tap SAVE TOE.
-   The current step is highlighted.
+1. In FOOTSWITCHES › EXTERNAL, tap EDIT on the EXTERNAL EXPRESSION card. When closed, the card
+   already says in one sentence where the pedal sends and shows the live value.
+2. Step 1 Turn on: turn the pedal on and save. The BFMiDi only starts reading it after you save.
+3. Step 2 Where it goes: choose the parameter (volume, wah, delay mix…). With more than one device,
+   choose the device (the channel) first.
+4. Step 3 Calibration: pull the pedal back and tap SAVE HEEL; press it all the way down and tap SAVE
+   TOE.
 Fields and items:
 - The card’s notices (status)
   Description: The card tells you what’s missing, always in view: SAVE TO READ (you turned it on and
@@ -2447,6 +2645,14 @@ Fields and items:
              the pedal is saved on another channel, the field comes back and the card warns at the
              top, even when closed, with USE CHANNEL n (brings the pedal to your channel) and ADD
              CHANNEL n (you start using both). The editor never changes this channel on its own.
+- Step 4: pedal response (curve)
+  Description: How the value moves along the pedal's travel. LIN moves evenly from start to end, EXP
+             starts slowly and speeds up, LOG rises fast and settles, and CUSTOM lets you draw the
+             curve with five points. The graph shows live where your foot is.
+- Step 5: rest at the heel (turns on and off by itself)
+  Description: For a wah that turns on when you step on it: resting at the heel for the chosen time,
+             the pedal sends an off CC; when you move it, it sends the on CC and then the normal CC.
+             You choose the channel, the CC, the two values and the time.
 - Fine tuning (folded)
   Description: Below the steps, folded away. At the heel it sends and At the toe it sends: how much
              of the MIDI range the pedal covers, in percent (50% = 64). Reverse direction swaps the
@@ -2455,9 +2661,8 @@ Fields and items:
   Description: This card's CC and channel are the default. A preset with an EXP row in its extra
              messages has its own target — and turns the pedal on even with this card turned off.
 
-9.8. BANKS — active banks and how the controller starts
-~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
-Related screen/preview: SETTINGS › BANKS
+9.10. BANKS — active banks and how the controller starts
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 Purpose: Which banks your foot goes through and how the controller wakes up. The screen has three
           tabs: BANKS (this one), PRESET CALL (what each footswitch does in PRESET mode) and COMBOS
           (two footswitches together).
@@ -2470,35 +2675,33 @@ Fields and items:
              PRESET or LIVE mode, sending all of its MIDI. You plug in the power and you're ready to
              play.
 - AUTOMATIC LIVE ENTRY (group)
-  Description: When it's on, every preset the controller calls (by foot, by FOLLOW THE KEMPER or by
-             a device on the USB Host) enters LIVE mode by itself after the chosen time, from 0.5 to
-             30 s. Calling another preset before that restarts the count; changing presets from the
-             editor doesn't count.
+  Description: When it's on, every preset the controller calls (by foot, by FOLLOW for the Kemper,
+             the Nano or the Ampero, by the computer or by a device on the USB Host) enters LIVE
+             mode by itself after the chosen time, from 0.5 to 30 s. Calling another preset before
+             that restarts the count; changing presets from the editor doesn't count.
 
-9.9. PRESET CALL — what each footswitch does in PRESET mode
-~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
-Related screen/preview: SETTINGS › BANKS › PRESET CALL
+9.11. PRESET CALL — what each footswitch does in PRESET mode
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 Purpose: For each footswitch and each gesture, one action: call the preset, browse the banks, enter
           LIVE or jump straight to a favorite.
 Fields and items:
 - PRESET CALL (table)
-  Description: A table: one row per footswitch and one column per gesture — TAP, HOLD and PRESS
-             AGAIN. Tap a cell and pick the action in the list that opens below, each with a
-             sentence saying what it does. TAP and HOLD work on any footswitch; PRESS AGAIN means
-             stepping again on the footswitch of the preset that’s already playing, and it only
-             exists where the tap is CALL PRESET (elsewhere the cell is grayed out).
-             Factory defaults: tap = CALL PRESET, hold = ENTER LIVE MODE and press again = BANK UP.
-             A notice on the card tells you whether your foot can change presets.
+  Description: A table: one row per footswitch and one column per gesture, CLICK and LONG CLICK. Tap
+             a cell and pick the action in the window, grouped by subject: PRESET, BANK, PREVIEW,
+             LIVE, SETLIST and NONE.
+             Factory defaults: tap = CALL PRESET and hold = ENTER LIVE MODE. Pressing the footswitch
+             of the preset that’s already playing again goes up a bank: this is a fixed rule of CALL
+             PRESET. A notice on the card tells you whether your foot can change presets.
 - The actions (list)
   Description: CALL PRESET (pressing again on the preset already playing goes up a bank), CALL
              PRESET (CURRENT BANK) (pressing again does nothing), CALL PRESET (CURRENT BANK) RELOAD
              (pressing again reloads the same preset), PREVIEW (STANDBY) (shows the destination on
              screen without changing the sound, and you confirm afterward), BANK UP/DOWN (also IN
              PREVIEW), PRESET UP/DOWN, ENTER LIVE MODE (only on the active preset’s footswitch) and
-             NONE. The SETLIST: … actions (NEXT/PREVIOUS PART, NEXT/PREVIOUS SONG and CALL PART)
-             control the Extended Screen setlist — CALL PART counts as changing presets. On HOLD and
-             PRESS AGAIN there’s also FAVORITE: go straight to a fixed bank and preset, arriving in
-             PRESET or LIVE.
+             NONE. The SETLIST: … actions (NEXT/PREVIOUS PART, NEXT/PREVIOUS PAGE, NEXT/PREVIOUS
+             SONG and CALL PART) control the Extended Screen setlist — CALL PART counts as changing
+             presets. On LONG CLICK there’s also FAVORITE: go straight to a fixed bank and preset,
+             arriving in PRESET or LIVE.
              At least one gesture must change presets (CALL PRESET or BANK UP/DOWN IN PREVIEW) —
              otherwise there’d be no way left to change presets with your foot. That’s why, when
              only one gesture does it, the list shows the other actions locked, with the reason: put
@@ -2508,9 +2711,8 @@ Fields and items:
              screen where you're headed, and the sound only changes when you confirm. It's like
              finding the next song in the middle of the current one, without anyone hearing it.
 
-9.10. COMBOS — two footswitches together
+9.12. COMBOS — two footswitches together
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
-Related screen/preview: SETTINGS › BANKS › COMBOS
 Purpose: Stepping on two footswitches at the same time triggers a shortcut: browse, turn on the
           Wi-Fi or enter and exit LIVE.
 Fields and items:
@@ -2518,18 +2720,18 @@ Fields and items:
   Description: Stepping on two footswitches together triggers an action. There are ten pairs — 1+2,
              1+3, 1+4, 2+3, 2+4, 2+5, 3+4, 3+6, 4+5 and 5+6 —, each on its own row with the pair
              drawn on your board’s footswitch map and a sentence saying what the action does. The
-             action can be navigation, PREVIEW, WI-FI ON/OFF or ENTER/EXIT LIVE.
+             action can be navigation, PREVIEW, WI-FI ON/OFF, LOAD a Friendly Mode profile or
+             ENTER/EXIT LIVE.
              Combos work in PRESET mode; ENTER/EXIT LIVE keeps working inside LIVE. And inside LIVE,
              holding that pair for half a second goes straight back to PRESET mode — even with layer
              2 on.
 Notes:
-- On a footswitch that’s part of an active combo, HOLD takes a little longer — that’s the slack that
-   lets you land the pair with both feet.
+- On a footswitch that’s part of an active combo, LONG CLICK takes a little longer — that’s the
+   slack that lets you land the pair with both feet.
 - Combos come empty from the factory: WI-FI ON/OFF, for example, has to be set up here.
 
-9.11. DISPLAY — minimalist design, Gig View, BPM, preset change and icon rotation
-~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
-Related screen/preview: SETTINGS › DISPLAY
+9.13. DISPLAY — minimalist design, Gig View, BPM and icon rotation
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 Purpose: What the controller's screen shows in any preset: the screens of each mode, the BPM card,
           the preset change notice and the icon rotation. Layout, positions, icon shape and preset
           names on the icons are in each preset's CONFIGURE DISPLAY.
@@ -2562,9 +2764,8 @@ Fields and items:
              and border, the preset name and the screen cards stay in the normal position. Applies
              to every preset, on the PRESET and LIVE screens.
 
-9.12. LEDS — brightness and ring colors
+9.14. LEDS — brightness and ring colors
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
-Related screen/preview: SETTINGS › LEDS › COLORS
 Purpose: The rings around the footswitches are what you read out of the corner of your eye on stage.
           Three tabs: BRIGHTNESS, COLORS and LIVE.
 Fields and items:
@@ -2572,7 +2773,7 @@ Fields and items:
   Description: Applies to all the rings. A dark stage calls for low brightness; daylight, high.
 - BANKS & PRESETS (COLORS tab)
   Description: What the color means in PRESET mode. BY LETTER: each bank has its own color. BY
-             SWITCH: each footswitch has its own.
+             SWITCH: each footswitch has its own. CUSTOM: one color for each preset, from A1 to J6.
 - LED Preview Live Mode (LIVE tab)
   Description: Gives the footswitches that are off a faint glow (adjustable) instead of leaving them
              dark, so you can see where your effects are in the dark.
@@ -2580,9 +2781,8 @@ Fields and items:
   Description: The colors that signal LIVE MODE and LAYER 2. Pick very different colors: they warn
              you that every footswitch has changed function.
 
-9.13. IMAGES — your own backgrounds and icons
+9.15. IMAGES — your own backgrounds and icons
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
-Related screen/preview: SETTINGS › IMAGES
 Purpose: Upload your own background images and icons to the controller's screen. Three tabs: IMAGES
           (full-screen backgrounds), ICONS (the footswitch artwork) and MEMORY.
 How to:
@@ -2609,11 +2809,10 @@ Fields and items:
              deleting images or icons makes room for presets. It's the same card as HARDWARE ›
              MEMORY.
 
-9.14. HARDWARE — model, send timing and memory
-~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
-Related screen/preview: SETTINGS › HARDWARE
-Purpose: Tell the controller which board it is, adjust the pace of MIDI sending and keep an eye on
-          memory. Three tabs: MODEL, TIMING and MEMORY.
+9.16. HARDWARE — board model and memory
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+Purpose: Tell the controller which board it is and keep an eye on memory. It's the first thing to
+          check on a new controller.
 Fields and items:
 - MODEL (MODEL tab)
   Description: First the family (1, 2, 3 or 3 S3), then the variant (NANO, MICRO, 6SW+, 7S, 8SW+…).
@@ -2623,6 +2822,17 @@ Fields and items:
 - Special cards (MODEL tab)
   Description: On MICRO boards, REMAPPING rotates the screen and rearranges the four footswitches.
              On the BFMIDI-1 7S, INVERT SCREEN rotates the screen 180°. Both restart the controller.
+- MEMORY (MEMORY tab)
+  Description: How much of the controller's memory is in use, in a single bar: Editor and system,
+             Presets, Images and icons and Free. It's the same card as IMAGES › MEMORY. The global
+             settings live in a separate memory and aren't part of the bar (the card's INFO says how
+             much they take).
+
+9.17. TIMING and computer — sending, DAW and USB
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+Purpose: The pace of MIDI sending for slow devices, and the two ways to connect the controller to
+          the computer: pass its MIDI along and let it change the presets.
+Fields and items:
 - SEND TIMING (TIMING tab)
   Description: For devices that miss messages arriving too fast. Pause between HEADER and LIVE: a
              wait between the preset's PC/extras and the initial state of the footswitches.
@@ -2638,19 +2848,41 @@ Fields and items:
              whole and in order; if the computer keeps sending faster than the MIDI cable carries
              (about 1,000 per second), the rest waits on the USB itself, and the controller keeps
              answering the footswitches.
-             The controller only passes it along: a PC from the computer does not change its preset.
-             In the DAW, do not send back to the BFMiDi what it sends itself, or messages go out
-             twice. With a Kemper in FRIENDLY MODE the pass-through is paused, because the USB port
-             belongs to the Kemper.
-- MEMORY (MEMORY tab)
-  Description: How much of the controller's memory is in use, in a single bar: Editor and system,
-             Presets, Images and icons and Free. It's the same card as IMAGES › MEMORY. The global
-             settings live in a separate memory and aren't part of the bar (the card's INFO says how
-             much they take).
+             Here the controller only passes it along. For the computer to change its preset, use
+             CONTROL FROM THE COMPUTER, right below. In the DAW, do not send back to the BFMiDi what
+             it sends itself, or messages go out twice. With a Kemper in FRIENDLY MODE the
+             pass-through is paused, because the USB port belongs to the Kemper.
+- CONTROL FROM THE COMPUTER (TIMING tab)
+  Description: The DAW (Reaper, Ableton…) calls the controller's presets through the USB port. Turn
+             on The computer changes the preset and choose the channel it listens to; the factory
+             setting is 16. It is off by default.
+             PC 0 = A1, PC 1 = A2 … PC 5 = A6, PC 6 = B1 … PC 59 = J6. CC 81 and 82 go up and down
+             banks, CC 83 and 84 presets (with value 127), and CC 85 enters (127) and exits (0)
+             LIVE.
+             Keep one channel just for the DAW: the controller sends the presets' MIDI through the
+             same port.
+Notes:
+- With a Kemper in Friendly Mode, both computer features are paused: the USB port belongs to it.
 
-9.15. WIFI — network and connection
+9.18. STATUS — health and recent changes
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+Purpose: How the controller is doing and what was changed on it, from newest to oldest. It's the
+          first screen support will ask for.
+Fields and items:
+- HEALTH (STATUS tab)
+  Description: Free memory, Wi-Fi, freezes, restarts and footswitch response, in short questions and
+             answers. The badge says All good, Attention or There is a problem. It refreshes by
+             itself every 5 seconds.
+- RECENT CHANGES (STATUS tab)
+  Description: “Changed preset A1”, “Changed the mode of FS3”, “Saved the global settings”: up to 80
+             entries, with the time and the path (Wi-Fi or cable). They are kept even after you turn
+             the controller off.
+- Included in the backup (support)
+  Description: The backup file carries the health and the recent changes. That's why it's what you
+             send to support when something strange happens.
+
+9.19. WIFI — network and connection
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
-Related screen/preview: SETTINGS › WIFI › CONNECT
 Purpose: See how you're connected and, if you like, put the controller on your home network. Three
           tabs: STATUS, CONNECT and NETWORKS.
 How to:
@@ -2672,23 +2904,22 @@ Fields and items:
              the previous setup stays.
 - Why use your own network (advantage)
   Description: Your phone doesn't have to switch networks to edit, and you keep your internet
-             connection. On S3 boards it's also the way to update without a cable.
+             connection.
 - Legacy WPA (TKIP) (CONNECT tab)
   Description: Leave it off on current networks. Only turn it on if an old router really won't
              connect.
 Notes:
 - Your network's password is kept in the controller's protected memory and survives updates.
 
-9.16. HOST — the USB Host and plugged-in devices
+9.20. HOST — the USB Host and plugged-in devices
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
-Related screen/preview: SETTINGS › HOST
 Purpose: The devices connected to the controller's USB HOST port, in three tabs: STATUS (the module
           and its options), DEVICES (one card for each device, with its MIDI channel and the preset
           editor) and MIDI (what comes back from the devices to the controller).
 Fields and items:
 - USB HOST (STATUS tab)
   Description: How many devices are connected, whether the module is responding and its firmware
-             version, with a button that takes you to UPDATES.
+             version.
 - Automatic detection (STATUS tab)
   Description: The USB Host recognizes what you plugged in on its own: regular USB MIDI pedals and
              the IK TONEX ONE work together, up to two devices on a hub. There's no mode to choose.
@@ -2708,33 +2939,12 @@ Fields and items:
              only for devices without a MIDI channel of their own, like the GP-5, GP-50 and TONEX
              ONE. With the filter on one channel, the MIDI that pedal sends back comes out of the
              controller on that same channel. With a USB Host older than 4.0, regular MIDI pedals
-             share a single filter, and the card says so. GP-5, TONEX ONE and Nano Cortex get the
-             EDIT PRESET button.
+             share a single filter, and the card says so. GP-5, GP-50, TONEX ONE, Nano Cortex,
+             Ampero II Stomp and GT-1000 get the EDIT PRESET button. The TONEX ONE card also has the
+             CAB SIMULATOR.
              If the filter only lets one channel through and the device is on another one in
              Friendly Mode (or your commands go out on another one), the card warns that nothing
              reaches it and offers SET THE FILTER TO CHANNEL n.
-- ADVANCED (DEVICES tab)
-  Description: For when a device shows up in the list and does not obey. It opens a window with
-             everything the USB Host knows about it: serial number, version, the interfaces it
-             announces, which one the host is using and how many messages it accepted, how many
-             failed and how many it sent back. At the top are the warnings about what stood out, in
-             plain language.
-             Important: the USB Host sends every command on channel 1. The channel chosen on the
-             controller only decides which device receives it. So a device on the USB Host must be
-             on channel 1 or omni.
-             Tests (each one sends the message only to that device, exactly as you choose): SEND a
-             PC or CC; SWEEP THE 16 PORTS and SWEEP THE 16 CHANNELS, watching the device to see on
-             which one it reacts; ASK IDENTITY, which shows the firmware version when the device
-             answers; LISTEN 10 s, which shows what it sends; TEST THIS INTERFACE and REOPEN WITH
-             SET_INTERFACE, for devices with more than one MIDI interface. The device preset or
-             effect may change during the tests.
-             Saved setting for this device: when a test shows what makes the device react, save the
-             MIDI port, the interface, SET_INTERFACE or do not send Bank Select there. The setting
-             is stored in the USB Host for that model and applies to every command. ERASE SETTING
-             goes back to the default.
-             COPY REPORT copies everything as text to send to support. The report of the devices you
-             opened also goes inside the backup made right after.
-             It needs the controller and the USB Host up to date (USB Host 4.2 or newer).
 - BFMiDi MIDI (host → controller) (MIDI tab)
   Description: Enable reverse MIDI repeats the MIDI coming from the plugged-in devices on the
              controller’s outputs (USB DEVICE and DIN5), like a thru/merge. BFMIDI MIDI Control Host
@@ -2746,9 +2956,36 @@ Notes:
 - Since USB Host 4.0, the Hotone Ampero II Stomp works plugged straight into the USB HOST port,
    without a hub.
 
-9.17. BLUETOOTH — wireless
+9.21. HOST › ADVANCED — when the USB pedal doesn't obey
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+Purpose: The device shows up in the list but doesn't react? This window shows everything the USB
+          Host knows about it and tests every possible path.
+How to:
+1. In HOST › DEVICES, tap ADVANCED on the device card.
+2. Read the notices at the top: they say, in plain language, what stood out.
+3. Run the tests while watching the device. When one of them works, save the setting.
+Fields and items:
+- First, the channel (the most common cause)
+  Description: With the USB HOST FILTER off (the default), the device gets each command on its
+             original channel: check that it listens to the channel your commands go out on. With
+             the filter on, everything arrives on channel 1.
+- The numbers (traffic)
+  Description: How many messages the device accepted, how many gave an error and how many it sent
+             back. Accepted with no error and didn't react? The problem is in what it does with
+             them: channel, port or settings.
+- The tests (only for that device)
+  Description: SEND a PC or CC, SWEEP THE 16 PORTS, SWEEP THE 16 CHANNELS, ASK IDENTITY, LISTEN 10 s
+             and, on devices with more than one MIDI interface, TEST THIS INTERFACE. The device's
+             preset or effect may change during the tests.
+- Saved setting (per model)
+  Description: Save the MIDI port, the interface or do not send Bank Select. It's stored in the USB
+             Host for that model. ERASE SETTING goes back to the default.
+- COPY REPORT (for support)
+  Description: Copies everything as text. The reports for the devices you opened are also included
+             in the next backup you make.
+
+9.22. BLUETOOTH — wireless
 ~~~~~~~~~~~~~~~~~~~~~~~~~~
-Related screen/preview: SETTINGS › BLUETOOTH › FUNCTION
 Purpose: Bluetooth lives in the USB Host module and has three functions — the difference between
           them is who looks for whom. Three tabs: STATUS, FUNCTION (turns it on or off and picks its
           role) and FILTER.
@@ -2766,11 +3003,9 @@ Fields and items:
   Description: Bluetooth has its own channel filter (OMNI lets everything through), separate from
              the USB devices' filter.
 
-9.18. EDITOR — saving, theme, language and shortcuts
-~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
-Related screen/preview: SETTINGS › EDITOR › SHORTCUTS
+9.23. EDITOR — saving, Extended Screen, theme and language
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 Purpose: Settings for the editor, not the controller: they stay on the device where you opened it.
-          Three tabs: GENERAL, APPEARANCE and SHORTCUTS.
 Fields and items:
 - AUTO SAVE (GENERAL tab)
   Description: On (the default), the editor saves on its own less than a second after each change.
@@ -2783,95 +3018,94 @@ Fields and items:
 - THEME (APPEARANCE tab)
   Description: LIGHT or DARK.
 - INTERFACE LANGUAGE (APPEARANCE tab)
-  Description: Português, English or Español. The controller's screen stays in English.
+  Description: Português, English or Español. The controller's screen stays in English. The editor
+             opened from the controller itself (bfmidi.local) is in Portuguese only, to save memory;
+             the apps and the website have all three.
 - SHORTCUTS (SHORTCUTS tab)
-  Description: One switch for each menu destination: the ones that are on become buttons on the MAIN
-             card. EXTENDED SCREEN and the editors for plugged-in devices always appear, before your
-             shortcuts.
+  Description: Only in the editor opened from the controller itself: one switch for each menu
+             destination, and the ones that are on become buttons on the MAIN card.
 
-9.19. UPDATES — the controller
-~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
-Related screen/preview: SETTINGS › UPDATES — TAB 1
-Purpose: Keep the BFMiDi up to date. The screen checks on its own when it opens and, if there's
-          something new, one button takes care of everything.
+9.24. UPDATES — the controller and the USB Host
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+Purpose: A single page updates everything: the controller, the editor that lives in it and the USB
+          Host. It saves your presets first and puts them back at the end. It takes a few minutes.
 How to:
-1. Open SETTINGS › UPDATES. The check starts on its own.
-2. If there's a new version, answer the guide — over the cable it confirms the cable in the DEVICE
-   port and asks whether to back up the presets — and tap UPDATE THE BFMiDi (or UPDATE EVERYTHING,
-   on boards without USB Host).
-3. Over the cable, the browser may ask you to authorize the controller's port in the middle of
-   flashing — the card blinks to warn you and shows which one to choose. Don't unplug the cable
-   until it's done.
+1. On a computer, open the online updater in Chrome or Edge. (In the editor, SETTINGS › UPDATES
+   checks the versions and has the button that opens this page.)
+2. Plug the USB cable into the controller's DEVICE port, with the 9 V power supply on. Close the
+   editor if it's using the cable.
+3. Click CONECTAR (Connect) and choose the controller in the browser window. The page shows the
+   model and the versions.
+4. Click ATUALIZAR (Update) and don't unplug the cable. If the browser asks you to authorize the
+   port again halfway through, that's normal: choose the one that appeared.
+5. Wait for PRONTO (Done): the controller has already restarted, with your presets.
 Fields and items:
-- The two tabs (boards with USB Host)
-  Description: 1 BFMiDi is the controller; 2 USB HOST is the USB Host module. They're separate
-             updates, done in that order.
-- By cable or over the network (path)
-  Description: By cable (Chrome or Edge on a computer, or the Mac and Windows apps) works on any
-             model. Over the network (OTA) works on S3 boards with the pedal on your home network.
-- Preset backup (question)
-  Description: Flashing by cable replaces the pedal's memory, so the guide asks Back up the presets?
-             before enabling the button. YES: the editor saves your presets, images, icons and
-             custom devices before flashing and puts everything back afterward. NO: the controller
-             comes back with the factory package. Over the network nothing is erased, and the guide
-             doesn't show up.
-- States and buttons (status)
-  Description: BFMiDi up to date (or Equipment up to date, on boards without a USB Host), Update
-             available or Not checked (no internet). CHECK AGAIN runs the check again; FORCE UPDATE
-             reinstalls the current version. Your device does the downloading, not the pedal; a
-             computer that has updated before keeps a copy and can update even without internet.
-- The pedal screen during the update (visual)
-  Description: Over the network, the controller shows ATUALIZANDO (updating) with a progress bar
-             while writing. Over the cable it shows ATUALIZANDO before starting and, in the middle
-             of the write, may freeze or go dark — that's normal: don't unplug the cable. When the
-             controller powers on, the startup screen shows the board model and the firmware version
-             (FIRMWARE 15.0, for example) — the quickest way to check the update went in.
+- The steps on screen (connect → done)
+  Description: CONECTAR (connect), IDENTIFICAR (identify: reads the model and the versions),
+             PREPARAR (prepare: downloads and checks the files and saves your data), GRAVAR (write),
+             USB HOST (when it also has a new version) and PRONTO (done). While it's writing, the
+             controller's screen may freeze or go dark: that's normal.
+- Your presets (automatic backup)
+  Description: The page copies presets, images, icons and custom devices before writing and puts
+             everything back at the end. The global settings and your Wi-Fi network aren't touched
+             at all. If putting them back fails, it downloads the copy as a file, for you to use in
+             BACKUP › RESTORE.
+- The USB Host goes along (BFMIDI-3 and BFMIDI-S3)
+  Description: Through the same cable, without moving anything. Just unplug whatever is connected to
+             MIDI OUT during this part, if the page asks.
+- Update just one item (row buttons)
+  Description: On the identification screen, the controller and the USB Host each have their own
+             button. The same button reinstalls when it's already up to date.
+- The editor screen (SETTINGS › UPDATES)
+  Description: Shows the installed and the published version of the controller and the USB Host.
+             OPEN THE UPDATER takes you to the page, COPY LINK is for opening it on a computer, and
+             RELEASE NOTES lists what changed in each version.
+- Release notes (history)
+  Description: The same list as this manual's timeline, with the installed version marked.
+- The apps (stores)
+  Description: The store updates the app (Google Play, App Store, Microsoft Store). Keep both the
+             app and the controller up to date: a new feature usually needs both.
 Notes:
-- You can also update through the update site (Update BFMiDi), with the same automatic backup.
+- On a phone and in Safari you can see the versions, but you can't write them: the update needs the
+   cable and Chrome or Edge on a computer.
 
-9.20. UPDATES — the USB Host
-~~~~~~~~~~~~~~~~~~~~~~~~~~~~
-Related screen/preview: SETTINGS › UPDATES — TAB 2
-Purpose: The USB Host module has its own firmware. It's updated with two cables connected at the
-          same time: the usual one, in the DEVICE port, and a second cable from the computer in the
-          HOST port, through which the firmware is written.
-How to:
-1. Update the controller first (tab 1).
-2. On the 2 USB HOST tab, answer the guide: is the USB DEVICE cable connected? Are both cables
-   connected? If not, unplug the pedals from the HOST port and plug the computer's second cable into
-   it.
-3. Tap UPDATE USB HOST. When the screen asks, tap SELECT COM PORT (on a Mac, SELECT USB PORT),
-   choose the HOST port (it shows up as ESP32-S3) and click Connect.
-4. Wait for it to write and check the version, without unplugging the cables. At the end, put the
-   pedals back in the HOST port.
+9.25. The update stopped halfway — and other ways out
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+Purpose: Almost everything is solved by trying again on the same page. Here's what to do in each
+          case, including without internet and on a Windows PC that won't open the port.
 Fields and items:
-- The two cables (required)
-  Description: The DEVICE port cable keeps the editor talking to the controller: it's the controller
-             that puts the USB Host into flashing mode and checks the version at the end. The second
-             cable, in the HOST port, carries the firmware. Both stay connected from start to
-             finish.
-- What you need (list)
-  Description: Two USB cables — the one for the HOST port with a USB-C end, ideally with the
-             rectangular end on the computer side —, Chrome or Edge on the computer (or the BFMiDi
-             app for Windows/Mac) and about 3 minutes. Your presets aren't erased.
-- With the USB Host up to date (button)
-  Description: With the USB Host already on the published version, the button becomes FORCE UPDATE
-             and rewrites the same version.
-- If it stops halfway (rescue)
-  Description: The result always tells you what happened — whether nothing changed or the firmware
-             was left incomplete. If the flash is incomplete, the screen offers RECOVER: don't turn
-             off the controller before trying again.
+- Stopped halfway (help)
+  Description: Don't turn off the controller. Click Tentar de novo (Try again): the page picks up
+             from where it can. The copy of your data stays in the browser until it's put back.
+- The port doesn't appear or won't open (USB port)
+  Description: Close the editor and any program using the port. Try another USB port or cable (it
+             must be a data cable) and plug straight into the computer, without a hub. On Windows,
+             restart the whole browser.
+- “Did you choose the wrong line?” (two devices)
+  Description: With the USB Host connected by another cable, two similar lines appear. The page
+             checks the device before writing and asks again if it's the wrong one: nothing is
+             written to the wrong place.
+- Ferramentas (Tools) (button at the top)
+  Description: Gathers what support may ask for: rewrite, restart, put into write mode, write the
+             USB Host directly through the HOST port, download the saved backup and Por que não
+             liga? (Why won't it start?), which finds out why a controller doesn't start.
+- Installer for Windows (no internet at the venue)
+  Description: In Ferramentas (Tools) there's also a program that carries the files inside it and
+             updates without a browser and without internet, saving your data and putting it back.
+- Check that it worked (startup screen)
+  Description: When it turns on, the controller shows the board model and the firmware version. It's
+             the quickest way to check.
 
-9.21. BACKUP — copy and restore
+9.26. BACKUP — copy and restore
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
-Related screen/preview: SETTINGS › BACKUP
 Purpose: Save your work to a file and bring it back when you need it — one tab for each size: FULL
           (the whole pedal), BANK and PRESET.
 Fields and items:
 - FULL BACKUP (FULL tab)
   Description: All the presets. Choose whether to include images and icons (the file gets much
              bigger, but it's the real copy) and the global settings (board, colors, controls,
-             custom devices). BACK UP downloads the file; RESTORE brings it back.
+             custom devices). BACK UP downloads the file; RESTORE brings it back. The file also
+             carries the controller's health and the recent changes.
 - EXPORT PERFORMANCE (BANK tab)
   Description: Exports or imports a whole bank — the six presets of a show — taking along only the
              images and icons it uses. When importing, you choose the destination bank, which gets
@@ -2879,13 +3113,15 @@ Fields and items:
 - SINGLE PRESET (PRESET tab)
   Description: Exports or imports a single preset (no images), to take a song from one pedal to
              another.
+- SETLIST (SETLIST tab)
+  Description: In the apps and on the website: the copy of your songs and setlists, which live on
+             your device and not on the controller. See Setlist backup.
 Notes:
 - Keep your files somewhere other than your phone (cloud, computer). A backup that lives only on the
    device that can break isn't a backup.
 
-9.22. TESTS — diagnostics and MIDI monitor
+9.27. TESTS — diagnostics and MIDI monitor
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
-Related screen/preview: SETTINGS › TESTS
 Purpose: Find out whether the problem is the cable, the channel or the command — without setting up
           any preset. Three tabs: HARDWARE, SEND and MONITOR.
 Fields and items:
@@ -2924,13 +3160,37 @@ Fields and items:
 - MONITOR MIDI (MONITOR tab)
   Description: Shows what the controller sends on preset recall and on LIVE's live triggers, in
              order, with an option to copy.
+- TEST CERTIFICATE (HARDWARE tab)
+  Description: Shows whether your controller passed the factory test: when, what was checked
+             (screen, LEDs, buttons, expression, MIDI, Wi-Fi, USB and USB Host) and the serial
+             number. Older units show NO CERTIFICATE, which is not a fault.
 Notes:
 - If the manual send works and the preset doesn't, the problem is in the preset (channel or value) —
    not the cable or the device.
 
-9.23. FACTORY RESET — erase and go back to defaults
+9.28. SUPPORT — someone adjusts the controller with you
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+Purpose: BFX support connects to your controller over the internet and works on it while you watch.
+          Only with a code you generate on the spot.
+How to:
+1. Connect the editor to the controller, on a device with internet: a computer through the cable, or
+   a phone with the controller on your home network.
+2. In SETTINGS › SUPPORT, tap GENERATE CODE and give the 6 digits to support.
+3. Watch: the screen follows what they do and shows the last action. Tap END SUPPORT whenever you
+   want.
+Fields and items:
+- The code (security)
+  Description: It's valid for 10 minutes and works only once. The connection between the two sides
+             is encrypted.
+- What they can't do (blocked)
+  Description: Restoring a backup, erasing data, updating the firmware and changing the Wi-Fi are
+             blocked in remote support.
+- During the session (careful)
+  Description: Don't edit anything while support is working: the two sets of edits would get mixed
+             up.
+
+9.29. FACTORY RESET — erase and go back to defaults
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
-Related screen/preview: SETTINGS › FACTORY RESET
 Purpose: Erase the presets or the global settings and start over. It's the red item on the menu, and
           for good reason. One action per tab: PRESETS and GLOBAL (and VIRTUAL, in offline mode).
 How to:
@@ -2941,9 +3201,9 @@ Fields and items:
              they don’t show on the screen) and layer 2 off. Images, icons and custom devices are
              not erased.
 - ERASE GLOBAL CONFIG (GLOBAL tab)
-  Description: Resets colors, brightness, auto start, banks, combos and controls to the defaults —
-             and also the board model. Check the model in HARDWARE › MODEL right afterward. Your
-             home Wi-Fi network isn't erased.
+  Description: Resets colors, brightness, auto start, banks, combos and controls to the defaults.
+             Your home Wi-Fi network is not erased. Afterward, check the board model in HARDWARE ›
+             MODEL.
 - OFFLINE MODE (VIRTUAL tab)
   Description: In offline mode, the VIRTUAL tab also appears, with the RESET LOCAL COPY button: it
              returns the copy stored on your device to the factory package without touching the
@@ -2953,7 +3213,7 @@ Notes:
 
 ========================================================================================
 
-TOPIC 10 - ADVANCED FEATURES
+TOPIC 10 - ADVANCED AND TROUBLESHOOTING
 ----------------------------------------------------------------------------------------
 Page: 6
 Summary: Commands the controller sends to itself, integrations with specific devices, and what to do
@@ -2967,9 +3227,8 @@ Introduction: Nothing on this page is required to play. These features are for t
 Purpose: Besides sending MIDI out, a footswitch can send a command to the controller itself — change
           bank, preset or layer without leaving LIVE.
 How to:
-1. In any footswitch CC list (STOMP, SINGLE, MACROS, MOMENTARY, SPIN, TAP TEMPO), scroll to the end:
-   the navigation commands come after the regular CCs, marked with ». They don’t need a channel and
-   work on any gesture: TAP, HOLD (LONG CLICK) or PRESS AGAIN (RECLICK).
+1. In a footswitch's command list, tap COMMANDS / NAVIGATION: the list jumps to the controller's own
+   commands, marked with ». They don’t need a channel and work on any gesture.
 Fields and items:
 - » UP BANK and » DOWN BANK (command)
   Description: Move up or down one letter, calling up the preset in the new bank. Banks turned off
@@ -2990,50 +3249,52 @@ Fields and items:
              don’t need a channel. See Controlling the setlist with your foot in the Extended Screen
              chapter.
 - » SETLIST NEXT PAGE / PREV PAGE (command)
-  Description: Turn the screens of the part shown on the app’s setlist screen (the chorus chord
-             sheet in 3 screens, for example). The controller only tells the app; without Extended
-             Screen open on the setlist, they do nothing. They don’t need a channel. On the last
-             screen, NEXT PAGE calls the next part; on the first, PREVIOUS PAGE goes back to the
-             previous part.
+  Description: They call the next or the previous block of the song open in the app’s setlist; in a
+             NOTES block with long text, they scroll the text first. The controller only tells the
+             app: without the Extended Screen open on the setlist, they do nothing. They don’t need
+             a channel.
 - » STAGE / SETLIST SCREEN (command)
-  Description: Also under ── SETLIST ──: switches the Extended Screen screen between the STAGE and
-             the SETLIST — each tap toggles. With Extended Screen closed, it does nothing. It
-             doesn’t need a channel. It needs an updated controller and app; with older firmware the
-             option appears disabled.
+  Description: Also under ── SETLIST ──: switches the Extended Screen between the STAGE and the
+             SETLIST — each tap toggles. With Extended Screen closed, it does nothing. It doesn’t
+             need a channel.
 - Preview navigation (external footswitches) (command)
   Description: The external footswitches have two commands of their own, » UP BANK PREVIEW and »
              DOWN BANK PREVIEW: they move up and down through banks in preview, without changing the
              sound, and wait for a preset footswitch to confirm.
 Notes:
-- These commands don't go out over the MIDI cable: the controller itself uses them. RAMP and STEPS
-   don't offer them.
+- These commands don't go out over the MIDI cable: the controller itself uses them. RAMP, STEPS and
+   ONDA don't offer them.
 
 10.2. Device integrations
 ~~~~~~~~~~~~~~~~~~~~~~~~~
 Purpose: Some devices talk to the controller beyond regular MIDI. Choose the device in Friendly Mode
           to turn these features on.
 Fields and items:
-- Kemper Player (integration)
-  Description: With the controller's DEVICE port connected to the Player's USB: the rig name on the
-             screen (GET NAMES), the tuner on the controller's screen (a footswitch sending CC 31),
-             FOLLOW THE KEMPER and the rig editor (EDIT RIG). The command list gains the Kemper's
-             internal parameters by name (marked with ◆), and values such as Transpose show up as
-             musical notes.
+- Kemper Player and Stage (integration)
+  Description: Kemper Player, Stage MK1 and Stage MK2, with the controller's DEVICE port connected
+             to the Kemper's USB: the rig name on the screen (GET NAMES), the tuner (a footswitch
+             sending CC 31, or opening by itself when you turn it on at the Kemper), FOLLOW THE
+             KEMPER and the rig editor.
+             Under SPECIAL, the command list has the Kemper's internal parameters by name, including
+             each slot's pitch (Voice 1, Voice 2, Detune and Mix, from −3 to +3 octaves).
+             The controller waits for the Kemper to finish starting up, for up to 20 seconds, before
+             sending anything.
 - Valeton GP-5 (integration)
   Description: Plugged into the USB Host: the command list gains the GP-5's internal parameters by
              name — the same as turning its knobs from the controller. In TAP TEMPO, a CC 119 target
              sends the delay time in milliseconds (up to 1 s), so the tempo is right from the first
-             beat. Plus the full preset editor.
+             beat. Plus the full preset editor. The GP-50 uses its own CCs and receives the BPM you
+             tap.
 - IK TONEX ONE (integration)
   Description: Plugged into the USB Host, it's recognized automatically: preset changes through each
-             BFMiDi preset's PC, a channel of its own for each TONEX (up to two on a hub) and the
-             preset editor.
+             BFMiDi preset's PC, a channel of its own for each TONEX (up to two on a hub), the
+             preset editor, the cab simulator on screen and navigation commands by foot.
 - Neural DSP Nano Cortex (integration)
   Description: Plugged into the USB Host on its own: the tuner on the controller's screen (a
              footswitch sending CC 43 on the Nano's channel) and in Extended Screen, the Nano's
              preset name on the screen (GET NAMES, turned on in the Friendly Mode card) and the
              preset editor. The Nano's knobs (amp, capture volume, gate and FX parameters) also
-             appear by name in the command list of any mode, marked with ◇ — the footswitch moves
+             appear by name in the command list of any mode, under SPECIAL — the footswitch moves
              the knob live, without saving on the Nano. With Cortex Cloud connected over Bluetooth,
              the Nano refuses to talk over USB.
 - Hotone Ampero II Stomp (integration)
@@ -3044,22 +3305,74 @@ Fields and items:
              that type in the preset's chain. In SETTINGS › FRIENDLY MODE › ADVANCED, GET NAMES ·
              AMPERO shows the Ampero preset name on the screen, and FOLLOW THE AMPERO takes the
              controller to the preset whose PC calls the preset changed on the Ampero's
-             footswitches. Requires controller 15.18 and USB Host 4.4.
+             footswitches.
+- BOSS GT-1000 and GT-1000CORE (integration)
+  Description: In Friendly Mode, every patch parameter goes into the command list (under SPECIAL),
+             and is sent by SysEx. On the USB Host, the preset editor with all 31 blocks.
 - ZOOM MS-70CDR, MS-50G and MS-60B (integration)
   Description: These MultiStomps only have MIDI over USB: plug them into the USB Host. The list gets
              the presets (PC, PRESET 1 to 50), the tuner (CC 74: 127 on, 0 off) and, under ZOOM
-             EFEITOS, the ◈ FX 1, FX 2 and FX 3 Liga/Desliga (on/off) commands — the first three
+             EFEITOS, the FX 1, FX 2 and FX 3 Liga/Desliga (on/off) commands — the first three
              effects in the chain, which the controller turns on and off using Zoom's own protocol
-             (value 64 or more turns on). Requires the controller and the USB Host to be up to date.
+             (value 64 or more turns on).
 - BOSS MS-3 (integration)
   Description: The MS-3 doesn't understand regular parameter CCs. Plugged into the USB Host, it's
              recognized on its own and the host converts the commands into Boss's own format —
              there's no switch to turn on. Other Roland and BOSS devices, such as the Katana, get
              CCs and PCs like any regular pedal. Requires USB Host 4.0.
+- WillTone (integration)
+  Description: The tuner app connected to the USB DEVICE port: its tuner appears on the controller's
+             screen.
+- A DAW on the computer (integration)
+  Description: Pass the computer's MIDI along to the pedals and let the DAW change the presets: see
+             TIMING and computer.
 Notes:
 - The preset editors are explained in the Device preset editors chapter.
 
-10.3. When something doesn't respond
+10.3. Friendly Mode devices
+~~~~~~~~~~~~~~~~~~~~~~~~~~~
+Purpose: The devices that come with their names ready. When you choose one of them, the editor swaps
+          numbers for names. Yours isn't here? Create a custom device.
+Fields and items:
+- Multi-effects and modelers (list)
+  Description: BOSS GT-1000 / CORE, MS-3 · Darkglass Anagram · Fractal VP4, VP4+ · HeadRush MX5,
+             Flex Prime · Hotone Ampero II Stomp, Ampero II Stage, Ampero Mini, Ampero MP350 · IK
+             Multimedia TONEX ONE, ONE+, Pedal, Board · Kemper Player, Stage MK1, Stage MK2 · Line 6
+             HX Stomp, HX One, M5, M9 · Neural DSP Nano Cortex, Quad Cortex · Sonicake Pocket Master
+             · Soran Dual Stomp, Dual Stomp Lite, Tiny Stomp · Synergy · TC Electronic Plethora
+             X5/X3 · Valeton GP-5, GP-50, GP-150, GP-180, GP-200LT · Zoom MS-50G, MS-60B, MS-70CDR
+- Delays, reverbs and effects (list)
+  Description: Alexander Wavelength · BOSS SL-2 · Eventide H90 · Hotone Freqlux · Sepia Delay and
+             Cosmos Reverb · Selah Scarlett Love OD · Strymon BigSky, BlueSky, TimeLine, El
+             Capistan, Flint, Mobius · Universal Audio UAFX Ruby, Enigmatic, Lion, Dream, Astra,
+             Starlight, Golden, OX Stomp · VTR Narciso, Loki, Kailani, Ignis, Helios, Venator,
+             Sanctum, Imago · Wampler Pantheon Deluxe
+- Apps (list)
+  Description: WillTone (tuner)
+- Didn't find it? (USER 1, 2 and 3)
+  Description: In FRIENDLY MODE › ADVANCED you name the device, its commands and its presets. See
+             Custom device. And remember: any device with MIDI works by numbers, even if it's not on
+             this list.
+
+10.4. Backup View — read a backup in the browser
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+Purpose: A page that opens the backup file and shows the presets, what each footswitch does, MIDI
+          conflicts and the controller's health. Nothing leaves your computer.
+How to:
+1. Make a copy in SETTINGS › BACKUP › FULL.
+2. Open Backup View and drag the file onto the page.
+Fields and items:
+- Presets (your whole repertoire)
+  Description: Each preset with its PC, extras and footswitches, already with your device's names.
+- Conflicts (presets tab)
+  Description: Points out what's probably wrong: the same device changing sounds twice when the
+             preset is called, two footswitches on the same CC, a preset that doesn't exist on the
+             device.
+- Health (diagnostics)
+  Description: Memory, Wi-Fi, freezes and slowdowns recorded by the controller, with what to do in
+             each case.
+
+10.5. When something doesn't respond
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 Purpose: A short checklist to find the problem in the right order, from the most likely to the
           rarest.
@@ -3072,8 +3385,8 @@ Fields and items:
              boards with an EXT SW input, test the cable in SETTINGS › TESTS › HARDWARE › CABLE.
              4. Does the effects unit miss the first messages after a preset change? Use SEND TIMING
              in SETTINGS › HARDWARE › TIMING.
-             5. Effects unit plugged into the USB HOST? Check its filter channel on the device card,
-             in SETTINGS › HOST › DEVICES.
+             5. Effects unit plugged into the USB HOST? Check the device card in SETTINGS › HOST ›
+             DEVICES and, if it doesn't obey, the ADVANCED button.
 - I can't open the editor (checklist)
   Description: 1. The pedal's Wi-Fi turns itself off 90 seconds after power-up if nobody connects:
              turn the controller off and on again.
@@ -3108,6 +3421,12 @@ Fields and items:
   Description: The wrong model leaves the screen and the footswitches unresponsive. Connect over
              Wi-Fi or the cable and choose the right model in SETTINGS › HARDWARE › MODEL —
              including after ERASE GLOBAL CONFIG, which resets the model to the default.
+- The Kemper freezes when everything is turned on together (steps)
+  Description: Update the controller: it now waits for the Kemper to finish starting up before
+             sending commands. If it still happens, turn on the Kemper first and let support know.
+- Still not solved? (steps)
+  Description: Make a full backup without turning off the controller (it carries the diagnostics)
+             and send it to support. Or use SUPPORT, for someone to look at it with you.
 Notes:
 - Before changing anything big, make a backup. It's what turns a mistake into five lost minutes
    instead of a lost night.

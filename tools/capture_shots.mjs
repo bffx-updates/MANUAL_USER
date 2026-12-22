@@ -39,7 +39,12 @@ import os from 'node:os';
 import path from 'node:path';
 import zlib from 'node:zlib';
 import { fileURLToPath } from 'node:url';
-import { startMockPedal } from './mock_pedal.mjs';
+// O pedal simulado se diz na versão ATUAL do firmware (a do .ino), senão as
+// telas que olham a versão apareceriam como "atualize".
+process.env.BFMIDI_MOCK_FW ||= (() => { try {
+  return /BFMIDI_FW_VERSION\s+"([^"]+)"/.exec(fs.readFileSync(new URL('../../BFMiDi_v16.ino', import.meta.url), 'utf8'))[1];
+} catch { return '16.0'; } })();
+const { startMockPedal } = await import('./mock_pedal.mjs');
 
 const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
 const REPO = path.resolve(ROOT, '..');
@@ -54,7 +59,11 @@ const THEMES = (() => {
   return t === 'both' ? ['dark', 'light'] : [t === 'light' ? 'light' : 'dark'];
 })();
 const ONLY = (arg('--only', '') || '').split(',').map((s) => s.trim()).filter(Boolean);
-const PORT = 8931, PEDAL_PORT = 8932, DEBUG_PORT = 9333;
+// --theme both roda os DOIS temas ao mesmo tempo (um Chrome e um pedal
+// simulado para cada um, em portas próprias) e junta o resultado no fim.
+const PB = Number(arg('--port', '0'));
+const PORT = 8931 + PB, PEDAL_PORT = 8932 + PB, DEBUG_PORT = 9333 + PB;
+const PART = arg('--part', '');
 const SHOT_DIR = path.join(ROOT, 'img', 'shots');
 const QUALITY = 86;
 
@@ -82,6 +91,20 @@ function serveEditor() {
     const url = decodeURIComponent(req.url.split('?')[0]);
     // a galeria de fundos do MODO PALCO só existe dentro dos apps (vem de
     // production/stage_bg); aqui ela é servida pra etapa que simula um app
+    // o ATUALIZADOR ONLINE (production/index.html), pros prints dele
+    if (url.startsWith('/__upd/')) {
+      const f = path.join(REPO, 'production', url.slice(7) || 'index.html');
+      if (!fs.existsSync(f) || !fs.statSync(f).isFile()) { res.writeHead(404).end(); return; }
+      res.writeHead(200, { 'content-type': MIME[path.extname(f)] || 'application/octet-stream', 'cache-control': 'no-store' });
+      // o demo do atualizador nasceu na 15.1/host 3.5: nos prints ele mostra
+      // versões de hoje. Só a RESPOSTA muda; o arquivo de production/ não.
+      if (path.basename(f) === 'updater_demo.js') {
+        res.end(fs.readFileSync(f, 'utf8').replace("const HOST_PUB = '3.7'", "const HOST_PUB = '4.15'").replaceAll("'3.5'", "'4.12'")
+          .replaceAll("fw: '15.1', webapp: '15.1+", "fw: '16.7', webapp: '16.7+").replace("let pubVersion = '15.2'", "let pubVersion = '16.11'"));
+        return;
+      }
+      fs.createReadStream(f).pipe(res); return;
+    }
     const base = url.startsWith('/stage_bg/') || url.startsWith('/stage_fonts/') || url.startsWith('/stage_real/') ? path.join(REPO, 'production') : EDITOR;
     const file = path.join(base, url === '/' ? 'index.html' : url);
     if (!file.startsWith(base)) { res.writeHead(404).end(); return; }
@@ -134,6 +157,7 @@ function hotSelectorsByShot() {
   const map = {};
   for (const s of content.sections) for (const c of s.cards || []) {
     if (c.shot) USED.add(c.shot);
+    for (const f of c.fields || []) if (f.shot) USED.add(f.shot);
     if (!c.shot || !c.hot) continue;
     (map[c.shot] ||= new Set());
     for (const h of c.hot) if (h.sel) map[c.shot].add(h.sel);
@@ -268,10 +292,6 @@ async function main() {
   await cdp.send('Page.enable');
 
   const shots = {};
-  const prev = (() => {
-    try { return new Function(fs.readFileSync(path.join(ROOT, 'js', 'snapshots.js'), 'utf8') + '; return MN_SHOTS;')(); }
-    catch { return {}; }
-  })();
 
   let vpNow = null;
   const setVP = async (name, height) => {
@@ -368,7 +388,7 @@ async function main() {
     const file = id + (theme === 'light' ? '.light' : '') + '.webp';
     fs.writeFileSync(path.join(SHOT_DIR, file), Buffer.from(shot.data, 'base64'));
     const rel = 'img/shots/' + file;
-    if (theme === 'light') {
+    if (theme === 'light' && !PART) {
       if (shots[id]) shots[id].light = rel;
     } else {
       shots[id] = { img: rel, w: clip.w, h: clip.h, hot };
@@ -401,13 +421,22 @@ async function main() {
     await sleep(300);
     return true;
   };
-  const ctx = { cdp, ev, H, open, shoot, setVP, sleep, pedal, key, tap,
+  const ctx = { theme: () => theme, cdp, ev, H, open, shoot, setVP, sleep, pedal, key, tap,
     scenario: (name) => fetch(pedal.base + '/__mock/scenario?name=' + name),
     mockGlobal: (q) => fetch(pedal.base + '/__mock/global?' + q),
     mockSet: (q) => fetch(pedal.base + '/__mock/set?' + q),
     reset: () => fetch(pedal.base + '/__mock/reset'),
     // liga/desliga um SW no simulado (o mesmo /sw/tap do MODO PALCO)
     swTap: (n) => fetch(pedal.base + '/sw/tap?sw=' + n, { method: 'POST' }),
+    // grava campos no STOMP de UM footswitch (layer 1)
+    async setSw(tag, n, kv, mode = 'fx1') {
+      const cur = await (await fetch(pedal.base + '/sw/params?bank=' + tag)).json();
+      const body = new URLSearchParams({ bank: tag, sw: String(n), mode, layer: '1' });
+      for (const x of String((cur.sw_params || {})['sw' + n + '.' + mode] || '').split('|')) { const i = x.indexOf('='); if (i > 0) body.set(x.slice(0, i), x.slice(i + 1)); }
+      for (const k in kv) body.set(k, String(kv[k]));
+      await fetch(pedal.base + '/sw/params', { method: 'POST', body, headers: { 'content-type': 'application/x-www-form-urlencoded' } });
+    },
+    press: (id) => fetch(pedal.base + '/__mock/press?id=' + id),
     // troca o CC (campo num) do STOMP dos SWs de um preset: { 1: 17, 2: 18 }
     async setSwNums(tag, map) {
       const cur = await (await fetch(pedal.base + '/sw/params?bank=' + tag)).json();
@@ -436,7 +465,19 @@ async function main() {
     }
   }
 
+  if (PART) {   // rodada de UM tema: quem junta é o processo principal
+    fs.writeFileSync(PART, JSON.stringify(shots)); proc.kill(); srv.close(); pedal.close(); process.exit(0);
+  }
   // ── grava js/snapshots.js (mantém o que não foi recapturado com --only) ──
+  writeSnapshots(shots);
+  proc.kill(); srv.close(); pedal.close(); process.exit(0);
+}
+
+function writeSnapshots(shots) {
+  const prev = (() => {
+    try { return new Function(fs.readFileSync(path.join(ROOT, 'js', 'snapshots.js'), 'utf8') + '; return MN_SHOTS;')(); }
+    catch { return {}; }
+  })();
   const merged = ONLY.length ? { ...prev, ...shots } : shots;
   for (const [k, v] of Object.entries(merged)) if (!v || !v.img) delete merged[k];
   fs.writeFileSync(path.join(ROOT, 'js', 'snapshots.js'),
@@ -450,8 +491,21 @@ async function main() {
   // arquivos que sobraram de uma captura anterior
   const keep = new Set(Object.values(merged).flatMap((v) => [v.img, v.light].filter(Boolean).map((p) => path.basename(p))));
   if (!ONLY.length) for (const f of fs.readdirSync(SHOT_DIR)) if (!keep.has(f)) fs.unlinkSync(path.join(SHOT_DIR, f));
+}
 
-  proc.kill(); srv.close(); pedal.close(); process.exit(0);
+// Os dois temas em paralelo: dois processos deste mesmo script, um por tema.
+async function runBoth() {
+  const rest = argv.filter((a, i) => a !== '--theme' && argv[i - 1] !== '--theme');
+  const parts = ['dark', 'light'].map((t, i) => ({ t, port: i * 10, file: path.join(os.tmpdir(), `bfmidi-shots-${process.pid}-${t}.json`) }));
+  await Promise.all(parts.map((p) => new Promise((ok) => {
+    const ch = spawn(process.execPath, [fileURLToPath(import.meta.url), ...rest, '--theme', p.t, '--port', String(p.port), '--part', p.file], { stdio: ['ignore', 'pipe', 'inherit'] });
+    ch.stdout.on('data', (d) => process.stdout.write(String(d).replace(/^(?=.)/mg, p.t + ' | ')));
+    ch.on('close', ok);
+  })));
+  const read = (f) => { try { return JSON.parse(fs.readFileSync(f, 'utf8')); } catch { return {}; } };
+  const [dark, light] = parts.map((p) => read(p.file));
+  for (const id in dark) if (light[id]) dark[id].light = light[id].img;
+  writeSnapshots(dark);
 }
 
 function readVersion() {
@@ -492,19 +546,22 @@ const settingsTab = async ({ H, sleep }, tab) => {
 // [item do menu, id do print, aba]. Um item pode render mais de um print.
 const SETTINGS = [
   ['MODO AMIGÁVEL', 'cfg-amigavel', null], ['MODO AMIGÁVEL', 'cfg-user', 'AVANÇADO'],
-  ['FOOTSWITCHES', 'cfg-footswitches', 'SW GLOBAL'],
+  ['FOOTSWITCHES', 'cfg-footswitches', 'FS GLOBAL'], ['FOOTSWITCHES', 'cfg-externos', 'EXTERNOS'],
+  ['MODO AMIGÁVEL', 'cfg-perfis', 'PERFIS'],
   ['BANCOS', 'cfg-bancos', null], ['BANCOS', 'cfg-chamada', 'CHAMADA'], ['BANCOS', 'cfg-combos', 'COMBOS'],
   ['TELA', 'cfg-tela', null], ['LEDS', 'cfg-leds', 'CORES'], ['IMAGENS', 'cfg-imagens', null],
-  ['HARDWARE', 'cfg-hardware', null],
+  ['HARDWARE', 'cfg-hardware', null], ['HARDWARE', 'cfg-tempos', 'TEMPOS'], ['HARDWARE', 'cfg-status', 'STATUS'],
   ['WIFI', 'cfg-wifi', null], ['WIFI', 'cfg-wifi-conectar', 'CONECTAR'],
-  ['HOST', 'cfg-host', null], ['BLUETOOTH', 'cfg-bluetooth', 'FUNÇÃO'], ['EDITOR', 'cfg-editor', 'ATALHOS'],
+  ['HOST', 'cfg-host', null], ['HOST', 'cfg-host-aparelhos', 'APARELHOS'], ['BLUETOOTH', 'cfg-bluetooth', 'FUNÇÃO'], ['EDITOR', 'cfg-editor', null],
   ['ATUALIZAR', 'cfg-atualizar', null], ['BACKUP', 'cfg-backup', null], ['TESTES', 'cfg-testes', null],
-  ['RESTAURAR', 'cfg-restaurar', null],
+  ['RESTAURAR', 'cfg-restaurar', null], ['SUPORTE', 'cfg-suporte', null],
 ];
+// Três setups de exemplo para a aba PERFIS.
+const PROFILES_DEMO = 'profiles=1&bank_profile=0,0,0,1,1,1,2,2,0,0&profile_1_name=BANDA&profile_2_name=ESTUDIO&profile_3_name=IGREJA'
+  + '&profile_2_channels=9,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0&profile_2_used=1&profile_3_channels=8,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0&profile_3_used=1';
 // Prints de um card ABERTO (toque em EDITAR): [item, aba, título do card, id].
 const SETTINGS_CARDS = [
   ['FOOTSWITCHES', 'EXTERNOS', 'EXPRESSÃO EXTERNA', 'cfg-exp'],
-  ['FOOTSWITCHES', 'SW GLOBAL', 'SW GLOBAL', 'cfg-swglobal'],
 ];
 const MODES = [
   ['STOMP', 'sw-stomp'], ['SPIN', 'sw-spin'], ['RAMP', 'sw-ramp'], ['MOMENT', 'sw-momentary'],
@@ -513,6 +570,21 @@ const MODES = [
   // MUTE saiu do seletor em 18/out/2026 (só aparece em preset antigo); o print
   // sw-mute.webp que já existe continua valendo pro card dele.
 ];
+// Params de exemplo do FS1 em cada modo (a GP-5 está no CANAL 1): 50 Distortion,
+// 55 Modulation, 56 Delay, 57 Reverb, 7 Volume do patch, 119 Tap Delay, 58 Afinador.
+const MODE_DEMO = {
+  spin: { spin_slots: '1:7:40:80:127,0:0:0:64:127,0:0:0:64:127', ch: 1, num: 7, val1: 40, val2: 80, val3: 127, ledu: 1, color: 4, color2: 2, color3: 0 },
+  ramp: { ch: 1, num: 7, min_val: 40, max_val: 127, up_ms: 2000, down_ms: 1000 },
+  momentary: { mom_slots: '1:57:127:0,0:0:127:0,0:0:127:0,0:0:127:0', ch: 1, num: 57 },
+  macros: { mslots: '0:1:50:127:0,0:1:56:127:0,0:0:0:127:0,0:0:0:127:0' },
+  tap_tempo: { tslots: '1:119:1,0:0:1,0:0:1', lp_ch: 1, lp_num: 58, bpmt: 1 },
+  single: { sslots: '1:1:0:4,0:0:0:0,0:0:0:0,0:0:0:0', lslots: '0:1:58:127,0:0:0:0,0:0:0:0,0:0:0:0' },
+  steps: { ch: 1, num: 7, sync: 1 },
+  control: { ch: 1, num: 56, ch2: 1, num2: 57, color: 4, color2: 6 },
+  increment: { tgt: 2, ch: 1, ini: 0, step: 1, shr: 1 },
+  spring: { ch: 1, num: 7, on: 127, off: 80 },
+  wave: { ch: 1, num: 7, min_val: 60, max_val: 120 },
+};
 const goLive = async ({ H, sleep }) => {
   await H(`click('.bf-mobile-home-mode button', 'LIVE', true)`);
   await H(`wait('.bf-sw-card .bf-sw-mode-field', 8000)`);
@@ -598,6 +670,7 @@ const seedSetlist = (c) => c.ev(`(async function(){
   return seed.songs.length;
 })()`);
 
+const theme_isLight = (c) => c.theme() === 'light';
 const STEPS = [
   { name: 'PRESET', ids: ['preset-tela', 'preset-console', 'preset-principal', 'preset-display', 'preset-tabbar', 'preset-extras', 'preset-swlist', 'preset-bancos', 'preset-acoes', 'preset-configurar-display'],
     async run(c) {
@@ -637,6 +710,8 @@ const STEPS = [
     } },
   { name: 'LIVE + MODOS', ids: ['live-tela', 'live-painel', 'live-display', 'sw-picker', 'sw-custom', ...MODES.map((m) => m[1])],
     async run(c) {
+      // um comando de exemplo por modo: sem isso o print mostraria NENHUM
+      for (const [mode, kv] of Object.entries(MODE_DEMO)) await c.setSw('A1', 1, kv, mode);
       await c.open('desk');
       await goLive(c);
       await c.shoot('live-tela', null, { full: true });
@@ -794,7 +869,7 @@ const STEPS = [
   // tela do setlist no editor (inteira, com o palco ao lado); o BACKUP (menu
   // ⋯ do editor); a categoria SETLIST das configurações do palco; e o
   // assistente NOVA MÚSICA — por último, porque ele cria uma música.
-  { name: 'MODO SETLIST', ids: ['stage-sl', 'stage-sl-editor', 'stage-sl-parte', 'stage-sl-lista', 'stage-sl-backup', 'stage-set-sl', 'stage-sl-wizard'],
+  { name: 'MODO SETLIST', ids: ['stage-sl', 'stage-sl-editor', 'stage-sl-parte', 'stage-sl-lista', 'stage-sl-backup', 'stage-set-sl', 'stage-sl-nova'],
     async run(c) {
       await c.scenario('default');
       await c.open('desk');
@@ -821,36 +896,26 @@ const STEPS = [
       const showBar = async () => {
         if (!await c.ev(`!!document.querySelector('.bf-stage-top.is-open')`)) { await c.H(`click('.bf-stage-handle')`); await c.sleep(600); }
       };
-      // EDITAR (cabeçalho da música): o editor abre ao lado, na FICHA da música
+      // EDITAR (cabeçalho da música) abre o EDITOR DA MÚSICA na parte da tela (o
+      // REFRÃO 1); MÚSICA leva à FICHA; ESC volta um nível de cada vez.
+      const setl = async (sel, id, cut) => {
+        if (await c.H(`wait('${sel}', 5000)`)) { await c.sleep(700); await c.shoot(id, cut, cut ? { padB: 24 } : { full: true }); return true; }
+        console.log('  ! ' + id + ': nao abriu ' + sel); return false;
+      };
       if (await c.H(`clickIn('.bf-sl-head-acts', '.bf-sl-chip', 'EDITAR')`)) {
-        if (await c.H(`wait('.bf-sl-dock .bf-sl-sec.is-sheet', 5000)`)) {
-          await c.sleep(700);
-          await c.shoot('stage-sl-editor', ['.bf-sl-dock-head', '.bf-sl-dock .bf-sl-sec.is-sheet'], { padB: 24 });
-          // a TELA DA PARTE: o REFRÃO 1 (cifras e MANDAR TAMBÉM)
-          if (await c.H(`click('.bf-sl-blk-main[data-part="3"]')`) && await c.H(`wait('.bf-sl-dock .bf-sl-part-page', 4000)`)) {
-            await c.sleep(700);
-            await c.shoot('stage-sl-parte', ['.bf-sl-dock-head', '.bf-sl-dock .bf-sl-part-page'], { padB: 24 });
-            await back();
-          } else console.log('  ! tela da parte nao abriu');
-          // a tela do SETLIST no editor (a seta volta da ficha pra ele)
-          await back();
-          if (await c.H(`wait('.bf-sl-dock .bf-sl-sec.is-setlist', 4000)`)) {
-            await c.sleep(600);
-            await c.shoot('stage-sl-lista', null, { full: true });
-          } else console.log('  ! tela do setlist no editor nao abriu');
-          // BACKUP: no menu ⋯ do 1º nível do editor
-          await back();
-          if (await c.H(`click('.bf-sl-dock-head .is-more')`) && await c.H(`wait('.bf-sl-menu', 3000)`)) {
-            await c.sleep(300);
-            await c.H(`click('.bf-sl-menu-it', 'BACKUP')`);
-            if (await c.H(`wait('.bf-sl-dock .bf-sl-bk', 4000)`)) {
-              await c.sleep(700);
-              await c.shoot('stage-sl-backup', ['.bf-sl-dock-head', '.bf-sl-dock .bf-sl-bk'], { padB: 24 });
-            } else console.log('  ! painel de BACKUP nao abriu');
-          } else console.log('  ! menu ⋯ do editor ausente');
-        } else console.log('  ! ficha da musica nao abriu');
-        // fecha o editor (ESC volta um nível; no 1º nível, fecha)
-        for (let k = 0; k < 4 && await c.ev(`!!document.querySelector('.bf-sl-dock')`); k++) { await c.key('Escape'); await c.sleep(500); }
+        await c.sleep(700);
+        await setl('.bf-sl-studio', 'stage-sl-parte', null);
+        await c.H(`click('.bf-sl-st-songbtn')`);
+        await setl('.bf-sl-dock .bf-sl-sec.is-sheet', 'stage-sl-editor', ['.bf-sl-dock-head', '.bf-sl-dock .bf-sl-sec.is-sheet']);
+        await c.key('Escape'); await c.sleep(500);
+        await setl('.bf-sl-dock .bf-sl-sec.is-setlist', 'stage-sl-lista', null);
+        // BACKUP: no menu ⋯ do 1º nível do editor
+        await c.key('Escape'); await c.sleep(600);
+        if (await c.H(`click('.bf-sl-dock-head .is-more')`) && await c.H(`wait('.bf-sl-menu', 3000)`)) {
+          await c.sleep(300); await c.H(`click('.bf-sl-menu-it', 'BACKUP')`);
+          await setl('.bf-sl-dock .bf-sl-bk', 'stage-sl-backup', ['.bf-sl-dock-head', '.bf-sl-dock .bf-sl-bk']);
+        } else console.log('  ! menu ⋯ do editor ausente');
+        for (let k = 0; k < 5 && await c.ev(`!!document.querySelector('.bf-sl-dock, .bf-sl-studio')`); k++) { await c.key('Escape'); await c.sleep(500); }
       } else console.log('  ! EDITAR ausente no cabeçalho da musica');
       // configurações do palco, categoria SETLIST (a 6ª do trilho)
       await showBar();
@@ -860,27 +925,26 @@ const STEPS = [
         await c.shoot('stage-set-sl', '.bf-stage');
         await c.key('Escape'); await c.sleep(500);
       }
-      // assistente NOVA MÚSICA: EDITAR SETLIST › ADICIONAR MÚSICA; nome, CIFRAS,
-      // tom G e o passo das PARTES (já montadas pelo modelo)
-      await showBar();
-      if (await c.H(`click('.bf-stage-pill', 'EDITAR SETLIST', true)`) && await c.H(`wait('.bf-sl-dock .bf-sl-addsong', 5000)`)) {
-        await c.sleep(400);
-        await c.H(`click('.bf-sl-addsong')`);
-        if (await c.H(`wait('.bf-sl-wz #bf-sl-wz-name', 4000)`)) {
-          await c.ev(`(function(){ var e=document.getElementById('bf-sl-wz-name'); if(e) e.focus(); return 1; })()`);
-          await c.cdp.send('Input.insertText', { text: 'Luz da Manhã' }); await c.sleep(400);
-          await c.H(`click('.bf-sl-wz-next')`); await c.H(`wait('.bf-sl-wz-choices', 3000)`); await c.sleep(400);
-          await c.H(`click('.bf-sl-wz-next')`); await c.H(`wait('.bf-sl-keys', 3000)`); await c.sleep(400);
-          await c.H(`click('.bf-sl-key', 'G')`); await c.sleep(300);
-          await c.H(`click('.bf-sl-wz-foot2 .bf-sl-btn.is-primary')`);
-          if (await c.H(`wait('.bf-sl-wz-rows', 3000)`)) {
-            await c.sleep(700);
-            await c.shoot('stage-sl-wizard', '.bf-sl-wz-card', { pad: 12 });
-          } else console.log('  ! passo das PARTES do assistente nao abriu');
-          await c.H(`click('.bf-sl-wz-head .bf-sl-x:last-child')`); await c.sleep(500);
-        } else console.log('  ! assistente NOVA MUSICA nao abriu');
-        for (let k = 0; k < 4 && await c.ev(`!!document.querySelector('.bf-sl-dock')`); k++) { await c.key('Escape'); await c.sleep(500); }
-      } else console.log('  ! EDITAR SETLIST ausente na barra');
+      // NOVA MÚSICA (☰ › CRIAR MÚSICA): abre direto no Editor da música, com um
+      // bloco vazio. O print mostra o nome, o tom e o primeiro VERSO escritos.
+      // Fica por ÚLTIMO: cria uma música no banco do navegador da captura.
+      if ((!ONLY.length || ONLY.includes('stage-sl-nova')) && await c.H(`click('.bf-sl-qm-b')`)) {
+        await c.sleep(400); await c.H(`click('.bf-sl-qm-list button', 'CRIAR MÚSICA')`);
+        if (await c.H(`wait('.bf-sl-studio .bf-sl-st-name', 5000)`)) {
+          await c.sleep(600);
+          await c.ev(`(function(){ var e=document.querySelector('.bf-sl-st-name'); e.focus(); e.select(); return 1; })()`);
+          await c.cdp.send('Input.insertText', { text: 'Luz da Manhã' }); await c.sleep(300);
+          await c.ev(`(function(){ document.activeElement.blur(); return 1; })()`); await c.sleep(500);
+          await c.H(`click('.bf-sl-st-key')`); await c.sleep(600); await c.H(`click('.bf-sl-key', 'G')`); await c.sleep(400); await c.H(`click('.bf-sl-pp .bf-sl-btn.is-primary, .bf-sl-btn.is-primary', 'PRONTO')`); await c.sleep(700);
+          await c.H(`click('.bf-sl-st-seg [role=radio]', 'TEXTO')`); await c.sleep(500);
+          await c.ev(`(function(){ var e=document.getElementById('bf-sl-st-text'); if(e) e.focus(); return !!e; })()`);
+          await c.cdp.send('Input.insertText', { text: 'G              D\nAbre a janela, deixa o sol entrar\nEm             C\nTem um dia novo querendo começar' });
+          await c.sleep(700);
+          await c.H(`click('.bf-sl-st-seg [role=radio]', 'LINHAS')`); await c.sleep(900);
+          await c.shoot('stage-sl-nova', null, { full: true });
+        } else console.log('  ! Editor da musica (nova) nao abriu');
+        for (let k = 0; k < 5 && await c.ev(`!!document.querySelector('.bf-sl-dock, .bf-sl-studio')`); k++) { await c.key('Escape'); await c.sleep(500); }
+      }
       await c.key('Escape'); await c.sleep(500);
     } },
   // Os comandos de setlist na CHAMADA DE PRESETS (CONFIGURAÇÕES › BANCOS):
@@ -970,7 +1034,7 @@ const STEPS = [
   { name: 'CONEXÃO', ids: ['connect-popup', 'tabbar-offline'],
     async run(c) {
       await c.open('desk', '&__x=1');
-      await c.cdp.send('Page.navigate', { url: 'http://127.0.0.1:8931/index.html?api=' + encodeURIComponent('http://127.0.0.1:8999') });
+      await c.cdp.send('Page.navigate', { url: 'http://127.0.0.1:' + PORT + '/index.html?api=' + encodeURIComponent('http://127.0.0.1:8999') });
       await c.sleep(2500);
       await c.ev(PAGE_HELPERS);
       await c.ev(`(function(){ var s=document.getElementById('mn-cap-css'); if(!s){ s=document.createElement('style'); s.id='mn-cap-css'; document.head.appendChild(s);} s.textContent=${JSON.stringify(CAPTURE_CSS)}; return 1; })()`);
@@ -1031,9 +1095,104 @@ const STEPS = [
       await c.mockSet('pedal_name=');
       await c.setSwNums('A1', { 1: 50, 2: 55, 3: 56, 4: 57, 5: 49, 6: 48 });
     } },
+  // ── telas que entraram depois da 15.x ──────────────────────────────
+  { name: 'AUTO CONFIG', ids: ['auto-config', 'auto-config-lista'],
+    async run(c) {
+      await c.open('desk'); await goLive(c);
+      if (!await c.H(`click('.bf-sw-auto-btn')`) || !await c.H(`wait('.bf-modal.bf-ac .bf-ac-bcard', 5000)`)) { console.log('  ! AUTO CONFIG nao abriu'); return; }
+      await c.sleep(600); await c.shoot('auto-config', '.bf-modal.bf-ac');
+      await c.H(`click('.bf-ac-bcard')`);
+      if (await c.H(`wait('.bf-ac-item', 5000)`)) { await c.sleep(500); await c.H(`click('.bf-ac-item:nth-child(3)')`); await c.sleep(400); await c.shoot('auto-config-lista', '.bf-modal.bf-ac'); }
+      else console.log('  ! lista do AUTO CONFIG nao abriu');
+    } },
+  { name: 'FOCO', ids: ['foco-preset', 'foco-live'],
+    async run(c) {
+      await c.open('desk');
+      const go = async (id, key) => {
+        if (!await c.H(`click('.bf-mode-auto')`) || !await c.H(`wait('.bf-modal.bf-ad', 5000)`)) { console.log('  ! FOCO nao abriu'); return; }
+        await c.sleep(2200); await c.press(key); await c.sleep(2600);
+        await c.shoot(id, '.bf-modal.bf-ad');
+        await c.key('Escape'); await c.sleep(700);
+      };
+      await go('foco-preset', 'sw2'); await goLive(c); await go('foco-live', 'sw3');
+    } },
+  { name: 'LISTA DE COMANDOS E SYSEX', ids: ['sw-roda', 'sw-sysex'],
+    async run(c) {
+      await c.setSw('A1', 2, { num: 152, ch: 1, sx: 'F0411000004F1210000012015DF7', sxo: 'F0411000004F1210000012005EF7' });
+      await c.open('desk'); await goLive(c);
+      if (await c.H(`click('button.bf-sw-cmd-field')`) && await c.H(`wait('.bf-studio-picker-modal', 5000)`)) {
+        await c.sleep(1200); await c.shoot('sw-roda', '.bf-studio-picker-modal'); await c.key('Escape'); await c.H(`click('.bf-studio-picker-modal-close')`); await c.sleep(500);
+      } else console.log('  ! roda do comando nao abriu');
+      await c.H(`click('.bf-bank-keys button:nth-child(2)')`); await c.sleep(900);
+      await c.shoot('sw-sysex', '.bf-bank-slot-center', { fit: '.bf-bank-slot-center' });
+    } },
+  { name: 'EDITORES · GT-1000 E AMPERO', ids: ['deved-gt1000', 'deved-ampero'],
+    async run(c) {
+      for (const sc of ['gt1000', 'ampero']) {
+        await c.scenario(sc); await c.open('desk');
+        if (!await c.H(`wait('.bf-np-shortcut.is-device', 15000)`)) { console.log('  ! atalho ausente: ' + sc); continue; }
+        await c.sleep(700);
+        await c.H(`click('.bf-np-shortcut.is-device')`);
+        if (await c.H(`wait('.bf-deved .bf-deved-lcd', 12000)`)) { await c.sleep(4500); await c.shoot('deved-' + sc, '.bf-modal.bf-deved'); }
+        else console.log('  ! editor nao abriu: ' + sc);
+        await c.key('Escape'); await c.sleep(500);
+      }
+    } },
+  { name: 'DESIGN MINIMALISTA', ids: ['preset-minimal', 'cfg-tela-mini'],
+    async run(c) {
+      await c.mockGlobal('min_ui=1&min_accent=6');
+      await c.open('desk'); await c.H(`wait('.bf-bank-slot-display .bf-dcfg-open', 8000)`); await c.sleep(900);
+      await c.H(`clickIn('.bf-bank-slot-display', 'button', 'LIVE')`); await c.sleep(900);
+      await c.shoot('preset-minimal', '.bf-bank-slot-display', { fit: '.bf-bank-slot-display' });
+      if (await settingsOpen(c, 'TELA')) { await c.sleep(700);
+        const card = await c.H(`markCard('DESIGN MINIMALISTA', 'mini')`);
+        if (card) await c.shoot('cfg-tela-mini', card, { tall: true }); else console.log('  ! card DESIGN MINIMALISTA ausente'); }
+    } },
+  { name: 'MENUS NOVOS', ids: ['preset-lote', 'cfg-busca', 'cfg-notas', 'pedal-popup', 'host-avancado'],
+    async run(c) {
+      await c.open('desk'); await c.H(`wait('.bf-np-shortcut.is-device', 15000)`);
+      if (await c.H(`click('.bf-tabbar-plus')`) && await c.H(`wait('.bf-tabbar-plus-menu', 4000)`)) {
+        await c.H(`clickIn('.bf-tabbar-plus-menu', 'button', 'SUBSTITUIR CANAL')`);
+        if (await c.H(`wait('.bf-modal.bf-bop', 4000)`)) { await c.sleep(600); await c.shoot('preset-lote', '.bf-modal.bf-bop'); await c.key('Escape'); await c.H(`click('.bf-bop .bf-modal-close')`); await c.sleep(500); }
+      }
+      await c.H(`click('.bf-nav-settings')`); await c.H(`wait('.bf-settings-popup', 4000)`);
+      await c.ev(`(function(){ var i=document.querySelector('.bf-settings-search input'); if(i) i.focus(); return 1; })()`);
+      await c.cdp.send('Input.insertText', { text: 'canal' }); await c.sleep(900);
+      await c.shoot('cfg-busca', '.bf-settings-popup'); await c.H(`click('.bf-settings-close')`); await c.sleep(400);
+      if (await settingsOpen(c, 'ATUALIZAR')) { await c.sleep(2500);
+        await c.H(`click('.bf-upc-btn.is-notes')`);
+        if (await c.H(`wait('.bf-modal.bf-rn', 5000)`)) { await c.sleep(2500); await c.shoot('cfg-notas', '.bf-modal.bf-rn'); await c.key('Escape'); await c.sleep(500); } }
+      if (await settingsOpen(c, 'HOST') && await settingsTab(c, 'APARELHOS')) {
+        await c.H(`clickIn('.bf-content', 'button', 'AVANÇADO')`);
+        if (await c.H(`wait('dialog[open]', 5000)`)) { await c.sleep(2500); await c.shoot('host-avancado', 'dialog[open]'); await c.key('Escape'); }
+      }
+      await c.mockGlobal('match_mode=0&match_channel_0=0'); await c.open('desk');
+      if (await c.H(`wait('.bf-modal.bf-fp', 9000)`)) { await c.sleep(600); await c.shoot('pedal-popup', '.bf-modal.bf-fp'); }
+      else console.log('  ! popup SELECIONE O PEDAL nao abriu');
+      await c.mockGlobal('match_mode=6&match_channel_0=6');
+    } },
+  { name: 'ATUALIZADOR ONLINE', ids: ['upd-host', 'upd-identificada', 'upd-gravar', 'upd-pronto'],
+    async run(c) {
+      if (theme_isLight(c)) return;   // a página só tem tema escuro
+      await c.setVP('desk');
+      await c.cdp.send('Page.navigate', { url: 'http://127.0.0.1:' + PORT + '/__upd/index.html?demo=hostonly' });
+      await c.sleep(2500); await c.ev(PAGE_HELPERS);
+      await c.shoot('upd-host', null, { full: true });
+      await c.cdp.send('Page.navigate', { url: 'http://127.0.0.1:' + PORT + '/__upd/index.html?demo=1' });
+      const until = async (js, ms) => { const t0 = Date.now(); while (Date.now() - t0 < ms) { if (await c.ev(js)) return true; await c.sleep(120); } return false; };
+      const mode = (m) => `document.documentElement.dataset.mode === '${m}' || (document.querySelector('[data-mode]')||{dataset:{}}).dataset.mode === '${m}'`;
+      await c.sleep(1500); await c.ev(PAGE_HELPERS);
+      if (!await until(mode('ready'), 15000)) { console.log('  ! demo nao identificou'); return; }
+      await c.sleep(1200); await c.shoot('upd-identificada', null, { full: true });
+      await c.ev(`(function(){ var b=[...document.querySelectorAll('.actions-main button, .actions button')].find(function(x){ return /atualizar/i.test(x.innerText); }); if(b) b.click(); return !!b; })()`);
+      if (await until(`(function(){ var m=document.querySelector('.mem'); return !!m && /[4-7][0-9]/.test(m.innerText); })()`, 40000)) await c.shoot('upd-gravar', null, { full: true });
+      else console.log('  ! gravacao nao apareceu');
+      if (await until(mode('done'), 60000)) { await c.sleep(1200); await c.shoot('upd-pronto', null, { full: true }); }
+    } },
   { name: 'CONFIGURAÇÕES', ids: ['cfg-menu', 'cfg-atualizar-host', ...SETTINGS.map((s) => s[1]), ...SETTINGS_CARDS.map((s) => s[3])],
     async run(c) {
       await c.scenario('default');
+      // PERFIS de exemplo só aparecem na aba PERFIS (cfg-perfis)
       await c.open('desk');
       await c.H(`wait('.bf-np-shortcut.is-device', 15000)`);
       await c.H(`click('.bf-nav-settings')`);
@@ -1042,10 +1201,12 @@ const STEPS = [
       await c.H(`click('.bf-settings-close')`); await c.sleep(300);
       for (const [name, id, tab] of SETTINGS) {
         if (ONLY.length && !ONLY.includes(id) && !(id === 'cfg-atualizar' && ONLY.includes('cfg-atualizar-host'))) continue;
+        if (id === 'cfg-perfis') { await c.mockGlobal(PROFILES_DEMO); await c.open('desk'); await c.H(`wait('.bf-np-shortcut', 9000)`); }
         if (!await settingsOpen(c, name)) { console.log('  ! opcao ausente: ' + name); continue; }
         await c.sleep(900);
         if (!await settingsTab(c, tab)) { console.log('  ! aba ausente: ' + name + ' › ' + tab); continue; }
         await c.shoot(id, '.bf-content', { children: true, tall: true, pad: 14 });
+        if (id === 'cfg-perfis') { await c.mockGlobal('profiles=0'); await c.open('desk'); await c.H(`wait('.bf-np-shortcut', 9000)`); }
         if (id === 'cfg-atualizar' && (!ONLY.length || ONLY.includes('cfg-atualizar-host'))) {
           if (await c.H(`click('.bf-updx-tab', 'USB HOST')`) || await c.H(`click('.bf-updx-tab:nth-child(2)')`)) {
             await c.sleep(1500);
@@ -1069,4 +1230,4 @@ const STEPS = [
     } },
 ];
 
-main().catch((e) => { console.error(e); process.exit(1); });
+(THEMES.length > 1 ? runBoth() : main()).catch((e) => { console.error(e); process.exit(1); });

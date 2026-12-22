@@ -1,0 +1,260 @@
+/* BFMiDi · Manual — tokens do Design System BFX (tema escuro e claro).
+   CÓPIA dos blocos de tokens de DESIGN_SYSTEM/bfx.css: mude lá e copie de novo. */
+/* ═══ BFX · TOKENS · tema escuro (padrão) ═══════════════════════════ */
+:root {
+  color-scheme: dark;
+
+  /* Destaque (azul) */
+  --bfx-accent:      #3BA0F2;
+  --bfx-accent-2:    #62B6F6;
+  --bfx-accent-ink:  #8CC8F8;   /* azul para TEXTO pequeno */
+  --bfx-accent-grad: linear-gradient(180deg, #74C0FA 0%, #3B9CF0 44%, #1F72CC 100%);   /* azul cheio: só o botão central da barra */
+  --bfx-accent-lift: inset 0 1px 0 rgba(255,255,255,.55), inset 0 -1px 0 rgba(4,24,60,.40), 0 1px 2px rgba(0,0,0,.45), 0 0 14px -6px rgba(59,160,242,.32), 0 10px 20px -12px rgba(31,116,204,.50);
+  --bfx-accent-chip: inset 0 1px 0 rgba(255,255,255,.48), inset 0 -1px 0 rgba(4,24,60,.35), 0 1px 2px rgba(0,0,0,.40), 0 0 12px -6px rgba(59,160,242,.28), 0 8px 16px -12px rgba(31,116,204,.45);
+  --bfx-action:      linear-gradient(180deg, #318CE2 0%, #1D6CC0 52%, #155496 100%);   /* botão com texto branco: ~5:1 na faixa do texto */
+  --bfx-action-lift: inset 0 1px 0 rgba(255,255,255,.22), 0 6px 16px -8px rgba(23,90,160,.65);
+  --bfx-hero:        linear-gradient(120deg, #3A93E6 0%, #1F72C6 55%, #175AA0 100%);
+  --bfx-hero-shadow: inset 0 1px 0 rgba(255,255,255,.55), inset 0 0 0 1px rgba(255,255,255,.09), inset 0 -26px 36px -22px rgba(4,26,70,.70), 0 1px 2px rgba(0,0,0,.45), 0 0 20px -8px rgba(59,160,242,.30), 0 12px 24px -16px rgba(31,116,204,.52);
+  --bfx-home-shadow: inset 0 1px 0 rgba(255,255,255,.60), inset 0 -1px 0 rgba(4,24,60,.40), 0 1px 2px rgba(0,0,0,.50), 0 0 16px -4px rgba(59,160,242,.38), 0 9px 18px -10px rgba(31,116,204,.52);   /* botão central da barra */
+  --bfx-on-accent:   #FFFFFF;
+
+  /* Fundo: quase preto, com um refletor azul vindo de cima e grão fino */
+  --bfx-bg-solid: #0E1116;
+  --bfx-bg:       radial-gradient(120% 82% at 50% -14%, #22304A 0%, #171C26 40%, #0E1116 100%);
+  --bfx-ambient:
+    radial-gradient(64% 52% at 50% -14%, rgba(59,160,242,.22) 0%, rgba(59,160,242,.07) 46%, transparent 74%),
+    radial-gradient(44% 60% at 6% 34%, rgba(59,160,242,.085) 0%, transparent 70%),
+    radial-gradient(120% 78% at 50% 122%, rgba(0,0,0,.62) 0%, transparent 62%);
+  --bfx-grain: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='180' height='180'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.85' numOctaves='2' stitchTiles='stitch'/%3E%3CfeColorMatrix values='0 0 0 0 1 0 0 0 0 1 0 0 0 0 1 0 0 0 .075 0'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E");   /* pontos brancos a 7,5% */
+
+  /* Superfícies (a luz vem de cima: todo degradê é de cima para baixo) */
+  --bfx-glass:        linear-gradient(180deg, rgba(190,215,255,.15) 0%, rgba(255,255,255,.05) 100%);
+  --bfx-card:         linear-gradient(180deg, rgba(190,215,255,.115) 0%, rgba(190,215,255,.045) 26%, rgba(255,255,255,.028) 100%), rgba(16,20,28,.42);
+  --bfx-modal:        linear-gradient(162deg, rgba(62,66,74,.92) 0%, rgba(46,49,56,.94) 55%, rgba(40,43,49,.95) 100%);
+  --bfx-raised:       linear-gradient(180deg, rgba(200,222,255,.105) 0%, rgba(255,255,255,.036) 100%);
+  --bfx-raised-hover: linear-gradient(180deg, rgba(200,222,255,.16) 0%, rgba(255,255,255,.06) 100%);
+  --bfx-raised-press: linear-gradient(180deg, rgba(200,222,255,.06) 0%, rgba(255,255,255,.022) 100%);
+  --bfx-disc:         linear-gradient(180deg, rgba(200,222,255,.17) 0%, rgba(255,255,255,.065) 100%);
+  --bfx-seg-on:       linear-gradient(180deg, rgba(200,222,255,.22) 0%, rgba(255,255,255,.09) 100%);
+  --bfx-well:         linear-gradient(180deg, rgba(0,2,5,.56) 0%, rgba(0,2,5,.38) 100%);
+  --bfx-well-deep:    linear-gradient(180deg, rgba(0,2,5,.64) 0%, rgba(0,2,5,.44) 100%);
+  --bfx-sub:          linear-gradient(180deg, rgba(0,2,5,.40) 0%, rgba(0,2,5,.26) 100%);
+  --bfx-pill-dark:    linear-gradient(180deg, rgba(0,2,5,.62) 0%, rgba(0,2,5,.44) 100%);
+  --bfx-pill-dark-ink:    #E9EBED;
+  --bfx-pill-dark-shadow: inset 0 0 0 1px rgba(255,255,255,.10), inset 0 2px 4px rgba(0,0,0,.62), inset 0 0 0 1px rgba(0,0,0,.26), 0 1px 0 rgba(200,225,255,.06);
+  --bfx-display:        linear-gradient(160deg, #14181D 0%, #0D1014 55%, #0A0D10 100%);
+  --bfx-display-ink:    #FFFFFF;
+  --bfx-display-edge:   rgba(255,255,255,.10);
+  --bfx-display-shadow: inset 0 1px 0 rgba(200,225,255,.14), inset 0 -1px 0 rgba(0,0,0,.50), inset 0 0 46px rgba(0,0,0,.60), inset 0 -30px 40px -30px rgba(59,160,242,.32), 0 1px 0 rgba(200,225,255,.07);
+  --bfx-display-glow:   0 0 22px rgba(120,185,255,.38), 0 0 2px rgba(255,255,255,.35);   /* text-shadow da letra grande */
+  --bfx-key:          linear-gradient(180deg, rgba(0,2,5,.62) 0%, rgba(0,2,5,.44) 100%);   /* tecla apagada */
+  --bfx-key-shadow:   inset 0 0 0 1px rgba(255,255,255,.10), inset 0 2px 4px rgba(0,0,0,.62), inset 0 0 0 1px rgba(0,0,0,.26), 0 1px 0 rgba(200,225,255,.06);
+  --bfx-tile:         linear-gradient(180deg, #30353B 0%, #22262B 100%);   /* tile do menu */
+  --bfx-tile-hover:   linear-gradient(180deg, #363C42 0%, #272B31 100%);
+  --bfx-tile-ink:     #F5F7F9;
+  --bfx-shadow-tile:  inset 0 0 0 1px rgba(255,255,255,.08), inset 0 1px 0 rgba(255,255,255,.05), 0 2px 5px rgba(0,0,0,.30);
+
+  /* Campo */
+  --bfx-field:        var(--bfx-well-deep);
+  --bfx-field-shadow: inset 0 0 0 1px rgba(255,255,255,.085), inset 0 2px 4px rgba(0,0,0,.65), inset 0 0 0 1px rgba(0,0,0,.26), 0 1px 0 rgba(200,225,255,.07);
+  --bfx-field-font:   400 14px/1 var(--bfx-font-mono);
+  --bfx-field-ink:    var(--bfx-text);
+  --bfx-search-bg:     rgba(0,0,0,.34);
+  --bfx-search-shadow: inset 0 0 0 1px rgba(255,255,255,.08), inset 0 2px 6px rgba(0,0,0,.22);
+
+  /* Texto */
+  --bfx-text:   #E9EBED;
+  --bfx-text-2: color-mix(in srgb, var(--bfx-text) 78%, transparent);
+  --bfx-lead:   color-mix(in srgb, var(--bfx-text) 74%, transparent);
+  --bfx-text-3: #8C9298;
+
+  /* Linhas */
+  --bfx-hair:       rgba(255,255,255,.12);
+  --bfx-hair-in:    rgba(255,255,255,.085);
+  --bfx-hair-hover: rgba(255,255,255,.20);
+  --bfx-edge:       rgba(255,255,255,.14);
+  --bfx-edge-glass: rgba(190,220,255,.24) rgba(170,205,255,.085) rgba(255,255,255,.03) rgba(170,205,255,.085);   /* border-color do card e da barra: cima, direita, baixo, esquerda */
+  --bfx-divider:    rgba(255,255,255,.09);
+
+  /* Relevo: levantada = filete no topo + sombra em camadas (contato, corpo, ambiente);
+     afundada = entalhe (sombra curta em cima, contorno escuro, filete de luz embaixo) */
+  --bfx-toplight:     inset 0 1px 0 rgba(255,255,255,.18);
+  --bfx-shadow-bar:   inset 0 1px 0 rgba(200,225,255,.30), inset 0 0 0 1px rgba(255,255,255,.025), inset 0 22px 30px -26px rgba(120,180,255,.30), 0 2px 4px rgba(0,0,0,.50), 0 16px 30px -14px rgba(0,0,0,.72), 0 50px 90px -30px rgba(0,0,0,.95), 0 30px 70px -34px rgba(59,160,242,.35);
+  --bfx-shadow-tabs:  inset 0 1px 0 rgba(200,225,255,.20), 0 1px 1px rgba(0,0,0,.50), 0 10px 18px -8px rgba(0,0,0,.62);
+  --bfx-shadow-card:  inset 0 1px 0 rgba(200,225,255,.24), inset 0 0 0 1px rgba(255,255,255,.02), inset 0 28px 40px -34px rgba(120,180,255,.22), 0 1px 2px rgba(0,0,0,.45), 0 14px 28px -14px rgba(0,0,0,.60), 0 44px 80px -34px rgba(0,0,0,.85);
+  --bfx-shadow-block: inset 0 1px 0 rgba(200,225,255,.17), inset 0 0 0 1px rgba(255,255,255,.026), 0 1px 1px rgba(0,0,0,.50), 0 8px 14px -6px rgba(0,0,0,.62);
+  --bfx-shadow-well:  inset 0 2px 4px rgba(0,0,0,.65), inset 0 0 0 1px rgba(0,0,0,.26), 0 1px 0 rgba(200,225,255,.07);
+  --bfx-shadow-sub:   inset 0 2px 4px rgba(0,0,0,.50), inset 0 0 0 1px rgba(0,0,0,.20), 0 1px 0 rgba(200,225,255,.055);
+  --bfx-shadow-seg:   inset 0 1px 0 rgba(200,225,255,.30), inset 0 0 0 1px rgba(255,255,255,.06), 0 1px 1px rgba(0,0,0,.50), 0 8px 14px -6px rgba(0,0,0,.66);
+  --bfx-shadow-modal: inset 0 1px 0 rgba(200,225,255,.20), 0 0 0 1px rgba(0,0,0,.45), 0 2px 6px rgba(0,0,0,.40), 0 28px 56px -20px rgba(0,0,0,.70), 0 70px 140px -40px rgba(0,0,0,.90), 0 40px 110px -50px rgba(59,160,242,.40);
+  --bfx-blur:         blur(30px) saturate(185%);
+  --bfx-modal-filter: blur(24px) saturate(140%);
+  --bfx-veil:         rgba(4,6,10,.74);
+  --bfx-veil-filter:  blur(16px) saturate(110%);
+  --bfx-press:        brightness(.92);
+
+  /* Movimento: uma curva só */
+  --bfx-ease: cubic-bezier(.2, .7, .2, 1);
+
+  /* Chave liga/desliga */
+  --bfx-toggle-on:        linear-gradient(180deg, var(--bfx-accent-2) 0%, var(--bfx-accent) 100%);
+  --bfx-toggle-on-shadow: inset 0 1px 0 rgba(255,255,255,.22), 0 0 10px -3px color-mix(in srgb, var(--bfx-accent) 40%, transparent);
+  --bfx-toggle-off:       var(--bfx-well);
+  --bfx-toggle-edge:      rgba(255,255,255,.42);
+  --bfx-knob:             linear-gradient(180deg, #FFFFFF 0%, #EEF1F4 100%);
+  --bfx-knob-shadow:      0 2px 5px rgba(0,0,0,.40);
+
+  /* Estado */
+  --bfx-ok:   #3ADC62;
+  --bfx-warn: #F5B544;
+  --bfx-err:  #FF7A72;
+  --bfx-info: #8CC0FF;
+  --bfx-off:  color-mix(in srgb, var(--bfx-text) 60%, transparent);
+  --bfx-select:      #3BA0F2;   /* igual ao destaque desde 01/nov/2026 */
+  --bfx-select-glow: rgba(59,160,242,.50);
+  --bfx-danger:      linear-gradient(180deg, #8F2723 0%, #571716 100%);
+  --bfx-danger-ring: rgba(255,92,80,.62);
+
+  /* Aceso (escolhido OU ligado): peça iluminada por trás. Luz azul descendo do
+     topo + aro de 1 px + um pouco de luz vazando em volta e embaixo (a luz de
+     FORA é discreta de propósito: forte, ela borra as peças vizinhas) */
+  --bfx-lit:        radial-gradient(130% 95% at 50% 0%, color-mix(in srgb, var(--bfx-select) 48%, transparent) 0%, color-mix(in srgb, var(--bfx-select) 15%, transparent) 60%, color-mix(in srgb, var(--bfx-select) 8%, transparent) 100%), var(--bfx-raised);
+  --bfx-lit-shadow: inset 0 0 0 1px color-mix(in srgb, var(--bfx-select) 78%, #fff), inset 0 1px 0 1px rgba(255,255,255,.30), inset 0 -12px 18px -14px color-mix(in srgb, var(--bfx-select) 70%, transparent), 0 0 0 1px color-mix(in srgb, var(--bfx-select) 16%, transparent), 0 0 14px -5px color-mix(in srgb, var(--bfx-select) 34%, transparent), 0 10px 18px -14px color-mix(in srgb, var(--bfx-select) 48%, transparent);
+  --bfx-lit-ink:    #BFE0FC;
+  --bfx-lit-glow:   0 0 14px color-mix(in srgb, var(--bfx-select) 75%, transparent);   /* text-shadow do texto aceso */
+
+  /* Aro que respira em volta do campo que espera ação */
+  --bfx-pulse-ring: 0 0 0 1px color-mix(in srgb, var(--bfx-select) 92%, #fff), 0 0 0 4px color-mix(in srgb, var(--bfx-select) 20%, transparent), 0 0 30px -2px color-mix(in srgb, var(--bfx-select) 60%, transparent), 0 14px 30px -10px color-mix(in srgb, var(--bfx-select) 75%, transparent);
+
+  /* Famílias de dado: comando em azul, atributo em neutro */
+  --bfx-tag-pc:   linear-gradient(180deg, #5B96FF 0%, #2F6DF0 100%);
+  --bfx-tag-cc:   linear-gradient(180deg, #4DAAF5 0%, #1F74CC 100%);
+  --bfx-tag-attr: linear-gradient(180deg, #6E7A8A 0%, #4C5664 100%);   /* CANAL, VALOR */
+
+  /* Foco */
+  --bfx-ring: var(--bfx-accent);
+
+  /* Raios */
+  --bfx-r-modal: 30px;  --bfx-r-card: 28px;  --bfx-r-bar: 24px;  --bfx-r-rail: 22px;
+  --bfx-r-sub: 20px;    --bfx-r-block: 18px; --bfx-r-field: 18px; --bfx-r-seg: 17px;
+  --bfx-r-btn: 16px;    --bfx-r-chip: 14px;  --bfx-r-sm: 12px;    --bfx-r-pill: 999px;
+
+  /* Letras */
+  --bfx-font:         -apple-system, BlinkMacSystemFont, "SF Pro Text", system-ui, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+  --bfx-font-display: -apple-system, BlinkMacSystemFont, "SF Pro Display", system-ui, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+  --bfx-font-mono:    ui-monospace, "SF Mono", Menlo, Consolas, "Roboto Mono", monospace;
+
+  /* Barra de rolagem */
+  --bfx-sb-thumb:       rgba(255,255,255,.16);
+  --bfx-sb-thumb-hover: rgba(255,255,255,.30);
+}
+
+/* ═══ BFX · TOKENS · tema claro ═════════════════════════════════════ */
+[data-theme="light"] {
+  color-scheme: light;
+
+  --bfx-accent:      #1A6FC0;
+  --bfx-accent-2:    #2F83D3;
+  --bfx-accent-ink:  #145A9E;
+  --bfx-accent-grad: linear-gradient(180deg, #4E9FE8 0%, #2079CC 48%, #1763AE 100%);
+  --bfx-accent-lift: inset 0 1px 0 rgba(255,255,255,.55), inset 0 -1px 0 rgba(4,24,60,.30), 0 1px 2px rgba(20,40,80,.28), 0 0 12px -6px rgba(26,111,192,.28), 0 9px 18px -12px rgba(26,111,192,.40);
+  --bfx-accent-chip: inset 0 1px 0 rgba(255,255,255,.50), inset 0 -1px 0 rgba(4,24,60,.26), 0 1px 2px rgba(20,40,80,.24), 0 0 10px -6px rgba(26,111,192,.24), 0 8px 15px -12px rgba(26,111,192,.34);
+  --bfx-action:      linear-gradient(180deg, #2377CA 0%, #1B66B2 52%, #155390 100%);   /* branco a 4,6:1 ou mais em toda a altura */
+  --bfx-hero-shadow: inset 0 1px 0 rgba(255,255,255,.55), inset 0 0 0 1px rgba(255,255,255,.10), inset 0 -26px 36px -22px rgba(4,26,70,.50), 0 1px 2px rgba(20,40,80,.30), 0 0 18px -8px rgba(26,111,192,.27), 0 11px 22px -16px rgba(26,111,192,.45);
+  --bfx-home-shadow: inset 0 1px 0 rgba(255,255,255,.60), inset 0 -1px 0 rgba(4,24,60,.30), 0 1px 2px rgba(20,40,80,.30), 0 0 14px -4px rgba(26,111,192,.32), 0 8px 16px -10px rgba(26,111,192,.42);
+
+  /* Fundo: cinza-azulado, com o refletor AZUL (um branco apagava a borda dos cards) */
+  --bfx-bg-solid: #CCD4DF;
+  --bfx-bg:       linear-gradient(180deg, #D2DBEA 0%, #CCD4DF 44%, #B7C2D1 100%);
+  --bfx-ambient:
+    radial-gradient(64% 52% at 50% -14%, rgba(74,134,214,.44) 0%, rgba(74,134,214,.15) 46%, transparent 74%),
+    radial-gradient(44% 60% at 6% 34%, rgba(59,140,230,.16) 0%, transparent 70%),
+    radial-gradient(120% 78% at 50% 122%, rgba(40,66,110,.40) 0%, transparent 62%);
+  --bfx-grain: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='180' height='180'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.85' numOctaves='2' stitchTiles='stitch'/%3E%3CfeColorMatrix values='0 0 0 0 .1 0 0 0 0 .14 0 0 0 0 .22 0 0 0 .07 0'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E");   /* no claro o grão é ESCURO, a 7% */
+
+  --bfx-glass:        linear-gradient(180deg, rgba(255,255,255,.64) 0%, rgba(244,248,253,.30) 100%);
+  --bfx-card:         linear-gradient(180deg, rgba(255,255,255,.84) 0%, rgba(248,251,255,.60) 28%, rgba(240,245,252,.50) 100%);
+  --bfx-modal:        linear-gradient(162deg, rgba(255,255,255,.90) 0%, rgba(244,247,251,.86) 55%, rgba(236,240,246,.90) 100%);
+  --bfx-raised:       linear-gradient(180deg, rgba(255,255,255,.96) 0%, rgba(243,247,252,.70) 100%);
+  --bfx-raised-hover: linear-gradient(180deg, #FFFFFF 0%, rgba(250,252,254,.88) 100%);
+  --bfx-raised-press: linear-gradient(180deg, rgba(255,255,255,.70) 0%, rgba(238,243,249,.50) 100%);
+  --bfx-disc:         linear-gradient(180deg, rgba(255,255,255,.98) 0%, rgba(240,245,251,.78) 100%);
+  --bfx-seg-on:       linear-gradient(180deg, #FFFFFF 0%, #F0F4F9 100%);
+  --bfx-well:         linear-gradient(180deg, rgba(22,34,54,.12) 0%, rgba(22,34,54,.055) 100%);
+  --bfx-well-deep:    linear-gradient(180deg, rgba(22,34,54,.165) 0%, rgba(22,34,54,.08) 100%);
+  --bfx-sub:          linear-gradient(180deg, rgba(22,34,54,.075) 0%, rgba(22,34,54,.03) 100%);
+  --bfx-pill-dark:    linear-gradient(180deg, #FFFFFF 0%, #EEF2F6 100%);   /* CLARA no claro: escura, lia como "acesa" */
+  --bfx-pill-dark-ink:    #2F3640;
+  --bfx-pill-dark-shadow: inset 0 0 0 1px rgba(20,24,32,.10), 0 6px 14px -10px rgba(24,31,42,.30);
+  --bfx-display:        linear-gradient(180deg, #FFFFFF 0%, #EAEFF5 100%);
+  --bfx-display-ink:    #2F3640;
+  --bfx-display-edge:   color-mix(in srgb, var(--bfx-accent) 70%, transparent);
+  --bfx-display-shadow: inset 0 1px 0 #FFFFFF, inset 0 0 0 1px rgba(255,255,255,.50), inset 0 -30px 40px -30px rgba(26,111,192,.20), 0 1px 1px rgba(24,31,42,.12), 0 8px 16px -8px rgba(30,45,75,.30);
+  --bfx-display-glow:   0 1px 0 rgba(255,255,255,.95);
+  --bfx-key:          linear-gradient(180deg, #FBFCFD 0%, #ECEFF4 100%);   /* levantada no claro */
+  --bfx-key-shadow:   inset 0 0 0 1px rgba(22,30,42,.08), inset 0 1px 0 #FFFFFF, 0 6px 14px -8px rgba(25,31,42,.35);
+  --bfx-tile:         linear-gradient(180deg, #FFFFFF 0%, #ECEFF2 100%);
+  --bfx-tile-hover:   linear-gradient(180deg, #FFFFFF 0%, #E4E8EC 100%);
+  --bfx-tile-ink:     #2F3640;
+  --bfx-shadow-tile:  inset 0 0 0 1px rgba(20,24,30,.09), inset 0 1px 0 rgba(255,255,255,.90), 0 2px 5px rgba(20,24,30,.10);
+
+  --bfx-field:        linear-gradient(180deg, #EEF1F5 0%, #E2E7ED 100%);
+  --bfx-field-shadow: inset 0 1px 2px rgba(25,31,42,.10), inset 0 0 0 1px rgba(25,31,42,.10);
+  --bfx-field-font:   800 17px/1 var(--bfx-font);
+  --bfx-field-ink:    #2F3640;
+  --bfx-search-bg:     #FFFFFF;
+  --bfx-search-shadow: inset 0 0 0 1px rgba(20,24,30,.10), inset 0 2px 6px rgba(20,24,30,.06);
+
+  --bfx-text:   #2F3640;   /* grafite, ~11:1 sobre o card (preto puro pesava) */
+  --bfx-text-2: color-mix(in srgb, var(--bfx-text) 78%, transparent);
+  --bfx-lead:   color-mix(in srgb, var(--bfx-text) 76%, transparent);
+  --bfx-text-3: rgba(47,54,64,.76);
+
+  --bfx-hair:       rgba(24,31,42,.11);
+  --bfx-hair-in:    rgba(24,31,42,.09);
+  --bfx-hair-hover: rgba(24,31,42,.24);
+  --bfx-edge:       rgba(22,30,42,.12);
+  --bfx-edge-glass: rgba(255,255,255,.96) rgba(40,60,90,.085) rgba(40,60,90,.17) rgba(40,60,90,.085);   /* branca em cima, escurece embaixo */
+  --bfx-divider:    rgba(24,31,42,.12);
+
+  /* Relevo no claro: as sombras são AZULADAS (não cinza) e o poço ganha o filete BRANCO embaixo */
+  --bfx-toplight:     inset 0 1px 0 rgba(255,255,255,.95);
+  --bfx-shadow-bar:   inset 0 1px 0 #FFFFFF, inset 0 0 0 1px rgba(255,255,255,.45), 0 1px 2px rgba(24,31,42,.10), 0 14px 26px -14px rgba(30,45,75,.34), 0 44px 80px -30px rgba(30,50,90,.50), 0 28px 64px -34px rgba(26,111,192,.34);
+  --bfx-shadow-tabs:  inset 0 1px 0 #FFFFFF, 0 1px 1px rgba(24,31,42,.11), 0 9px 16px -8px rgba(30,45,75,.30);
+  --bfx-shadow-card:  inset 0 1px 0 #FFFFFF, inset 0 0 0 1px rgba(255,255,255,.40), 0 1px 2px rgba(24,31,42,.08), 0 12px 24px -14px rgba(30,45,75,.26), 0 40px 70px -34px rgba(30,50,90,.42);
+  --bfx-shadow-block: inset 0 1px 0 #FFFFFF, inset 0 0 0 1px rgba(255,255,255,.45), 0 1px 1px rgba(24,31,42,.11), 0 7px 12px -6px rgba(30,45,75,.26);
+  --bfx-shadow-well:  inset 0 1px 2px rgba(24,34,54,.20), inset 0 0 0 1px rgba(24,34,54,.05), 0 1px 0 rgba(255,255,255,.90);
+  --bfx-shadow-sub:   inset 0 1px 2px rgba(24,34,54,.13), inset 0 0 0 1px rgba(24,34,54,.04), 0 1px 0 rgba(255,255,255,.85);
+  --bfx-shadow-seg:   inset 0 1px 0 #FFFFFF, inset 0 0 0 1px rgba(24,31,42,.07), 0 1px 1px rgba(24,31,42,.13), 0 7px 12px -6px rgba(30,45,75,.32);
+  --bfx-shadow-modal: inset 0 1px 0 #FFFFFF, 0 0 0 1px rgba(24,31,42,.08), 0 2px 6px rgba(24,31,42,.10), 0 26px 52px -20px rgba(30,45,75,.36), 0 70px 130px -40px rgba(30,50,90,.50), 0 40px 100px -50px rgba(26,111,192,.30);
+  --bfx-veil:  rgba(26,34,48,.34);
+  --bfx-press: brightness(.96);
+
+  --bfx-toggle-on:        linear-gradient(180deg, var(--bfx-accent-2) 0%, var(--bfx-accent) 100%);
+  --bfx-toggle-on-shadow: inset 0 1px 0 rgba(255,255,255,.25), 0 4px 10px -6px color-mix(in srgb, var(--bfx-accent) 45%, transparent);
+  --bfx-toggle-off:       linear-gradient(180deg, rgba(22,30,42,.16) 0%, rgba(22,30,42,.10) 100%);
+  --bfx-toggle-edge:      rgba(24,31,42,.55);
+  --bfx-knob-shadow:      0 2px 5px rgba(24,31,42,.28);
+
+  --bfx-ok:   #15703A;
+  --bfx-warn: #8A5000;
+  --bfx-err:  #B42318;
+  --bfx-info: #1D5FA8;
+  --bfx-off:  color-mix(in srgb, var(--bfx-text) 62%, transparent);
+  --bfx-select:      #1A6FC0;
+  --bfx-select-glow: rgba(26,111,192,.38);
+
+  /* Aceso no claro: azul bem claro e OPACO, iluminado por cima, com aro de 1 px */
+  --bfx-lit:        radial-gradient(130% 95% at 50% 0%, color-mix(in srgb, var(--bfx-select) 30%, #fff) 0%, color-mix(in srgb, var(--bfx-select) 13%, #fff) 60%, color-mix(in srgb, var(--bfx-select) 8%, #fff) 100%);
+  --bfx-lit-shadow: inset 0 0 0 1px var(--bfx-select), inset 0 1px 0 1px rgba(255,255,255,.80), inset 0 -12px 18px -14px color-mix(in srgb, var(--bfx-select) 34%, transparent), 0 0 0 3px color-mix(in srgb, var(--bfx-select) 10%, transparent), 0 0 12px -4px color-mix(in srgb, var(--bfx-select) 28%, transparent), 0 10px 18px -14px color-mix(in srgb, var(--bfx-select) 40%, transparent);
+  --bfx-lit-ink:    #145A9E;
+  --bfx-lit-glow:   none;
+
+  --bfx-pulse-ring: 0 0 0 1px color-mix(in srgb, var(--bfx-select) 92%, transparent), 0 0 0 4px color-mix(in srgb, var(--bfx-select) 17%, transparent), 0 0 24px -2px color-mix(in srgb, var(--bfx-select) 46%, transparent), 0 12px 24px -10px color-mix(in srgb, var(--bfx-select) 52%, transparent);
+
+  --bfx-ring: #145A9E;
+
+  --bfx-sb-thumb:       rgba(20,24,30,.22);
+  --bfx-sb-thumb-hover: rgba(20,24,30,.38);
+}
+

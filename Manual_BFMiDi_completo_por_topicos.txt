@@ -20,49 +20,54 @@ SUMÁRIO
    5.2. No celular
    5.3. O console: banco, preset, nome e modo
    5.4. Escolher o banco
-   5.5. O card PRINCIPAL
-   5.6. Envios extras
-   5.7. A tela do pedal e a aparência do preset
-   5.8. CONFIGURAR DISPLAY: layout, ícones, nome e fundo
-   5.9. A barra de baixo
+   5.5. A barra de baixo
+   5.6. O card PRINCIPAL
+   5.7. Envios extras
+   5.8. A tela do pedal e a aparência do preset
+   5.9. CONFIGURAR DISPLAY: layout, ícones, nome e fundo
    5.10. Copiar e colar
+   5.11. Mudar muita coisa de uma vez
 6. O modo LIVE
    6.1. Como configurar um footswitch
-   6.2. Os doze modos de operação
-   6.3. STOMP — liga e desliga
-   6.4. Valores custom
-   6.5. TAP TEMPO — bater o tempo com o pé
-   6.6. SINGLE — um comando por gesto
-   6.7. MOMENTARY — só enquanto o pé está em cima
-   6.8. MACROS — vários comandos num toque
-   6.9. SPIN — ciclar entre três valores
-   6.10. RAMP — varrer suavemente
-   6.11. STEPS — sequenciador de CC
-   6.12. CONTROL — seletor A/B
-   6.13. INCREMENTO — sobe a cada pisada
-   6.14. RETORNO — ação ao pisar, repouso ao soltar
-   6.15. ONDA — o CC se mexe sozinho
-   6.16. MUTE — só em presets antigos
-   6.17. A aparência de cada footswitch
+   6.2. AUTO CONFIG — monte o footswitch respondendo perguntas
+   6.3. FOCO — pise e veja o que o footswitch faz
+   6.4. Escolher o comando: a lista, CC, PC e PC(NB)
+   6.5. Valores custom
+   6.6. SYSEX — mandar uma mensagem do manual do aparelho
+   6.7. Os doze modos de operação
+   6.8. STOMP — liga e desliga
+   6.9. TAP TEMPO — bater o tempo com o pé
+   6.10. SINGLE — um comando por gesto
+   6.11. MOMENTARY — só enquanto o pé está em cima
+   6.12. MACROS — vários comandos num toque
+   6.13. SPIN — ciclar entre três valores
+   6.14. RAMP — varrer suavemente
+   6.15. STEPS — sequenciador de CC
+   6.16. CONTROL — seletor A/B
+   6.17. INCREMENTO — sobe ou desce a cada pisada
+   6.18. RETORNO — ação ao pisar, repouso ao soltar
+   6.19. ONDA — o CC se mexe sozinho
+   6.20. MUTE — só em presets antigos
+   6.21. A aparência de cada footswitch
 7. Tela Estendida
    7.1. Abrir a Tela Estendida e o PALCO BFMIDI
    7.2. Editar um footswitch sem sair do palco
    7.3. A barra de controles
-   7.4. PALCO ESPECIAL — o pedal dedicado
-   7.5. PALCO ESPECIAL com a Nano Cortex
-   7.6. PALCO ESPECIAL com o Kemper
-   7.7. Favoritos do PALCO ESPECIAL
-   7.8. Configurações do palco — APARÊNCIA
-   7.9. Configurações do palco — BFMIDI
-   7.10. Configurações do palco — ESPECIAL
-   7.11. As imagens do palco
-   7.12. Configurações do palco — AJUSTES
-   7.13. Perfis e visuais prontos
-   7.14. No celular e no tablet
+   7.4. No celular e no tablet
+   7.5. PALCO ESPECIAL — o pedal dedicado
+   7.6. PALCO ESPECIAL com a Nano Cortex
+   7.7. PALCO ESPECIAL com o Kemper
+   7.8. Favoritos do PALCO ESPECIAL
+   7.9. Configurações do palco — APARÊNCIA
+   7.10. Configurações do palco — BFMIDI
+   7.11. Configurações do palco — ESPECIAL
+   7.12. As imagens do palco
+   7.13. Configurações do palco — AJUSTES
+   7.14. Perfis e visuais prontos
    7.15. SETLIST: a música, as partes e as cifras
-   7.16. Criar uma música (passo a passo)
-   7.17. A ficha da música
-   7.18. A tela da parte: preset e acordes
+   7.16. Criar uma música
+   7.17. O Editor da música: som, cifras e letra
+   7.18. A ficha da música
    7.19. Setlists e minhas músicas
    7.20. Controlar o setlist com o pé
    7.21. Ajustar a tela do setlist
@@ -71,38 +76,48 @@ SUMÁRIO
 8. Editores de preset dos aparelhos
    8.1. Onde abrir
    8.2. Valeton GP-5 e GP-50
-   8.3. IK TONEX ONE
+   8.3. IK Multimedia TONEX ONE
    8.4. Neural DSP Nano Cortex
-   8.5. Kemper Player — EDITAR RIG
-   8.6. Quando o editor não abre
+   8.5. Hotone Ampero II Stomp
+   8.6. BOSS GT-1000 e GT-1000CORE
+   8.7. Kemper Player e Stage — EDITAR RIG
+   8.8. Quando o editor não abre
 9. Configurações
    9.1. O menu de configurações
    9.2. MODO AMIGÁVEL — MIDI com nomes
-   9.3. AFINADOR — o afinador na tela
-   9.4. Aparelho personalizado (USER 1, 2 e 3)
-   9.5. AVANÇADO — Kemper Player e Nano Cortex
-   9.6. FOOTSWITCHES — o que vale em qualquer preset
-   9.7. Expressão externa
-   9.8. BANCOS — bancos ativos e como a controladora liga
-   9.9. CHAMADA — o que cada footswitch faz no modo PRESET
-   9.10. COMBOS — dois footswitches juntos
-   9.11. TELA — design minimalista, Gig View, BPM, troca de preset e giro dos ícones
-   9.12. LEDS — brilho e cores dos anéis
-   9.13. IMAGENS — fundos e ícones seus
-   9.14. HARDWARE — modelo, tempos de disparo e memória
-   9.15. WIFI — rede e conexão
-   9.16. HOST — o USB Host e os aparelhos plugados
-   9.17. BLUETOOTH — sem fio
-   9.18. EDITOR — salvamento, tema, idioma e atalhos
-   9.19. ATUALIZAR — a controladora
-   9.20. ATUALIZAR — o USB Host
-   9.21. BACKUP — cópia e restauração
-   9.22. TESTES — diagnóstico e monitor MIDI
-   9.23. RESTAURAR — apagar e voltar ao padrão
-10. Recursos avançados
+   9.3. PERFIS — um conjunto de aparelhos por banco
+   9.4. AFINADOR — o afinador na tela
+   9.5. AVANÇADO — Kemper, Nano Cortex e Ampero
+   9.6. Aparelho personalizado (USER 1, 2 e 3)
+   9.7. FOOTSWITCHES — modo de operação e FS GLOBAL
+   9.8. EXTERNOS — dois footswitches a mais
+   9.9. Expressão externa
+   9.10. BANCOS — bancos ativos e como a controladora liga
+   9.11. CHAMADA — o que cada footswitch faz no modo PRESET
+   9.12. COMBOS — dois footswitches juntos
+   9.13. TELA — design minimalista, Gig View, BPM e giro dos ícones
+   9.14. LEDS — brilho e cores dos anéis
+   9.15. IMAGENS — fundos e ícones seus
+   9.16. HARDWARE — modelo da placa e memória
+   9.17. TEMPOS e computador — disparo, DAW e USB
+   9.18. STATUS — saúde e últimos movimentos
+   9.19. WIFI — rede e conexão
+   9.20. HOST — o USB Host e os aparelhos plugados
+   9.21. HOST › AVANÇADO — quando o pedal USB não obedece
+   9.22. BLUETOOTH — sem fio
+   9.23. EDITOR — salvamento, Tela Estendida, tema e idioma
+   9.24. ATUALIZAR — a controladora e o USB Host
+   9.25. A atualização parou no meio — e outras saídas
+   9.26. BACKUP — cópia e restauração
+   9.27. TESTES — diagnóstico e monitor MIDI
+   9.28. SUPORTE — alguém ajusta a controladora com você
+   9.29. RESTAURAR — apagar e voltar ao padrão
+10. Avançado e solução de problemas
    10.1. Comandos de navegação (a controladora falando com ela mesma)
    10.2. Integrações com aparelhos
-   10.3. Quando alguma coisa não responde
+   10.3. Aparelhos do Modo Amigável
+   10.4. Backup View — ler um backup no navegador
+   10.5. Quando alguma coisa não responde
 
 ========================================================================================
 
@@ -126,8 +141,8 @@ Como fazer:
 2. iPhone, iPad (iOS/iPadOS 17+) e Mac (macOS 14+): BFMiDi Editor na App Store.
 3. Windows 10 e 11 (64 bits): BFMIDI Editor na Microsoft Store. Quem prefere instalar sem a loja
    encontra o instalador na página de downloads.
-4. Abra o aplicativo. Ele mostra o editor na hora e, em paralelo, procura a controladora na sua rede
-   e na rede dela. Achou, conecta sozinho.
+4. Abra o aplicativo. Ele mostra o editor na hora e, enquanto isso, procura a controladora na sua
+   rede e na rede dela. Achou, conecta sozinho.
 Campos e itens:
 - Abre antes de achar o pedal (comportamento)
   Descrição: O aplicativo não espera a conexão para mostrar o editor: ele abre no modo offline (uma
@@ -154,7 +169,6 @@ Observações:
 
 1.2. A janela Conectar ao pedal
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
-Tela/preview relacionado: CONECTAR AO PEDAL
 Objetivo: Quando o editor não encontra a controladora, esta janela abre sozinha depois de alguns
           segundos e oferece os caminhos possíveis naquele aparelho.
 Como fazer:
@@ -185,12 +199,10 @@ Campos e itens:
              caminho em uso, e tocar em outro troca: escolher WI-FI ou OFFLINE com o cabo conectado
              solta o cabo antes.
 Observações:
-- Durante uma atualização a janela não abre, mesmo que a conexão caia — a queda faz parte da
-   gravação.
+- Fechou a janela sem conectar? O editor continua aberto no modo offline: nada trava.
 
 1.3. Pelo Wi-Fi da controladora
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
-Tela/preview relacionado: CONFIGURAÇÕES › WIFI
 Objetivo: A controladora cria a própria rede Wi-Fi. É o caminho que funciona em qualquer lugar, sem
           roteador e sem internet.
 Como fazer:
@@ -234,7 +246,7 @@ Observações:
 1.4. Pelo cabo USB (computador)
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 Objetivo: No computador dá para falar com a controladora pelo cabo, sem rádio nenhum: é o caminho
-          mais estável para mexer em muita coisa e para atualizar.
+          mais estável para mexer em muita coisa.
 Como fazer:
 1. Use o aplicativo de Mac ou de Windows, ou abra o editor online no Chrome ou no Edge.
 2. Ligue o cabo USB na porta DEVICE da controladora.
@@ -249,14 +261,14 @@ Campos e itens:
   Descrição: O endereço https://bffx-updates.github.io/Editor_BFMiDi_v16/ funciona só pelo cabo: por
              ser um site seguro (https), o navegador não deixa ele falar com o Wi-Fi local do pedal.
 - Quando o cabo é melhor (quando usar)
-  Descrição: Wi-Fi da casa instável, muitas mudanças de uma vez, envio de muitas imagens e ícones, e
-             sempre que for atualizar uma controladora S2 ou o USB Host.
+  Descrição: Wi-Fi da casa instável, muitas mudanças de uma vez e envio de muitas imagens e ícones.
+             O atualizador online também usa este cabo: é por ele que a controladora e o USB Host
+             são gravados.
 Observações:
 - Conectado pelo cabo, o primeiro botão da barra de baixo mostra USB em azul.
 
 1.5. Sem pedal: o modo offline
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
-Tela/preview relacionado: BARRA DE BAIXO — SEM PEDAL
 Objetivo: Dá para abrir o editor e montar presets longe da controladora. O editor trabalha numa
           cópia guardada no próprio aparelho, que responde como se fosse o pedal.
 Como fazer:
@@ -294,16 +306,17 @@ Introdução: A controladora sai de fábrica pronta para ligar e tocar, mas cinc
 2.1. Cinco ajustes antes de tocar
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 Objetivo: Na ordem: conferir a placa, dizer qual é o seu aparelho, montar o primeiro preset,
-          configurar um footswitch no LIVE e escolher os seus atalhos.
+          configurar um footswitch no LIVE e guardar uma cópia.
 Como fazer:
 1. Confira o modelo em CONFIGURAÇÕES › HARDWARE › MODELO. Ele tem que ser o que está escrito na sua
    controladora.
-2. Diga qual é o seu aparelho em CONFIGURAÇÕES › MODO AMIGÁVEL: a partir daí os comandos aparecem
-   pelo nome (“Delay”, “Reverb”) em vez de números.
+2. Diga qual é o seu aparelho. Na primeira conexão o editor pergunta SELECIONE O PEDAL QUE VOCÊ QUER
+   CONTROLAR; dá para mudar depois em CONFIGURAÇÕES › MODO AMIGÁVEL. A partir daí os comandos
+   aparecem pelo nome (“Delay”, “Reverb”) em vez de números.
 3. Monte o primeiro preset: o próximo tópico mostra o caminho.
-4. Configure um footswitch no modo LIVE, por exemplo para ligar e desligar o drive.
-5. Escolha os seus atalhos em CONFIGURAÇÕES › EDITOR › ATALHOS: eles aparecem como botões no card
-   PRINCIPAL.
+4. Configure um footswitch no modo LIVE. O botão AUTO CONFIG, ao lado do nome do modo, faz isso com
+   perguntas simples: o que ele faz, qual efeito, que cor.
+5. Faça um backup em CONFIGURAÇÕES › BACKUP › COMPLETO. É um arquivo só, e traz tudo de volta.
 Campos e itens:
 - Por que o modelo importa (atenção)
   Descrição: O modelo diz à controladora quais pinos existem: tela, LEDs e footswitches. Modelo
@@ -331,7 +344,6 @@ Introdução: Pense assim: a sua pedaleira já tem vários sons salvos; a BFMiDi
 
 3.1. Os quatro passos
 ~~~~~~~~~~~~~~~~~~~~~
-Tela/preview relacionado: TELA PRESET
 Objetivo: Escolher o preset, dizer qual som ele chama, dar um nome e pisar. O salvamento é
           automático.
 Como fazer:
@@ -359,9 +371,10 @@ Campos e itens:
   Descrição: Até 16 caracteres. Serve de etiqueta para a tela da controladora; a pedaleira não vê
              esse nome. Normalmente é o nome da música.
 - Pisou de novo e mudou de banco? (atenção)
-  Descrição: De fábrica, pisar outra vez no footswitch do preset que já está tocando sobe um banco
-             (A1 → B1). É o PISAR DE NOVO, configurável em CONFIGURAÇÕES › BANCOS › CHAMADA. E
-             segurar o footswitch do preset ativo entra no modo LIVE.
+  Descrição: Pisar outra vez no footswitch do preset que já está tocando sobe um banco (A1 → B1). É
+             uma regra fixa da ação CHAMAR PRESET. Não quer que suba? Em CONFIGURAÇÕES › BANCOS ›
+             CHAMADA, troque a ação do footswitch por CHAMAR PRESET (BANCO ATUAL).
+             Segurar o footswitch do preset ativo entra no modo LIVE.
 - Não trocou o som? (socorro)
   Descrição: Confira nesta ordem: (1) o cabo vai da BFMiDi para a pedaleira (MIDI OUT → MIDI IN);
              (2) o canal do preset é o que a pedaleira escuta; (3) o PC existe na pedaleira.
@@ -382,7 +395,6 @@ Resumo: As conexões físicas de cada modelo: portas USB, MIDI, expressão, foot
 
 4.1. O que liga onde
 ~~~~~~~~~~~~~~~~~~~~
-Tela/preview relacionado: CONEXÕES FÍSICAS
 Objetivo: Escolha a família e o modelo da sua controladora para ver o painel e as portas. As portas
           variam conforme a versão.
 Campos e itens:
@@ -399,12 +411,14 @@ Campos e itens:
              itens abaixo.
 - USB DEVICE (porta)
   Descrição: A porta USB principal. Ligada no computador, a controladora aparece como aparelho MIDI
-             USB, abre o editor pelo cabo e recebe atualizações. Ligada na porta USB de um Kemper
-             Player, é por ela que funcionam o nome do rig, o afinador e o editor do Kemper.
+             USB, abre o editor pelo cabo e recebe atualizações (dela e do USB Host). Ligada na
+             porta USB de um Kemper (Player ou Stage), é por ela que funcionam o nome do rig, o
+             afinador e o editor do Kemper.
              Nas placas S3 ela é USB-B (o conector quadrado).
 - USB HOST (porta)
   Descrição: O inverso da DEVICE: aqui você pluga aparelhos na controladora — pedaleiras USB como a
-             Valeton GP-5, a IK TONEX ONE e a Neural DSP Nano Cortex, teclados MIDI, outra BFMiDi.
+             Valeton GP-5, a IK TONEX ONE, a Neural DSP Nano Cortex, a Hotone Ampero II Stomp e o
+             BOSS GT-1000, teclados MIDI, outra BFMiDi.
              Nas BFMIDI-3 e S3 ela reconhece sozinha o que foi plugado e ainda traz o Bluetooth.
              Configuração em CONFIGURAÇÕES › HOST e CONFIGURAÇÕES › BLUETOOTH.
 - MIDI TRS e MIDI DIN5 (porta)
@@ -420,8 +434,10 @@ Campos e itens:
              botão ganha uma função própria em CONFIGURAÇÕES › FOOTSWITCHES › EXTERNOS, e pode ter
              um indicador na tela.
 - 9V (alimentação) (porta)
-  Descrição: Fonte de 9 V de pedal (centro negativo). A fonte é obrigatória para atualizar o USB
-             Host, porque nessa hora o cabo USB sai da porta DEVICE.
+  Descrição: Fonte de 9 V de pedal, centro negativo. No palco, use sempre a fonte.
+             A controladora também liga só pelo cabo USB, mas alguns aparelhos na porta HOST
+             precisam da fonte: a Nano Cortex, por exemplo, pode recusar a edição quando a
+             controladora está só no cabo.
 Observações:
 - As portas variam por modelo: USB HOST com Bluetooth nas BFMIDI-3 e S3; EXP e 2SW só nas variantes
    “+”.
@@ -439,17 +455,17 @@ Introdução: É a tela onde você passa a maior parte do tempo. No computador e
 
 5.1. Visão geral (computador e tablet)
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
-Tela/preview relacionado: TELA PRESET — COMPUTADOR
 Objetivo: A partir de uma janela larga — computador, apps de Mac e Windows, tablet deitado — o
           editor mostra três colunas: o console, o card do meio e a tela do pedal.
 Campos e itens:
 - Coluna 1 — o console (navegação)
-  Descrição: O mostrador do banco, as teclas dos seis presets, o nome do preset e a barra PRESET |
-             LIVE | LAYER.
-- A lista dos footswitches (resumo)
-  Descrição: Só no computador: uma linha por footswitch com o ícone que ele mostra na tela, o modo,
-             o comando MIDI (com o nome amigável) e o canal. A barra colorida é a cor do LED.
-             Tocar numa linha leva direto ao modo LIVE, com aquele footswitch aberto para editar.
+  Descrição: O mostrador do banco, as teclas dos seis presets, o nome do preset com o botão de
+             LAYER, a fileira PRESET · FOCO · LIVE e a grade dos footswitches.
+- A grade dos footswitches (resumo)
+  Descrição: Só no computador: os footswitches na mesma posição do pedal (4, 5 e 6 em cima; 1, 2 e 3
+             embaixo). Cada cartão mostra o ícone, o modo e uma luz na cor do LED: forte quando ele
+             começa ligado, fraca quando começa desligado.
+             Tocar num cartão leva direto ao modo LIVE, com aquele footswitch aberto para editar.
 - Coluna 2 — o card do meio (edição)
   Descrição: No modo PRESET é o card PRINCIPAL (o que o preset manda e os atalhos). No modo LIVE
              vira o card do footswitch escolhido.
@@ -461,12 +477,11 @@ Campos e itens:
   Descrição: Conexão, configurações, início, copiar/colar e salvar. Detalhes no card A barra de
              baixo.
 Observações:
-- Os prints deste manual são da tela real do editor na versão 15.0. Toque num print para vê-lo em
-   tamanho real.
+- Os prints deste manual são da tela real do editor. Toque num número para ir à explicação dele, ou
+   em Ampliar para ver o print maior. Eles acompanham o tema claro ou escuro da página.
 
 5.2. No celular
 ~~~~~~~~~~~~~~~
-Tela/preview relacionado: TELA PRESET — CELULAR
 Objetivo: No celular as peças vêm empilhadas: o console em cima e o card PRINCIPAL embaixo. Os dois
           discos no alto do card trocam entre a configuração e a tela do pedal.
 Campos e itens:
@@ -480,7 +495,6 @@ Campos e itens:
 
 5.3. O console: banco, preset, nome e modo
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
-Tela/preview relacionado: CONSOLE
 Objetivo: O console é o mapa da controladora: dez bancos, seis presets em cada um. É por ele que
           você anda pelo repertório e troca entre PRESET e LIVE.
 Como fazer:
@@ -500,9 +514,10 @@ Campos e itens:
 - A pílula do nome (texto)
   Descrição: É o campo do nome do preset (até 16 caracteres) — toque e escreva.
 - PRESET | LIVE (modo)
-  Descrição: A chave mais importante da tela. Em PRESET você edita o que o preset chama; em LIVE, o
-             que cada footswitch faz dentro dele. A chave troca o modo da controladora de verdade, e
-             o pedal muda de tela junto.
+  Descrição: A escolha mais importante da tela. Em PRESET você edita o que o preset chama; em LIVE,
+             o que cada footswitch faz dentro dele. Ela troca o modo da controladora de verdade, e o
+             pedal muda de tela junto. O botão grande do meio, na barra de baixo, alterna entre os
+             dois também.
 - FOCO (botão redondo)
   Descrição: O botão redondo entre PRESET e LIVE. Toque nele e pise em qualquer footswitch da
              controladora: a janela mostra em letras grandes qual foi pisado (FS1, FS2…) e o que ele
@@ -514,7 +529,7 @@ Campos e itens:
              visão do papel dele.
              A controladora continua funcionando normal com a janela aberta: a pisada troca de
              preset e manda MIDI como sempre. Sem a controladora conectada, toque num dos
-             footswitches desenhados na janela. Precisa do firmware 16.6 ou mais novo.
+             footswitches desenhados na janela. Veja FOCO.
 - SINGLE LAYER / DUAL LAYER (layer)
   Descrição: No modo PRESET, liga ou desliga a segunda camada de funções do LIVE neste preset (os
              seis pés ganham uma segunda página). No modo LIVE, o mesmo botão vira LAYER 1 / LAYER 2
@@ -522,7 +537,6 @@ Campos e itens:
 
 5.4. Escolher o banco
 ~~~~~~~~~~~~~~~~~~~~~
-Tela/preview relacionado: ESCOLHER BANCO
 Objetivo: A grade com as dez letras abre ao tocar no mostrador. Um toque na letra leva direto ao
           banco, sem passar pelos do meio.
 Campos e itens:
@@ -533,9 +547,32 @@ Campos e itens:
   Descrição: Um banco costuma ser um show, um set ou uma banda; os seis presets dentro dele, as
              músicas.
 
-5.5. O card PRINCIPAL
+5.5. A barra de baixo
 ~~~~~~~~~~~~~~~~~~~~~
-Tela/preview relacionado: CARD PRINCIPAL
+Objetivo: Cinco botões que valem para o editor inteiro: conexão, configurações, início, copiar/colar
+          e salvar.
+Campos e itens:
+- Conexão (status)
+  Descrição: A cor diz como você está ligado: STA verde (rede de casa), AP amarelo (Wi-Fi do pedal),
+             USB azul (cabo) e OFFLINE com o Wi-Fi riscado em vermelho. Tocar abre a janela Conectar
+             ao pedal.
+- Configurações (navegação)
+  Descrição: A engrenagem abre o menu CONFIGURAÇÕES, com busca e todos os destinos, de MODO AMIGÁVEL
+             a RESTAURAR.
+- Início (navegação)
+  Descrição: O botão azul grande. Fora da tela inicial ele é a casa: volta para o preset, venha de
+             onde vier. Já na tela inicial, ele mostra o modo atual e alterna entre PRESET e LIVE.
+- O menu de ações (ações)
+  Descrição: O botão de controles deslizantes abre o menu para copiar, colar, trocar de lugar e
+             apagar, separado por SWITCH, PRESET, LAYER, BANCO e CANAL MIDI.
+- Salvar (status e ação)
+  Descrição: Com o salvamento automático (o padrão), o editor grava sozinho menos de um segundo
+             depois de cada mudança, e o disquete muda de cor: vermelho = há alteração pendente,
+             amarelo = gravando, verde = tudo gravado. Com o salvamento automático desligado, toque
+             nele para gravar.
+
+5.6. O card PRINCIPAL
+~~~~~~~~~~~~~~~~~~~~~
 Objetivo: O que o preset manda quando é chamado — o PC e os envios extras (e o canal, quando você
           usa mais de um aparelho) — e a fileira de atalhos para o resto do editor.
 Campos e itens:
@@ -552,19 +589,16 @@ Campos e itens:
              (começa como PC no mesmo canal do preset). Com pelo menos um extra, a lista aparece
              logo embaixo. Veja o card seguinte.
 - TELA ESTENDIDA (atalho)
-  Descrição: Sempre o primeiro da fileira: abre a tela cheia de palco. Tem um tópico só para ele
-             neste manual.
+  Descrição: O botão grande, nos aplicativos e no site: abre a tela cheia de palco (e o setlist).
+             Tem um capítulo só para ela neste manual.
 - Editores dos aparelhos (atalhos automáticos)
-  Descrição: Quando uma Valeton GP-5, uma IK TONEX ONE ou uma Neural DSP Nano Cortex está plugada no
-             USB Host — ou quando o Modo Amigável está em KEMPER PLAYER —, aparece um botão com a
-             cor do aparelho que abre o editor de preset dele. Esses botões não ocupam o lugar dos
-             seus atalhos.
+  Descrição: Quando uma Valeton GP-5 ou GP-50, IK TONEX ONE, Neural DSP Nano Cortex, Hotone Ampero
+             II Stomp ou BOSS GT-1000 está plugada no USB Host — ou quando o Modo Amigável tem um
+             Kemper —, aparece um botão com a cor do aparelho que abre o editor de preset dele.
 - Os seus atalhos (atalhos)
-  Descrição: Botões para as telas de configuração que você mais usa — só no editor aberto pela
-             controladora (nos aplicativos e no site, a fileira tem a TELA ESTENDIDA e os editores
-             dos aparelhos). Você escolhe quais aparecem em CONFIGURAÇÕES › EDITOR › ATALHOS. No
-             computador o atalho abre a configuração na terceira coluna, ao lado do preset; no
-             celular ele leva à tela de configuração.
+  Descrição: Só no editor aberto pela própria controladora (bfmidi.local): botões para as telas de
+             configuração que você mais usa, escolhidos em CONFIGURAÇÕES › EDITOR › ATALHOS. Nos
+             aplicativos e no site a fileira tem só a TELA ESTENDIDA e os editores dos aparelhos.
 - CANAL (seleção)
   Descrição: Só aparece quando o Modo Amigável tem mais de um canal em uso (dois aparelhos, ou um
              canal acrescentado com + ADICIONAR CANAL). O campo mostra o número, ou o nome do
@@ -574,13 +608,11 @@ Campos e itens:
              com um aviso e dois botões: USAR O CANAL n passa o preset para o seu canal; ADICIONAR O
              CANAL n passa a usar os dois.
 Observações:
-- No alto do card, uma frase resume o que sai ao chamar o preset: o PC e, logo depois, os extras na
-   ordem da lista.
+- O título do card diz o que ele faz: O A1 CHAMA ESTE PRESET DO PEDAL. A seta aponta o campo do PC.
 - Os atalhos só aparecem no modo PRESET. No modo LIVE o card do meio é o do footswitch.
 
-5.6. Envios extras
+5.7. Envios extras
 ~~~~~~~~~~~~~~~~~~
-Tela/preview relacionado: ENVIOS EXTRAS ABERTOS
 Objetivo: Além do PC principal, o preset pode mandar até mais 12 mensagens ao ser chamado — e é
           assim que você prepara a cena inteira num toque.
 Como fazer:
@@ -607,9 +639,8 @@ Campos e itens:
              footswitches do LIVE; e só então o LED e a tela. Aparelhos lentos que perdem as
              primeiras mensagens podem ganhar uma pausa em CONFIGURAÇÕES › HARDWARE › TEMPOS.
 
-5.7. A tela do pedal e a aparência do preset
+5.8. A tela do pedal e a aparência do preset
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
-Tela/preview relacionado: TELA DO PEDAL — PRESET
 Objetivo: Ver, antes de pisar, exatamente o que a controladora vai mostrar — chamando o preset e
           tocando em LIVE. Os ajustes da tela ficam no botão CONFIGURAR DISPLAY.
 Como fazer:
@@ -623,14 +654,14 @@ Campos e itens:
              não tem canal MIDI não aparecem — igual à tela do pedal.
 - CONFIGURAR DISPLAY (botão)
   Descrição: Abre a janela com tudo o que muda a tela deste preset: layout, posição e tamanho dos
-             ícones, nome, fonte, cores, fundo e SW externos.
+             ícones, nome, fonte, cores, fundo e FS externos.
 - O resumo (leitura)
-  Descrição: Três linhas só de leitura: o layout, o tamanho e o estilo do nome, e o fundo. Tocar
-             numa linha abre o CONFIGURAR DISPLAY já naquela parte.
+  Descrição: Linhas só de leitura: o visual (padrão, minimalista ou híbrido), o layout, o tamanho e
+             o estilo do nome, e o fundo. Tocar numa linha abre o CONFIGURAR DISPLAY já naquela
+             parte.
 
-5.8. CONFIGURAR DISPLAY: layout, ícones, nome e fundo
+5.9. CONFIGURAR DISPLAY: layout, ícones, nome e fundo
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
-Tela/preview relacionado: CONFIGURAR DISPLAY · PRESET
 Objetivo: Tudo o que muda a tela deste preset numa janela só: o arranjo e o tamanho dos ícones, onde
           fica o nome, a fonte, as cores e o fundo. No computador ela abre grande e na horizontal.
 Como fazer:
@@ -642,6 +673,11 @@ Como fazer:
    que era quando a janela abriu; CONCLUIR fecha. Com ele desligado, nada muda até APLICAR, e
    CANCELAR descarta tudo, perguntando antes.
 Campos e itens:
+- Visual da tela (cartões)
+  Descrição: Três visuais, que valem para todos os presets: PADRÃO (com os ícones, o fundo e o
+             layout que você escolher), MINIMALISTA (blocos lisos com o desenho do modo, o nome e o
+             que o footswitch está fazendo) e HÍBRIDO (os mesmos blocos, com o seu ícone). No
+             minimalista e no híbrido, as opções de cor, bloco e tamanho aparecem aqui mesmo.
 - Os layouts (seleção)
   Descrição: L1 a L4 são arranjos fixos de ícones e Custom deixa você arrastar cada ícone e escolher
              o tamanho. Na tela PRESET existem ainda Nenhum (só o nome grande) e Lista (os presets
@@ -649,7 +685,7 @@ Campos e itens:
              Arrastar um ícone num layout L1–L4 converte a tela para Custom. Um preset que nunca
              escolheu layout mostra aceso o que o pedal desenha hoje.
 - Ícones (Custom)
-  Descrição: No Custom, escolha o ícone (no palco ou nas fichas SW1 a G2), se ele aparece e o
+  Descrição: No Custom, escolha o ícone (no palco ou nas fichas FS1 a G2), se ele aparece e o
              tamanho.
              O botão TODOS OS PRESETS abre as opções que valem para todos: o formato do ícone
              (padrão, círculo ou octógono, um para cada tela), na tela PRESET os nomes dos presets
@@ -662,43 +698,24 @@ Campos e itens:
              nome não aparece.
 - Fundo da tela (fundos)
   Descrição: Os dois fundos de tela cheia, PRESET e LIVE, com a miniatura de cada um; o contorno
-             laranja marca o da tela mostrada. Cada um pode ser cor, degradê ou uma imagem enviada
-             em CONFIGURAÇÕES › IMAGENS.
-- SW externos (liga/desliga)
+             aceso marca o da tela mostrada. Cada um pode ser cor, degradê ou uma imagem enviada em
+             CONFIGURAÇÕES › IMAGENS.
+- FS externos (liga/desliga)
   Descrição: Só nas placas com entrada de switch externo. Liga ou desliga ESW1 e ESW2 neste preset;
              as caixas aparecem no palco só como referência — posição e cores ficam em CONFIGURAÇÕES
              › FOOTSWITCHES.
 - Por que por preset (uso)
   Descrição: Uma música que precisa de quatro efeitos grandes pode ter o seu layout enquanto as
              outras usam a lista. Quem não mexe aqui continua seguindo o global.
-
-5.9. A barra de baixo
-~~~~~~~~~~~~~~~~~~~~~
-Tela/preview relacionado: BARRA DE BAIXO
-Objetivo: Cinco botões que valem para o editor inteiro: conexão, configurações, início, copiar/colar
-          e salvar.
-Campos e itens:
-- Conexão (status)
-  Descrição: A cor diz como você está ligado: STA verde (rede de casa), AP amarelo (Wi-Fi do pedal),
-             USB azul (cabo) e OFFLINE com o Wi-Fi riscado em vermelho. Tocar abre a janela Conectar
-             ao pedal.
-- Configurações (navegação)
-  Descrição: A engrenagem abre o menu com os quinze destinos de configuração, de MODO AMIGÁVEL a
-             RESTAURAR.
-- Início (navegação)
-  Descrição: A pílula laranja volta para a tela do preset, venha de onde vier.
-- Copiar e colar (ações)
-  Descrição: O botão de controles deslizantes abre o menu para copiar e colar preset, layer e banco
-             — e, no modo LIVE, a configuração de um footswitch para outro.
-- Salvar (status e ação)
-  Descrição: Com o salvamento automático (o padrão), o editor grava sozinho menos de um segundo
-             depois de cada mudança, e o disquete muda de cor: vermelho = há alteração pendente,
-             laranja = gravando, verde = tudo gravado. Com o salvamento automático desligado, toque
-             nele para gravar.
+- BFMiDi 1 e 2: margem livre (tela 2.4)
+  Descrição: Nas telas de 2,4 polegadas o desenho respeita uma margem nas bordas, para nada ficar
+             atrás da moldura do display. A prévia do editor mostra a mesma margem.
+- FS6 como FS GLOBAL (NANO e 6SW+)
+  Descrição: Quando o FS6 vira FS GLOBAL, a tela mostra o FS GLOBAL no lugar dele. O que aparece ali
+             se escolhe em FOOTSWITCHES › FS GLOBAL › DISPLAY.
 
 5.10. Copiar e colar
 ~~~~~~~~~~~~~~~~~~~~
-Tela/preview relacionado: MENU COPIAR E COLAR
 Objetivo: Evita reconfigurar do zero uma música parecida com outra: copie, vá ao destino e cole.
 Como fazer:
 1. No preset de origem, toque no botão de controles deslizantes da barra de baixo e escolha COPIAR
@@ -711,6 +728,32 @@ Campos e itens:
 - Footswitch (modo LIVE)
   Descrição: No modo LIVE o menu copia e cola a configuração de um footswitch — modo, comandos e
              aparência — para outro.
+- Apagar dados (cuidado)
+  Descrição: APAGAR DADOS DO PRESET volta o preset atual ao padrão: nome, cores, extras e os
+             footswitches dos dois layers. APAGAR DADOS DO FS, no modo LIVE, faz o mesmo com o
+             footswitch escolhido. Os dois pedem um segundo toque para confirmar.
+
+5.11. Mudar muita coisa de uma vez
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+Objetivo: Operações em lote: colar um footswitch em vários lugares, trocar presets e bancos de lugar
+          e trocar um canal MIDI em todos os presets.
+Como fazer:
+1. Abra o menu de ações, na barra de baixo.
+2. Escolha uma opção que termina em …: ela abre uma janela para você dizer o destino.
+3. Confira o resumo e toque no botão de confirmar.
+Campos e itens:
+- COLAR FS EM VÁRIOS (switch)
+  Descrição: Com um footswitch copiado, grava o modo, os comandos e o visual dele nos footswitches,
+             bancos e layers que você marcar.
+- TROCAR DE LUGAR (switch, preset ou banco)
+  Descrição: Dois footswitches, dois presets ou dois bancos trocam de posição. Nenhum se perde: é
+             assim que você reordena o repertório.
+- COLAR LAYER EM VÁRIOS (layer)
+  Descrição: Leva os seis footswitches de um layer para todos os presets dos bancos escolhidos.
+- SUBSTITUIR CANAL (canal MIDI)
+  Descrição: Troca um canal por outro no PC do preset, nos extras e nos footswitches. A PRÉVIA lê os
+             presets e conta quantos envios mudam antes de gravar. Use quando mudar um aparelho de
+             canal.
 
 ========================================================================================
 
@@ -728,13 +771,14 @@ Introdução: Existem dois momentos na controladora. No modo PRESET, pisar num f
 
 6.1. Como configurar um footswitch
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
-Tela/preview relacionado: TELA DO MODO LIVE — COMPUTADOR
 Objetivo: Passar para LIVE, escolher o footswitch e dizer o que ele faz. Sempre nessa ordem.
 Como fazer:
 1. Na barra do console, toque em LIVE. (No computador, tocar num footswitch da lista também leva ao
    LIVE.)
-2. Nas teclas 1 a 6, escolha o footswitch. O mostrador vira FX · SWITCH n.
-3. No alto do card do meio, toque no nome do modo e escolha um dos doze modos.
+2. Nas teclas 1 a 6, escolha o footswitch. O mostrador vira FX · SWITCH n e o card do meio mostra FS
+   n e o modo dele.
+3. Toque em AUTO CONFIG (o raio) para montar com perguntas simples, ou no nome do modo para escolher
+   um dos doze modos na mão.
 4. Preencha os campos do modo. Na terceira coluna (no celular, no disco DISPLAY) ajuste o ícone e as
    cores na tela.
 Campos e itens:
@@ -748,7 +792,7 @@ Campos e itens:
              footswitch configurado com o comando » TO LAYER.
 - Entrar e sair do LIVE com o pé (no palco)
   Descrição: De fábrica, segurar o footswitch do preset que está tocando entra no LIVE
-             (CONFIGURAÇÕES › BANCOS › CHAMADA › SEGURAR).
+             (CONFIGURAÇÕES › BANCOS › CHAMADA, coluna LONG CLICK).
              Placas com botão LIVE MODE: um toque entra (e alterna a camada), segurar sai. Placas
              sem esse botão: use um combo de dois footswitches com a ação ENTRAR/SAIR DO LIVE — e,
              dentro do LIVE, segurar o combo meio segundo sai direto para o modo PRESET. Também dá
@@ -768,14 +812,121 @@ Campos e itens:
              Se um footswitch manda num canal que não está no Modo Amigável (de um preset antigo,
              por exemplo), o campo daquele comando aparece e o card avisa no topo, com USAR O CANAL
              n (passa tudo para o seu canal) e ADICIONAR O CANAL n (passa a usar os dois). O mesmo
-             vale nos cards SW GLOBAL e External SW e no editor que abre ao segurar um footswitch na
+             vale nos cards FS GLOBAL e External FS e no editor que abre ao segurar um footswitch na
              TELA ESTENDIDA.
 Observações:
 - Configurar o LIVE é opcional: um preset que só chama o som já é útil e já toca.
 
-6.2. Os doze modos de operação
+6.2. AUTO CONFIG — monte o footswitch respondendo perguntas
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+Objetivo: Você diz o que o footswitch vai fazer, em linguagem de músico, e o editor monta o modo, o
+          comando MIDI, o LED e o ícone da tela sozinho.
+Como fazer:
+1. No modo LIVE, escolha o footswitch e toque no botão com o raio, ao lado do nome do modo.
+2. Escolha o que ele vai fazer: ligar e desligar um efeito, alternar entre 3 valores, bater o tempo
+   ou chamar um preset do aparelho. Em MAIS… estão os outros.
+3. Escolha o efeito ou o parâmetro na lista do seu aparelho.
+4. Responda o que faltar (os valores, se começa ligado), escolha a cor do LED e toque em CONCLUIR.
+Campos e itens:
+- A lista do seu aparelho (efeitos e parâmetros)
+  Descrição: Vem do aparelho escolhido no MODO AMIGÁVEL: os efeitos numa aba, os parâmetros na
+             outra, com busca. Em aparelhos com centenas de comandos, como o BOSS GT-1000, a lista
+             mostra até 150 por vez: use a busca para achar os outros.
+- O que tem em MAIS… (outros comportamentos)
+  Descrição: Ligar só enquanto piso, subir e descer aos poucos, escolher entre dois efeitos, navegar
+             na controladora, subir um número a cada pisada, um valor ao pisar e outro ao soltar.
+             OUTRO… abre a lista completa de modos.
+- Dá para ajustar depois? (sim)
+  Descrição: O AUTO CONFIG só preenche o card. Tudo o que ele montou continua editável: comando,
+             valores, cor e ícone.
+
+6.3. FOCO — pise e veja o que o footswitch faz
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+Objetivo: Em vez de procurar o footswitch no editor, pise nele. A janela mostra qual foi pisado e o
+          que ele faz, com as configurações ali mesmo.
+Como fazer:
+1. No console, toque no botão redondo entre PRESET e LIVE.
+2. Pise em qualquer footswitch da controladora.
+3. Mude o que quiser na própria janela, ou pise em outro para ver o dele.
+Campos e itens:
+- No modo PRESET (preset)
+  Descrição: Aparece o preset daquele footswitch e o campo para escolher qual preset do seu pedal
+             ele chama.
+- No modo LIVE (footswitch)
+  Descrição: Aparecem o modo e o ícone (tocar num deles abre a escolha), o que ele liga, se começa
+             ligado e as opções de LED. Nos modos além do STOMP, o editor completo do modo.
+- A controladora não para (ao vivo)
+  Descrição: Com a janela aberta ela funciona normal: a pisada troca de preset e manda MIDI como
+             sempre. No modo HÍBRIDO, cada footswitch abre a visão do papel dele.
+- Sem a controladora por perto (offline)
+  Descrição: Toque num dos footswitches desenhados na janela.
+
+6.4. Escolher o comando: a lista, CC, PC e PC(NB)
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+Objetivo: Todo modo começa pela mesma pergunta: o que este pé manda? A lista mostra número, tipo e
+          nome de cada comando do seu aparelho.
+Como fazer:
+1. Toque no campo azul do comando.
+2. Role a lista ou escreva na busca: pode ser o número (50), o nome (delay) ou o tipo (liga,
+   parâmetro).
+3. Toque no item e confirme no ✓.
+Campos e itens:
+- Os três atalhos da lista (navegação)
+  Descrição: MIDI PADRÃO vai aos CCs de 0 a 127. COMANDOS / NAVEGAÇÃO vai aos comandos da própria
+             controladora: trocar banco, preset, layer, entrar no LIVE, setlist. ESPECIAIS vai aos
+             parâmetros internos de alguns aparelhos (Kemper, GP-5, Nano Cortex, Ampero II Stomp,
+             Zoom e BOSS GT-1000).
+- Os ícones (tipo do comando)
+  Descrição: O desenho ao lado do número diz o tipo: liga/desliga, parâmetro (knob), escolha,
+             afinador, tap tempo, expressão, navegação…
+- COMANDO: CC, PC ou PC(NB) (botão)
+  Descrição: O botão COMANDO alterna o tipo da mensagem. CC liga efeitos e mexe em parâmetros. PC
+             chama um som do aparelho, com o Bank Select que ele espera. PC(NB) manda só o Program
+             Change, sem Bank Select, para aparelhos que reagem mal ao banco.
+- NENHUM (sem função)
+  Descrição: No topo da lista. O gesto não manda nada e, no CLICK, o ícone do footswitch some da
+             tela da controladora.
+
+6.5. Valores custom
+~~~~~~~~~~~~~~~~~~~
+Objetivo: Para aparelhos que não usam 127 para ligar e 0 para desligar. Cada valor tem campo,
+          porcentagem e slider — os três mexem no mesmo número.
+Como fazer:
+1. Toque em AJUSTES, na fileira logo abaixo do comando.
+2. Ajuste o VALOR OFF (em cima) e o VALOR ON (embaixo): digitando, arrastando o slider ou arrastando
+   o próprio número.
+Campos e itens:
+- Quando usar (uso)
+  Descrição: Aparelhos que ligam com 64, parâmetros que você quer em 30% e 80%, ou um volume que
+             sobe só até onde o solo pede. Os mesmos valores custom existem em MACROS, MOMENTARY,
+             SPIN, RAMP, TAP TEMPO, SINGLE e RETORNO. Alguns aparelhos já entram com os valores
+             certos: nos pedais Soran e no Freqlux, por exemplo, o editor preenche sozinho o par de
+             ligar e desligar.
+
+6.6. SYSEX — mandar uma mensagem do manual do aparelho
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+Objetivo: Para o que o seu aparelho só entende por SysEx: digite a mensagem e o footswitch a manda
+          no lugar do CC. Vale no STOMP e no SINGLE.
+Como fazer:
+1. Na lista do comando, toque em COMANDOS / NAVEGAÇÃO e escolha SYSEX.
+2. Digite a mensagem em hexadecimal, começando em F0 e terminando em F7.
+3. Confira a linha embaixo do campo: ela diz Mensagem válida ou o que está errado.
+Campos e itens:
+- No STOMP (duas mensagens)
+  Descrição: Uma ao LIGAR e outra, opcional, ao DESLIGAR, em cada gesto (CLICK, LONG CLICK e
+             RECLICK).
+- No SINGLE (uma por comando)
+  Descrição: Cada comando de cada gesto pode ser um SysEx. Vale também no FS GLOBAL e nos
+             footswitches externos.
+- Por onde sai (saídas)
+  Descrição: Pelo MIDI OUT e pela USB DEVICE. Com o USB Host 4.13 ou mais novo, chega também aos
+             pedais USB MIDI da porta HOST, menos a Nano Cortex e a TONEX ONE, que não recebem SysEx
+             por esse caminho.
+- Limite (tamanho)
+  Descrição: Até 64 bytes por mensagem. Mensagem inválida não é enviada.
+
+6.7. Os doze modos de operação
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
-Tela/preview relacionado: MODO LIVE · SWITCH 1
 Objetivo: Cada footswitch roda um modo. O modo decide o que acontece quando você pisa — e muda todos
           os outros campos.
 Como fazer:
@@ -791,8 +942,8 @@ Campos e itens:
              SINGLE — um comando fixo por gesto.
              STEPS — sequenciador de quatro valores em loop.
              CONTROL — seletor A/B entre dois destinos.
-             INCREM (incremento) — cada pisada sobe um número: o valor de um CC, o número do CC ou o
-             PC.
+             INCREM (incremento) — cada pisada sobe (ou desce) um número: o valor de um CC, o número
+             do CC ou o PC.
              RETORNO — pisar manda um valor, soltar devolve outro, como uma chave com mola.
              ONDA — o CC sobe e desce sozinho, no tempo da música (um LFO).
 - Trocar de modo apaga o que eu tinha? (detalhe)
@@ -804,38 +955,34 @@ Campos e itens:
              manda MIDI e some da tela da controladora. Footswitches novos já nascem assim, em STOMP
              sem canal.
 Observações:
-- STEPS vale só para os footswitches do preset. O SW GLOBAL usa todos os outros menos o CONTROL; os
+- STEPS vale só para os footswitches do preset. O FS GLOBAL usa todos os outros menos o CONTROL; os
    footswitches externos usam todos os outros, inclusive o CONTROL.
 
-6.3. STOMP — liga e desliga
+6.8. STOMP — liga e desliga
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~
-Tela/preview relacionado: SW — MODO STOMP
 Objetivo: O modo clássico: o pé liga e desliga um efeito, como um pedal de verdade. Um mesmo STOMP
           pode ter até três seções, cada uma num gesto do pé.
 Como fazer:
-1. Na aba TOQUE, escolha o CC do efeito (e o CANAL, quando você usa mais de um aparelho).
-2. Quer mais funções no mesmo pé? Configure também SEGURAR e PISAR DE NOVO.
+1. Na aba CLICK, escolha o CC do efeito (e o CANAL, quando você usa mais de um aparelho).
+2. Quer mais funções no mesmo pé? Configure também LONG CLICK e RECLICK.
 3. Ajuste a cor do LED e o comportamento na faixa de opções, embaixo.
 Campos e itens:
-- TOQUE / SEGURAR / PISAR DE NOVO (seções)
-  Descrição: Três funções no mesmo footswitch: toque rápido, toque segurado e toque duplo. O
-             comportamento se adapta ao que você preencher: só a primeira seção = stomp clássico;
-             duas ou três seções = dois ou três efeitos no mesmo pé.
-             Com o PISAR DE NOVO preenchido, o toque espera um instante (cerca de um terço de
-             segundo) para saber se vem um segundo toque.
-             Os gestos ficam no quadro Gestos, um bloco grande para cada um (o escolhido acende em
-             azul). Embaixo dele, um aviso mostra quando o gesto ainda não tem comando e por isso
-             não manda nada. No TOQUE, sem canal, o ícone do footswitch some da tela do pedal.
-- ALTERAR COMANDO — CC ou PC (disco)
-  Descrição: O botão ALTERAR COMANDO, na fileira logo abaixo do comando, troca o tipo da mensagem (a
-             etiqueta verde do campo mostra qual está valendo): CC (o normal para ligar e desligar
-             efeitos) ou PC (para chamar um som). Com o Modo Amigável, a lista mostra o nome de cada
-             comando.
-- AJUSTES — valores próprios (disco)
+- CLICK / LONG CLICK / RECLICK (seções)
+  Descrição: Três funções no mesmo footswitch: toque rápido (CLICK), pé segurado (LONG CLICK) e
+             toque duplo (RECLICK). Só o CLICK preenchido é um stomp clássico; com dois ou três, são
+             dois ou três efeitos no mesmo pé.
+             Com o RECLICK preenchido, o toque espera cerca de um terço de segundo para saber se vem
+             o segundo.
+             Cada gesto é um bloco no quadro Gestos. O escolhido acende em azul, e o tracejado ainda
+             não tem função.
+- COMANDO — CC, PC ou PC(NB) (botão)
+  Descrição: O tipo da mensagem: CC para ligar e desligar efeitos, PC ou PC(NB) para chamar um som.
+             Veja Escolher o comando.
+- AJUSTES — valores próprios (botão)
   Descrição: Normalmente ligado manda 127 e desligado manda 0. O botão AJUSTES, na fileira logo
              abaixo do comando, abre VALORES CUSTOM para escolher outros valores — veja o card
              seguinte.
-- FAVORITO (disco)
+- FAVORITO (botão)
   Descrição: A estrela transforma a seção num atalho: em vez de mandar MIDI, pisar leva a outro
              banco e preset, chegando no modo PRESET ou LIVE (e, no LIVE, na layer 1 ou 2). Serve
              para “pular para a próxima música” sem sair do LIVE.
@@ -844,36 +991,21 @@ Campos e itens:
              DISPARA — manda o comando já na chamada do preset, sem esperar você pisar.
              COMEÇA — o efeito entra ligado ou desligado.
              INVERTE — o LED acende no desligado em vez de no ligado.
-             Nas abas SEGURAR e PISAR DE NOVO há ainda VOLTA: ao desligar, a tela volta a mostrar o
-             ícone do TOQUE.
-             O botão INFO, no pé do card, mostra essas explicações na própria tela, junto com uma
-             frase do que o modo faz.
+             TIMER — o efeito volta sozinho para desligado depois de 250 ms, 500 ms, 1 s, 2 s ou 3
+             s, mandando o MIDI de desligar. Cada toque no botão passa para o próximo tempo.
+             No LONG CLICK e no RECLICK há ainda VOLTA: ao desligar, a tela volta a mostrar o ícone
+             do CLICK.
+             O botão INFO, no pé do card, explica cada opção na própria tela.
 - ANEL ÚNICO (interruptor)
   Descrição: Com duas ou três seções, o anel de LED se reparte — uma cor por seção. Ligando o ANEL
-             ÚNICO (só na aba TOQUE), os três LEDs acendem juntos, na cor da última seção que você
+             ÚNICO (só na aba CLICK), os três LEDs acendem juntos, na cor da última seção que você
              tocou.
 Observações:
-- Na dúvida, comece só com o TOQUE. As outras seções podem ser acrescentadas depois, sem refazer
+- Na dúvida, comece só com o CLICK. As outras seções podem ser acrescentadas depois, sem refazer
    nada.
 
-6.4. Valores custom
-~~~~~~~~~~~~~~~~~~~
-Tela/preview relacionado: VALORES CUSTOM
-Objetivo: Para aparelhos que não usam 127 para ligar e 0 para desligar. Cada valor tem campo,
-          porcentagem e slider — os três mexem no mesmo número.
-Como fazer:
-1. Toque em AJUSTES, na fileira logo abaixo do comando.
-2. Ajuste o VALOR OFF (em cima) e o VALOR ON (embaixo): digitando, arrastando o slider ou arrastando
-   o próprio número.
-Campos e itens:
-- Quando usar (uso)
-  Descrição: Aparelhos que ligam com 64, parâmetros que você quer em 30% e 80%, ou um volume que
-             sobe só até onde o solo pede. Os mesmos valores custom existem em MACROS, MOMENTARY,
-             SPIN, RAMP, TAP TEMPO e SINGLE.
-
-6.5. TAP TEMPO — bater o tempo com o pé
+6.9. TAP TEMPO — bater o tempo com o pé
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
-Tela/preview relacionado: SW — MODO TAP TEMPO
 Objetivo: Você bate o tempo da música com o pé e a controladora manda o andamento para o delay — ou
           para até três destinos.
 Como fazer:
@@ -882,26 +1014,30 @@ Como fazer:
    que o seu aparelho espera.
 3. Bata o tempo com o pé no ritmo da música. O LED pisca no tempo batido.
 Campos e itens:
-- SEGURAR (gesto)
-  Descrição: Segurar o footswitch pode mandar outro comando, com CC, canal e valores próprios — por
-             exemplo, ligar o afinador. Sem comando no SEGURAR (NENHUM, ou canal OFF), segurar não
-             muda o ícone da tela.
+- LONG CLICK (gesto)
+  Descrição: Segurar o footswitch manda outro comando: ligar o afinador, por exemplo. Aceita até
+             três comandos, cada um em CC, PC ou comando da controladora, com valores próprios de
+             ligar e desligar. Sem comando no LONG CLICK, segurar não faz nada.
+- BPM no lugar do ícone (opção)
+  Descrição: Ligando BPM no quadro de opções, o quadradinho deste footswitch na tela mostra o tempo
+             batido (BPM 120) em vez do ícone.
 - O BPM na tela (visual)
-  Descrição: Ao bater o tempo, a controladora mostra o BPM num card temporário. O tempo que ele fica
-             e se mostra a média ou os dois últimos toques se ajusta em CONFIGURAÇÕES › TELA ›
-             GERAL. Desligar o card não apaga o tempo.
+  Descrição: Ao bater o tempo, a controladora mostra o BPM num card temporário. Quanto tempo ele
+             fica, se mostra a média ou os dois últimos toques e o AJUSTE FINO (de −5 a +5 BPM, para
+             bater com o número do seu pedal) se escolhem em CONFIGURAÇÕES › TELA. Desligar o card
+             não apaga o tempo.
 - Quem mais usa a batida (integração)
-  Descrição: O STEPS em NO TEMPO segue o tempo batido, e a TELA ESTENDIDA mostra o BPM na barra de
-             cima. Com uma Valeton GP-5 plugada no USB Host e no Modo Amigável, um destino CC 119
-             manda o tempo do delay em milissegundos direto para ela.
+  Descrição: O STEPS e a ONDA em NO TEMPO seguem o tempo batido, e a TELA ESTENDIDA mostra o BPM na
+             barra de cima. Com uma Valeton GP-5 no USB Host, um destino CC 119 manda o tempo do
+             delay em milissegundos. Na GP-50, o tap manda o próprio BPM (CC 73 + CC 74), que é como
+             ela recebe o tempo.
 
-6.6. SINGLE — um comando por gesto
-~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
-Tela/preview relacionado: SW — MODO SINGLE
+6.10. SINGLE — um comando por gesto
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 Objetivo: Cada gesto manda sempre a mesma coisa. Sem liga/desliga — é um botão de comando puro, com
           até quatro mensagens por gesto.
 Como fazer:
-1. Escolha a aba do gesto: TOQUE, SEGURAR ou PISAR DE NOVO (dois toques rápidos).
+1. Escolha a aba do gesto: CLICK, LONG CLICK ou RECLICK (dois toques rápidos).
 2. Preencha até quatro slots, cada um CC ou PC, com o seu valor.
 Campos e itens:
 - Quando usar (uso)
@@ -909,13 +1045,15 @@ Campos e itens:
              partitura, zerar um looper. E para os comandos de navegação da própria controladora
              (trocar banco ou preset sem sair do LIVE), que ficam no fim da lista de CC, marcados
              com ».
-- Os SINGLE andam em grupo (LED e tela)
-  Descrição: Só o último SINGLE pisado fica aceso, como botões de rádio. Na tela, os que não foram
-             os últimos usam as cores de INATIVO.
+- Os SINGLE andam em grupo — opção GRUPO (LED e tela)
+  Descrição: Só o último SINGLE pisado fica aceso, como botões de rádio. Na tela, os outros usam as
+             cores de INATIVO.
+             A opção GRUPO (1 a 4) separa essas turmas: dentro de cada grupo só o último fica aceso.
+             Exemplo: FS1, FS2 e FS3 no grupo 1 escolhem o canal do amp, e FS4, FS5 e FS6 no grupo 2
+             escolhem a cena.
 
-6.7. MOMENTARY — só enquanto o pé está em cima
-~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
-Tela/preview relacionado: SW — MODO MOMENTARY
+6.11. MOMENTARY — só enquanto o pé está em cima
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 Objetivo: Liga ao pisar e desliga ao soltar: é um botão de campainha, não um interruptor. Até quatro
           mensagens por toque.
 Como fazer:
@@ -935,13 +1073,12 @@ Campos e itens:
              pode ser JUNTOS (os três LEDs ao mesmo tempo) ou BARRA (enchendo em sequência). Só o
              LED: o MIDI e a tela trocam na hora.
 
-6.8. MACROS — vários comandos num toque
-~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
-Tela/preview relacionado: SW — MODO MACROS
+6.12. MACROS — vários comandos num toque
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 Objetivo: Um pé manda várias mensagens de uma vez — e manda os valores de desligado quando você pisa
           de novo.
 Como fazer:
-1. Preencha até quatro slots com os comandos que devem sair juntos, cada um com o seu valor ON e
+1. Preencha até seis comandos que devem sair juntos (ADICIONAR SLOT), cada um com o seu valor ON e
    OFF.
 2. Se quiser, use as três seções de gesto, como no STOMP.
 Campos e itens:
@@ -951,14 +1088,14 @@ Campos e itens:
 - Diferenças para o STOMP (detalhe)
   Descrição: MACROS tem ANEL ÚNICO e VOLTA, como o STOMP, mas não tem FAVORITO.
 
-6.9. SPIN — ciclar entre três valores
-~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
-Tela/preview relacionado: SW — MODO SPIN
+6.13. SPIN — ciclar entre três valores
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 Objetivo: Cada toque avança para o próximo de três valores, em ciclo. O anel de LED mostra em qual
           você está.
 Como fazer:
 1. Escolha o CC e defina os três valores. Até três slots mandam juntos a cada toque.
-2. Se quiser, use o SEGURAR para mandar um comando diferente ao segurar o pé.
+2. Se quiser, use o LONG CLICK para mandar um comando diferente ao segurar o pé: CC, PC ou um
+   comando da própria controladora.
 Campos e itens:
 - Os três estados (ciclo)
   Descrição: Cada toque cicla 1 → 2 → 3 → 1. Serve para três níveis de ganho, três tempos de delay,
@@ -967,12 +1104,11 @@ Campos e itens:
   Descrição: Normalmente o anel acende um LED por posição, na mesma cor. Ligando 3 CORES, os três
              LEDs acendem juntos e cada posição tem a sua cor — mais fácil de ler de longe.
 - Na chamada do preset (detalhe)
-  Descrição: Com o disparo ligado, o SPIN já entra na posição 1 mandando o primeiro valor.
-             Desligado, o LED pisca esperando o primeiro toque.
+  Descrição: Com DISPARA ligado, o SPIN já entra na posição 1 mandando o primeiro valor. Desligado,
+             o LED pisca esperando o primeiro toque.
 
-6.10. RAMP — varrer suavemente
+6.14. RAMP — varrer suavemente
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
-Tela/preview relacionado: SW — MODO RAMP
 Objetivo: Em vez de saltar de um valor a outro, a controladora percorre o caminho inteiro — como se
           você girasse o knob com a mão.
 Como fazer:
@@ -995,9 +1131,8 @@ Campos e itens:
 Observações:
 - A RAMP só funciona dentro do modo LIVE — ela não dispara na chamada do preset.
 
-6.11. STEPS — sequenciador de CC
+6.15. STEPS — sequenciador de CC
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
-Tela/preview relacionado: SW — MODO STEPS
 Objetivo: Ligado, o footswitch varre quatro valores num mesmo CC, em loop, sozinho — como se você
           girasse um knob no ritmo da música.
 Como fazer:
@@ -1024,9 +1159,8 @@ Observações:
    sequência.
 - O LED pisca no ritmo da sequência.
 
-6.12. CONTROL — seletor A/B
+6.16. CONTROL — seletor A/B
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~
-Tela/preview relacionado: SW — MODO CONTROL
 Objetivo: Um clique revezando dois destinos: quem entra recebe 127, quem sai recebe 0. Nunca ficam
           os dois ligados nem os dois desligados.
 Como fazer:
@@ -1046,27 +1180,27 @@ Observações:
 - O 0 do destino que sai vai primeiro: assim os dois nunca ficam ligados ao mesmo tempo, nem por um
    instante.
 
-6.13. INCREMENTO — sobe a cada pisada
-~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
-Tela/preview relacionado: SW — MODO INCREMENTO
+6.17. INCREMENTO — sobe ou desce a cada pisada
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 Objetivo: Cada pisada manda o próximo número de uma sequência: o valor de um CC, o número do CC ou o
           PC. Serve para avançar presets um a um, subir o volume em degraus ou percorrer as cenas de
-          um aparelho.
+          um aparelho — para cima ou para baixo.
 Como fazer:
 1. Escolha o que sobe: VALOR (um CC fixo, o valor sobe), Nº DO CC (o número do CC sobe, com um valor
    fixo) ou PC.
-2. Em SEQUÊNCIA, ajuste o Início e o Passo (quanto sobe por pisada).
+2. Em Sequência, ajuste o Início e o Passo: quanto muda por pisada. Um passo negativo (−1, −5…) faz
+   a sequência descer até o 0.
 3. Em Até onde, escolha ATÉ 127 (e se ao chegar lá ele VOLTA AO INÍCIO ou PARA NO 127) ou N PISADAS
    (quantas pisadas até voltar ao início).
 4. Confira a prévia: ela mostra cada número que vai sair, na ordem, com o atual aceso.
 Campos e itens:
-- SEGURAR e PISAR DE NOVO (gestos)
+- LONG CLICK e RECLICK (gestos)
   Descrição: O toque sempre sobe. Os outros dois gestos podem ganhar uma ação: VOLTAR AO INÍCIO,
              SOBE, DESCE, VAI AO FIM ou ZERA SEM ENVIAR (volta ao início em silêncio; a próxima
              pisada manda o início).
-             Com tudo em NENHUMA o número sai no momento em que você pisa. Com SEGURAR configurado
-             ele sai ao soltar o pé; com PISAR DE NOVO, espera cerca de 0,35 s para saber se vem a
-             segunda pisada.
+             Com tudo em NENHUMA o número sai no momento em que você pisa. Com LONG CLICK
+             configurado ele sai ao soltar o pé; com RECLICK, espera cerca de 0,35 s para saber se
+             vem a segunda pisada.
 - DISPARA (opção)
   Descrição: Ligado (padrão), o número de início sai na chamada do preset e a primeira pisada já
              sobe. Desligado, nada sai na chamada e a primeira pisada manda o início. Trocar de
@@ -1075,19 +1209,25 @@ Campos e itens:
   Descrição: O botão do LED alterna três jeitos de mostrar onde você está na sequência: PROGRESSO
              (acende 1, 2 ou 3 pontos do anel), BRILHO (o anel fica mais forte conforme o número
              sobe) e DEGRADÊ (a cor vai da cor do INÍCIO até a cor do FIM).
+- DIVIDIR — dois pés, o mesmo número (opção)
+  Descrição: Ligado, este footswitch parte do número atual, e não da própria contagem. É o que faz
+             um par PC + e PC −: um sobe até o 14, e o outro, com passo −1, desce a partir do 14.
+- BANCOS — a controladora acompanha (opção, só em PC)
+  Descrição: Quando o PC que sai é o de um preset da controladora no mesmo canal, ela vai para esse
+             preset, em PRESET ou em LIVE, como estiver. Ideal para PC + e PC − nos footswitches
+             externos.
 Observações:
-- No SW GLOBAL e nos footswitches externos nada sai na chamada de preset: a primeira pisada manda o
+- No FS GLOBAL e nos footswitches externos nada sai na chamada de preset: a primeira pisada manda o
    início. Para voltar ao início a cada troca de preset, ligue VOLTAR AO INÍCIO AO TROCAR DE PRESET.
 - Na Tela Estendida, tocar no ícone sobe o número, como uma pisada.
 
-6.14. RETORNO — ação ao pisar, repouso ao soltar
+6.18. RETORNO — ação ao pisar, repouso ao soltar
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
-Tela/preview relacionado: SW — MODO RETORNO
 Objetivo: Uma chave com mola: pisar manda o valor de AÇÃO e soltar devolve o valor de REPOUSO, num
           destino só (CC ou PC). Para um boost de solo enquanto o pé está em cima, um freeze, um
           kill switch.
 Como fazer:
-1. Escolha o CC (ou troque para PC em ALTERAR COMANDO, logo abaixo).
+1. Escolha o CC (ou troque para PC no botão COMANDO).
 2. Em Valores, ajuste o Repouso (sai ao soltar) e a Ação (sai ao pisar).
 3. Escolha a cor do LED: ele acende enquanto o pé está pisado.
 Campos e itens:
@@ -1107,9 +1247,8 @@ Observações:
    AÇÃO.
 - Na Tela Estendida, tocar no ícone não aciona o RETORNO: ele depende de pisar e soltar.
 
-6.15. ONDA — o CC se mexe sozinho
+6.19. ONDA — o CC se mexe sozinho
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
-Tela/preview relacionado: SW — MODO ONDA
 Objetivo: Enquanto ligada, a onda manda o CC sozinha entre o MÍNIMO e o MÁXIMO, na forma escolhida —
           tremolo, filtro ou pan automático no tempo da música.
 Como fazer:
@@ -1136,9 +1275,8 @@ Observações:
    quando o valor muda.
 - Na Tela Estendida, tocar no ícone liga e desliga a onda (no On/Off).
 
-6.16. MUTE — só em presets antigos
+6.20. MUTE — só em presets antigos
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
-Tela/preview relacionado: SW — MODO MUTE
 Objetivo: O MUTE não aparece mais na lista de modos. Um footswitch que já estava em MUTE continua
           assim — sem MIDI, sem LED e sem ícone na tela — até você escolher outro modo.
 Campos e itens:
@@ -1148,9 +1286,8 @@ Campos e itens:
              controladora —, mas o footswitch fica pronto para ganhar uma função quando você quiser.
              É assim que os footswitches novos já vêm: STOMP sem canal.
 
-6.17. A aparência de cada footswitch
+6.21. A aparência de cada footswitch
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
-Tela/preview relacionado: APARÊNCIA DO FOOTSWITCH
 Objetivo: Ícone, sigla e cores do quadradinho que representa o footswitch na tela da controladora —
           ligado e desligado.
 Como fazer:
@@ -1199,7 +1336,6 @@ Introdução: A TELA ESTENDIDA transforma o editor num painel para o show. São 
 
 7.1. Abrir a Tela Estendida e o PALCO BFMIDI
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
-Tela/preview relacionado: PALCO BFMIDI
 Objetivo: O PALCO BFMIDI é o painel genérico: o preset da BFMiDi em letra grande, a imagem do preset
           e os ícones dos footswitches — iguais aos da tela da controladora.
 Como fazer:
@@ -1246,7 +1382,6 @@ Observações:
 
 7.2. Editar um footswitch sem sair do palco
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
-Tela/preview relacionado: TELA ESTENDIDA — EDITAR FOOTSWITCH
 Objetivo: Segure o ícone de um footswitch e as configurações MIDI dele abrem num painel ao lado do
           palco — o mesmo card do modo LIVE do editor. O palco fica reduzido ao lado, e continua
           funcionando.
@@ -1272,7 +1407,6 @@ Observações:
 
 7.3. A barra de controles
 ~~~~~~~~~~~~~~~~~~~~~~~~~
-Tela/preview relacionado: PALCO BFMIDI — BARRA ABERTA
 Objetivo: Sair, trocar entre PALCO BFMIDI e PALCO ESPECIAL, ver o preset, abrir as configurações e
           acompanhar a conexão e o BPM.
 Campos e itens:
@@ -1291,12 +1425,26 @@ Campos e itens:
   Descrição: Como você está conectado (STA, AP ou USB), o BPM do último TAP TEMPO batido na BFMiDi
              e, se você ligar, o relógio. Sem pedal, a conexão vira o botão OFFLINE.
 - No PALCO ESPECIAL (extras)
-  Descrição: Aparecem também o seletor do aparelho (GP-5 ou GP-50, TONEX, NANO CORTEX, KEMPER) e o
-             botão EDITOR, que abre o editor de preset completo por cima do palco.
+  Descrição: Aparecem também o seletor do aparelho (GP-5 ou GP-50, TONEX, NANO CORTEX, AMPERO,
+             KEMPER) e o botão EDITOR, que abre o editor de preset completo por cima do palco.
 
-7.4. PALCO ESPECIAL — o pedal dedicado
+7.4. No celular e no tablet
+~~~~~~~~~~~~~~~~~~~~~~~~~~~
+Objetivo: No celular o palco ocupa a tela inteira e fica deitado, mesmo com a rotação automática
+          desligada.
+Campos e itens:
+- Tela cheia (comportamento)
+  Descrição: No aplicativo de Android o palco esconde as barras do sistema e trava a tela deitada;
+             deslizar da borda mostra as barras por um instante.
+- Onde não dá para girar (comportamento)
+  Descrição: Se o aparelho não deixa travar a orientação (iPhone, por exemplo) e você está segurando
+             em pé, o palco é desenhado girado 90° — basta virar o aparelho. Os arrastos dos knobs
+             acompanham.
+- Tela sempre acesa (comportamento)
+  Descrição: Com Manter a tela acesa ligado (padrão), o aparelho não apaga a tela no meio da música.
+
+7.5. PALCO ESPECIAL — o pedal dedicado
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
-Tela/preview relacionado: PALCO ESPECIAL — VALETON GP-5
 Objetivo: Mostra o preset do aparelho ligado no USB Host da controladora, com a cadeia de efeitos e
           os knobs — e deixa você mexer neles ao vivo.
 Como fazer:
@@ -1306,17 +1454,19 @@ Como fazer:
 4. Arraste um knob para cima ou para baixo para mudar o valor. O som muda na hora.
 Campos e itens:
 - Quais aparelhos (compatibilidade)
-  Descrição: Valeton GP-5 ou GP-50, IK TONEX ONE e Neural DSP Nano Cortex plugadas no USB Host da
-             controladora. O palco abre no primeiro aparelho conectado; os outros aparecem no
-             seletor como “não conectado”. O Kemper Player tem uma tela própria (card seguinte).
+  Descrição: Valeton GP-5 ou GP-50, IK TONEX ONE, Neural DSP Nano Cortex e Hotone Ampero II Stomp
+             plugadas no USB Host da controladora. O palco abre no primeiro aparelho conectado; os
+             outros aparecem no seletor como “não conectado”. O Kemper tem uma tela própria (card
+             seguinte).
 - Só com aparelho no Modo Amigável (condição)
   Descrição: O PALCO ESPECIAL existe quando algum canal do MODO AMIGÁVEL tem GP-5, GP-50, TONEX ONE,
-             KEMPER PLAYER ou NANO CORTEX. Sem nenhum, o botão PALCO ESPECIAL fica apagado e diz o
-             que falta. O seletor de aparelho mostra só os que estão no Modo Amigável ou conectados.
+             NANO CORTEX, AMPERO ou um KEMPER. Sem nenhum, o botão PALCO ESPECIAL fica apagado e diz
+             o que falta. O seletor de aparelho mostra só os que estão no Modo Amigável ou
+             conectados.
 - O cabeçalho (preset do aparelho)
   Descrição: Número e nome do preset do aparelho e, embaixo, qual preset da BFMiDi está tocando. Com
-             edição feita aparece EDITADO, NÃO SALVO. O disquete (GP-5 e Nano Cortex) grava a edição
-             no aparelho; a TONEX ONE grava sozinha.
+             edição feita aparece EDITADO, NÃO SALVO. O disquete (GP-5, Nano Cortex e Ampero) grava
+             a edição no aparelho; a TONEX ONE grava sozinha.
 - A cadeia de efeitos (blocos)
   Descrição: Cada bloco tem o LED de ligado, o ícone e a sigla, na cor da categoria. Na GP-5 a
              cadeia segue a ordem real do patch. Tocar mostra os knobs; segurar liga e desliga — de
@@ -1332,9 +1482,8 @@ Campos e itens:
 Observações:
 - No modo offline o PALCO ESPECIAL avisa que precisa do pedal e oferece CONECTAR AO PEDAL.
 
-7.5. PALCO ESPECIAL com a Nano Cortex
+7.6. PALCO ESPECIAL com a Nano Cortex
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
-Tela/preview relacionado: PALCO ESPECIAL — NANO CORTEX
 Objetivo: Com a Neural DSP Nano Cortex, os slots de efeito mudam de cor conforme o efeito carregado,
           e o preset aparece no formato da Nano (A1 a H8).
 Campos e itens:
@@ -1351,9 +1500,8 @@ Campos e itens:
              ligado pelo pé ou na própria Nano. FECHAR (ou ESC) desliga o afinador. Precisa da
              controladora atualizada.
 
-7.6. PALCO ESPECIAL com o Kemper
+7.7. PALCO ESPECIAL com o Kemper
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
-Tela/preview relacionado: PALCO ESPECIAL — KEMPER
 Objetivo: Com o Modo Amigável num Kemper (Player ou Stage), o PALCO ESPECIAL mostra o rig que está
           tocando: o nome, os blocos do rig e os knobs do bloco tocado. Os footswitches da BFMiDi
           ficam no PALCO BFMIDI.
@@ -1385,9 +1533,8 @@ Observações:
    OS KNOBS (tocar no cartão do bloco passa para o próximo; segurar liga ou desliga) e SÓ O RIG.
 - Com o afinador do Kemper aberto pelo pé, a leitura do rig pausa e volta quando ele fecha.
 
-7.7. Favoritos do PALCO ESPECIAL
+7.8. Favoritos do PALCO ESPECIAL
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
-Tela/preview relacionado: PALCO ESPECIAL — FAVORITOS
 Objetivo: Uma tela só com os controles que você mais usa: até oito, escolhidos de qualquer bloco do
           aparelho, sempre no mesmo lugar.
 Como fazer:
@@ -1403,16 +1550,15 @@ Campos e itens:
              desligado ficam mais apagados, mas continuam funcionando.
 - Uma lista por aparelho (TONEX ONE, Nano Cortex, GP-5)
   Descrição: Cada aparelho guarda os seus favoritos, neste aplicativo e neste celular ou tablet.
-             Eles valem para todos os perfis. O Kemper Player não tem esta tela.
+             Eles valem para todos os perfis. O Kemper não tem esta tela.
 - Quando o modelo do bloco muda (aviso)
   Descrição: O favorito é a posição do controle dentro do bloco. Se o preset carregar outro modelo
              naquele bloco (outro delay, por exemplo), o nome do knob acompanha o modelo novo; se o
              modelo novo não tiver aquele controle, o lugar dele mostra Não existe neste modelo e
              volta sozinho quando o controle existir de novo.
 
-7.8. Configurações do palco — APARÊNCIA
+7.9. Configurações do palco — APARÊNCIA
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
-Tela/preview relacionado: CONFIGURAÇÕES DO PALCO — APARÊNCIA
 Objetivo: As configurações abrem num painel ao lado do palco, em sete abas: APARÊNCIA, BFMIDI,
           ESPECIAL, SETLIST, IMAGENS, AJUSTES e PERFIS. Cada opção é um cartão com o desenho do
           palco: a peça que ela muda fica acesa, com um contorno, e o resto fica apagado. A prévia
@@ -1454,9 +1600,8 @@ Observações:
    prontos ainda os usam, e quem tinha mudado algum deles o encontra em MAIS OPÇÕES, com o aviso de
    que está fora do padrão.
 
-7.9. Configurações do palco — BFMIDI
-~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
-Tela/preview relacionado: CONFIGURAÇÕES DO PALCO — BFMIDI
+7.10. Configurações do palco — BFMIDI
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 Objetivo: Como o PALCO BFMIDI arruma o nome, a imagem e os footswitches.
 Campos e itens:
 - Layout da tela (layout)
@@ -1487,9 +1632,8 @@ Observações:
 - Acionar o footswitch com um toque ou segurando, e segurar o ícone para editar, estão na aba
    AJUSTES, em Acionar com.
 
-7.10. Configurações do palco — ESPECIAL
+7.11. Configurações do palco — ESPECIAL
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
-Tela/preview relacionado: CONFIGURAÇÕES DO PALCO — ESPECIAL
 Objetivo: Como o PALCO ESPECIAL mostra a cadeia e os knobs do aparelho.
 Campos e itens:
 - Layout da tela (layout)
@@ -1515,9 +1659,8 @@ Observações:
    APARÊNCIA, em Quem manda no visual. O tempo de segurar para ligar e desligar um bloco está em
    AJUSTES, em Acionar com.
 
-7.11. As imagens do palco
+7.12. As imagens do palco
 ~~~~~~~~~~~~~~~~~~~~~~~~~
-Tela/preview relacionado: IMAGEM DO PALCO E RECORTE
 Objetivo: Nos aplicativos e no site, a imagem do palco pode ser a da controladora, uma da galeria do
           app ou uma foto sua. O recorte vale em qualquer caso. A mesma imagem é a do cabeçalho do
           PALCO BFMIDI, a do fundo de tela cheia (APARÊNCIA › Fundo: IMAGEM) e a da opção Imagem
@@ -1546,9 +1689,8 @@ Campos e itens:
              Desligada, em LIVE aparece o fundo da tela LIVE. Só vale quando a imagem vem do display
              da controladora.
 
-7.12. Configurações do palco — AJUSTES
+7.13. Configurações do palco — AJUSTES
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
-Tela/preview relacionado: CONFIGURAÇÕES DO PALCO — AJUSTES
 Objetivo: Como a tela se comporta e como se toca nela, nos dois palcos.
 Campos e itens:
 - Barra de presets da BFMIDI (barra)
@@ -1579,9 +1721,8 @@ Observações:
 - Tudo nas configurações do palco fica salvo só neste aplicativo, neste aparelho. RESTAURAR PADRÃO
    volta os ajustes de fábrica sem apagar as imagens escolhidas.
 
-7.13. Perfis e visuais prontos
+7.14. Perfis e visuais prontos
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
-Tela/preview relacionado: PERFIS E VISUAIS PRONTOS
 Objetivo: Guarde até seis jeitos de deixar o palco (Ensaio, Show, Estúdio) e passe de um para o
           outro com um toque. Os visuais prontos ficam na APARÊNCIA.
 Como fazer:
@@ -1604,38 +1745,22 @@ Campos e itens:
   Descrição: Pede um segundo toque (APAGAR MESMO?) e apaga o perfil marcado. O último perfil não
              pode ser apagado.
 
-7.14. No celular e no tablet
-~~~~~~~~~~~~~~~~~~~~~~~~~~~~
-Tela/preview relacionado: PALCO BFMIDI — CELULAR DEITADO
-Objetivo: No celular o palco ocupa a tela inteira e fica deitado, mesmo com a rotação automática
-          desligada.
-Campos e itens:
-- Tela cheia (comportamento)
-  Descrição: No aplicativo de Android o palco esconde as barras do sistema e trava a tela deitada;
-             deslizar da borda mostra as barras por um instante.
-- Onde não dá para girar (comportamento)
-  Descrição: Se o aparelho não deixa travar a orientação (iPhone, por exemplo) e você está segurando
-             em pé, o palco é desenhado girado 90° — basta virar o aparelho. Os arrastos dos knobs
-             acompanham.
-- Tela sempre acesa (comportamento)
-  Descrição: Com Manter a tela acesa ligado (padrão), o aparelho não apaga a tela no meio da música.
-
 7.15. SETLIST: a música, as partes e as cifras
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
-Tela/preview relacionado: SETLIST — A TELA DO PALCO
 Objetivo: A terceira tela da Tela Estendida: a música atual em letra grande, as partes dela em ordem
           (INTRO, VERSO, REFRÃO…) com o preset que cada uma chama, e as cifras ou as anotações da
           parte que está tocando.
 Como fazer:
-1. No card PRINCIPAL, toque em SETLIST (ao lado da TELA ESTENDIDA). Com o palco já aberto, escolha
-   SETLIST no seletor BFMIDI · ESPECIAL · SETLIST da barra de cima.
-2. Primeira vez? O palco mostra dois blocos grandes, SETLISTS e MINHAS MÚSICAS. Em MINHAS MÚSICAS,
-   NOVA MÚSICA abre o assistente (próximo card), que cria o setlist Meu setlist. Se você já tem
-   setlists, escolha um.
+1. Abra a TELA ESTENDIDA e escolha SETLIST. Já está no palco? Use o botão PALCO ↔ SETLIST, no canto
+   direito.
+2. Primeira vez? A tela mostra dois blocos grandes, SETLISTS e MINHAS MÚSICAS. Em MINHAS MÚSICAS,
+   NOVA MÚSICA já abre a música para montar e cria o setlist Meu setlist. Se você já tem setlists,
+   escolha um.
 3. Toque numa parte para ver as cifras (ou as anotações) dela e chamar o preset, se ela tiver um. As
    setas do rodapé trocam de música sem chamar preset — pela tela você pode só estar olhando a
    próxima.
-4. EDITAR, no cabeçalho, abre a ficha desta música no editor, ao lado do palco.
+4. EDITAR, no cabeçalho, abre o Editor da música na parte que está na tela. O botão ☰ ao lado leva a
+   MINHAS MÚSICAS e MEUS SETLISTS, ou cria uma música ou um setlist.
 Campos e itens:
 - O selo da barra (estado)
   Descrição: NA CONTROLADORA: a controladora recebeu as partes da música e os comandos do pé
@@ -1665,148 +1790,123 @@ Campos e itens:
              — também quando duas partes usam o mesmo preset. O nome vai sem acento e com até 12
              letras.
 
-7.16. Criar uma música (passo a passo)
-~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
-Tela/preview relacionado: SETLIST — NOVA MÚSICA
-Objetivo: Toda música nova nasce num assistente de poucos passos — o nome, o que aparece no palco, o
-          tom, as partes, o preset de cada uma e o disparo do VS — e leva cerca de um minuto. Só o
-          nome é obrigatório.
+7.16. Criar uma música
+~~~~~~~~~~~~~~~~~~~~~~
+Objetivo: Toda música nova abre direto no Editor da música, com um bloco vazio: dê o nome, escolha o
+          tom e vá acrescentando os blocos (INTRO, VERSO, REFRÃO…). Só o nome é obrigatório.
 Como fazer:
-1. Abra pelo palco (CRIAR MÚSICA, num setlist vazio) ou pelo editor: + ADICIONAR MÚSICA dentro de um
-   setlist, ou o bloco NOVA MÚSICA em MINHAS MÚSICAS.
-2. Dê o nome e escolha o que aparece no palco: CIFRAS (os acordes em quadros grandes) ou NOTAS
-   PESSOAIS (texto livre). Dá para trocar depois; as duas coisas ficam guardadas.
-3. Com cifras, escolha o tom — ou NÃO SEI · PULAR. Com o tom, os acordes da música aparecem primeiro
-   na hora de montar.
-4. As partes já vêm montadas pelo MODELO. Tire (×), acrescente (+ VERSO, + REFRÃO…) ou arraste pela
-   alça para mudar a ordem.
-5. Depois, parte por parte: o PRESET DA BFMIDI (o preset que a controladora chama quando a parte
-   começa: toque em ESCOLHER PRESET; é opcional) e os acordes, tocando nos blocos. Partes repetidas
-   (dois refrões) se preenchem uma vez só.
-6. O último passo é o DISPARO EXTERNO: se a música toca com VS ou playback, toque em SIM, DISPARAR e
-   escolha a mensagem (PC ou CC), o canal e a saída (BLUETOOTH do host ou TODAS AS SAÍDAS). Em cada
-   parte, o quadrado liga ou desliga o disparo e os botões − + mudam o número; NUMERAR EM ORDEM
-   numera as partes seguidas. Sem VS, toque em NÃO.
-7. No fim, confira em qual setlist ela entrou (TROCAR muda) e escolha VER NO PALCO, CRIAR OUTRA
-   MÚSICA ou AJUSTAR DETALHES.
+1. No palco, toque em ☰ › CRIAR MÚSICA. No editor do setlist, em + ADICIONAR MÚSICA ou NOVA MÚSICA.
+2. O nome já vem selecionado: digite por cima.
+3. Em Tom, toque em ESCOLHER. Com o tom, os acordes da música aparecem primeiro na hora de montar.
+4. Monte o primeiro bloco: escreva a cifra e a letra em linhas, ou mude em Mostra para só cifras ou
+   só notas.
+5. Em Som, escolha o preset que a controladora chama quando o bloco começa. É opcional.
+6. + NOVO BLOCO acrescenta o próximo: escolha o tipo. Um bloco do mesmo tipo de outro nasce como
+   cópia dele; dois refrões iguais se preenchem uma vez só.
+7. Toque em CONCLUIR. Tudo já foi gravado enquanto você montava.
 Campos e itens:
-- Modelos (4 opções)
-  Descrição: COM PRÉ-REFRÃO (intro, verso, pré-refrão, refrão, final) é o que vem marcado; nas
-             placas de 4 footswitches, SIMPLES (intro, verso, refrão, final). COM SOLO E PONTE tem 8
-             partes e EM BRANCO começa do zero. Trocar de modelo depois de preencher alguma parte
-             pergunta antes de tirá-la.
-- Parar no meio (regra)
-  Descrição: A música passa a existir no primeiro PRÓXIMO. Fechar o assistente depois disso guarda o
-             que já foi feito, e o resto se acerta na ficha da música (EDITAR). Sem nenhum setlist,
-             a primeira música cria o Meu setlist.
+- Cada bloco é uma tela (regra)
+  Descrição: O que está num bloco aparece inteiro no palco, de uma vez, com a maior letra que
+             couber. A letra do refrão é comprida demais? Divida em dois blocos: a letra fica maior
+             e o pé passa de um para o outro.
+- Em qual setlist ela entra (automático)
+  Descrição: No setlist que estava aberto, ou no que está no palco. Se você ainda não tem nenhum, a
+             primeira música cria o Meu setlist. Criada em MINHAS MÚSICAS, fica guardada lá até você
+             colocá-la num setlist.
+- Tocar com VS ou playback (MIDI por bloco)
+  Descrição: Cada bloco pode mandar mensagens para outro aparelho quando começa. Veja MANDAR TAMBÉM
+             em O Editor da música.
 
-7.17. A ficha da música
+7.17. O Editor da música: som, cifras e letra
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+Objetivo: Um bloco por vez, com a prévia do palco ao lado: o preset que ele chama, o que aparece na
+          tela e as cifras.
+Como fazer:
+1. No palco, toque em EDITAR. No editor do setlist, toque na música.
+2. Na faixa Bloco, escolha a parte. O + no fim acrescenta uma.
+3. Ajuste som, tom e o que o bloco mostra; embaixo, escreva a folha, toque os acordes ou digite as
+   notas.
+4. Confira na prévia. No celular, o botão VER abre os ajustes dela.
+5. CONCLUIR volta de onde você veio. Não existe botão de salvar: cada mudança fica guardada na hora.
+Campos e itens:
+- A faixa de blocos (navegação)
+  Descrição: As partes da música em ordem, com o número e a cor de cada uma; a que você está
+             editando fica acesa. MÚSICA, no alto, abre a ficha: a ordem dos blocos, o tom no palco
+             e os detalhes.
+- Som, Tom, Letra, Bloco e Mostra (cartão do bloco)
+  Descrição: Som é o preset da controladora que o bloco chama. Nasce em SEM TROCA: o som continua o
+             que estava. Tom vale para a música inteira.
+             Letra guarda uma linha que marca onde o bloco começa: aparece grande em cima dos
+             acordes e é a sua deixa (não existe em CIFRAS + NOTAS, onde a letra já está na tela).
+             Bloco acrescenta outro ou apaga este. Mostra escolhe entre CIFRAS, CIFRAS + NOTAS e
+             NOTAS.
+- Os acordes (em CIFRAS)
+  Descrição: Toque nos acordes de Toque para acrescentar, que já são os do tom, para pôr no fim da
+             lista. Para trocar, mover ou tirar, toque num acorde de Seus acordes; o ⌫ apaga o
+             último. Mais acordes traz os tipos (m, 7, 7M, sus4…), as 12 notas e um campo para
+             digitar qualquer cifra: D/F#, N.C., %.
+- A prévia do palco (CELULAR ou TABLET)
+  Descrição: Mostra o bloco do jeito que vai sair no palco. Se a letra encolher para caber ou ficar
+             pequena para ler de longe, um aviso aparece embaixo.
+- Ajustes da prévia (tela do palco, cifras e linhas de apoio)
+  Descrição: Tela do palco compara os layouts LETRA E CIFRA e COMPLETO. As linhas de apoio aparecem
+             só aqui, nunca no palco.
+             Cifras muda o desenho da folha: em LIVRES a letra cresce até encher a tela; em NA GRADE
+             o tamanho é fixo e cada acorde fica preso a uma casa acima da letra. No celular
+             deitado, um bloco na grade usa sozinho o layout LETRA E CIFRA.
+- MAIS OPÇÕES (tipo, nome, repetições, cor)
+  Descrição: O tipo do bloco, o nome na tela (em branco, vale o automático), as repetições (o ×2
+             aparece no palco), a cor, −½ / +½ para reescrever as cifras deste bloco em outro tom,
+             MANDAR TAMBÉM e DUPLICAR.
+- Folha de cifra e letra (em CIFRAS + NOTAS)
+  Descrição: O jeito de escrever a música como numa folha. Cada linha tem um ícone à esquerda: a
+             nota musical é linha de cifra, as linhas de texto são letra; toque no ícone para
+             trocar. Enter cria a próxima linha, + CIFRA E LETRA acrescenta um par, e tocar numa
+             linha mostra os botões de mover e apagar.
+             Em TEXTO você digita ou cola tudo de uma vez, com a linha de acordes em cima da linha
+             da letra. Pode colar direto de um site de cifra: os caracteres invisíveis que vêm junto
+             são tirados. No palco, cada acorde vira uma etiqueta em cima da sílaba onde cai.
+- MANDAR TAMBÉM (até 3 mensagens)
+  Descrição: Mensagens PC ou CC que a controladora manda junto com o bloco, para um VS, a luz ou
+             outro aparelho. Saem toda vez que ele é chamado. Cada uma escolhe a saída: BLUETOOTH DO
+             HOST (nas placas com USB host) ou TODAS AS SAÍDAS.
+
+7.18. A ficha da música
 ~~~~~~~~~~~~~~~~~~~~~~~
-Tela/preview relacionado: SETLIST — A FICHA DA MÚSICA
 Objetivo: Onde se mexe numa música pronta: o nome, o que aparece no palco e as partes, cada uma num
           bloco com os acordes e o preset.
 Como fazer:
-1. No palco, toque em EDITAR no cabeçalho da música. No editor, toque na música (num setlist ou em
-   MINHAS MÚSICAS).
-2. Toque no nome para renomear. Em NO PALCO, CIFRAS ou NOTAS PESSOAIS vale para a música inteira —
-   nada se apaga ao trocar.
-3. Toque num bloco para abrir a parte (próximo card). + PARTE acrescenta uma; ORGANIZAR mostra as
-   alças para mudar a ordem e o × para tirar.
-4. DETALHES guarda o resto: artista, tom (com o TRANSPOR da música inteira), BPM, tags e as notas da
-   música.
+1. No Editor da música, toque em MÚSICA, no alto.
+2. Toque no nome para renomear. Em NO PALCO, CIFRAS, CIFRAS + NOTAS ou NOTAS vale para a música
+   inteira. Nada se apaga ao trocar.
+3. Toque num bloco para abri-lo no editor. + PARTE acrescenta um; ORGANIZAR mostra as alças para
+   mudar a ordem.
+4. DETALHES guarda o resto: artista, tom (com o TRANSPOR da música inteira), tom no palco, BPM, tags
+   e as notas da música.
 Campos e itens:
 - O número da parte (ordem)
   Descrição: É a posição da parte na música (1, 2, 3…), e é por ele que os comandos PARTE N e CHAMAR
              PARTE funcionam. Mudou a ordem, os números seguem a ordem nova. Partes repetidas ganham
              número na tela (REFRÃO 1, REFRÃO 2). Até 32 partes por música.
 - Ícone antes do preset (MIDI extra)
-  Descrição: Aparece na parte que também manda mensagens MIDI para outro aparelho (MANDAR TAMBÉM, no
-             próximo card).
+  Descrição: Aparece no bloco que também manda mensagens MIDI para outro aparelho: o MANDAR TAMBÉM
+             do Editor da música.
 - Música com cifras e notas (aviso)
   Descrição: Se cada parte estiver de um jeito, NO PALCO fica sem nada marcado e avisa: escolha um
-             lado para deixar a música toda igual (nada se apaga), ou mude parte por parte em MAIS
-             OPÇÕES.
+             lado para deixar a música toda igual (nada se apaga), ou mude bloco por bloco em
+             Mostra, no Editor da música.
 - O menu ⋯ da música (opções)
   Descrição: EXPORTAR MÚSICA (um arquivo só com ela), DUPLICAR e APAGAR MÚSICA. Apagar avisa em
              quais setlists ela está, e o DESFAZER (a seta curva) do cabeçalho traz de volta.
 
-7.18. A tela da parte: preset e acordes
-~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
-Tela/preview relacionado: SETLIST — A TELA DA PARTE
-Objetivo: Uma parte por vez: o preset que ela chama e os acordes que aparecem no palco, montados com
-          toques — sem digitar.
-Como fazer:
-1. Na ficha, toque num bloco. No topo, uma faixa mostra todas as partes da música em ordem, com a
-   que você está editando acesa e o preset de cada uma; toque em outra para ir direto a ela. As
-   setas ‹ › ao lado do nome passam para a anterior e a próxima.
-2. A tela tem três cards numerados. 1 · Som é o preset da controladora que a parte chama: nasce em
-   SEM TROCA (o som continua o que estava) e toque em ESCOLHER para apontar um preset — o card ganha
-   um ✓ e mostra A2 · CRUNCH · TROCAR.
-3. 2 · Letra guarda uma linha da letra que marca onde a parte começa. No palco ela aparece grande,
-   numa faixa clara em cima dos acordes — é a sua deixa. Opcional.
-4. 3 · Acordes: toque nos acordes de Toque para acrescentar (os do tom da música) para pôr no fim da
-   lista. Para trocar, mover ou tirar um acorde, toque nele em Seus acordes. O ⌫ apaga o último.
-5. Mais acordes traz os tipos (m, 7, 7M, sus4…), as 12 notas e um campo para digitar qualquer cifra
-   — com baixo (D/F#), N.C. ou %.
-Campos e itens:
-- FOLHA (letra e cifra em linhas) (texto)
-  Descrição: Em MAIS OPÇÕES › Esta parte mostra (ou na ficha, em NO PALCO, para a música toda)
-             escolha FOLHA. O card 3 vira um campo de texto de largura fixa: escreva ou cole a parte
-             em linhas, com a linha de acordes em cima da linha da letra, como numa folha de cifra.
-             Pode colar direto de um site de cifra: os caracteres invisíveis que vêm junto são
-             tirados. No palco a letra sai grande e cada acorde vira uma etiqueta em cima da sílaba
-             onde ele cai (a primeira da tela, cheia); só as linhas de acordes acompanham a troca de
-             tom. Uma linha só com --- começa outra tela.
-             Quem vinha de CIFRAS já encontra os acordes da parte no começo da folha; os quadros de
-             cifras continuam guardados.
-- EDITAR NA TELA (estúdio da folha) (botão)
-  Descrição: No card da folha, EDITAR NA TELA abre o estúdio: em cima, a prévia da folha do jeito
-             que vai sair no palco, no CELULAR ou no TABLET (botão VER, que também escolhe o layout
-             da tela e as linhas de apoio); embaixo, as folhas do bloco, numeradas como as telas do
-             palco. Cada linha tem um ícone à esquerda: a nota musical é linha de cifra, as linhas
-             de texto são letra (toque no ícone para trocar). Toque numa linha para mover, dividir
-             ou apagar; + CIFRA E LETRA acrescenta um par, NOVA FOLHA começa outra tela e o menu ⋯
-             de cada folha a move ou apaga. A prévia avisa quanto ainda cabe na folha. A faixa de
-             cima troca de bloco, e Próximo bloco, no fim da lista, passa para o seguinte. Quem
-             prefere escrever usa TEXTO.
-             Cifras NA GRADE prende cada acorde a uma casa acima da letra e deixa a letra num
-             tamanho fixo por bloco (3 pares de cifra e letra por tela no tamanho M). No celular
-             deitado, quando a parte do palco é uma folha na grade, a tela do setlist usa sozinha o
-             layout LETRA E CIFRA, para a letra ficar legível.
-- Linhas por tela (opção)
-  Descrição: Quantas linhas da folha aparecem de cada vez no palco: 2, 3, 4, 6, 8, 10, 12 ou 16. A
-             letra enche a altura da área, então menos linhas = letra maior e mais telas. Um refrão
-             de 12 linhas com 4 por tela vira 3 telas, iguais em qualquer aparelho. O editor mostra
-             quantas telas a parte tem. AUTO usa o número das configurações do palco (SETLIST ›
-             Linhas por tela).
-             A linha de acordes nunca se separa da linha de letra logo abaixo, e a letra encolhe
-             sozinha se uma linha for comprida demais para a largura.
-- Acordes por tela (opção)
-  Descrição: Numa parte em CIFRAS, em MAIS OPÇÕES: 4, 8, 12, 16 ou 24 quadros por tela (AUTO = até
-             24). Menos acordes = quadros maiores e mais telas para passar. Parte com mais acordes
-             do que cabe numa tela não rola mais: vira telas.
-- Notas pessoais (texto)
-  Descrição: Numa parte em NOTAS PESSOAIS, o teclado de acordes dá lugar a um campo de texto livre:
-             letra, lembrete, entrada.
-- MAIS OPÇÕES (a parte)
-  Descrição: O tipo da parte, o nome na tela (em branco, vale o automático), as repetições (o ×2
-             aparece no palco), a cor, o que esta parte mostra (cifras ou notas, só nela), TRANSPOR
-             estas cifras (−½ +½), MANDAR TAMBÉM, DUPLICAR e APAGAR PARTE. A música inteira se
-             transpõe na ficha, em DETALHES.
-- MANDAR TAMBÉM (PC / CC)
-  Descrição: Até 3 mensagens PC ou CC que a controladora manda junto com a parte — para um
-             VS/playback, a luz ou outro aparelho. Saem toda vez que a parte é chamada. Cada uma
-             escolhe a saída: BLUETOOTH DO HOST (nas placas com USB host) ou TODAS AS SAÍDAS.
-
 7.19. Setlists e minhas músicas
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
-Tela/preview relacionado: SETLIST — O EDITOR AO LADO DO PALCO
 Objetivo: Cada música é guardada uma vez, em MINHAS MÚSICAS; um setlist é uma lista dessas músicas
           na ordem do show. Tudo fica no aparelho, sem precisar do pedal.
 Como fazer:
 1. Na tela SETLIST, abra a barra de cima e toque em EDITAR SETLIST: o editor abre ao lado do palco,
    no setlist que está na tela.
-2. Toque numa música para abrir a ficha dela; arraste pela alça para mudar a ordem; o × tira a
+2. Toque numa música para abrir o editor dela; arraste pela alça para mudar a ordem; o × tira a
    música do setlist (ela continua em MINHAS MÚSICAS).
 3. + ADICIONAR MÚSICA cria uma música nova ou escolhe uma das que você já tem.
 4. A seta ‹ do cabeçalho volta um passo; no começo do editor ficam dois blocos grandes, SETLISTS e
@@ -1833,13 +1933,12 @@ Campos e itens:
 
 7.20. Controlar o setlist com o pé
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
-Tela/preview relacionado: CONFIGURAÇÕES › BANCOS › CHAMADA
 Objetivo: Os footswitches nunca mudam sozinhos: você escolhe em qual gesto de qual footswitch põe
           cada comando de setlist — ou não põe nenhum.
 Como fazer:
-1. Nos footswitches do BANK: CONFIGURAÇÕES › BANCOS › CHAMADA, ações SETLIST: … no TOQUE ou no
-   SEGURAR.
-2. Num footswitch do LIVE, do SW GLOBAL ou num externo: nas listas de CC, depois dos comandos de
+1. Nos footswitches do BANK: CONFIGURAÇÕES › BANCOS › CHAMADA, ações SETLIST: … no CLICK ou no LONG
+   CLICK.
+2. Num footswitch do LIVE, do FS GLOBAL ou num externo: nas listas de CC, depois dos comandos de
    navegação, vem o grupo ── SETLIST ──.
 3. No mesmo grupo, STAGE / SETLIST SCREEN troca a tela da Tela Estendida entre o PALCO e o SETLIST a
    cada toque — pra ir das letras e cifras aos knobs sem tirar a mão do instrumento.
@@ -1858,7 +1957,6 @@ Campos e itens:
 
 7.21. Ajustar a tela do setlist
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
-Tela/preview relacionado: CONFIGURAÇÕES DO PALCO — SETLIST
 Objetivo: Nas configurações do palco, a categoria SETLIST muda o arranjo e o tamanho das peças da
           tela do setlist, com a prévia ao lado.
 Como fazer:
@@ -1867,15 +1965,13 @@ Como fazer:
 2. A faixa da LETRA · REFERÊNCIA (a linha da letra em cima dos acordes) tem tamanho próprio, fundo
    (claro, cor da parte, destaque, escuro ou sem fundo) e, em MAIS OPÇÕES, a cor do texto.
 Campos e itens:
-- Telas da parte (‹ 2/3 ›) (botão)
-  Descrição: Quando a parte não cabe numa tela (folha comprida, muitos acordes), aparece embaixo das
-             anotações uma faixa com setas, pontinhos e o número da tela. Passe as telas pelas
-             setas, pelas teclas Page Down / Page Up ou → / ← (um pedal Bluetooth de virar página
-             manda essas teclas) ou pelo pé: na CHAMADA DE PRESETS (BANCOS › CHAMADA) ou nos COMBOS,
-             escolha SETLIST: PRÓXIMA TELA e SETLIST: TELA ANTERIOR num gesto; num footswitch em
-             LIVE, SW GLOBAL ou externo, os comandos especiais SETLIST NEXT PAGE e SETLIST PREV PAGE
-             (no fim da lista de CC). Numa parte em NOTAS PESSOAIS o mesmo comando rola o texto.
-             Trocar de parte volta para a primeira tela.
+- PRÓXIMA TELA e TELA ANTERIOR (pé ou teclado)
+  Descrição: Cada bloco é uma tela, então PRÓXIMA TELA chama o bloco seguinte, com o som dele, e
+             TELA ANTERIOR volta. Num bloco em NOTAS com texto comprido, o mesmo comando rola o
+             texto antes de passar. Pelo pé, escolha a ação na CHAMADA (CONFIGURAÇÕES › BANCOS) ou
+             nos COMBOS; num footswitch em LIVE, os comandos SETLIST NEXT PAGE e SETLIST PREV PAGE.
+             No teclado, Page Down / Page Up ou → / ←: um pedal Bluetooth de virar página manda
+             essas teclas.
 - TOM (tom no palco) (botão)
   Descrição: No cabeçalho, a cápsula − TOM +: cada toque em − ou + sobe ou desce meio tom o que a
              tela mostra (os quadros de cifras, as linhas de acordes da folha e o tom do cabeçalho,
@@ -1883,16 +1979,10 @@ Campos e itens:
              em que a banda toca em outro tom. Tocar no TOM abre a janela com VOLTAR AO ORIGINAL,
              que desfaz. O mesmo ajuste está na ficha, em DETALHES › Tom no palco; ali também ficam
              −½ e +½, que reescrevem a música de vez.
-- Cartão Folha: letra, cifra e linhas por tela (opção)
-  Descrição: Nas configurações do palco, categoria SETLIST, cartão Folha. Tamanho da letra (folha):
-             PP a GG; maior põe menos linhas em cada tela (a letra cresce e a parte ganha mais
-             telas). Tamanho da cifra (folha): PP a GG, só as etiquetas de acorde. Linhas por tela
-             (folha): 4 a 16, vale para as partes em AUTO.
-             PRÓXIMA TELA pelo pé percorre a música inteira: passa as telas da parte e, na última,
-             chama a parte seguinte. TELA ANTERIOR, na primeira tela, volta à parte anterior (na
-             última tela dela).
-             Cada tela da folha ocupa toda a altura da área; uma linha muito comprida para de
-             crescer quando chega na largura.
+- Cartão Folha (tamanho da letra e da cifra)
+  Descrição: Na categoria SETLIST das configurações do palco. Tamanho da letra e Tamanho da cifra
+             vão de PP a GG e valem para as folhas com as cifras LIVRES. A letra já cresce até
+             encher a tela; uma linha muito comprida para de crescer quando chega na largura.
 - Layout da tela (5 opções)
   Descrição: COMPLETO (música, faixa de partes, anotações e rodapé), PARTES AO LADO (as partes numa
              coluna, as anotações à direita — precisa de tela larga), ANOTAÇÕES GRANDES (a música
@@ -1916,7 +2006,6 @@ Campos e itens:
 
 7.22. Backup do setlist
 ~~~~~~~~~~~~~~~~~~~~~~~
-Tela/preview relacionado: SETLIST — BACKUP
 Objetivo: Suas músicas e setlists moram só no aparelho, então têm um backup próprio, separado do
           backup da controladora.
 Como fazer:
@@ -1949,11 +2038,11 @@ Objetivo: O mesmo editor do setlist, no navegador: monte suas músicas e setlist
           grande e leve para o app por um arquivo — e o contrário também.
 Como fazer:
 1. Abra bfmidi.com.br/setlist em qualquer navegador (computador, tablet ou celular). Não precisa de
-   conta nem da controladora. Sem nada salvo, a página oferece CRIAR A PRIMEIRA MÚSICA (o mesmo
-   assistente do app) e VER UM EXEMPLO.
+   conta nem da controladora. Sem nada salvo, a página oferece CRIAR A PRIMEIRA MÚSICA (abre o mesmo
+   Editor da música do app) e VER UM EXEMPLO.
 2. Para trazer o que já está no app: no app, CONFIGURAÇÕES › BACKUP › SETLIST › BACKUP COMPLETO; no
    site, ABRIR ARQUIVO, confira o resumo e toque em RESTAURAR AGORA.
-3. Edite como no app: setlists, músicas, partes, cifras e o MANDAR TAMBÉM. No computador a lista
+3. Edite como no app: setlists, músicas, blocos, cifras e o MANDAR TAMBÉM. No computador a lista
    fica à esquerda e a música aberta à direita.
 4. Para levar ao app: no site, BAIXAR (no celular, COMPARTILHAR); no app, CONFIGURAÇÕES › BACKUP ›
    SETLIST › ABRIR ARQUIVO. No SOMAR AO QUE JÁ TENHO, fica a versão mais recente de cada música e de
@@ -1984,8 +2073,9 @@ Campos e itens:
 TÓPICO 8 - EDITORES DE PRESET DOS APARELHOS
 ----------------------------------------------------------------------------------------
 Página: 4
-Resumo: Edite ao vivo o timbre da Valeton GP-5 e GP-50, da IK TONEX ONE, da Neural DSP Nano Cortex e
-        do Kemper Player — pela própria BFMiDi, sem o computador do fabricante.
+Resumo: Edite ao vivo o timbre da Valeton GP-5 e GP-50, da IK TONEX ONE, da Neural DSP Nano Cortex,
+        da Hotone Ampero II Stomp, do BOSS GT-1000 e do Kemper — pela própria BFMiDi, sem o
+        computador do fabricante.
 Introdução: Com o aparelho ligado na controladora, o editor da BFMiDi mostra o preset que está
         tocando no aparelho — blocos, modelos e parâmetros — e manda cada ajuste na hora, como os
         apps dos fabricantes.
@@ -1993,19 +2083,18 @@ Introdução: Com o aparelho ligado na controladora, o editor da BFMiDi mostra o
         LED (aceso = ligado) e cada efeito numa placa própria. No computador e no tablet ele abre
         numa janela, com o visor e a cadeia à esquerda e os efeitos à direita; no celular ocupa a
         tela inteira.
-        A GP-5, a TONEX ONE e a Nano Cortex se ligam na porta USB HOST da controladora (BFMIDI-3 e
-        BFMIDI-S3). O Kemper Player é ligado no contrário: a porta DEVICE da controladora na porta
-        USB do Player.
+        A GP-5, a TONEX ONE, a Nano Cortex, a Ampero II Stomp e o GT-1000 se ligam na porta USB HOST
+        da controladora (BFMIDI-3 e BFMIDI-S3). O Kemper é ligado ao contrário: a porta DEVICE da
+        controladora na porta USB do Kemper.
 
 8.1. Onde abrir
 ~~~~~~~~~~~~~~~
-Tela/preview relacionado: ATALHOS COM OS APARELHOS PLUGADOS
 Objetivo: Aparelho plugado e reconhecido, o editor dele aparece sozinho como um botão colorido no
           card PRINCIPAL.
 Como fazer:
 1. Plugue o aparelho e espere alguns segundos.
-2. Na tela PRESET, toque no botão do aparelho na fileira de atalhos (GP-5 ou GP-50, TONEX ONE, NANO
-   CORTEX ou KEMPER).
+2. Na tela PRESET, toque no botão do aparelho no card PRINCIPAL (GP-5 ou GP-50, TONEX ONE, NANO
+   CORTEX, AMPERO, GT-1000 ou KEMPER).
 3. Ou: CONFIGURAÇÕES › HOST › APARELHOS → card do aparelho → EDITAR PRESET. Na Tela Estendida, o
    botão EDITOR do PALCO ESPECIAL.
 Campos e itens:
@@ -2019,13 +2108,13 @@ Campos e itens:
              aparelho). Com USB Host antigo, o botão EDITAR PRESET fica apagado e diz para
              atualizar.
 - Dois aparelhos ao mesmo tempo (limite)
-  Descrição: Num hub USB cabem dois aparelhos — por exemplo GP-5 + TONEX ONE. A Nano Cortex precisa
-             de mais canais USB e funciona sozinha no USB Host. Em CONFIGURAÇÕES › HOST › STATUS,
-             uma barra mostra quantos canais cada aparelho ocupa.
+  Descrição: Num hub USB cabem dois aparelhos — por exemplo GP-5 + TONEX ONE. A Hotone Ampero II
+             Stomp pode ir direto na porta HOST ou no hub. A Nano Cortex precisa de mais canais USB
+             e funciona sozinha no USB Host. Em CONFIGURAÇÕES › HOST › STATUS, uma barra mostra
+             quantos canais cada aparelho ocupa.
 
 8.2. Valeton GP-5 e GP-50
 ~~~~~~~~~~~~~~~~~~~~~~~~~
-Tela/preview relacionado: EDITOR DE PRESET — VALETON GP-5
 Objetivo: Os dez blocos do patch da GP-5 — noise gate, pré, drive, amp, cab, EQ, modulação, delay,
           reverb e NS — com troca de modelo e todos os parâmetros. A edição só fica gravada quando
           você salva. A GP-50 usa o mesmo editor: a lista de modelos ganha os que só ela tem (AC
@@ -2056,34 +2145,44 @@ Observações:
    CONFIGURAÇÕES › HOST › STATUS avisa e tem o botão para desligá-lo. A partir do USB Host 4.0 esse
    modo não existe mais.
 
-8.3. IK TONEX ONE
-~~~~~~~~~~~~~~~~~
-Tela/preview relacionado: EDITOR DE PRESET — IK TONEX ONE
-Objetivo: O preset que está tocando na TONEX ONE: amp, cabine, noise gate, compressor, EQ,
-          modulação, delay e reverb. A TONEX grava sozinha cada ajuste.
+8.3. IK Multimedia TONEX ONE
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+Objetivo: O preset que está tocando na TONEX ONE, em blocos: noise gate, amp, EQ, cabine,
+          compressor, modulação, delay e reverb. A TONEX grava sozinha cada ajuste.
+Como fazer:
+1. Toque num bloco da cadeia para abrir os controles dele embaixo. A luz do bloco liga e desliga o
+   efeito.
+2. Arraste o knob para cima e para baixo. No computador, a roda do mouse e as setas também mexem
+   nele, e Shift deixa mais fino.
+3. Não gostou? VOLTAR AO ORIGINAL, no alto, desfaz tudo o que você mudou desde que abriu.
 Campos e itens:
 - Grava sozinha (atenção)
   Descrição: A TONEX ONE não tem “salvar”: cada mudança já fica no pedal. Por isso existe o VOLTAR
              AO ORIGINAL, que devolve o preset ao que era quando você abriu o editor.
 - Os blocos (cadeia)
-  Descrição: AMP (gain, presence, depth, volume, mix), CAB (tone model, VIR ou desligada), NOISE
-             GATE, COMPRESSOR, EQ de três bandas e os efeitos de MODULATION, DELAY e REVERB — alguns
-             com a posição na cadeia (antes ou depois do amp).
+  Descrição: NOISE GATE, AMP (gain, presence, depth, volume, mix), EQ de três bandas, CAB (tone
+             model, VIR ou desligada), COMPRESSOR, MODULATION, DELAY e REVERB — alguns com a posição
+             na cadeia (antes ou depois do amp).
+- SYNC: delay e modulação no tempo (opção)
+  Descrição: No delay e na modulação, ligue SYNC e escolha a NOTA (de 1/32 a 1/1, com pontuadas e
+             tercinas): o efeito passa a seguir o BPM. É o que faz o TAP TEMPO da controladora mexer
+             no delay da TONEX, com o Tempo em GLOBAL.
 - Duas TONEX (hub)
   Descrição: Com duas TONEX ONE plugadas, cada uma tem o seu editor e o seu canal MIDI
              (CONFIGURAÇÕES › HOST › APARELHOS). A TONEX 1 é a que está na porta de menor número do
              hub.
-- Ajustes do pedal (bloco GLOBAL) (bloco)
-  Descrição: No fim da cadeia fica o bloco GLOBAL, com os ajustes que valem para todos os presets da
-             TONEX ONE: Cab Sim (simulador de gabinete ligado ou desligado), Input Trim (ganho de
-             entrada, de −15 a +15 dB), Tempo (GLOBAL ou do PRESET), BPM e Tuning Ref (a referência
-             do afinador, de 415 a 465 Hz). Com o Tempo em PRESET, o BPM daqui é o do preset que
-             está tocando. O VOLTAR AO ORIGINAL não mexe nesses ajustes. Precisa do USB Host 4.5 ou
-             mais novo; antes disso o bloco aparece apagado, dizendo o que falta.
+- Ajustes do pedal (faixa do alto)
+  Descrição: No alto do editor ficam os ajustes que valem para todos os presets: Volume geral, Input
+             Trim (de −15 a +15 dB), Afinador (a referência, de 415 a 465 Hz), Cab Sim (simulador de
+             gabinete), Tempo (GLOBAL ou do PRESET), TAP e o BPM.
+             O VOLTAR AO ORIGINAL não mexe neles. Se aparecerem apagados, atualize o USB Host.
+- Comandos para o footswitch (CC)
+  Descrição: Além de ligar efeitos, a TONEX ONE atende comandos de navegação: preset anterior e
+             próximo (CC 86 e 87), banco anterior e próximo (89 e 90), carregar um preset no A ou no
+             B sem trocar (120 e 121) e o volume geral (122).
 
 8.4. Neural DSP Nano Cortex
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~
-Tela/preview relacionado: EDITOR DE PRESET — NANO CORTEX
 Objetivo: Gate, dois efeitos antes da captura, a captura (com gain, nível e EQ) e três efeitos
           depois — trocando modelos e ajustando cada parâmetro.
 Campos e itens:
@@ -2093,6 +2192,9 @@ Campos e itens:
              A captura tem dois quadros: AMP (Gain, Bass, Mid, Treble e Volume do amp) e CAPTURE
              (Volume da captura). A lista de capturas mostra o número e o nome de cada uma, como no
              Cortex Cloud.
+- Efeito desligado (ligar para ver)
+  Descrição: Os ajustes de um efeito desligado só aparecem quando você o liga: com ele desligado, a
+             Nano Cortex não os informa. Precisa do USB Host 4.15.
 - Salvar (ações)
   Descrição: Como na GP-5: SALVAR NO PEDAL grava, DESCARTAR volta ao gravado. O nome aceita até 32
              caracteres (mínimo 4).
@@ -2106,14 +2208,60 @@ Observações:
 - A Nano Cortex também mostra o afinador e o nome do preset na tela da controladora — veja
    Integrações com aparelhos.
 
-8.5. Kemper Player — EDITAR RIG
-~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
-Tela/preview relacionado: EDITOR DE RIG — KEMPER PLAYER
-Objetivo: Edite ao vivo o rig que está tocando no Kemper Player: stomps, amp, EQ, cabine, efeitos e
-          os Fixed FX — pelo mesmo cabo USB da controladora.
+8.5. Hotone Ampero II Stomp
+~~~~~~~~~~~~~~~~~~~~~~~~~~~
+Objetivo: O preset inteiro da Ampero: os doze slots, a cena, a ordem da cadeia e todos os knobs.
+          Precisa salvar para guardar.
 Como fazer:
-1. Ligue a porta DEVICE da controladora na porta USB do Kemper Player e escolha KEMPER PLAYER em
-   CONFIGURAÇÕES › MODO AMIGÁVEL.
+1. Ligue a Ampero na porta USB HOST, direto ou num hub.
+2. Toque num slot da cadeia para ir até ele. A chave liga e desliga; tocar no nome troca o efeito.
+3. Terminou? SALVAR NO PEDAL. Para voltar ao gravado, DESCARTAR.
+Campos e itens:
+- Cenas (1 a 3)
+  Descrição: Escolha a cena no alto e ajuste o volume e o tempo dela. As cenas 4 e 5 só existem pelo
+             footswitch da Ampero: se o pedal estiver numa delas, o editor espera você voltar para a
+             1, 2 ou 3.
+- Knobs no footswitch (comandos)
+  Descrição: Os parâmetros dos efeitos também aparecem na lista de comandos do LIVE, em ESPECIAIS,
+             separados pelo tipo (DRIVE, DELAY, REVERB…). O footswitch age no primeiro efeito
+             daquele tipo que estiver na cadeia.
+- Nome e troca de preset (MODO AMIGÁVEL › AVANÇADO)
+  Descrição: GET NAMES · AMPERO mostra o nome do preset da Ampero na tela da controladora. SEGUIR A
+             AMPERO leva a controladora ao preset certo quando você troca no pé da Ampero.
+Observações:
+- Se a leitura não chegar, a tela mostra uma linha de diagnóstico: mande ao suporte.
+
+8.6. BOSS GT-1000 e GT-1000CORE
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+Objetivo: Os 31 blocos do patch que está tocando — compressor, distorções, preamps, EQs, FX 1 a 3,
+          delays, reverb, pedal, divisores, caixas e master — com cada ajuste soando na hora.
+Como fazer:
+1. Ligue o GT-1000 na porta USB HOST.
+2. Na lista, toque no bloco. Os controles dele aparecem ao lado.
+3. Para guardar o patch, use o WRITE do próprio GT-1000.
+Campos e itens:
+- Guardar é no pedal (WRITE)
+  Descrição: A BOSS não tem comando para gravar o patch por aqui. As mudanças valem até você trocar
+             de patch; VOLTAR AO ORIGINAL desfaz o que mudou desde que abriu.
+- Os controles seguem o tipo (comportamento)
+  Descrição: Ao trocar o TYPE de um bloco, aparecem só os controles daquele tipo, com os valores
+             escritos como no visor do GT.
+- No footswitch (comandos)
+  Descrição: Com o GT-1000 no Modo Amigável, a lista de comandos ganha todos os parâmetros do patch
+             em ESPECIAIS — mais de mil, com busca — e o PATCH NUMBER. Eles saem por SysEx pelo MIDI
+             OUT, pela USB DEVICE e, com o USB Host 4.13 ou mais novo, pela porta HOST.
+Observações:
+- Precisa do USB Host 4.14 ou mais novo. É a primeira versão deste editor: se algum valor não bater
+   com o visor do pedal, avise o suporte.
+
+8.7. Kemper Player e Stage — EDITAR RIG
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+Objetivo: Edite ao vivo o rig que está tocando no Kemper: stomps, amp, EQ, cabine, efeitos e os
+          Fixed FX — pelo mesmo cabo USB da controladora. Vale para o Player e para o Stage (MK1 e
+          MK2).
+Como fazer:
+1. Ligue a porta DEVICE da controladora na porta USB do Kemper e escolha KEMPER PLAYER, KEMPER STAGE
+   MK1 ou MK2 em CONFIGURAÇÕES › MODO AMIGÁVEL.
 2. Conecte o editor à controladora pelo Wi-Fi (o cabo USB dela está ocupado com o Player).
 3. Toque no botão KEMPER do card PRINCIPAL ou em EDITAR RIG, no card do Kemper Player.
 Campos e itens:
@@ -2123,10 +2271,10 @@ Campos e itens:
              se perde — e o editor relê o rig novo. Se o afinador do Kemper abrir na controladora, o
              editor espera ele fechar e manda depois o que você mudou. Fechar o editor (ou deixá-lo
              20 segundos sem falar com a controladora) não troca o rig nem manda PC ou CC.
-- Salvar no Player (atenção)
-  Descrição: O Kemper não aceita “salvar” por MIDI. Para guardar a edição, no Player: segure o botão
-             do rig até os LEDs piscarem e aperte o mesmo botão. Trocar de rig antes disso descarta
-             a edição.
+- Salvar no Kemper (atenção)
+  Descrição: O Kemper não aceita “salvar” por MIDI. No Player, segure o botão do rig até os LEDs
+             piscarem e aperte o mesmo botão. No Stage, use o botão STORE. Trocar de rig antes disso
+             descarta a edição.
 - RELER e VOLTAR AO ORIGINAL (ações)
   Descrição: Knob girado no próprio Player não aparece no editor sozinho — toque em RELER. VOLTAR AO
              ORIGINAL desfaz o que você mexeu desde que abriu. Trocou de rig no Player? O editor
@@ -2138,11 +2286,15 @@ Campos e itens:
 - Valores com o texto do Kemper (detalhe)
   Descrição: A caixa de valor mostra o texto que o próprio Kemper usa (“2.5 dB”, “361 ms”). Enquanto
              ele não chega, aparece uma estimativa em itálico.
+- Ligou tudo junto? (ao ligar)
+  Descrição: A controladora espera o Kemper terminar de iniciar (até 20 segundos) antes de mandar
+             comandos pela USB, para ele não travar. O que você pisar nesse tempo é enviado quando
+             ele fica pronto.
 Observações:
 - O editor do Kemper não abre pelo editor online (site https) nem com o editor ligado pelo cabo no
    computador: a tela explica o que falta e oferece o caminho.
 
-8.6. Quando o editor não abre
+8.8. Quando o editor não abre
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 Objetivo: Um roteiro curto, do mais comum ao mais raro.
 Campos e itens:
@@ -2153,8 +2305,8 @@ Campos e itens:
              BFMIDI-S3; (5) na GP-5 com um USB Host antigo, o Modo transmissão está desligado
              (CONFIGURAÇÕES › HOST › STATUS avisa).
 - Fica “lendo” e não carrega (roteiro)
-  Descrição: Atualize o USB Host (CONFIGURAÇÕES › ATUALIZAR › USB HOST). Na Nano Cortex, desconecte
-             o Cortex Cloud.
+  Descrição: Atualize o USB Host pelo atualizador online. Confira se a controladora está na fonte de
+             9 V. Na Nano Cortex, desconecte o Cortex Cloud.
 - O preset mudou sozinho no editor (normal)
   Descrição: Se você troca de preset (pela BFMiDi ou no aparelho), o editor relê o preset novo e
              avisa. Na GP-5 e na Nano, uma edição não salva se perde nessa troca.
@@ -2164,56 +2316,60 @@ Campos e itens:
 TÓPICO 9 - CONFIGURAÇÕES
 ----------------------------------------------------------------------------------------
 Página: 5
-Resumo: Quinze destinos, do Modo Amigável à restauração de fábrica. O que está aqui vale para a
-        controladora inteira — não para um preset.
-Introdução: A engrenagem da barra de baixo abre o menu CONFIGURAÇÕES, e cada quadrado leva a uma
-        tela. Quase todas as telas são divididas em abas com ícone no topo — por exemplo, MODO
-        AMIGÁVEL · AFINADOR · AVANÇADO — e abrem sempre na primeira aba. Os mesmos destinos podem
-        virar atalhos no card PRINCIPAL (CONFIGURAÇÕES › EDITOR › ATALHOS).
+Resumo: Do Modo Amigável à restauração de fábrica. O que está aqui vale para a controladora inteira
+        — não para um preset.
+Introdução: A engrenagem da barra de baixo abre o menu CONFIGURAÇÕES. Cada quadrado leva a uma tela,
+        e quase todas são divididas em abas no topo. Não sabe onde fica? O menu tem busca.
         Neste manual o caminho até cada ajuste aparece assim: CONFIGURAÇÕES › BANCOS › COMBOS quer
         dizer o item BANCOS do menu, aba COMBOS.
         Quase tudo aqui fica guardado numa memória protegida da controladora, que sobrevive às
-        atualizações. As exceções são as preferências do próprio editor (tema, idioma, salvamento
-        automático, atalhos e o nível do Kemper Player), que ficam no aparelho onde você abriu.
+        atualizações. As preferências do próprio editor (tema, idioma, salvamento automático e
+        atalhos) ficam no aparelho onde você abriu.
 
 9.1. O menu de configurações
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~
-Tela/preview relacionado: MENU DE CONFIGURAÇÕES
-Objetivo: Saber onde procurar cada coisa. O menu mostra os quinze destinos em três linhas de cinco;
-          aqui eles estão agrupados por assunto, com as abas de cada tela entre parênteses.
+Objetivo: Saber onde procurar cada coisa. Aqui os destinos estão agrupados por assunto, com as abas
+          de cada tela entre parênteses.
 Como fazer:
 1. Toque na engrenagem, na barra de baixo, em qualquer tela.
-2. Dentro de cada tela, toque nas abas do topo para trocar de página.
+2. Escolha o destino ou escreva na busca o que procura: “afinador”, “canal”, “brilho”.
+3. Dentro de cada tela, toque nas abas do topo para trocar de página.
 Campos e itens:
+- A busca (campo do topo)
+  Descrição: Escreva uma palavra e o menu mostra os cards que casam, com o caminho. Tocar num
+             resultado abre a tela já na aba certa e pisca o card.
 - Som e comportamento (grupo)
-  Descrição: MODO AMIGÁVEL (MODO AMIGÁVEL · AFINADOR · AVANÇADO) — qual é o seu aparelho, para o
-             editor falar por nomes; o afinador na tela; os recursos extras de cada aparelho.
-             FOOTSWITCHES (OPERAÇÃO · SW GLOBAL · EXTERNOS) — o que não pertence a preset: modo de
-             operação, SW GLOBAL, expressão e footswitches externos.
+  Descrição: MODO AMIGÁVEL (AMIGÁVEL · PERFIS · AFINADOR · AVANÇADO) — qual é o seu aparelho, para o
+             editor falar por nomes; conjuntos de aparelhos por banco; o afinador na tela; os
+             recursos extras.
+             FOOTSWITCHES (OPERAÇÃO · FS GLOBAL · EXTERNOS) — o que não pertence a preset: modo de
+             operação, FS GLOBAL, expressão e footswitches externos.
              BANCOS (BANCOS · CHAMADA · COMBOS) — como a controladora liga, o que cada footswitch
              faz no modo PRESET e os combos.
 - Aparência (grupo)
-  Descrição: TELA — Gig View, card de BPM e o aviso de troca de preset (o layout de cada preset fica
-             no CONFIGURAR DISPLAY). LEDS (BRILHO · CORES · LIVE) — brilho e cores dos anéis.
+  Descrição: TELA — design minimalista, Gig View, card de BPM, aviso de troca de preset e giro dos
+             ícones (o layout de cada preset fica no CONFIGURAR DISPLAY).
+             LEDS (BRILHO · CORES · LIVE) — brilho e cores dos anéis.
              IMAGENS (IMAGENS · ÍCONES · MEMÓRIA) — os seus fundos e ícones e a memória que eles
              ocupam.
 - Máquina e conexões (grupo)
-  Descrição: HARDWARE (MODELO · TEMPOS · MEMÓRIA) — modelo, tempos de disparo e memória. WIFI
-             (ESTADO · CONECTAR · REDES), HOST (STATUS · APARELHOS · MIDI — o USB Host e os
-             aparelhos plugados) e BLUETOOTH (STATUS · FUNÇÃO · FILTRO) — cada conexão com a sua
-             tela.
+  Descrição: HARDWARE (MODELO · TEMPOS · MEMÓRIA · STATUS) — a placa, os tempos de disparo, o
+             computador e a saúde da controladora.
+             WIFI (ESTADO · CONECTAR · REDES), HOST (STATUS · APARELHOS · MIDI) e BLUETOOTH (STATUS
+             · FUNÇÃO · FILTRO) — cada conexão com a sua tela.
 - Manutenção (grupo)
-  Descrição: EDITOR (GERAL · APARÊNCIA · ATALHOS) — salvamento automático, tema, idioma e atalhos.
-             ATUALIZAR — firmware da controladora e do USB Host (abas 1 BFMiDi e 2 USB HOST). BACKUP
-             (COMPLETO · BANCO · PRESET) — cópias em arquivo. TESTES (HARDWARE · DISPARO · MONITOR)
-             — diagnóstico e monitor MIDI. RESTAURAR (PRESETS · GLOBAL) — apagar e voltar ao padrão
-             (por isso em vermelho).
+  Descrição: EDITOR — salvamento automático, Tela Estendida, tema e idioma.
+             ATUALIZAR — confere as versões e abre o atualizador online.
+             BACKUP (COMPLETO · BANCO · PRESET · SETLIST) — cópias em arquivo.
+             TESTES (HARDWARE · DISPARO · MONITOR) — diagnóstico e monitor MIDI.
+             SUPORTE (aplicativos e site) — deixar o suporte ajustar a controladora com você.
+             RESTAURAR (PRESETS · GLOBAL) — apagar e voltar ao padrão, por isso em vermelho.
 - As abas (navegação)
   Descrição: A barra de abas fica no topo da tela: toque num ícone para trocar de página. Entrando
              por um item do menu ou por um atalho, a tela abre sempre na primeira aba.
              As abas aparecem mesmo quando não há nada para mostrar: uma aba que depende de outro
              ajuste ou do modelo da placa explica o que falta em vez de sumir — por exemplo, o
-             AFINADOR sem Kemper Player nem Nano Cortex, ou EXTERNOS numa placa sem as entradas.
+             AFINADOR sem nenhum aparelho com afinador, ou EXTERNOS numa placa sem as entradas.
 - Como ler um card (guia)
   Descrição: Todo card começa pelo título e por uma frase do que ele faz. No canto, um selo colorido
              diz o estado quando há um (LIGADO, DESLIGADO, SALVE PARA LER…); quando é um valor,
@@ -2225,7 +2381,6 @@ Campos e itens:
 
 9.2. MODO AMIGÁVEL — MIDI com nomes
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
-Tela/preview relacionado: CONFIGURAÇÕES › MODO AMIGÁVEL
 Objetivo: Dizer qual aparelho está em cada canal, para o editor mostrar “Delay”, “Reverb” e o nome
           dos sons em vez de números.
 Como fazer:
@@ -2235,10 +2390,10 @@ Como fazer:
 3. A partir daí, todo seletor de PC e CC do editor mostra os nomes daquele aparelho, conforme o
    canal do comando.
 Campos e itens:
-- As três abas (abas)
-  Descrição: MODO AMIGÁVEL é o mapa de aparelhos por canal (esta aba). AFINADOR ajusta o afinador na
-             tela da controladora, quando algum canal tem Kemper Player ou Nano Cortex. AVANÇADO
-             reúne os recursos extras desses aparelhos e o aparelho personalizado.
+- As quatro abas (abas)
+  Descrição: AMIGÁVEL é o mapa de aparelhos por canal (esta aba). PERFIS guarda até quatro mapas e
+             diz qual vale em cada banco. AFINADOR ajusta o afinador na tela da controladora.
+             AVANÇADO reúne os recursos extras de cada aparelho e o aparelho personalizado.
 - Um aparelho por canal (mapa)
   Descrição: Cada linha é um canal MIDI (CH 1 a CH 16) com o aparelho que escuta nele. GLOBAL quer
              dizer “sem aparelho”: os comandos aparecem só por número.
@@ -2256,12 +2411,13 @@ Campos e itens:
              existem continuam mandando no canal antigo, e o card avisa. MOVER OS PRESETS PARA O
              CANAL n abre uma janela que conta quantos envios mudam e, ao confirmar, passa para o
              canal novo o PC dos presets, os extras e os footswitches de todos os bancos. O pedal de
-             expressão e os footswitches de fora dos presets (SW GLOBAL, externos), se mandavam no
+             expressão e os footswitches de fora dos presets (FS GLOBAL, externos), se mandavam no
              canal antigo, vão junto já no toque em MOVER. AGORA NÃO deixa tudo como está.
 - A lista de aparelhos (seleção)
   Descrição: Organizada por marca (Valeton, Hotone, Line 6, Fractal, IK, Neural DSP, Kemper, BOSS,
-             Strymon, ZOOM…), com busca por marca ou modelo. Os aparelhos que você mesmo cadastrou
-             (USER 1 a 3) ficam logo abaixo de GLOBAL.
+             Strymon, Universal Audio, Soran, ZOOM…), com busca por marca ou modelo. Os aparelhos
+             que você mesmo cadastrou (USER 1 a 3) ficam logo abaixo de GLOBAL. A relação completa
+             está em Aparelhos do Modo Amigável.
 - CC no LIVE (engrenagem)
   Descrição: A engrenagem no fim de cada linha manda um CC naquele canal AO ENTRAR e AO SAIR do modo
              LIVE (valores ajustáveis). Serve para aparelhos com “modo cena” e “modo stomp”
@@ -2275,16 +2431,34 @@ Observações:
 - Não achou o seu aparelho? Toque em CRIAR APARELHO, no fim do card: ele leva à aba AVANÇADO, onde
    fica o APARELHO PERSONALIZADO.
 
-9.3. AFINADOR — o afinador na tela
-~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
-Tela/preview relacionado: CONFIGURAÇÕES › MODO AMIGÁVEL › AFINADOR
-Objetivo: Com o Kemper Player ou a Nano Cortex num canal do Modo Amigável, a controladora mostra o
-          afinador do aparelho na tela e nos anéis de LED. Esta aba decide como ele aparece.
+9.3. PERFIS — um conjunto de aparelhos por banco
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+Objetivo: Usa a controladora em setups diferentes? Guarde até quatro modos amigáveis e diga qual
+          vale em cada banco. Exemplo: A, B e C para o Kemper; D, E e F para a GP-5.
 Como fazer:
-1. Na aba MODO AMIGÁVEL, escolha KEMPER PLAYER ou NANO CORTEX num canal.
+1. Em MODO AMIGÁVEL › PERFIS, ligue USAR PERFIS.
+2. Dê um nome a cada perfil e toque em EDITAR para escolher os aparelhos dele.
+3. Em Perfil de cada banco, toque no número do perfil embaixo da letra.
+Campos e itens:
+- O que muda no palco (comportamento)
+  Descrição: Entrar num banco de outro perfil troca o conjunto inteiro: nomes, canais, afinador e
+             recursos do aparelho. Subir e descer banco pelo pé fica dentro do perfil.
+- Trocar de perfil pelo pé (combo)
+  Descrição: Escolha CARREGAR (o nome do perfil) num par em BANCOS › COMBOS. A tela mostra o nome do
+             perfil, e a controladora volta ao último preset que você usou nele. Chamar um preset de
+             outro perfil, por um FAVORITO por exemplo, também troca.
+- Perfis desligados (padrão)
+  Descrição: Um modo amigável só vale para todos os bancos, como sempre foi.
+
+9.4. AFINADOR — o afinador na tela
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+Objetivo: Com um Kemper, a Nano Cortex ou o WillTone num canal do Modo Amigável, a controladora
+          mostra o afinador na tela e nos anéis de LED. Esta aba decide como ele aparece.
+Como fazer:
+1. Na aba AMIGÁVEL, escolha o Kemper, a NANO CORTEX ou o WILLTONE num canal.
 2. Abra a aba AFINADOR e escolha a tela, a velocidade e os LEDs.
-3. Num preset, configure um footswitch com o comando de afinador do aparelho (CC 31 no Kemper, CC 43
-   na Nano Cortex). Pisar nele abre o afinador; pisar em outro footswitch fecha.
+3. Num preset, configure um footswitch com o comando de afinador (CC 31 no Kemper e no WillTone, CC
+   43 na Nano Cortex). Pisar nele abre o afinador; pisar em outro footswitch fecha.
 Campos e itens:
 - ABRIR SOZINHO PELO KEMPER (liga/desliga)
   Descrição: Só com um Kemper no Modo Amigável. Ligado, a tela do afinador abre na controladora
@@ -2298,15 +2472,42 @@ Campos e itens:
              tudo).
 - INDICADOR DE LEDS (anéis)
   Descrição: Acende os anéis enquanto o afinador está na tela. ALCANCE DO INDICADOR: TODOS OS LEDS
-             ou só o SW DO AFINADOR (o footswitch que abriu o afinador). CORES DO INDICADOR: uma cor
+             ou só o FS DO AFINADOR (o footswitch que abriu o afinador). CORES DO INDICADOR: uma cor
              para AFINADO, PERTO e LONGE.
-- Sem Kemper nem Nano (aviso)
-  Descrição: Sem nenhum dos dois no Modo Amigável, a aba mostra AFINADOR · SEM APARELHO e o botão
-             ESCOLHER APARELHO, que volta para a primeira aba.
+- Sem aparelho com afinador (aviso)
+  Descrição: Sem nenhum desses aparelhos no Modo Amigável, a aba mostra AFINADOR · SEM APARELHO e o
+             botão ESCOLHER APARELHO, que volta para a primeira aba.
+- WillTone (app de afinação)
+  Descrição: O WillTone é um app para Mac, iPad e iPhone. Ligado na porta USB DEVICE da controladora
+             e escolhido num canal do Modo Amigável, o afinador dele aparece na tela da BFMiDi,
+             inclusive quando você o abre pelo app.
 
-9.4. Aparelho personalizado (USER 1, 2 e 3)
+9.5. AVANÇADO — Kemper, Nano Cortex e Ampero
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+Objetivo: Com um desses aparelhos no Modo Amigável, a aba AVANÇADO ganha um card com recursos que só
+          existem para ele, logo acima do aparelho personalizado.
+Campos e itens:
+- EDITAR RIG e NÍVEL DO PLAYER (Kemper)
+  Descrição: Abre o editor do rig que está tocando (veja EDITAR RIG). No Player, o nível (I, II ou
+             III) decide quais módulos o editor mostra; o Stage não tem níveis.
+- GET NAMES (nome na tela)
+  Descrição: Mostra na tela da controladora o nome do rig do Kemper, ou do preset da Nano Cortex ou
+             da Ampero II Stomp, em vez do nome do preset da BFMiDi. Na Nano, o Cortex Cloud precisa
+             estar desconectado.
+- SEGUIR O KEMPER (Kemper)
+  Descrição: Quando você troca o rig no próprio Kemper, a controladora pula para o preset que casa.
+- SEGUIR A NANO CORTEX (Nano Cortex)
+  Descrição: Quando você troca de preset no pé da Nano Cortex (no USB Host), a controladora vai para
+             o preset cujo PC chama aquele preset da Nano. O Cortex Cloud precisa estar
+             desconectado.
+- SEGUIR A AMPERO (Ampero II Stomp)
+  Descrição: Trocou de preset no pé da Ampero (no USB Host)? A controladora vai para o preset cujo
+             PC chama aquele número.
+Observações:
+- O afinador desses aparelhos (tela, velocidade e LEDs) se ajusta na aba AFINADOR.
+
+9.6. Aparelho personalizado (USER 1, 2 e 3)
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
-Tela/preview relacionado: CONFIGURAÇÕES › MODO AMIGÁVEL › AVANÇADO
 Objetivo: Para equipamento fora da lista: dê um nome ao aparelho e aos comandos e presets dele, e o
           editor passa a usar esses nomes.
 Como fazer:
@@ -2325,80 +2526,64 @@ Campos e itens:
   Descrição: Na memória da controladora, salvo pelo botão de salvar (ou pelo salvamento automático).
              Vai junto no backup completo quando você inclui as configurações globais.
 
-9.5. AVANÇADO — Kemper Player e Nano Cortex
-~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
-Tela/preview relacionado: MODO AMIGÁVEL › AVANÇADO — CARD KEMPER PLAYER
-Objetivo: Escolhendo KEMPER PLAYER ou NANO CORTEX num canal, a aba AVANÇADO ganha um card com
-          recursos que só existem para eles (marcado EXCLUSIVO), logo acima do aparelho
-          personalizado.
-Campos e itens:
-- EDITAR RIG e NÍVEL DO PLAYER (Kemper)
-  Descrição: Abre o editor do rig que está tocando (veja Editores de preset dos aparelhos). O nível
-             do Player (I, II ou III) decide quais módulos o editor mostra.
-- GET NAMES (nome na tela)
-  Descrição: Mostra na tela da controladora o nome do rig do Kemper (ou do preset da Nano Cortex) em
-             vez do nome do preset da BFMiDi. Na Nano, o Cortex Cloud precisa estar desconectado.
-             Com a Hotone Ampero II Stomp no USB Host, o card Ampero II Stomp tem o GET NAMES ·
-             AMPERO e o SEGUIR A AMPERO, que leva a controladora ao preset que chama o preset
-             trocado no pé da Ampero.
-- SEGUIR O KEMPER (Kemper)
-  Descrição: Quando você troca o rig no próprio Kemper, a controladora pula para o preset que casa.
-- SEGUIR A NANO CORTEX (Nano Cortex)
-  Descrição: Quando você troca de preset no pé da Nano Cortex (no USB Host), a controladora vai para
-             o preset cujo PC chama aquele preset da Nano. O Cortex Cloud precisa estar
-             desconectado.
-Observações:
-- O afinador desses aparelhos (tela, velocidade e LEDs) se ajusta na aba AFINADOR.
-
-9.6. FOOTSWITCHES — o que vale em qualquer preset
-~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
-Tela/preview relacionado: CONFIGURAÇÕES › FOOTSWITCHES › SW GLOBAL
-Objetivo: Os controles que não pertencem a preset nenhum, em três abas: OPERAÇÃO (o modo de
-          operação), SW GLOBAL (o botão LIVE, o SW6 e o SW GLOBAL) e EXTERNOS (o pedal de expressão
-          e os footswitches externos).
+9.7. FOOTSWITCHES — modo de operação e FS GLOBAL
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+Objetivo: Os controles que não pertencem a preset nenhum: como os pés se dividem entre PRESET e
+          LIVE, e o FS GLOBAL, um footswitch que faz a mesma coisa em qualquer lugar.
 Campos e itens:
 - MODO DE OPERAÇÃO (aba OPERAÇÃO)
   Descrição: PRESET–LIVE é o padrão: no modo PRESET os pés escolhem presets; no LIVE, controlam
              funções. No HÍBRIDO a controladora divide os footswitches: uma parte sempre chama
              presets e a outra sempre controla efeitos, sem trocar de modo.
-- BOTÃO LIVE (aba SW GLOBAL)
-  Descrição: Nas placas com botão LIVE dedicado, Usar como SW GLOBAL 2 aposenta a função de LIVE
-             desse botão e o transforma num segundo SW GLOBAL.
-- SW6 = SW GLOBAL (aba SW GLOBAL)
-  Descrição: Nas placas NANO e 6SW+ (que não têm SW GLOBAL dedicado) e na BFMIDI-2 6S, transforma o
-             SW6 num SW GLOBAL. Ele deixa de chamar o preset 6 e sai também da chamada de presets e
-             dos combos. Reinicia a controladora ao salvar.
-- SW GLOBAL (aba SW GLOBAL)
+- BOTÃO LIVE (aba FS GLOBAL)
+  Descrição: Nas placas com botão LIVE dedicado, Usar como FS GLOBAL 2 aposenta a função de LIVE
+             desse botão e o transforma num segundo FS GLOBAL.
+- FS6 = FS GLOBAL (aba FS GLOBAL)
+  Descrição: Nas placas NANO e 6SW+ (que não têm FS GLOBAL dedicado) e na BFMIDI-2 6S, transforma o
+             FS6 num FS GLOBAL. Ele deixa de chamar o preset 6 e sai também da chamada de presets e
+             dos combos. Reinicia a controladora ao salvar. Na tela, o FS GLOBAL aparece no lugar do
+             FS6.
+- FS GLOBAL (aba FS GLOBAL)
   Descrição: Um footswitch que vale em qualquer banco, preset ou modo, com os modos dos footswitches
-             do preset — menos STEPS e CONTROL. O uso clássico é o tap tempo geral, o afinador ou um
-             mute. Fechado, o card diz numa frase o que o botão faz e para onde manda; sem canal,
-             avisa que ele ainda não manda nada. Toque em EDITAR para abrir.
+             do preset, menos STEPS e CONTROL. O uso clássico é o tap tempo geral, o afinador ou um
+             mute.
              VOLTAR AO INÍCIO AO TROCAR DE PRESET devolve o LED e a tela ao estado inicial a cada
-             troca de preset, sem mandar MIDI.
-             No SINGLE ele tem os três gestos, como nos footswitches do preset: CLICK, LONG CLICK e
-             RECLICK, cada um com os seus comandos e a sua cor do anel.
-- EXTERNAL SW1 e SW2 (aba EXTERNOS)
-  Descrição: Os dois footswitches externos (entrada 2SW), sem LED, com os modos do SW GLOBAL e
-             também o CONTROL e valendo em qualquer preset. Cada um pode ter um indicador na tela
-             (sigla, cores e posição) e a mesma volta ao início ao trocar de preset. Também têm dois
-             comandos exclusivos para navegar bancos em prévia. No SINGLE têm CLICK, LONG CLICK e
-             RECLICK.
+             troca, sem mandar MIDI.
+             No SINGLE ele tem os três gestos — CLICK, LONG CLICK e RECLICK —, cada um com os seus
+             comandos e a sua cor do anel.
+
+9.8. EXTERNOS — dois footswitches a mais
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+Objetivo: Um pedal duplo ligado na entrada 2SW ganha duas funções que valem em qualquer preset. É
+          também a aba do pedal de expressão.
+Campos e itens:
+- EXTERNAL FS1 e FS2 (um card para cada)
+  Descrição: Os dois footswitches externos, sem LED, com os modos do FS GLOBAL e também o CONTROL.
+             No SINGLE eles têm CLICK, LONG CLICK e RECLICK.
+- Indicador na tela (opcional)
+  Descrição: Cada um pode ter um quadradinho na tela da controladora, com sigla, cores e posição. Em
+             cada preset dá para esconder os dois, no CONFIGURAR DISPLAY.
+- Navegar com eles (usos comuns)
+  Descrição: PC + e PC − com o modo INCREMENTO (DIVIDIR e BANCOS ligados), subir e descer banco, ou
+             os dois comandos que só eles têm: subir e descer banco em prévia, sem trocar o som.
+- Voltar ao início (opção)
+  Descrição: VOLTAR AO INÍCIO AO TROCAR DE PRESET zera o indicador a cada troca, sem mandar MIDI.
 Observações:
 - Os cards que dependem de hardware (botão LIVE, expressão, footswitches externos) só aparecem nos
    modelos que têm essas entradas; numa placa sem elas, a aba EXTERNOS explica isso.
 
-9.7. Expressão externa
+9.9. Expressão externa
 ~~~~~~~~~~~~~~~~~~~~~~
-Tela/preview relacionado: FOOTSWITCHES › EXTERNOS — EXPRESSÃO EXTERNA
-Objetivo: O pedal de expressão em três passos: ligar, escolher para onde ele manda e calibrar.
+Objetivo: O pedal de expressão em passos: ligar, escolher para onde ele manda, calibrar e, se
+          quiser, ajustar a resposta e o repouso.
 Como fazer:
 1. Em FOOTSWITCHES › EXTERNOS, toque em EDITAR no card EXPRESSÃO EXTERNA. Fechado, o card já diz
    numa frase para onde o pedal manda e mostra o valor ao vivo.
-2. Passo 1 Ligar: ligue o pedal e salve — só depois de salvar a BFMiDi começa a ler. Passo 2 Para
-   onde vai: escolha o parâmetro (volume, wah, mix do delay…). Quando você usa um canal só, o card
-   já sabe o aparelho; com mais de um aparelho, escolha antes o aparelho (o canal).
-3. Passo 3 CALIBRAÇÃO: recolha o pedal e toque em GRAVAR CALCANHAR; pise até o fim e toque em GRAVAR
-   PONTA. O passo da vez fica destacado.
+2. Passo 1 Ligar: ligue o pedal e salve. Só depois de salvar a BFMiDi começa a ler.
+3. Passo 2 Para onde vai: escolha o parâmetro (volume, wah, mix do delay…). Com mais de um aparelho,
+   escolha antes o aparelho (o canal).
+4. Passo 3 Calibração: recolha o pedal e toque em GRAVAR CALCANHAR; pise até o fim e toque em GRAVAR
+   PONTA.
 Campos e itens:
 - Os avisos do card (estado)
   Descrição: O card diz o que falta, sempre à vista: SALVE PARA LER (ligou e ainda não salvou), SEM
@@ -2411,6 +2596,14 @@ Campos e itens:
              estiver gravado em outro canal, o campo volta e o card avisa no topo, mesmo fechado,
              com USAR O CANAL n (traz o pedal para o seu canal) e ADICIONAR O CANAL n (passa a usar
              os dois). O editor nunca troca esse canal sozinho.
+- Passo 4: resposta do pedal (curva)
+  Descrição: Como o valor anda ao longo do curso. LIN anda igual do começo ao fim, EXP começa
+             devagar e acelera, LOG sobe rápido e assenta, e CUSTOM deixa você desenhar a curva com
+             cinco pontos. O gráfico mostra ao vivo onde o seu pé está.
+- Passo 5: repouso no calcanhar (liga e desliga sozinho)
+  Descrição: Para um wah que liga quando você pisa: parado no calcanhar pelo tempo escolhido, o
+             pedal manda um CC de desligar; ao mexer, manda o de ligar e depois o CC normal. Você
+             escolhe o canal, o CC, os dois valores e o tempo.
 - Ajuste fino (recolhido)
   Descrição: Embaixo dos passos, recolhido. No calcanhar manda e Na ponta manda: quanto do MIDI o
              pedal percorre, em porcentagem (50% = 64). Inverter o sentido troca os dois. Os números
@@ -2419,9 +2612,8 @@ Campos e itens:
   Descrição: O CC e o canal deste card são o padrão. Um preset com uma linha EXP nos envios extras
              tem o seu próprio destino — e liga o pedal mesmo com este card desligado.
 
-9.8. BANCOS — bancos ativos e como a controladora liga
-~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
-Tela/preview relacionado: CONFIGURAÇÕES › BANCOS
+9.10. BANCOS — bancos ativos e como a controladora liga
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 Objetivo: Quais bancos o pé percorre e como a controladora acorda. A tela tem três abas: BANCOS
           (esta), CHAMADA (o que cada footswitch faz no modo PRESET) e COMBOS (dois footswitches
           juntos).
@@ -2434,34 +2626,32 @@ Campos e itens:
              modo PRESET ou LIVE, mandando todo o MIDI dele. Você liga a fonte e está pronto para
              tocar.
 - ENTRADA AUTOMÁTICA NO LIVE (grupo)
-  Descrição: Ligada, cada preset chamado pela controladora (pelo pé, pelo SEGUIR O KEMPER ou por um
-             aparelho no USB Host) entra sozinho no modo LIVE depois do tempo escolhido, de 0,5 a 30
-             s. Chamar outro preset antes recomeça a contagem; trocar de preset pelo editor não
-             conta.
+  Descrição: Ligada, cada preset chamado pela controladora (pelo pé, pelo SEGUIR do Kemper, da Nano
+             ou da Ampero, pelo computador ou por um aparelho no USB Host) entra sozinho no modo
+             LIVE depois do tempo escolhido, de 0,5 a 30 s. Chamar outro preset antes recomeça a
+             contagem; trocar de preset pelo editor não conta.
 
-9.9. CHAMADA — o que cada footswitch faz no modo PRESET
-~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
-Tela/preview relacionado: CONFIGURAÇÕES › BANCOS › CHAMADA
+9.11. CHAMADA — o que cada footswitch faz no modo PRESET
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 Objetivo: Para cada footswitch e cada gesto, uma ação: chamar o preset, navegar pelos bancos, entrar
           no LIVE ou ir direto para um favorito.
 Campos e itens:
 - CHAMADA DE PRESETS (tabela)
-  Descrição: Uma tabela: uma linha por footswitch e uma coluna por gesto — TOQUE, SEGURAR e PISAR DE
-             NOVO. Toque numa célula e escolha a ação na lista que abre embaixo, cada uma com uma
-             frase do que faz. TOQUE e SEGURAR valem em qualquer footswitch; PISAR DE NOVO é pisar
-             outra vez no footswitch do preset que já está tocando, e só existe onde o toque é
-             CHAMAR PRESET (nos outros a célula fica apagada).
-             De fábrica: toque = CHAMAR PRESET, segurar = ENTRAR EM MODO LIVE e pisar de novo =
-             SUBIR BANCO. Um aviso no card diz se o pé consegue trocar de preset.
+  Descrição: Uma tabela: uma linha por footswitch e uma coluna por gesto, CLICK e LONG CLICK. Toque
+             numa célula e escolha a ação na janela, separada por assunto: PRESET, BANCO, PRÉVIA,
+             LIVE, SETLIST e NENHUM.
+             De fábrica: toque = CHAMAR PRESET e segurar = ENTRAR EM MODO LIVE. Pisar de novo no
+             footswitch do preset que já está tocando sobe um banco: é uma regra fixa do CHAMAR
+             PRESET. Um aviso no card diz se o pé consegue trocar de preset.
 - As ações (lista)
   Descrição: CHAMAR PRESET (pisar de novo no preset que já toca sobe de banco), CHAMAR PRESET (BANCO
              ATUAL) (pisar de novo não faz nada), CHAMAR PRESET (BANCO ATUAL) RELOAD (pisar de novo
              recarrega o mesmo preset), PRÉVIA (STANDBY) (mostra o destino na tela sem trocar o som,
              e você confirma depois), SUBIR/DESCER BANCO (também EM PRÉVIA), SUBIR/DESCER PRESET,
              ENTRAR EM MODO LIVE (só no footswitch do preset ativo) e NENHUM. As ações SETLIST: …
-             (PRÓXIMA/ANTERIOR PARTE, PRÓXIMA/ANTERIOR MÚSICA e CHAMAR PARTE) controlam o setlist da
-             Tela Estendida — CHAMAR PARTE conta como trocar de preset. Em SEGURAR e em PISAR DE
-             NOVO existe ainda o FAVORITO: ir direto para um banco e preset fixos, chegando em
+             (PRÓXIMA/ANTERIOR PARTE, PRÓXIMA/ANTERIOR TELA, PRÓXIMA/ANTERIOR MÚSICA e CHAMAR PARTE)
+             controlam o setlist da Tela Estendida — CHAMAR PARTE conta como trocar de preset. Em
+             LONG CLICK existe ainda o FAVORITO: ir direto para um banco e preset fixos, chegando em
              PRESET ou LIVE.
              Pelo menos um gesto precisa trocar de preset (CHAMAR PRESET ou SUBIR/DESCER BANCO EM
              PRÉVIA) — senão não sobraria como trocar de preset com o pé. Por isso, quando só um
@@ -2472,9 +2662,8 @@ Campos e itens:
              para onde vai, e o som só troca quando você confirma. É como procurar a próxima música
              no meio da anterior, sem ninguém ouvir.
 
-9.10. COMBOS — dois footswitches juntos
+9.12. COMBOS — dois footswitches juntos
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
-Tela/preview relacionado: CONFIGURAÇÕES › BANCOS › COMBOS
 Objetivo: Pisar dois footswitches ao mesmo tempo dispara um atalho: navegar, ligar o Wi-Fi ou entrar
           e sair do LIVE.
 Campos e itens:
@@ -2482,19 +2671,19 @@ Campos e itens:
   Descrição: Pisar dois footswitches juntos dispara uma ação. São dez pares — 1+2, 1+3, 1+4, 2+3,
              2+4, 2+5, 3+4, 3+6, 4+5 e 5+6 —, cada um numa linha com o par desenhado no mapa dos
              footswitches da sua placa e uma frase do que a ação faz. A ação pode ser de navegação,
-             PRÉVIA, LIGAR/DESLIGAR WI-FI ou ENTRAR/SAIR DO LIVE.
+             PRÉVIA, LIGAR/DESLIGAR WI-FI, CARREGAR um perfil do Modo Amigável ou ENTRAR/SAIR DO
+             LIVE.
              Combos valem no modo PRESET; o ENTRAR/SAIR DO LIVE continua valendo dentro do LIVE. E
              dentro do LIVE, segurar esse par meio segundo sai direto para o modo PRESET — mesmo com
              a layer 2 ligada.
 Observações:
-- Num footswitch que participa de um combo ativo, o SEGURAR demora um pouco mais — é a folga para
+- Num footswitch que participa de um combo ativo, o LONG CLICK demora um pouco mais — é a folga para
    você montar o par com os dois pés.
 - Os combos vêm vazios de fábrica: o LIGAR/DESLIGAR WI-FI, por exemplo, precisa ser configurado
    aqui.
 
-9.11. TELA — design minimalista, Gig View, BPM, troca de preset e giro dos ícones
-~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
-Tela/preview relacionado: CONFIGURAÇÕES › TELA
+9.13. TELA — design minimalista, Gig View, BPM e giro dos ícones
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 Objetivo: O que a tela da controladora mostra em qualquer preset: as telas de cada modo, o card de
           BPM, o aviso de troca de preset e o giro dos ícones. O layout, as posições, o formato dos
           ícones e os nomes dos presets nos ícones ficam no CONFIGURAR DISPLAY de cada preset.
@@ -2527,9 +2716,8 @@ Campos e itens:
              direito para baixo). O fundo e a borda de cada ícone, o nome do preset e os avisos da
              tela continuam na posição normal. Vale para todos os presets, nas telas PRESET e LIVE.
 
-9.12. LEDS — brilho e cores dos anéis
+9.14. LEDS — brilho e cores dos anéis
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
-Tela/preview relacionado: CONFIGURAÇÕES › LEDS › CORES
 Objetivo: Os anéis em volta dos footswitches são o que você lê com o canto do olho no palco. Três
           abas: BRILHO, CORES e LIVE.
 Campos e itens:
@@ -2537,7 +2725,7 @@ Campos e itens:
   Descrição: Vale para todos os anéis. Palco escuro pede brilho baixo; luz do dia, alto.
 - BANCOS & PRESETS (aba CORES)
   Descrição: O que a cor significa no modo PRESET. POR LETRA: cada banco tem a sua cor. POR SWITCH:
-             cada footswitch tem a sua.
+             cada footswitch tem a sua. CUSTOM: uma cor para cada preset, de A1 a J6.
 - Prévia do LED no LIVE (aba LIVE)
   Descrição: Deixa os footswitches desligados com um brilho fraquinho (ajustável) em vez de
              apagados, para você enxergar onde estão os efeitos no escuro.
@@ -2545,9 +2733,8 @@ Campos e itens:
   Descrição: As cores que avisam MODO LIVE e LAYER 2. Escolha cores bem diferentes: é o aviso de que
              todos os pés mudaram de função.
 
-9.13. IMAGENS — fundos e ícones seus
+9.15. IMAGENS — fundos e ícones seus
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
-Tela/preview relacionado: CONFIGURAÇÕES › IMAGENS
 Objetivo: Envie as suas imagens de fundo e os seus ícones para a tela da controladora. Três abas:
           IMAGENS (fundos de tela cheia), ÍCONES (os desenhos dos footswitches) e MEMÓRIA.
 Como fazer:
@@ -2574,11 +2761,10 @@ Campos e itens:
              cheia, apagar imagens ou ícones abre espaço para presets. É o mesmo card de HARDWARE ›
              MEMÓRIA.
 
-9.14. HARDWARE — modelo, tempos de disparo e memória
-~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
-Tela/preview relacionado: CONFIGURAÇÕES › HARDWARE
-Objetivo: Dizer à controladora qual placa ela é, ajustar o ritmo do envio MIDI e acompanhar a
-          memória. Três abas: MODELO, TEMPOS e MEMÓRIA.
+9.16. HARDWARE — modelo da placa e memória
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+Objetivo: Dizer à controladora qual placa ela é e acompanhar a memória. É a primeira coisa a
+          conferir numa controladora nova.
 Campos e itens:
 - MODELO (aba MODELO)
   Descrição: Primeiro a família (1, 2, 3 ou 3 S3), depois a variante (NANO, MICRO, 6SW+, 7S, 8SW+…).
@@ -2587,6 +2773,17 @@ Campos e itens:
 - Cards especiais (aba MODELO)
   Descrição: Nas placas MICRO, REMAPPING gira a tela e reorganiza os quatro footswitches. Na
              BFMIDI-1 7S, INVERTER TELA gira a tela 180°. Os dois reiniciam a controladora.
+- MEMÓRIA (aba MEMÓRIA)
+  Descrição: Quanto da memória da controladora está em uso, numa barra só: Editor e sistema,
+             Presets, Imagens e ícones e Livre. É o mesmo card de IMAGENS › MEMÓRIA. As
+             configurações globais ficam numa memória à parte e não entram na barra (o INFO do card
+             diz quanto ocupam).
+
+9.17. TEMPOS e computador — disparo, DAW e USB
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+Objetivo: O ritmo do envio MIDI para aparelhos lentos, e as duas formas de ligar a controladora ao
+          computador: repassar o MIDI dele e deixá-lo trocar os presets.
+Campos e itens:
 - TEMPOS DE DISPARO (aba TEMPOS)
   Descrição: Para aparelhos que perdem mensagens chegando rápido demais. Pausa entre HEADER e LIVE:
              espera entre o PC/extras do preset e o estado inicial dos footswitches. Pausa por
@@ -2602,18 +2799,38 @@ Campos e itens:
              ordem; se o computador mandar sem parar mais rápido do que o fio do MIDI leva (umas
              1.000 por segundo), o resto espera na própria USB, e a controladora continua
              respondendo aos footswitches.
-             A controladora só repassa: um PC do computador não troca o preset dela. No DAW, não
-             devolva para a BFMiDi o que ela mesma envia, senão as mensagens saem em dobro. Com um
-             Kemper no MODO AMIGÁVEL o repasse fica parado, porque a porta USB é do Kemper.
-- MEMÓRIA (aba MEMÓRIA)
-  Descrição: Quanto da memória da controladora está em uso, numa barra só: Editor e sistema,
-             Presets, Imagens e ícones e Livre. É o mesmo card de IMAGENS › MEMÓRIA. As
-             configurações globais ficam numa memória à parte e não entram na barra (o INFO do card
-             diz quanto ocupam).
+             Aqui a controladora só repassa. Para o computador trocar o preset dela, use o CONTROLE
+             PELO COMPUTADOR, logo abaixo. No DAW, não devolva para a BFMiDi o que ela mesma envia,
+             senão as mensagens saem em dobro. Com um Kemper no MODO AMIGÁVEL o repasse fica parado,
+             porque a porta USB é do Kemper.
+- CONTROLE PELO COMPUTADOR (aba TEMPOS)
+  Descrição: O DAW (Reaper, Ableton…) chama os presets da controladora pela porta USB. Ligue O
+             computador troca o preset e escolha o canal que ela ouve; de fábrica é o 16. Vem
+             desligado.
+             PC 0 = A1, PC 1 = A2 … PC 5 = A6, PC 6 = B1 … PC 59 = J6. CC 81 e 82 sobem e descem o
+             banco, CC 83 e 84 o preset (com valor 127), e o CC 85 entra (127) e sai (0) do LIVE.
+             Deixe um canal só para o DAW: a controladora manda o MIDI dos presets pela mesma porta.
+Observações:
+- Com um Kemper no Modo Amigável, os dois recursos do computador ficam parados: a porta USB é dele.
 
-9.15. WIFI — rede e conexão
+9.18. STATUS — saúde e últimos movimentos
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+Objetivo: Como a controladora está passando e o que foi mudado nela, do mais novo para o mais
+          antigo. É a primeira tela que o suporte vai pedir.
+Campos e itens:
+- SAÚDE (aba STATUS)
+  Descrição: Memória livre, Wi-Fi, travamentos, reinícios e a resposta dos footswitches, em
+             perguntas e respostas curtas. O selo diz Tudo certo, Atenção ou Tem problema. Atualiza
+             sozinho a cada 5 segundos.
+- ÚLTIMOS MOVIMENTOS (aba STATUS)
+  Descrição: “Alterou o preset A1”, “Trocou o modo do FS3”, “Salvou a configuração global”: até 80
+             registros, com a hora e o caminho (Wi-Fi ou cabo). Ficam guardados mesmo desligando.
+- Vai junto no backup (suporte)
+  Descrição: O arquivo de backup leva a saúde e os movimentos. Por isso ele é o que você manda ao
+             suporte quando algo estranho acontece.
+
+9.19. WIFI — rede e conexão
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~
-Tela/preview relacionado: CONFIGURAÇÕES › WIFI › CONECTAR
 Objetivo: Ver como você está conectado e, se quiser, colocar a controladora na sua rede de casa.
           Três abas: ESTADO, CONECTAR e REDES.
 Como fazer:
@@ -2634,23 +2851,21 @@ Campos e itens:
              A senha só é guardada depois de conectar de verdade: se falhar, a configuração anterior
              continua.
 - Por que usar a sua rede (vantagem)
-  Descrição: O celular não precisa trocar de rede para editar, e você continua com internet. Nas
-             placas S3 é também o caminho para atualizar sem cabo.
+  Descrição: O celular não precisa trocar de rede para editar, e você continua com internet.
 - WPA antigo (TKIP) (aba CONECTAR)
   Descrição: Deixe desligado em redes atuais. Ligue só se um roteador antigo realmente não conectar.
 Observações:
 - A senha da sua rede fica na memória protegida da controladora e sobrevive às atualizações.
 
-9.16. HOST — o USB Host e os aparelhos plugados
+9.20. HOST — o USB Host e os aparelhos plugados
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
-Tela/preview relacionado: CONFIGURAÇÕES › HOST
 Objetivo: Os aparelhos ligados na porta USB HOST da controladora, em três abas: STATUS (o módulo e
           as opções dele), APARELHOS (um card para cada aparelho, com o canal MIDI e o editor de
           preset) e MIDI (o que volta dos aparelhos para a controladora).
 Campos e itens:
 - USB HOST (aba STATUS)
   Descrição: Quantos aparelhos estão conectados, se o módulo está respondendo e a versão do firmware
-             dele, com um botão que leva a ATUALIZAR.
+             dele.
 - Detecção automática (aba STATUS)
   Descrição: O USB Host reconhece sozinho o que foi plugado: pedais MIDI USB comuns e a IK TONEX ONE
              funcionam juntos, até dois aparelhos num hub. Não há modo para escolher. O BOSS MS-3
@@ -2669,31 +2884,11 @@ Campos e itens:
              aparelhos que não têm canal MIDI próprio, como GP-5, GP-50 e TONEX ONE. Com o filtro
              ligado num canal, o MIDI que esse pedal devolve sai na controladora nesse mesmo canal.
              Com um USB Host anterior ao 4.0, os pedais MIDI comuns dividem um filtro só, e o card
-             avisa. GP-5, TONEX ONE e Nano Cortex ganham o botão EDITAR PRESET.
+             avisa. GP-5, GP-50, TONEX ONE, Nano Cortex, Ampero II Stomp e GT-1000 ganham o botão
+             EDITAR PRESET. No card da TONEX ONE há ainda o SIMULADOR DE GABINETE.
              Se o filtro deixa passar só um canal e o aparelho está em outro no Modo Amigável (ou os
              seus comandos saem em outro), o card avisa que nada chega a ele e oferece AJUSTAR O
              FILTRO PARA O CANAL n.
-- AVANÇADO (aba APARELHOS)
-  Descrição: Para quando um aparelho aparece na lista e não obedece. Abre uma janela com tudo o que
-             o USB Host sabe dele: número de série, versão, as interfaces que ele anuncia, qual o
-             host está usando e quantas mensagens ele aceitou, quantas deram erro e quantas ele
-             mandou de volta. No alto ficam os avisos do que chamou atenção, em linguagem simples.
-             Importante: o USB Host manda todo comando no canal 1. O canal escolhido na controladora
-             só decide qual aparelho recebe. Por isso o aparelho ligado no USB Host precisa estar no
-             canal 1 ou em omni.
-             Testes (cada um manda a mensagem só para aquele aparelho, exatamente como você
-             escolher): ENVIAR um PC ou CC; VARRER AS 16 PORTAS e VARRER OS 16 CANAIS, olhando o
-             aparelho para ver em qual ele reage; PEDIR IDENTIDADE, que mostra a versão do firmware
-             quando o aparelho responde; ESCUTAR 10 s, que mostra o que ele manda; TESTAR ESTA
-             INTERFACE e REABRIR COM SET_INTERFACE, para aparelhos com mais de uma interface MIDI. O
-             preset ou o efeito do aparelho pode mudar durante os testes.
-             Ajuste gravado deste aparelho: quando um teste mostra o que faz o aparelho reagir,
-             grave ali a porta MIDI, a interface, o SET_INTERFACE ou não mandar Bank Select. O
-             ajuste fica guardado no USB Host para aquele modelo e vale em todo comando. APAGAR
-             AJUSTE volta ao padrão.
-             COPIAR RELATÓRIO copia tudo em texto para mandar ao suporte. O relatório dos aparelhos
-             que você abriu também vai dentro do backup feito em seguida.
-             Precisa da controladora e do USB Host atualizados (USB Host 4.2 ou mais novo).
 - MIDI BFMIDI (host → controladora) (aba MIDI)
   Descrição: Habilitar MIDI reverso repete o MIDI que chega dos aparelhos plugados nas saídas da
              controladora (USB DEVICE e DIN5), como um thru/merge. MIDI Control Host BFMIDI deixa um
@@ -2703,9 +2898,36 @@ Observações:
 - A Nano Cortex funciona sozinha no USB Host: ela não cabe num hub junto com outro aparelho.
 - Desde o USB Host 4.0, a Hotone Ampero II Stomp funciona ligada direto na porta USB HOST, sem hub.
 
-9.17. BLUETOOTH — sem fio
+9.21. HOST › AVANÇADO — quando o pedal USB não obedece
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+Objetivo: O aparelho aparece na lista e não reage? Esta janela mostra tudo o que o USB Host sabe
+          dele e testa cada caminho possível.
+Como fazer:
+1. Em HOST › APARELHOS, toque em AVANÇADO no card do aparelho.
+2. Leia os avisos do alto: eles dizem, em linguagem simples, o que chamou atenção.
+3. Rode os testes olhando para o aparelho. Quando um deles funcionar, grave o ajuste.
+Campos e itens:
+- Primeiro, o canal (a causa mais comum)
+  Descrição: Com o FILTRO DO USB HOST desligado (o padrão), o aparelho recebe cada comando no canal
+             original: confira se ele escuta o canal em que os seus comandos saem. Com o filtro
+             ligado, tudo chega no canal 1.
+- Os números (tráfego)
+  Descrição: Quantas mensagens o aparelho aceitou, quantas deram erro e quantas ele mandou de volta.
+             Aceitou sem erro e não reagiu? O problema está no que ele faz com elas: canal, porta ou
+             configuração.
+- Os testes (só para aquele aparelho)
+  Descrição: ENVIAR um PC ou CC, VARRER AS 16 PORTAS, VARRER OS 16 CANAIS, PEDIR IDENTIDADE, ESCUTAR
+             10 s e, em aparelhos com mais de uma interface MIDI, TESTAR ESTA INTERFACE. O preset ou
+             o efeito do aparelho pode mudar durante os testes.
+- Ajuste gravado (por modelo)
+  Descrição: Grave a porta MIDI, a interface ou não mandar Bank Select. Fica guardado no USB Host
+             para aquele modelo. APAGAR AJUSTE volta ao padrão.
+- COPIAR RELATÓRIO (para o suporte)
+  Descrição: Copia tudo em texto. O relatório dos aparelhos que você abriu também vai no backup
+             feito em seguida.
+
+9.22. BLUETOOTH — sem fio
 ~~~~~~~~~~~~~~~~~~~~~~~~~
-Tela/preview relacionado: CONFIGURAÇÕES › BLUETOOTH › FUNÇÃO
 Objetivo: O Bluetooth mora no módulo USB Host e tem três funções — a diferença entre elas é quem
           procura quem. Três abas: STATUS, FUNÇÃO (liga, desliga e escolhe o papel) e FILTRO.
 Campos e itens:
@@ -2722,11 +2944,9 @@ Campos e itens:
   Descrição: O Bluetooth tem o próprio filtro de canal (OMNI deixa passar todos), separado do filtro
              dos aparelhos USB.
 
-9.18. EDITOR — salvamento, tema, idioma e atalhos
-~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
-Tela/preview relacionado: CONFIGURAÇÕES › EDITOR › ATALHOS
-Objetivo: Ajustes do editor, não da controladora: eles ficam no aparelho onde você abriu. Três abas:
-          GERAL, APARÊNCIA e ATALHOS.
+9.23. EDITOR — salvamento, Tela Estendida, tema e idioma
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+Objetivo: Ajustes do editor, não da controladora: eles ficam no aparelho onde você abriu.
 Campos e itens:
 - SALVAMENTO AUTOMÁTICO (aba GERAL)
   Descrição: Ligado (o padrão), o editor grava sozinho menos de um segundo depois de cada alteração.
@@ -2740,93 +2960,92 @@ Campos e itens:
 - TEMA (aba APARÊNCIA)
   Descrição: CLARO ou ESCURO.
 - IDIOMA DA INTERFACE (aba APARÊNCIA)
-  Descrição: Português, English ou Español. A tela da controladora permanece em inglês.
+  Descrição: Português, English ou Español. A tela da controladora permanece em inglês. O editor
+             aberto pela própria controladora (bfmidi.local) tem só português, para sobrar memória;
+             os aplicativos e o site têm os três.
 - ATALHOS (aba ATALHOS)
-  Descrição: Um interruptor para cada destino do menu: os ligados viram botões no card PRINCIPAL. A
-             TELA ESTENDIDA e os editores dos aparelhos plugados aparecem sempre, antes dos seus
-             atalhos.
+  Descrição: Só no editor aberto pela própria controladora: um interruptor para cada destino do
+             menu, e os ligados viram botões no card PRINCIPAL.
 
-9.19. ATUALIZAR — a controladora
-~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
-Tela/preview relacionado: CONFIGURAÇÕES › ATUALIZAR — ABA 1
-Objetivo: Manter a BFMiDi em dia. A tela verifica sozinha ao abrir e, havendo novidade, um botão
-          resolve tudo.
+9.24. ATUALIZAR — a controladora e o USB Host
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+Objetivo: Uma página só atualiza tudo: a controladora, o editor que mora nela e o USB Host. Ela
+          guarda os seus presets antes e devolve no fim. Leva poucos minutos.
 Como fazer:
-1. Abra CONFIGURAÇÕES › ATUALIZAR. A verificação começa sozinha.
-2. Havendo versão nova, responda ao guia — pelo cabo ele confirma o cabo na porta DEVICE e pergunta
-   se deve fazer backup dos presets — e toque em ATUALIZAR A BFMiDi (ou ATUALIZAR TUDO, nas placas
-   sem USB Host).
-3. Pelo cabo, o navegador pode pedir para autorizar a porta da controladora no meio da gravação — o
-   card pisca avisando e mostra qual escolher. Não tire o cabo até o fim.
+1. No computador, abra o atualizador online no Chrome ou no Edge. (No editor, CONFIGURAÇÕES ›
+   ATUALIZAR confere as versões e tem o botão que abre essa página.)
+2. Ligue o cabo USB na porta DEVICE da controladora, com a fonte de 9 V ligada. Feche o editor, se
+   ele estiver usando o cabo.
+3. Toque em CONECTAR e escolha a controladora na janela do navegador. A página mostra o modelo e as
+   versões.
+4. Toque em ATUALIZAR e não tire o cabo. Se o navegador pedir para autorizar a porta de novo, no
+   meio do caminho, é normal: escolha a que apareceu.
+5. Espere o PRONTO: a controladora já ligou de novo, com os seus presets.
 Campos e itens:
-- As duas abas (placas com USB Host)
-  Descrição: 1 BFMiDi é a controladora; 2 USB HOST é o módulo USB Host. São atualizações separadas,
-             feitas nessa ordem.
-- Pelo cabo ou pela rede (caminho)
-  Descrição: Pelo cabo (Chrome ou Edge no computador, ou os apps de Mac e Windows) funciona em
-             qualquer modelo. Pela rede (OTA) funciona nas placas S3 com o pedal na sua rede de
-             casa.
-- Backup dos presets (pergunta)
-  Descrição: A gravação por cabo substitui a memória do pedal, por isso o guia pergunta Fazer backup
-             dos presets? antes de liberar o botão. SIM: o editor guarda os seus presets, imagens,
-             ícones e aparelhos personalizados antes de gravar e devolve tudo depois. NÃO: a
-             controladora volta com o pacote de fábrica. Pela rede nada é apagado, e o guia não
-             aparece.
-- Estados e botões (status)
-  Descrição: BFMiDi atualizada (ou Equipamento atualizado, nas placas sem USB Host), Atualização
-             disponível ou Sem verificação (sem internet). VERIFICAR DE NOVO refaz a consulta; FORCE
-             UPDATE reinstala a versão atual. Quem baixa da internet é o seu aparelho, não o pedal;
-             um computador que já atualizou antes guarda uma cópia e consegue atualizar até sem
-             internet.
-- A tela do pedal durante a atualização (visual)
-  Descrição: Pela rede, a controladora mostra ATUALIZANDO com uma barra de progresso durante a
-             gravação. Pelo cabo ela mostra ATUALIZANDO antes de começar e, no meio da gravação,
-             pode ficar parada ou apagada — é normal: não tire o cabo. Quando a controladora liga, a
-             tela de abertura mostra o modelo da placa e a versão do firmware (FIRMWARE 15.0, por
-             exemplo) — é o jeito mais rápido de conferir se a atualização entrou.
+- Os passos na tela (conectar → pronto)
+  Descrição: CONECTAR, IDENTIFICAR (lê o modelo e as versões), PREPARAR (baixa e confere os arquivos
+             e guarda os seus dados), GRAVAR, USB HOST (quando ele também tem versão nova) e PRONTO.
+             Durante a gravação a tela da controladora pode ficar parada ou apagada: é normal.
+- Os seus presets (backup automático)
+  Descrição: A página copia presets, imagens, ícones e aparelhos personalizados antes de gravar e
+             devolve tudo no fim. As configurações globais e a sua rede Wi-Fi nem são tocadas. Se a
+             devolução falhar, ela baixa a cópia em arquivo, para você usar em BACKUP › RESTAURAR.
+- O USB Host vai junto (BFMIDI-3 e BFMIDI-S3)
+  Descrição: Pelo mesmo cabo, sem trocar nada de lugar. Só tire o que estiver ligado no MIDI OUT
+             durante essa parte, se a página pedir.
+- Atualizar um item só (botões das linhas)
+  Descrição: Na tela de identificação, a controladora e o USB Host têm cada um o seu botão. O mesmo
+             botão reinstala quando já está em dia.
+- A tela do editor (CONFIGURAÇÕES › ATUALIZAR)
+  Descrição: Mostra a versão instalada e a publicada da controladora e do USB Host. ABRIR O
+             ATUALIZADOR leva à página, COPIAR LINK serve para abrir no computador, e NOTAS DE
+             VERSÃO lista o que mudou em cada versão.
+- Notas de versão (histórico)
+  Descrição: A mesma lista da linha do tempo deste manual, com a versão instalada marcada.
+- Os aplicativos (lojas)
+  Descrição: Quem atualiza o aplicativo é a loja (Google Play, App Store, Microsoft Store). Mantenha
+             o aplicativo e a controladora em dia: um recurso novo costuma precisar dos dois.
 Observações:
-- Também dá para atualizar pelo site de atualização (Update BFMiDi), com o mesmo backup automático.
+- No celular e no Safari dá para ver as versões, mas não para gravar: a atualização precisa do cabo
+   e do Chrome ou Edge num computador.
 
-9.20. ATUALIZAR — o USB Host
-~~~~~~~~~~~~~~~~~~~~~~~~~~~~
-Tela/preview relacionado: CONFIGURAÇÕES › ATUALIZAR — ABA 2
-Objetivo: O módulo USB Host tem firmware próprio. Ele se atualiza com dois cabos ligados ao mesmo
-          tempo: o de sempre, na porta DEVICE, e um segundo cabo do computador na porta HOST, por
-          onde o firmware é gravado.
-Como fazer:
-1. Atualize primeiro a controladora (aba 1).
-2. Na aba 2 USB HOST, responda ao guia: o cabo USB DEVICE está conectado? Os 2 cabos estão
-   conectados? Se não, tire os pedais da porta HOST e ligue nela o segundo cabo do computador.
-3. Toque em ATUALIZAR USB HOST. Quando a tela pedir, toque em SELECIONAR PORTA COM (no Mac,
-   SELECIONAR PORTA USB), escolha a porta do HOST (aparece como ESP32-S3) e clique em Conectar.
-4. Espere gravar e conferir a versão, sem tirar os cabos. No fim, devolva os pedais à porta HOST.
+9.25. A atualização parou no meio — e outras saídas
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+Objetivo: Quase tudo se resolve tentando de novo na mesma página. Aqui está o que fazer em cada
+          caso, inclusive sem internet e no Windows que não abre a porta.
 Campos e itens:
-- Os dois cabos (obrigatório)
-  Descrição: O cabo da porta DEVICE mantém o editor falando com a controladora: é ela que coloca o
-             USB Host em modo de gravação e confere a versão no fim. O segundo cabo, na porta HOST,
-             leva o firmware. Os dois ficam ligados do começo ao fim.
-- O que precisa (lista)
-  Descrição: Dois cabos USB — o da porta HOST com ponta USB-C, de preferência com a ponta retangular
-             no computador —, Chrome ou Edge no computador (ou o app BFMiDi de Windows/Mac) e uns 3
-             minutos. Seus presets não são apagados.
-- Com o USB Host em dia (botão)
-  Descrição: Com o USB Host já na versão publicada, o botão vira FORCE UPDATE e regrava a mesma
-             versão.
-- Se parar no meio (socorro)
-  Descrição: O resultado sempre diz o que aconteceu — se nada mudou ou se o firmware ficou
-             incompleto. Com a gravação incompleta, a tela oferece RECUPERAR: não desligue a
-             controladora antes de tentar de novo.
+- Parou no meio (socorro)
+  Descrição: Não desligue a controladora. Toque em Tentar de novo: a página retoma de onde dá. A
+             cópia dos seus dados fica guardada no navegador até ser devolvida.
+- A porta não aparece ou não abre (porta USB)
+  Descrição: Feche o editor e qualquer programa que use a porta. Troque a porta USB ou o cabo
+             (precisa ser cabo de dados) e ligue direto no computador, sem hub. No Windows, reinicie
+             o navegador inteiro.
+- “Escolheu a linha errada?” (dois aparelhos)
+  Descrição: Com o USB Host ligado por outro cabo aparecem duas linhas parecidas. A página confere o
+             aparelho antes de gravar e pede de novo se for o errado: nada é gravado no lugar
+             errado.
+- Ferramentas (botão do topo)
+  Descrição: Reúne o que o suporte pode pedir: regravar, reiniciar, colocar em modo de gravação,
+             gravar o USB Host direto pela porta HOST, baixar o backup guardado e Por que não liga?,
+             que descobre por que uma controladora não inicia.
+- Instalador para Windows (sem internet no palco)
+  Descrição: Em Ferramentas há também um programa que leva os arquivos dentro dele e atualiza sem
+             navegador e sem internet, guardando e devolvendo os seus dados.
+- Conferir se entrou (tela de abertura)
+  Descrição: Ao ligar, a controladora mostra o modelo da placa e a versão do firmware. É o jeito
+             mais rápido de conferir.
 
-9.21. BACKUP — cópia e restauração
+9.26. BACKUP — cópia e restauração
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
-Tela/preview relacionado: CONFIGURAÇÕES › BACKUP
 Objetivo: Guardar o seu trabalho num arquivo e trazer de volta quando precisar — uma aba para cada
           tamanho: COMPLETO (o pedal inteiro), BANCO e PRESET.
 Campos e itens:
 - BACKUP COMPLETO (aba COMPLETO)
   Descrição: Todos os presets. Escolha incluir imagens e ícones (o arquivo fica bem maior, mas é a
              cópia de verdade) e as configurações globais (placa, cores, controles, aparelhos
-             personalizados). FAZER CÓPIA baixa o arquivo; RESTAURAR traz de volta.
+             personalizados). FAZER CÓPIA baixa o arquivo; RESTAURAR traz de volta. O arquivo leva
+             também a saúde da controladora e os últimos movimentos.
 - EXPORTAR PERFORMANCE (aba BANCO)
   Descrição: Exporta ou importa um banco inteiro — os seis presets de um show — levando só as
              imagens e ícones que ele usa. Ao importar você escolhe o banco de destino, que é
@@ -2834,13 +3053,15 @@ Campos e itens:
 - PRESET ÚNICO (aba PRESET)
   Descrição: Exporta ou importa um preset só (sem imagens), para levar uma música de um pedal para
              outro.
+- SETLIST (aba SETLIST)
+  Descrição: Nos aplicativos e no site: a cópia das suas músicas e setlists, que moram no aparelho e
+             não na controladora. Veja Backup do setlist.
 Observações:
 - Guarde os arquivos fora do celular (nuvem, computador). Um backup que mora só no aparelho que pode
    quebrar não é um backup.
 
-9.22. TESTES — diagnóstico e monitor MIDI
+9.27. TESTES — diagnóstico e monitor MIDI
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
-Tela/preview relacionado: CONFIGURAÇÕES › TESTES
 Objetivo: Descobrir se o problema é o cabo, o canal ou o comando — sem montar preset nenhum. Três
           abas: HARDWARE, DISPARO e MONITOR.
 Campos e itens:
@@ -2875,13 +3096,35 @@ Campos e itens:
 - MONITOR MIDI (aba MONITOR)
   Descrição: Mostra o que a controladora manda na chamada de preset e nos disparos ao vivo do LIVE,
              em ordem, com a opção de copiar.
+- CERTIFICADO DE TESTE (aba HARDWARE)
+  Descrição: Mostra se a sua controladora passou no teste de fábrica: quando, o que foi conferido
+             (tela, LEDs, botões, expressão, MIDI, Wi-Fi, USB e USB Host) e o número de série.
+             Unidades mais antigas aparecem como SEM CERTIFICADO, o que não é defeito.
 Observações:
 - Se o disparo manual funciona e o preset não, o problema está no preset (canal ou valor) — não no
    cabo nem no aparelho.
 
-9.23. RESTAURAR — apagar e voltar ao padrão
+9.28. SUPORTE — alguém ajusta a controladora com você
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+Objetivo: O suporte da BFX entra na sua controladora pela internet e mexe nela enquanto você
+          acompanha. Só com um código que você gera na hora.
+Como fazer:
+1. Conecte o editor à controladora, num aparelho com internet: o computador pelo cabo, ou o celular
+   com a controladora na sua rede de casa.
+2. Em CONFIGURAÇÕES › SUPORTE, toque em GERAR CÓDIGO e passe os 6 números ao suporte.
+3. Acompanhe: a tela segue o que ele faz e mostra a última ação. Toque em ENCERRAR SUPORTE quando
+   quiser.
+Campos e itens:
+- O código (segurança)
+  Descrição: Vale 10 minutos e serve uma vez só. A conversa entre os dois lados é cifrada.
+- O que ele não pode fazer (bloqueado)
+  Descrição: Restaurar backup, apagar dados, atualizar o firmware e trocar o Wi-Fi ficam bloqueados
+             no atendimento remoto.
+- Durante o atendimento (cuidado)
+  Descrição: Não edite nada enquanto o suporte trabalha: as duas edições se misturariam.
+
+9.29. RESTAURAR — apagar e voltar ao padrão
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
-Tela/preview relacionado: CONFIGURAÇÕES › RESTAURAR
 Objetivo: Apagar os presets ou as configurações globais e recomeçar. É o item vermelho do menu, e
           por um bom motivo. Uma ação por aba: PRESETS e GLOBAL (e VIRTUAL, no modo offline).
 Como fazer:
@@ -2892,9 +3135,8 @@ Campos e itens:
              aparecem na tela) e a layer 2 desligada. Imagens, ícones e aparelhos personalizados não
              são apagados.
 - APAGAR CONFIG GLOBAL (aba GLOBAL)
-  Descrição: Volta cores, brilho, início automático, bancos, combos e controles ao padrão — e também
-             o modelo da placa. Confira o modelo em HARDWARE › MODELO logo depois. A rede Wi-Fi de
-             casa não é apagada.
+  Descrição: Volta cores, brilho, início automático, bancos, combos e controles ao padrão. A rede
+             Wi-Fi de casa não é apagada. Depois, confira o modelo da placa em HARDWARE › MODELO.
 - MODO OFFLINE (aba VIRTUAL)
   Descrição: No modo offline aparece também a aba VIRTUAL, com o botão ZERAR CÓPIA LOCAL: volta a
              cópia guardada no aparelho ao pacote de fábrica sem tocar na controladora.
@@ -2903,7 +3145,7 @@ Observações:
 
 ========================================================================================
 
-TÓPICO 10 - RECURSOS AVANÇADOS
+TÓPICO 10 - AVANÇADO E SOLUÇÃO DE PROBLEMAS
 ----------------------------------------------------------------------------------------
 Página: 6
 Resumo: Comandos que a controladora manda para ela mesma, as integrações com aparelhos específicos e
@@ -2916,10 +3158,9 @@ Introdução: Nada nesta página é necessário para tocar. São recursos para q
 Objetivo: Além de mandar MIDI para fora, um footswitch pode mandar um comando para a própria
           controladora — trocar de banco, de preset ou de camada sem sair do LIVE.
 Como fazer:
-1. Em qualquer lista de CC de um footswitch (STOMP, SINGLE, MACROS, MOMENTARY, SPIN, TAP TEMPO),
-   role até o fim: os comandos de navegação vêm depois dos CCs normais, marcados com ». Eles não
-   precisam de canal e funcionam em qualquer gesto: TOQUE, SEGURAR (LONG CLICK) ou PISAR DE NOVO
-   (RECLICK).
+1. Na lista de comandos de um footswitch, toque em COMANDOS / NAVEGAÇÃO: a lista pula para os
+   comandos da própria controladora, marcados com ». Eles não precisam de canal e funcionam em
+   qualquer gesto.
 Campos e itens:
 - » UP BANK e » DOWN BANK (comando)
   Descrição: Sobem e descem uma letra, chamando o preset do banco novo. Bancos desligados em BANCOS
@@ -2939,50 +3180,49 @@ Campos e itens:
              Tela Estendida do app. Sem setlist aberto, não fazem nada. Não precisam de canal. Veja
              Controlar o setlist com o pé no capítulo Tela Estendida.
 - » SETLIST NEXT PAGE / PREV PAGE (comando)
-  Descrição: Passam as telas da parte que está na tela do setlist do app (a folha de cifra do refrão
-             em 3 telas, por exemplo). A controladora só avisa o app; sem a Tela Estendida aberta no
-             setlist, não fazem nada. Não precisam de canal. Na última tela, PRÓXIMA TELA chama a
-             parte seguinte; na primeira, TELA ANTERIOR volta à parte anterior.
+  Descrição: Chamam o bloco seguinte ou o anterior da música aberta no setlist do app; num bloco de
+             NOTAS com texto comprido, rolam o texto antes. A controladora só avisa o app: sem a
+             Tela Estendida aberta no setlist, não fazem nada. Não precisam de canal.
 - » STAGE / SETLIST SCREEN (comando)
   Descrição: Também sob ── SETLIST ──: troca a tela da Tela Estendida entre o PALCO e o SETLIST —
              cada toque alterna. Com a Tela Estendida fechada, não faz nada. Não precisa de canal.
-             Pede a controladora e o app atualizados; com firmware antigo a opção aparece
-             desabilitada.
 - Navegação em prévia (footswitches externos) (comando)
   Descrição: Os footswitches externos têm dois comandos exclusivos — » UP BANK PREVIEW e » DOWN BANK
              PREVIEW —: sobem e descem banco em prévia, sem trocar o som, esperando um footswitch do
              preset confirmar.
 Observações:
-- Estes comandos não saem pelo cabo MIDI: são consumidos pela própria controladora. RAMP e STEPS não
-   os oferecem.
+- Estes comandos não saem pelo cabo MIDI: são consumidos pela própria controladora. RAMP, STEPS e
+   ONDA não os oferecem.
 
 10.2. Integrações com aparelhos
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 Objetivo: Alguns aparelhos conversam com a controladora além do MIDI comum. Escolha o aparelho no
           Modo Amigável para ligar esses recursos.
 Campos e itens:
-- Kemper Player (integração)
-  Descrição: Pela porta DEVICE da controladora ligada no USB do Player: o nome do rig na tela (GET
-             NAMES), o afinador na tela da controladora (um footswitch mandando CC 31), o SEGUIR O
-             KEMPER e o editor do rig (EDITAR RIG). A lista de comandos ganha os parâmetros internos
-             do Kemper por nome (marcados com ◆), e valores como o Transpose aparecem em notas
-             musicais.
+- Kemper Player e Stage (integração)
+  Descrição: Kemper Player, Stage MK1 e Stage MK2, pela porta DEVICE da controladora ligada no USB
+             do Kemper: o nome do rig na tela (GET NAMES), o afinador (um footswitch mandando CC 31,
+             ou abrindo sozinho quando você o liga no Kemper), o SEGUIR O KEMPER e o editor do rig.
+             Em ESPECIAIS, a lista de comandos tem os parâmetros internos do Kemper por nome,
+             inclusive o pitch de cada slot (Voice 1, Voice 2, Detune e Mix, de −3 a +3 oitavas).
+             A controladora espera o Kemper terminar de iniciar, até 20 segundos, antes de mandar
+             qualquer coisa.
 - Valeton GP-5 (integração)
   Descrição: Plugada no USB Host: a lista de comandos ganha os parâmetros internos da GP-5 por nome
              — o mesmo que girar os knobs dela pela controladora. No TAP TEMPO, um destino CC 119
              manda o tempo do delay em milissegundos (até 1 s), acertando na primeira batida. E o
-             editor de preset completo.
+             editor de preset completo. A GP-50 usa os CCs dela e recebe o BPM batido no tap.
 - IK TONEX ONE (integração)
   Descrição: Plugada no USB Host, é reconhecida sozinha: troca de preset pelo PC de cada preset da
-             BFMiDi, canal próprio para cada TONEX (até duas no hub) e o editor de preset.
+             BFMiDi, canal próprio para cada TONEX (até duas no hub) o editor de preset, o simulador
+             de gabinete pela tela e comandos de navegação pelo pé.
 - Neural DSP Nano Cortex (integração)
   Descrição: Plugada sozinha no USB Host: o afinador na tela da controladora (um footswitch mandando
              CC 43 no canal da Nano) e na Tela Estendida, o nome do preset da Nano na tela (GET
              NAMES, ligado no card do Modo Amigável) e o editor de preset. Os knobs da Nano (amp,
              volume da captura, gate e os parâmetros dos FX) também aparecem por nome na lista de
-             comandos de qualquer modo, marcados com ◇ — o footswitch mexe no knob ao vivo, sem
-             gravar na Nano. Com o Cortex Cloud conectado por Bluetooth, a Nano recusa a conversa
-             pelo USB.
+             comandos de qualquer modo, em ESPECIAIS — o footswitch mexe no knob ao vivo, sem gravar
+             na Nano. Com o Cortex Cloud conectado por Bluetooth, a Nano recusa a conversa pelo USB.
 - Hotone Ampero II Stomp (integração)
   Descrição: Plugada no USB Host: o editor de preset (trocar efeito, ligar e desligar blocos, mexer
              nos knobs, salvar) e o palco especial da Ampero na Tela Estendida. Os parâmetros de
@@ -2991,22 +3231,71 @@ Campos e itens:
              efeito daquele tipo que estiver na cadeia do preset. Em CONFIGURAÇÕES › MODO AMIGÁVEL ›
              AVANÇADO, o GET NAMES · AMPERO mostra o nome do preset da Ampero na tela, e o SEGUIR A
              AMPERO leva a controladora ao preset cujo PC chama o preset trocado no pé da Ampero.
-             Exige a controladora 15.18 e o USB Host 4.4.
+- BOSS GT-1000 e GT-1000CORE (integração)
+  Descrição: No Modo Amigável, todos os parâmetros do patch entram na lista de comandos (em
+             ESPECIAIS), e saem por SysEx. No USB Host, o editor de preset com os 31 blocos.
 - ZOOM MS-70CDR, MS-50G e MS-60B (integração)
   Descrição: Esses MultiStomp só têm MIDI pela USB: ligue-os no USB Host. A lista ganha os presets
              (PC, PRESET 1 a 50), o afinador (CC 74: 127 liga, 0 desliga) e, sob ZOOM EFEITOS, os
-             comandos ◈ FX 1, FX 2 e FX 3 Liga/Desliga — os três primeiros efeitos da cadeia, que a
+             comandos FX 1, FX 2 e FX 3 Liga/Desliga — os três primeiros efeitos da cadeia, que a
              controladora liga e desliga pelo protocolo da própria Zoom (valor 64 ou mais liga).
-             Exige a controladora e o USB Host atualizados.
 - BOSS MS-3 (integração)
   Descrição: O MS-3 não entende CC de parâmetro comum. Plugado no USB Host, ele é reconhecido
              sozinho e o host converte os comandos para o formato próprio da Boss — não há chave
              para ligar. Outros aparelhos Roland e BOSS, como a Katana, recebem os CC e PC como
              qualquer pedal comum. Exige o USB Host 4.0.
+- WillTone (integração)
+  Descrição: O app de afinação ligado na porta USB DEVICE: o afinador dele aparece na tela da
+             controladora.
+- Um DAW no computador (integração)
+  Descrição: Repassar o MIDI do computador aos pedais e deixar o DAW trocar os presets: veja TEMPOS
+             e computador.
 Observações:
 - Os editores de preset estão explicados no capítulo Editores de preset dos aparelhos.
 
-10.3. Quando alguma coisa não responde
+10.3. Aparelhos do Modo Amigável
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+Objetivo: Os aparelhos que já vêm com os nomes prontos. Escolhendo um deles, o editor troca números
+          por nomes. O seu não está aqui? Crie um aparelho personalizado.
+Campos e itens:
+- Pedaleiras e modeladores (lista)
+  Descrição: BOSS GT-1000 / CORE, MS-3 · Darkglass Anagram · Fractal VP4, VP4+ · HeadRush MX5, Flex
+             Prime · Hotone Ampero II Stomp, Ampero II Stage, Ampero Mini, Ampero MP350 · IK
+             Multimedia TONEX ONE, ONE+, Pedal, Board · Kemper Player, Stage MK1, Stage MK2 · Line 6
+             HX Stomp, HX One, M5, M9 · Neural DSP Nano Cortex, Quad Cortex · Sonicake Pocket Master
+             · Soran Dual Stomp, Dual Stomp Lite, Tiny Stomp · Synergy · TC Electronic Plethora
+             X5/X3 · Valeton GP-5, GP-50, GP-150, GP-180, GP-200LT · Zoom MS-50G, MS-60B, MS-70CDR
+- Delays, reverbs e efeitos (lista)
+  Descrição: Alexander Wavelength · BOSS SL-2 · Eventide H90 · Hotone Freqlux · Sepia Delay e Cosmos
+             Reverb · Selah Scarlett Love OD · Strymon BigSky, BlueSky, TimeLine, El Capistan,
+             Flint, Mobius · Universal Audio UAFX Ruby, Enigmatic, Lion, Dream, Astra, Starlight,
+             Golden, OX Stomp · VTR Narciso, Loki, Kailani, Ignis, Helios, Venator, Sanctum, Imago ·
+             Wampler Pantheon Deluxe
+- Aplicativos (lista)
+  Descrição: WillTone (afinador)
+- Não achou? (USER 1, 2 e 3)
+  Descrição: Em MODO AMIGÁVEL › AVANÇADO você dá nome ao aparelho, aos comandos e aos presets dele.
+             Veja Aparelho personalizado. E lembre: qualquer aparelho com MIDI funciona pelos
+             números, mesmo fora desta lista.
+
+10.4. Backup View — ler um backup no navegador
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+Objetivo: Uma página que abre o arquivo de backup e mostra os presets, o que cada footswitch faz,
+          conflitos de MIDI e a saúde da controladora. Nada sai do seu computador.
+Como fazer:
+1. Faça uma cópia em CONFIGURAÇÕES › BACKUP › COMPLETO.
+2. Abra o Backup View e arraste o arquivo para a página.
+Campos e itens:
+- Presets (o repertório todo)
+  Descrição: Cada preset com o PC, os extras e os footswitches, já com os nomes do seu aparelho.
+- Conflitos (aba dos presets)
+  Descrição: Aponta o que provavelmente está errado: o mesmo aparelho trocando de som duas vezes na
+             chamada, dois footswitches no mesmo CC, um preset que não existe no aparelho.
+- Saúde (diagnóstico)
+  Descrição: Memória, Wi-Fi, travamentos e lentidão registrados pela controladora, com o que fazer
+             em cada caso.
+
+10.5. Quando alguma coisa não responde
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 Objetivo: Um roteiro curto para achar o problema na ordem certa, do mais provável ao mais raro.
 Campos e itens:
@@ -3018,8 +3307,8 @@ Campos e itens:
              EXT SW, teste o cabo em CONFIGURAÇÕES › TESTES › HARDWARE › CABO.
              4. A pedaleira perde as primeiras mensagens depois de trocar de preset? Use os TEMPOS
              DE DISPARO em CONFIGURAÇÕES › HARDWARE › TEMPOS.
-             5. Pedaleira ligada no USB HOST? Confira o canal do filtro dela no card do aparelho, em
-             CONFIGURAÇÕES › HOST › APARELHOS.
+             5. Pedaleira ligada no USB HOST? Confira o card do aparelho em CONFIGURAÇÕES › HOST ›
+             APARELHOS e, se ele não obedece, o botão AVANÇADO.
 - Não consigo abrir o editor (roteiro)
   Descrição: 1. O Wi-Fi do pedal desliga sozinho 90 segundos depois de ligar se ninguém conectar:
              desligue e ligue a controladora.
@@ -3053,6 +3342,12 @@ Campos e itens:
   Descrição: Modelo errado deixa a tela e os footswitches sem resposta. Conecte pelo Wi-Fi ou pelo
              cabo e escolha o modelo certo em CONFIGURAÇÕES › HARDWARE › MODELO — inclusive depois
              de APAGAR CONFIG GLOBAL, que volta o modelo ao padrão.
+- O Kemper trava ao ligar tudo junto (roteiro)
+  Descrição: Atualize a controladora: ela passou a esperar o Kemper terminar de iniciar antes de
+             mandar comandos. Se ainda acontecer, ligue o Kemper primeiro e avise o suporte.
+- Ainda não resolveu? (roteiro)
+  Descrição: Faça um backup completo sem desligar a controladora (ele leva o diagnóstico) e mande ao
+             suporte. Ou use o SUPORTE, para alguém ver com você.
 Observações:
 - Antes de mexer em qualquer coisa grande, faça um backup. É o que transforma um erro em cinco
    minutos perdidos, e não numa noite.

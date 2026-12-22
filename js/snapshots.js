@@ -1,4 +1,4 @@
-/* BFMiDi · Manual — PRINTS do editor (v15.19).
+/* BFMiDi · Manual — PRINTS do editor (v16.11).
    Gerado por tools/capture_shots.mjs. NAO editar a mao: quando a tela
    do editor mudar, rode a captura de novo.
    { img, light?, w, h, kind?, hot: { seletor: [x, y, w, h] em fracao } } */
@@ -26,18 +26,18 @@ const MN_SHOTS = {
    ".bf-bank-name-pill": [
     0.0281,
     0.2045,
-    0.2969,
+    0.1986,
     0.0467
    ],
    ".bf-studio-np-pill-l.is-pc": [
     0.3563,
-    0.2008,
+    0.1878,
     0.0391,
     0.0489
    ],
    ".bf-np-sendsto": [
     0.3555,
-    0.2619,
+    0.2489,
     0.2891,
     0.0401
    ],
@@ -57,7 +57,7 @@ const MN_SHOTS = {
     0.0281,
     0.329,
     0.2969,
-    0.2835
+    0.3124
    ],
    ".bf-bank-center-stack": [
     0.3422,
@@ -100,57 +100,58 @@ const MN_SHOTS = {
    ".bf-bank-name-pill": [
     0.0297,
     0.2069,
-    0.9406,
+    0.6292,
     0.055
    ],
    ".bf-mobile-home-mode": [
     0.0297,
-    0.2723,
+    0.2069,
     0.9406,
     0.055
    ],
    ".bf-mobile-home-layer": [
-    0.6699,
-    0.2723,
-    0.3004,
+    0.6787,
+    0.2069,
+    0.2916,
     0.055
    ]
-  }
+  },
+  "light": "img/shots/preset-console.light.webp"
  },
  "preset-principal": {
   "img": "img/shots/preset-principal.webp",
   "w": 404,
-  "h": 477,
+  "h": 466,
   "hot": {
    ".bf-studio-np-pill-l.is-pc": [
     0.0446,
-    0.3243,
+    0.3069,
     0.1238,
-    0.0922
+    0.0944
    ],
    ".bf-np-sendsto": [
     0.0421,
-    0.4396,
+    0.4249,
     0.9158,
-    0.0757
+    0.0775
    ],
    ".bf-studio-np-extras-btn": [
     0.75,
-    0.3222,
+    0.3047,
     0.2079,
-    0.0964
+    0.0987
    ],
    ".bf-np-shortcut.is-accent": [
     0.0668,
-    0.5866,
+    0.5754,
     0.8663,
-    0.2348
+    0.2403
    ],
    ".bf-np-shortcut.is-device": [
     0.0668,
-    0.8382,
+    0.8329,
     0.4233,
-    0.1006
+    0.103
    ]
   },
   "light": "img/shots/preset-principal.light.webp"
@@ -158,27 +159,28 @@ const MN_SHOTS = {
  "preset-display": {
   "img": "img/shots/preset-display.webp",
   "w": 404,
-  "h": 570,
+  "h": 616,
   "hot": {
    ".bf-grid-screen": [
     0.0347,
-    0.0246,
+    0.0227,
     0.9307,
-    0.95
+    0.9537
    ],
    ".bf-dcfg-open": [
     0.0347,
-    0.6342,
+    0.5869,
     0.9307,
-    0.0912
+    0.0844
    ],
    ".bf-dcfg-sum": [
     0.0347,
-    0.743,
+    0.6875,
     0.9307,
-    0.2316
+    0.289
    ]
-  }
+  },
+  "light": "img/shots/preset-display.light.webp"
  },
  "preset-tabbar": {
   "img": "img/shots/preset-tabbar.webp",
@@ -215,7 +217,8 @@ const MN_SHOTS = {
     0.1042,
     0.625
    ]
-  }
+  },
+  "light": "img/shots/preset-tabbar.light.webp"
  },
  "preset-extras": {
   "img": "img/shots/preset-extras.webp",
@@ -228,13 +231,22 @@ const MN_SHOTS = {
   "img": "img/shots/preset-bancos.webp",
   "w": 420,
   "h": 396,
-  "hot": {}
+  "hot": {},
+  "light": "img/shots/preset-bancos.light.webp"
  },
  "preset-acoes": {
   "img": "img/shots/preset-acoes.webp",
   "w": 576,
-  "h": 290,
-  "hot": {}
+  "h": 577,
+  "hot": {},
+  "light": "img/shots/preset-acoes.light.webp"
+ },
+ "preset-configurar-display": {
+  "img": "img/shots/preset-configurar-display.webp",
+  "w": 1180,
+  "h": 780,
+  "hot": {},
+  "light": "img/shots/preset-configurar-display.light.webp"
  },
  "live-tela": {
   "img": "img/shots/live-tela.webp",
@@ -270,69 +282,65 @@ const MN_SHOTS = {
  },
  "live-display": {
   "img": "img/shots/live-display.webp",
-  "w": 386,
-  "h": 519,
+  "w": 404,
+  "h": 573,
   "hot": {
-   ".bf-sw-disp-group-preview": [
-    0.0596,
-    0.0443,
-    0.8808,
-    0.2987
+   ".bf-sw-dcard.is-on .bf-sw-dcard-tile": [
+    0.1399,
+    0.0698,
+    0.2624,
+    0.185
    ],
-   ".bf-sw-disp-colors": [
-    0.0596,
-    0.3622,
-    0.8808,
-    0.2062
+   ".bf-sw-dname-font": [
+    0.0941,
+    0.8464,
+    0.8119,
+    0.0838
    ],
-   ".bf-sw-disp-name-row": [
-    0.0881,
-    0.6127,
-    0.8238,
-    0.1676
-   ],
-   ".bf-sw-disp-font": [
-    0.0881,
-    0.7996,
-    0.8238,
-    0.131
+   ".bf-sw-dcard.is-on .bf-sw-dcard-rows": [
+    0.0842,
+    0.3396,
+    0.3738,
+    0.2897
    ]
-  }
+  },
+  "light": "img/shots/live-display.light.webp"
  },
  "sw-picker": {
   "img": "img/shots/sw-picker.webp",
   "w": 440,
   "h": 627,
-  "hot": {}
+  "hot": {},
+  "light": "img/shots/sw-picker.light.webp"
  },
  "sw-stomp": {
   "img": "img/shots/sw-stomp.webp",
   "w": 404,
-  "h": 698,
+  "h": 835,
   "hot": {
    ".bf-sw-gest": [
     0.0569,
-    0.1778,
+    0.1222,
     0.8861,
-    0.2281
+    0.1881
    ],
    ".bf-typebtn-row": [
-    0.0619,
-    0.4432,
-    0.8762,
-    0.0917
+    0.0866,
+    0.3804,
+    0.8267,
+    0.0862
    ],
    ".bf-sw-acts": [
-    0.0619,
-    0.5635,
-    0.8762,
-    0.1507
+    0.0866,
+    0.481,
+    0.8267,
+    0.0838
    ],
    ".bf-sw-opt-card": [
-    0.0619,
-    0.7543,
-    0.8762,
-    0.1547
+    0.0569,
+    0.5984,
+    0.8861,
+    0.3274
    ]
   },
   "light": "img/shots/sw-stomp.light.webp"
@@ -340,90 +348,106 @@ const MN_SHOTS = {
  "sw-spin": {
   "img": "img/shots/sw-spin.webp",
   "w": 404,
-  "h": 1533,
+  "h": 1565,
   "hot": {},
   "light": "img/shots/sw-spin.light.webp"
  },
  "sw-ramp": {
   "img": "img/shots/sw-ramp.webp",
   "w": 404,
-  "h": 1007,
+  "h": 1357,
   "hot": {},
   "light": "img/shots/sw-ramp.light.webp"
  },
  "sw-momentary": {
   "img": "img/shots/sw-momentary.webp",
   "w": 404,
-  "h": 931,
+  "h": 874,
   "hot": {},
   "light": "img/shots/sw-momentary.light.webp"
  },
  "sw-macros": {
   "img": "img/shots/sw-macros.webp",
   "w": 404,
-  "h": 892,
+  "h": 1134,
   "hot": {},
   "light": "img/shots/sw-macros.light.webp"
  },
  "sw-tap": {
   "img": "img/shots/sw-tap.webp",
   "w": 404,
-  "h": 893,
+  "h": 983,
   "hot": {},
   "light": "img/shots/sw-tap.light.webp"
  },
  "sw-single": {
   "img": "img/shots/sw-single.webp",
   "w": 404,
-  "h": 1072,
+  "h": 800,
   "hot": {},
   "light": "img/shots/sw-single.light.webp"
  },
  "sw-steps": {
   "img": "img/shots/sw-steps.webp",
   "w": 404,
-  "h": 1371,
+  "h": 1631,
   "hot": {},
   "light": "img/shots/sw-steps.light.webp"
  },
  "sw-control": {
   "img": "img/shots/sw-control.webp",
   "w": 404,
-  "h": 548,
+  "h": 606,
   "hot": {},
   "light": "img/shots/sw-control.light.webp"
  },
- "sw-mute": {
-  "img": "img/shots/sw-mute.webp",
+ "sw-increment": {
+  "img": "img/shots/sw-increment.webp",
   "w": 404,
-  "h": 356,
-  "hot": {}
+  "h": 1330,
+  "hot": {},
+  "light": "img/shots/sw-increment.light.webp"
+ },
+ "sw-spring": {
+  "img": "img/shots/sw-spring.webp",
+  "w": 404,
+  "h": 768,
+  "hot": {},
+  "light": "img/shots/sw-spring.light.webp"
+ },
+ "sw-wave": {
+  "img": "img/shots/sw-wave.webp",
+  "w": 404,
+  "h": 1427,
+  "hot": {},
+  "light": "img/shots/sw-wave.light.webp"
  },
  "sw-custom": {
   "img": "img/shots/sw-custom.webp",
   "w": 404,
-  "h": 957,
+  "h": 1089,
   "hot": {},
   "light": "img/shots/sw-custom.light.webp"
  },
  "preset-atalhos": {
   "img": "img/shots/preset-atalhos.webp",
   "w": 386,
-  "h": 580,
+  "h": 204,
   "hot": {
    ".bf-np-shortcut.is-gp5": [
     0.0466,
-    0.1943,
-    0.285,
-    0.1414
+    0.6771,
+    0.443,
+    0.2353
    ],
    ".bf-np-shortcut.is-tonex": [
-    0.3575,
-    0.1943,
-    0.285,
-    0.1414
+    0.5104,
+    0.6771,
+    0.443,
+    0.2353
    ]
-  }
+  },
+  "light": "img/shots/preset-atalhos.light.webp"
  },
  "deved-gp5": {
   "img": "img/shots/deved-gp5.webp",
@@ -574,6 +598,13 @@ const MN_SHOTS = {
   "hot": {},
   "light": "img/shots/stage-set-p2.light.webp"
  },
+ "stage-set-perfis": {
+  "img": "img/shots/stage-set-perfis.webp",
+  "w": 1280,
+  "h": 900,
+  "hot": {},
+  "light": "img/shots/stage-set-perfis.light.webp"
+ },
  "stage-2": {
   "img": "img/shots/stage-2.webp",
   "w": 1280,
@@ -611,6 +642,122 @@ const MN_SHOTS = {
    ]
   },
   "light": "img/shots/stage-2.light.webp"
+ },
+ "stage-fav": {
+  "img": "img/shots/stage-fav.webp",
+  "w": 1280,
+  "h": 900,
+  "hot": {},
+  "light": "img/shots/stage-fav.light.webp"
+ },
+ "stage-swedit": {
+  "img": "img/shots/stage-swedit.webp",
+  "w": 1280,
+  "h": 900,
+  "hot": {},
+  "light": "img/shots/stage-swedit.light.webp"
+ },
+ "stage-sl": {
+  "img": "img/shots/stage-sl.webp",
+  "w": 1280,
+  "h": 900,
+  "hot": {
+   ".bf-sl-head": [
+    0.02,
+    0.022,
+    0.96,
+    0.2581
+   ],
+   ".bf-sl-parts": [
+    0.02,
+    0.2973,
+    0.96,
+    0.1701
+   ],
+   ".bf-sl-notes": [
+    0.02,
+    0.4847,
+    0.96,
+    0.371
+   ],
+   ".bf-sl-foot": [
+    0.02,
+    0.8728,
+    0.96,
+    0.1052
+   ],
+   ".bf-sl-head-acts .bf-sl-chip:last-child": [
+    0.9148,
+    0.2029,
+    0.0422,
+    0.06
+   ],
+   ".bf-stage-handle": [
+    0.4641,
+    0,
+    0.0719,
+    0.0289
+   ]
+  },
+  "light": "img/shots/stage-sl.light.webp"
+ },
+ "stage-set-sl": {
+  "img": "img/shots/stage-set-sl.webp",
+  "w": 1280,
+  "h": 900,
+  "hot": {
+   ".bf-stage-rail [data-cat=\"sl\"]": [
+    0.6609,
+    0.2744,
+    0.0531,
+    0.06
+   ],
+   "[data-k=\"slLay\"]": [
+    0.7305,
+    0.1171,
+    0.2586,
+    0.4797
+   ],
+   "[data-k=\"#slCur\"]": [
+    0.7305,
+    0.6124,
+    0.2586,
+    0.4274
+   ],
+   ".bf-sl-screen": [
+    0.0221,
+    0.1696,
+    0.612,
+    0.6095
+   ]
+  },
+  "light": "img/shots/stage-set-sl.light.webp"
+ },
+ "stage-sl-pe": {
+  "img": "img/shots/stage-sl-pe.webp",
+  "w": 610,
+  "h": 611,
+  "hot": {
+   "[data-mn-mark=\"sl-call\"]": [
+    0.0721,
+    0.2397,
+    0.6098,
+    0.1191
+   ],
+   "[data-mn-mark=\"sl-next\"]": [
+    0.0721,
+    0.3653,
+    0.6098,
+    0.1191
+   ],
+   "[data-mn-mark=\"sl-song\"]": [
+    0.0721,
+    0.8679,
+    0.6098,
+    0.1191
+   ]
+  },
+  "light": "img/shots/stage-sl-pe.light.webp"
  },
  "deved-nano": {
   "img": "img/shots/deved-nano.webp",
@@ -676,7 +823,8 @@ const MN_SHOTS = {
     0.3826,
     0.0751
    ]
-  }
+  },
+  "light": "img/shots/connect-popup.light.webp"
  },
  "tabbar-offline": {
   "img": "img/shots/tabbar-offline.webp",
@@ -689,7 +837,8 @@ const MN_SHOTS = {
     0.1042,
     0.625
    ]
-  }
+  },
+  "light": "img/shots/tabbar-offline.light.webp"
  },
  "phone-preset": {
   "img": "img/shots/phone-preset.webp",
@@ -710,7 +859,7 @@ const MN_SHOTS = {
    ],
    ".bf-np-shortcuts": [
     0.0744,
-    0.6224,
+    0.6305,
     0.8513,
     0.2133
    ],
@@ -763,76 +912,262 @@ const MN_SHOTS = {
   "hot": {},
   "light": "img/shots/stage-kemper.light.webp"
  },
+ "cfg-afinador": {
+  "img": "img/shots/cfg-afinador.webp",
+  "w": 696,
+  "h": 1041,
+  "hot": {},
+  "light": "img/shots/cfg-afinador.light.webp"
+ },
  "cfg-kemper": {
   "img": "img/shots/cfg-kemper.webp",
   "w": 668,
-  "h": 483,
+  "h": 560,
+  "hot": {},
+  "light": "img/shots/cfg-kemper.light.webp"
+ },
+ "auto-config": {
+  "img": "img/shots/auto-config.webp",
+  "w": 560,
+  "h": 586,
+  "hot": {},
+  "light": "img/shots/auto-config.light.webp"
+ },
+ "auto-config-lista": {
+  "img": "img/shots/auto-config-lista.webp",
+  "w": 560,
+  "h": 788,
+  "hot": {},
+  "light": "img/shots/auto-config-lista.light.webp"
+ },
+ "foco-preset": {
+  "img": "img/shots/foco-preset.webp",
+  "w": 420,
+  "h": 634,
+  "hot": {},
+  "light": "img/shots/foco-preset.light.webp"
+ },
+ "foco-live": {
+  "img": "img/shots/foco-live.webp",
+  "w": 420,
+  "h": 868,
+  "hot": {},
+  "light": "img/shots/foco-live.light.webp"
+ },
+ "sw-roda": {
+  "img": "img/shots/sw-roda.webp",
+  "w": 590,
+  "h": 533,
+  "hot": {},
+  "light": "img/shots/sw-roda.light.webp"
+ },
+ "sw-sysex": {
+  "img": "img/shots/sw-sysex.webp",
+  "w": 404,
+  "h": 1129,
+  "hot": {},
+  "light": "img/shots/sw-sysex.light.webp"
+ },
+ "deved-gt1000": {
+  "img": "img/shots/deved-gt1000.webp",
+  "w": 1180,
+  "h": 820,
+  "hot": {},
+  "light": "img/shots/deved-gt1000.light.webp"
+ },
+ "deved-ampero": {
+  "img": "img/shots/deved-ampero.webp",
+  "w": 1180,
+  "h": 820,
+  "hot": {},
+  "light": "img/shots/deved-ampero.light.webp"
+ },
+ "preset-minimal": {
+  "img": "img/shots/preset-minimal.webp",
+  "w": 404,
+  "h": 570,
+  "hot": {},
+  "light": "img/shots/preset-minimal.light.webp"
+ },
+ "cfg-tela-mini": {
+  "img": "img/shots/cfg-tela-mini.webp",
+  "w": 668,
+  "h": 827,
+  "hot": {},
+  "light": "img/shots/cfg-tela-mini.light.webp"
+ },
+ "preset-lote": {
+  "img": "img/shots/preset-lote.webp",
+  "w": 460,
+  "h": 581,
+  "hot": {},
+  "light": "img/shots/preset-lote.light.webp"
+ },
+ "cfg-busca": {
+  "img": "img/shots/cfg-busca.webp",
+  "w": 600,
+  "h": 774,
+  "hot": {},
+  "light": "img/shots/cfg-busca.light.webp"
+ },
+ "cfg-notas": {
+  "img": "img/shots/cfg-notas.webp",
+  "w": 560,
+  "h": 760,
+  "hot": {},
+  "light": "img/shots/cfg-notas.light.webp"
+ },
+ "host-avancado": {
+  "img": "img/shots/host-avancado.webp",
+  "w": 560,
+  "h": 868,
+  "hot": {},
+  "light": "img/shots/host-avancado.light.webp"
+ },
+ "pedal-popup": {
+  "img": "img/shots/pedal-popup.webp",
+  "w": 440,
+  "h": 418,
+  "hot": {},
+  "light": "img/shots/pedal-popup.light.webp"
+ },
+ "upd-identificada": {
+  "img": "img/shots/upd-identificada.webp",
+  "w": 1280,
+  "h": 900,
+  "hot": {}
+ },
+ "upd-gravar": {
+  "img": "img/shots/upd-gravar.webp",
+  "w": 1280,
+  "h": 900,
   "hot": {}
  },
  "cfg-menu": {
   "img": "img/shots/cfg-menu.webp",
   "w": 600,
-  "h": 675,
-  "hot": {}
+  "h": 774,
+  "hot": {},
+  "light": "img/shots/cfg-menu.light.webp"
  },
  "cfg-amigavel": {
   "img": "img/shots/cfg-amigavel.webp",
   "w": 696,
-  "h": 665,
+  "h": 663,
   "hot": {},
   "light": "img/shots/cfg-amigavel.light.webp"
+ },
+ "cfg-user": {
+  "img": "img/shots/cfg-user.webp",
+  "w": 696,
+  "h": 929,
+  "hot": {},
+  "light": "img/shots/cfg-user.light.webp"
  },
  "cfg-footswitches": {
   "img": "img/shots/cfg-footswitches.webp",
   "w": 696,
-  "h": 1434,
+  "h": 1490,
   "hot": {},
   "light": "img/shots/cfg-footswitches.light.webp"
  },
- "cfg-exp": {
-  "img": "img/shots/cfg-exp.webp",
-  "w": 668,
-  "h": 1065,
+ "cfg-externos": {
+  "img": "img/shots/cfg-externos.webp",
+  "w": 696,
+  "h": 1762,
   "hot": {},
-  "light": "img/shots/cfg-exp.light.webp"
+  "light": "img/shots/cfg-externos.light.webp"
+ },
+ "cfg-perfis": {
+  "img": "img/shots/cfg-perfis.webp",
+  "w": 696,
+  "h": 1404,
+  "hot": {},
+  "light": "img/shots/cfg-perfis.light.webp"
  },
  "cfg-bancos": {
   "img": "img/shots/cfg-bancos.webp",
   "w": 696,
-  "h": 1158,
-  "hot": {}
+  "h": 1381,
+  "hot": {},
+  "light": "img/shots/cfg-bancos.light.webp"
+ },
+ "cfg-chamada": {
+  "img": "img/shots/cfg-chamada.webp",
+  "w": 696,
+  "h": 946,
+  "hot": {},
+  "light": "img/shots/cfg-chamada.light.webp"
+ },
+ "cfg-combos": {
+  "img": "img/shots/cfg-combos.webp",
+  "w": 696,
+  "h": 1433,
+  "hot": {},
+  "light": "img/shots/cfg-combos.light.webp"
  },
  "cfg-tela": {
   "img": "img/shots/cfg-tela.webp",
   "w": 696,
-  "h": 1253,
+  "h": 1595,
   "hot": {},
   "light": "img/shots/cfg-tela.light.webp"
  },
  "cfg-leds": {
   "img": "img/shots/cfg-leds.webp",
   "w": 696,
-  "h": 483,
-  "hot": {}
+  "h": 560,
+  "hot": {},
+  "light": "img/shots/cfg-leds.light.webp"
+ },
+ "cfg-imagens": {
+  "img": "img/shots/cfg-imagens.webp",
+  "w": 696,
+  "h": 762,
+  "hot": {},
+  "light": "img/shots/cfg-imagens.light.webp"
  },
  "cfg-hardware": {
   "img": "img/shots/cfg-hardware.webp",
   "w": 696,
-  "h": 527,
-  "hot": {}
+  "h": 653,
+  "hot": {},
+  "light": "img/shots/cfg-hardware.light.webp"
+ },
+ "cfg-tempos": {
+  "img": "img/shots/cfg-tempos.webp",
+  "w": 696,
+  "h": 1130,
+  "hot": {},
+  "light": "img/shots/cfg-tempos.light.webp"
+ },
+ "cfg-status": {
+  "img": "img/shots/cfg-status.webp",
+  "w": 696,
+  "h": 1154,
+  "hot": {},
+  "light": "img/shots/cfg-status.light.webp"
  },
  "cfg-wifi": {
   "img": "img/shots/cfg-wifi.webp",
   "w": 696,
-  "h": 393,
+  "h": 469,
   "hot": {
    ".bf-wifi-state-grid, [class*='wifi-state']": [
     0.0503,
-    0.5939,
+    0.6607,
     0.8994,
-    0.2952
+    0.2473
    ]
-  }
+  },
+  "light": "img/shots/cfg-wifi.light.webp"
+ },
+ "cfg-wifi-conectar": {
+  "img": "img/shots/cfg-wifi-conectar.webp",
+  "w": 696,
+  "h": 965,
+  "hot": {},
+  "light": "img/shots/cfg-wifi-conectar.light.webp"
  },
  "cfg-host": {
   "img": "img/shots/cfg-host.webp",
@@ -841,359 +1176,162 @@ const MN_SHOTS = {
   "hot": {},
   "light": "img/shots/cfg-host.light.webp"
  },
+ "cfg-host-aparelhos": {
+  "img": "img/shots/cfg-host-aparelhos.webp",
+  "w": 696,
+  "h": 1927,
+  "hot": {},
+  "light": "img/shots/cfg-host-aparelhos.light.webp"
+ },
  "cfg-bluetooth": {
   "img": "img/shots/cfg-bluetooth.webp",
   "w": 696,
-  "h": 460,
-  "hot": {}
+  "h": 533,
+  "hot": {},
+  "light": "img/shots/cfg-bluetooth.light.webp"
  },
  "cfg-editor": {
   "img": "img/shots/cfg-editor.webp",
   "w": 696,
-  "h": 1079,
-  "hot": {}
+  "h": 1030,
+  "hot": {},
+  "light": "img/shots/cfg-editor.light.webp"
  },
  "cfg-atualizar": {
   "img": "img/shots/cfg-atualizar.webp",
   "w": 696,
-  "h": 624,
-  "hot": {}
- },
- "cfg-atualizar-host": {
-  "img": "img/shots/cfg-atualizar-host.webp",
-  "w": 696,
-  "h": 982,
-  "hot": {}
+  "h": 684,
+  "hot": {},
+  "light": "img/shots/cfg-atualizar.light.webp"
  },
  "cfg-backup": {
   "img": "img/shots/cfg-backup.webp",
   "w": 696,
-  "h": 567,
-  "hot": {}
+  "h": 643,
+  "hot": {},
+  "light": "img/shots/cfg-backup.light.webp"
  },
  "cfg-testes": {
   "img": "img/shots/cfg-testes.webp",
   "w": 696,
-  "h": 532,
-  "hot": {}
+  "h": 1016,
+  "hot": {},
+  "light": "img/shots/cfg-testes.light.webp"
  },
  "cfg-restaurar": {
   "img": "img/shots/cfg-restaurar.webp",
   "w": 696,
-  "h": 345,
-  "hot": {}
- },
- "stage-set-perfis": {
-  "img": "img/shots/stage-set-perfis.webp",
-  "w": 1280,
-  "h": 900,
+  "h": 399,
   "hot": {},
-  "light": "img/shots/stage-set-perfis.light.webp"
+  "light": "img/shots/cfg-restaurar.light.webp"
  },
- "stage-fav": {
-  "img": "img/shots/stage-fav.webp",
-  "w": 1280,
-  "h": 900,
+ "cfg-suporte": {
+  "img": "img/shots/cfg-suporte.webp",
+  "w": 696,
+  "h": 377,
   "hot": {},
-  "light": "img/shots/stage-fav.light.webp"
+  "light": "img/shots/cfg-suporte.light.webp"
  },
- "cfg-afinador": {
-  "img": "img/shots/cfg-afinador.webp",
-  "w": 696,
-  "h": 888,
-  "hot": {}
- },
- "cfg-user": {
-  "img": "img/shots/cfg-user.webp",
-  "w": 696,
-  "h": 853,
-  "hot": {}
- },
- "cfg-chamada": {
-  "img": "img/shots/cfg-chamada.webp",
-  "w": 696,
-  "h": 782,
-  "hot": {}
- },
- "cfg-combos": {
-  "img": "img/shots/cfg-combos.webp",
-  "w": 696,
-  "h": 1357,
-  "hot": {}
- },
- "cfg-imagens": {
-  "img": "img/shots/cfg-imagens.webp",
-  "w": 696,
-  "h": 685,
-  "hot": {}
- },
- "cfg-wifi-conectar": {
-  "img": "img/shots/cfg-wifi-conectar.webp",
-  "w": 696,
-  "h": 892,
-  "hot": {}
- },
- "preset-configurar-display": {
-  "img": "img/shots/preset-configurar-display.webp",
-  "w": 1180,
-  "h": 780,
-  "hot": {}
- },
- "sw-increment": {
-  "img": "img/shots/sw-increment.webp",
-  "w": 404,
-  "h": 1360,
+ "cfg-exp": {
+  "img": "img/shots/cfg-exp.webp",
+  "w": 668,
+  "h": 1872,
   "hot": {},
-  "light": "img/shots/sw-increment.light.webp"
+  "light": "img/shots/cfg-exp.light.webp"
  },
- "sw-spring": {
-  "img": "img/shots/sw-spring.webp",
-  "w": 404,
-  "h": 814,
-  "hot": {},
-  "light": "img/shots/sw-spring.light.webp"
- },
- "sw-wave": {
-  "img": "img/shots/sw-wave.webp",
-  "w": 404,
-  "h": 1447,
-  "hot": {},
-  "light": "img/shots/sw-wave.light.webp"
- },
- "stage-swedit": {
-  "img": "img/shots/stage-swedit.webp",
-  "w": 1280,
-  "h": 900,
-  "hot": {},
-  "light": "img/shots/stage-swedit.light.webp"
- },
- "stage-sl": {
-  "img": "img/shots/stage-sl.webp",
+ "stage-sl-parte": {
+  "img": "img/shots/stage-sl-parte.webp",
   "w": 1280,
   "h": 900,
   "hot": {
-   ".bf-sl-head": [
-    0.02,
-    0.022,
-    0.96,
-    0.2581
+   ".bf-sl-st-strip": [
+    0.0094,
+    0.0711,
+    0.9812,
+    0.0511
    ],
-   ".bf-sl-parts": [
-    0.02,
-    0.2973,
-    0.96,
-    0.1701
+   ".bf-sl-st-part": [
+    0.0094,
+    0.1333,
+    0.3687,
+    0.2911
    ],
-   ".bf-sl-notes": [
-    0.02,
-    0.4847,
-    0.96,
-    0.371
+   ".bf-sl-st-modebody": [
+    0.0094,
+    0.4356,
+    0.3687,
+    0.4889
    ],
-   ".bf-sl-foot": [
-    0.02,
-    0.8728,
-    0.96,
-    0.1052
+   ".bf-sl-st-area": [
+    0.389,
+    0.1956,
+    0.6016,
+    0.6541
    ],
-   ".bf-sl-head-acts .bf-sl-chip:last-child": [
-    0.7123,
-    0.194,
-    0.0936,
-    0.0669
+   ".bf-sl-st-opts": [
+    0.389,
+    0.8719,
+    0.6016,
+    0.117
    ],
-   ".bf-stage-handle": [
-    0.4641,
-    0,
-    0.0719,
-    0.0289
+   ".bf-sl-disc": [
+    0.0094,
+    0.9356,
+    0.3333,
+    0.0533
    ]
   },
-  "light": "img/shots/stage-sl.light.webp"
+  "light": "img/shots/stage-sl-parte.light.webp"
  },
  "stage-sl-editor": {
   "img": "img/shots/stage-sl-editor.webp",
   "w": 580,
-  "h": 895,
+  "h": 899,
   "hot": {
    ".bf-sl-sh-ttl": [
     0.0241,
-    0.0838,
+    0.0834,
     0.8759,
-    0.0573
+    0.0571
    ],
    ".bf-sl-sh-mode .bf-sl-seg": [
     0.0241,
-    0.176,
+    0.1752,
     0.9517,
-    0.0559
+    0.0601
    ],
    ".bf-sl-blk-main": [
     0.0241,
-    0.2989,
+    0.302,
     0.9517,
-    0.0693
+    0.069
    ],
    ".bf-sl-blk-pre": [
     0.8414,
-    0.3196,
+    0.3226,
     0.069,
-    0.0279
+    0.0278
    ],
    ".bf-sl-sh-sub .bf-sl-btn": [
     0.8081,
-    0.2475,
+    0.2508,
     0.1677,
-    0.038
+    0.0378
    ],
    ".bf-sl-sh-addbtn": [
     0.0241,
-    0.8612,
+    0.8618,
     0.1466,
-    0.0447
+    0.0445
    ],
    ".bf-sl-disc": [
     0.0241,
-    0.9193,
+    0.9197,
     0.9517,
-    0.0536
+    0.0534
    ]
   },
   "light": "img/shots/stage-sl-editor.light.webp"
- },
- "stage-sl-backup": {
-  "img": "img/shots/stage-sl-backup.webp",
-  "w": 580,
-  "h": 454,
-  "hot": {
-   ".bf-sl-bk-sec:first-child .bf-sl-acts .bf-sl-btn.is-primary": [
-    0.0448,
-    0.3918,
-    0.2826,
-    0.0881
-   ],
-   ".bf-sl-bk-sec:first-child .bf-sl-acts .bf-sl-btn:not(.is-primary)": [
-    0.3412,
-    0.3918,
-    0.2366,
-    0.0881
-   ],
-   ".bf-sl-rows.is-snaps": [
-    0.0448,
-    0.798,
-    0.9103,
-    0.1207
-   ]
-  },
-  "light": "img/shots/stage-sl-backup.light.webp"
- },
- "stage-set-sl": {
-  "img": "img/shots/stage-set-sl.webp",
-  "w": 1280,
-  "h": 900,
-  "hot": {
-   ".bf-stage-rail [data-cat=\"sl\"]": [
-    0.6609,
-    0.2744,
-    0.0531,
-    0.06
-   ],
-   "[data-k=\"slLay\"]": [
-    0.7305,
-    0.1171,
-    0.2586,
-    0.4797
-   ],
-   "[data-k=\"#slCur\"]": [
-    0.7305,
-    0.6124,
-    0.2586,
-    0.4274
-   ],
-   ".bf-sl-screen": [
-    0.0221,
-    0.1696,
-    0.612,
-    0.6095
-   ]
-  },
-  "light": "img/shots/stage-set-sl.light.webp"
- },
- "stage-sl-pe": {
-  "img": "img/shots/stage-sl-pe.webp",
-  "w": 610,
-  "h": 611,
-  "hot": {
-   "[data-mn-mark=\"sl-call\"]": [
-    0.0721,
-    0.2394,
-    0.6098,
-    0.1191
-   ],
-   "[data-mn-mark=\"sl-next\"]": [
-    0.0721,
-    0.3651,
-    0.6098,
-    0.1191
-   ],
-   "[data-mn-mark=\"sl-song\"]": [
-    0.0721,
-    0.6164,
-    0.6098,
-    0.1191
-   ]
-  },
-  "light": "img/shots/stage-sl-pe.light.webp"
- },
- "stage-sl-parte": {
-  "img": "img/shots/stage-sl-parte.webp",
-  "w": 580,
-  "h": 999,
-  "hot": {
-   ".bf-sl-pnav": [
-    0.0241,
-    0.1389,
-    0.9517,
-    0.044
-   ],
-   ".bf-sl-qans": [
-    0.0552,
-    0.2581,
-    0.8966,
-    0.0521
-   ],
-   ".bf-sl-pad-stage": [
-    0.0552,
-    0.5549,
-    0.8034,
-    0.1361
-   ],
-   ".bf-sl-pad-bksp": [
-    0.8724,
-    0.5629,
-    0.0793,
-    0.0561
-   ],
-   ".bf-sl-pad-keys": [
-    0.0552,
-    0.7273,
-    0.8966,
-    0.1161
-   ],
-   ".bf-sl-pad-more": [
-    0.0552,
-    0.8554,
-    0.8966,
-    0.046
-   ],
-   ".bf-sl-disc": [
-    0.0241,
-    0.9275,
-    0.9517,
-    0.048
-   ]
-  },
-  "light": "img/shots/stage-sl-parte.light.webp"
  },
  "stage-sl-lista": {
   "img": "img/shots/stage-sl-lista.webp",
@@ -1245,42 +1383,74 @@ const MN_SHOTS = {
   },
   "light": "img/shots/stage-sl-lista.light.webp"
  },
- "stage-sl-wizard": {
-  "img": "img/shots/stage-sl-wizard.webp",
-  "w": 584,
-  "h": 844,
+ "stage-sl-backup": {
+  "img": "img/shots/stage-sl-backup.webp",
+  "w": 580,
+  "h": 454,
   "hot": {
-   ".bf-sl-wz-prog": [
-    0.0205,
-    0.0853,
-    0.9589,
-    0.0118
+   ".bf-sl-bk-sec:first-child .bf-sl-acts .bf-sl-btn.is-primary": [
+    0.0448,
+    0.3918,
+    0.2826,
+    0.0881
    ],
-   ".bf-sl-wz-rows": [
-    0.0514,
-    0.2377,
-    0.8973,
-    0.3246
+   ".bf-sl-bk-sec:first-child .bf-sl-acts .bf-sl-btn:not(.is-primary)": [
+    0.3412,
+    0.3918,
+    0.2366,
+    0.0881
    ],
-   ".bf-sl-adds": [
-    0.0514,
-    0.5789,
-    0.8973,
-    0.0924
-   ],
-   ".bf-sl-wz-model": [
-    0.0514,
-    0.6879,
-    0.8973,
-    0.0545
-   ],
-   ".bf-sl-wz-next": [
-    0.0514,
-    0.9076,
-    0.8973,
-    0.0592
+   ".bf-sl-rows.is-snaps": [
+    0.0448,
+    0.798,
+    0.9103,
+    0.1207
    ]
   },
-  "light": "img/shots/stage-sl-wizard.light.webp"
+  "light": "img/shots/stage-sl-backup.light.webp"
+ },
+ "stage-sl-nova": {
+  "img": "img/shots/stage-sl-nova.webp",
+  "w": 1280,
+  "h": 900,
+  "hot": {
+   ".bf-sl-st-name": [
+    0.0469,
+    0.0116,
+    0.7,
+    0.0297
+   ],
+   ".bf-sl-st-strip": [
+    0.0094,
+    0.0711,
+    0.9812,
+    0.0511
+   ],
+   ".bf-sl-st-part": [
+    0.0094,
+    0.1333,
+    0.3687,
+    0.2356
+   ],
+   ".bf-sl-st-card.is-text": [
+    0.0094,
+    0.38,
+    0.3687,
+    0.5444
+   ],
+   ".bf-sl-st-area": [
+    0.389,
+    0.1956,
+    0.6016,
+    0.6354
+   ]
+  },
+  "light": "img/shots/stage-sl-nova.light.webp"
+ },
+ "upd-host": {
+  "img": "img/shots/upd-host.webp",
+  "w": 1280,
+  "h": 900,
+  "hot": {}
  }
 };

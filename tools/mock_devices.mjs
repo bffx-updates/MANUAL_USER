@@ -34,6 +34,7 @@ const GP5 = await imp('gp5_models.js');
 const NCXM = await imp('nano_cortex_models.js');
 const KT = await imp('kemper_editor_tables.js');
 const AMPM = await imp('ampero_models.js');
+const GTL = await imp('gt1000_cc_list.js');
 
 export const MOCK_STATUS = Symbol.for('bfmidi.mockStatus');
 const withStatus = (status, obj) => { obj[MOCK_STATUS] = status; return obj; };
@@ -216,7 +217,15 @@ function ncxWireFor(p, ctx, seed) {
   if (p.type === 'switch' || p.type === 'enum') return 0;   // Off / 1a opcao
   const disp = niceValue(p.name, p.min, p.max, p.step, ctx + (p.unit === 'ms' ? ' ms' : ''), seed);
   const span = (p.max - p.min) || 1;
-  return Math.min(1, Math.max(0, (disp - p.min) / span));
+  return Math.min(1, Math.max(0, (disp - p.min) / span)) ** (p.skew || 1);
+}
+// O host so le os parametros de efeito LIGADO: desligado sai -1 (nao lido).
+function ncxReadSlot(v, k) {
+  const lay = NCXM.NANO_CORTEX_SLOT_LAYOUT[k];
+  const id = Math.round(v[13 + k]);
+  const model = NCXM.NANO_CORTEX_MODELS.find((m) => m.id === id && m.slots.includes(k));
+  if (!model || v[8 + k] < 0.5) { for (let p = 0; p < lay.cap; p++) v[lay.base + p] = -1; return; }
+  for (const p of model.params) v[lay.base + p.p] = wire6(ncxWireFor(p, `${lay.key} ${model.group}`, `${id}.${p.p}`));
 }
 function buildNanoValues(presetIdx) {
   const v = new Array(DT.NANO_CORTEX_EDITOR_SCHEMA.count).fill(0);
@@ -227,15 +236,11 @@ function buildNanoValues(presetIdx) {
   v[18] = 3;                                // captura no SLOT 3
   v[23] = presetIdx;
   for (const pl of NCX_PLAN) {
-    const lay = NCXM.NANO_CORTEX_SLOT_LAYOUT[pl.slot];
     const model = NCXM.NANO_CORTEX_MODELS.find((m) => m.id === pl.id && m.slots.includes(pl.slot));
     v[8 + pl.slot] = model ? pl.on : 0;
     v[13 + pl.slot] = model ? model.id : 0;
     if (!model) continue;
-    for (const p of model.params) {
-      if (p.p >= lay.cap) continue;
-      v[lay.base + p.p] = ncxWireFor(p, `${lay.key} ${model.group}`, `${pl.id}.${p.p}`);
-    }
+    ncxReadSlot(v, pl.slot);
   }
   return v.map(wire6);
 }
@@ -269,6 +274,27 @@ function buildAmperoValues() {
   return v;
 }
 
+// ─── BOSS GT-1000 (kind 4) ───────────────────────────────────────────────────
+// Valor cru do manual por posicao da tabela. Como no host, os parametros de um
+// efeito de FX1..FX3 so sao "lidos" com o TYPE dele escolhido (-1 antes disso).
+const GT_NAME = (i) => GTL.GT1000_NAMES[GTL.GT1000_ROWS[i][1]];
+const GT_TITLE = (i) => GTL.GT1000_TITLES[GTL.GT1000_ROWS[i][0]];
+const GT_FX_TYPE = [342, 582, 822];
+function gtReadFx(v, fx) {
+  const t = GT_FX_TYPE[fx];
+  const want = `FX${fx + 1} ${GTL.GT1000_LABS[GTL.GT1000_ROWS[t][4]][1][v[t]]}`;
+  GTL.GT1000_ROWS.forEach(([, , min, max], i) => {
+    if (GT_TITLE(i) === want && v[i] < 0) v[i] = Math.round(min + (max - min) * 0.4);
+  });
+}
+function buildGtValues() {
+  const v = GTL.GT1000_ROWS.map(([, , min, max], i) => (/^FX[123] /.test(GT_TITLE(i)) ? -1
+    : Math.round(min + (max - min) * (/SOLO SW|TRIGGER/.test(GT_NAME(i)) ? 0 : /^(SW|ON\/OFF)$/.test(GT_NAME(i)) ? (i % 3 ? 1 : 0) : 0.45))));
+  v[0] = 11; v[83] = 1200; v[342] = 14; v[582] = 3; v[822] = 1;
+  for (let f = 0; f < 3; f++) gtReadFx(v, f);
+  return v;
+}
+
 const FLAG_READY = 0x01, FLAG_DIRTY = 0x02, FLAG_SAVE_FAIL = 0x04, FLAG_LOST = 0x08,
   FLAG_INDEX = 0x10, FLAG_TIMEOUT = 0x20, FLAG_BUSY = 0x40;
 const EDITOR_DEFAULTS = {
@@ -277,6 +303,7 @@ const EDITOR_DEFAULTS = {
   '1:0': () => ({ preset: 6, name: 'Blues Lead', values: buildGp5Values() }),
   '2:0': () => ({ preset: 2, name: 'Crunch', values: buildNanoValues(2) }),
   '3:0': () => ({ preset: 4, name: 'Brit Crunch', values: buildAmperoValues() }),
+  '4:0': () => ({ preset: 11, name: 'PREMIUM DRIVE', values: buildGtValues() }),
 };
 function freshEditor(key) {
   const d = EDITOR_DEFAULTS[key]();
@@ -439,6 +466,8 @@ const DEV_GP50 = { kind: 'midi', index: 0, port: 3, vid: '84EF', pid: '018A', re
   editor: true, manufacturer: 'Valeton', product: 'GP50', diag: '' };
 const DEV_TONEX = { kind: 'tonex', index: 0, port: 4, vid: '1963', pid: '00D1', ready: true, vendor: false,
   editor: true, manufacturer: 'IK Multimedia', product: 'TONEX ONE', diag: '' };
+const DEV_GT1000 = { kind: 'midi', index: 0, port: 0, vid: '0582', pid: '0000', ready: true, vendor: true,
+  editor: true, manufacturer: 'BOSS', product: 'GT-1000CORE', diag: '' };
 const DEV_AMPERO = { kind: 'midi', index: 0, port: 0, vid: '84EF', pid: '0030', ready: true, vendor: false,
   editor: true, manufacturer: 'Hotone', product: 'Ampero II Stomp Audio', diag: '' };
 const DEV_NANO = { kind: 'midi', index: 0, port: 0, vid: '152A', pid: '88E7', ready: true, vendor: false,
@@ -454,6 +483,7 @@ const SCENARIOS = {
   gp50: { devices: [DEV_GP50, DEV_TONEX], kemper: true },
   nano: { devices: [DEV_NANO], kemper: true },
   ampero: { devices: [DEV_AMPERO], kemper: false },
+  gt1000: { devices: [DEV_GT1000], kemper: false },
   kemper: { devices: [], kemper: true },
   none: { devices: [], kemper: false },
 };
@@ -463,7 +493,7 @@ export function createMockDevices(opts = {}) {
     editorsAlwaysLoaded: !!opts.editorsAlwaysLoaded,
     scenario: 'default',
     host: {
-      online: true, protocol_ok: true, host_version: '4.3', status_seen: true,
+      online: true, protocol_ok: true, host_version: process.env.BFMIDI_MOCK_HOST || '4.15', status_seen: true,
       midi_filter_channel: 1, ble_enabled: false, ble_connected: false, ble_mode: 1,
       ble_filter_channel: 0, ble_filter_reported: true, ms3_translate: false, tx_only: false,
       last_ack: 0, restart: '', reqId: 10,
@@ -580,7 +610,7 @@ function editorKey(a) {
   if (!has(a, 'kind') || !has(a, 'slot')) return { err: 'KIND/SLOT REQUIRED' };
   const kind = toInt(a.kind);
   const slot = toInt(a.slot);
-  if ((kind === 0 && (slot === 0 || slot === 1)) || ((kind === 1 || kind === 2 || kind === 3) && slot === 0)) {
+  if ((kind === 0 && (slot === 0 || slot === 1)) || (kind >= 1 && kind <= 4 && slot === 0)) {
     return { kind, slot, key: `${kind}:${slot}` };
   }
   return { err: 'INVALID KIND/SLOT' };
@@ -590,7 +620,8 @@ function editorSupported(state, kind, slot) {
     (kind === 0 && d.kind === 'tonex' && d.index === slot)
     || (kind === 1 && d.kind !== 'tonex' && d.vid === '84EF' && (d.pid === '0184' || d.pid === '018A'))
     || (kind === 2 && d.kind !== 'tonex' && d.vid === '152A' && d.pid === '88E7')
-    || (kind === 3 && d.kind !== 'tonex' && d.vid === '84EF' && d.pid === '0030')));
+    || (kind === 3 && d.kind !== 'tonex' && d.vid === '84EF' && d.pid === '0030')
+    || (kind === 4 && d.kind !== 'tonex' && d.vid === '0582')));
 }
 function editorParamsJson(state, kind, slot) {
   const e = state.editors[`${kind}:${slot}`];
@@ -916,7 +947,7 @@ export function handleMock(state, method, pathname, query, body) {
       if (!has(a, 'idx') || !has(a, 'value')) return withStatus(400, { error: 'IDX/VALUE REQUIRED' });
       const idx = toInt(a.idx);
       const value = Number(a.value);
-      const maxIdx = ks.kind === 3 ? AMP_COUNT : 120;
+      const maxIdx = ks.kind === 3 ? AMP_COUNT : ks.kind === 4 ? GTL.GT1000_ROWS.length : 120;
       if (idx < 0 || idx >= maxIdx || !Number.isFinite(value)) return withStatus(400, { error: 'INVALID PARAM' });
       if (ks.kind === 3 && idx < 12 * AMP_STRIDE && idx % AMP_STRIDE === 3) {
         // Ampero: troca de modelo = categoria e tipo recebidos antes + o numero;
@@ -930,14 +961,19 @@ export function handleMock(state, method, pathname, query, body) {
         if (row >= 0) e.values[base] = was || 1;
         editorDump(state, e);
       } else if (idx < e.values.length) e.values[idx] = wire6(value);
+      if (ks.kind === 2 && ((idx >= 13 && idx < 18) || (idx >= 8 && idx < 13 && value >= 0.5 && e.values[NCXM.NANO_CORTEX_SLOT_LAYOUT[idx - 8].base] < 0))) {
+        ncxReadSlot(e.values, idx >= 13 ? idx - 13 : idx - 8);
+        editorDump(state, e);
+      }
+      if (ks.kind === 4 && GT_FX_TYPE.includes(idx)) { gtReadFx(e.values, GT_FX_TYPE.indexOf(idx)); editorDump(state, e); }
       // GP-5 e Nano guardam a edicao ate o SALVAR (o host marca DIRTY);
       // a TONEX ONE grava sozinha.
-      if (ks.kind !== 0) e.flags |= FLAG_DIRTY;
+      if (ks.kind !== 0 && ks.kind !== 4) e.flags |= FLAG_DIRTY;
       return { sent: true };
     }
     if (p === '/usb_host/editor/action') {
       const action = String(a.action || '');
-      if ((action !== 'save' && action !== 'discard') || ks.kind === 0) {
+      if ((action !== 'save' && action !== 'discard') || ks.kind === 0 || ks.kind === 4) {
         return withStatus(400, { error: 'INVALID ACTION' });
       }
       if (action === 'save') {
