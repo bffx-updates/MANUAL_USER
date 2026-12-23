@@ -65,10 +65,10 @@ SUMARIO
    7.13. Configuración del escenario — AJUSTES
    7.14. Perfiles y visuales listos
    7.15. SETLIST: la canción, las partes y los acordes
-   7.16. Crear una canción
-   7.17. El Editor de la canción: sonido, acordes y letra
-   7.18. La ficha de la canción
-   7.19. Setlists y mis canciones
+   7.16. Crear una canción: pega los acordes
+   7.17. Más opciones de la parte: el Editor de la canción
+   7.18. La página de la canción: partes, acordes y sonidos
+   7.19. La lista del show, setlists y mis canciones
    7.20. Controlar el setlist con el pie
    7.21. Ajustar la pantalla del setlist
    7.22. Backup del setlist
@@ -607,9 +607,10 @@ Campos e ítems:
   Descripción: Cada toque agrega un envío extra: un mensaje más que sale junto con el PC (empieza
              como PC en el mismo canal del preset). Con al menos un extra, la lista aparece justo
              abajo. Mira la tarjeta siguiente.
-- PANTALLA EXTENDIDA (atajo)
-  Descripción: El botón grande, en las aplicaciones y en el sitio: abre la pantalla completa de
-             escenario (y el setlist). Tiene su propio capítulo en este manual.
+- MODO ESCENARIO y SETLIST (atajos)
+  Descripción: Los dos botones grandes, en las aplicaciones y en el sitio. MODO ESCENARIO abre el
+             panel del show en pantalla completa. SETLIST abre la lista del show, donde armas las
+             canciones. El capítulo Pantalla Extendida de este manual explica los dos.
 - Editores de los equipos (atajos automáticos)
   Descripción: Cuando una Valeton GP-5 o GP-50, IK TONEX ONE, Neural DSP Nano Cortex, Hotone Ampero
              II Stomp o BOSS GT-1000 está conectada al USB Host — o cuando el Modo Amigable tiene un
@@ -617,8 +618,8 @@ Campos e ítems:
 - Tus atajos (atajos)
   Descripción: Solo en el editor abierto desde la propia controladora (bfmidi.local): botones para
              las pantallas de configuración que más usas, elegidos en CONFIGURACIÓN › EDITOR ›
-             ATAJOS. En las aplicaciones y en el sitio la fila tiene solo la PANTALLA EXTENDIDA y
-             los editores de los equipos.
+             ATAJOS. En las aplicaciones y en el sitio la fila tiene solo el MODO ESCENARIO, el
+             SETLIST y los editores de los equipos.
 - CANAL (selección)
   Descripción: Solo aparece cuando el Modo Amigable tiene más de un canal en uso (dos equipos, o un
              canal añadido con + AÑADIR CANAL). El campo muestra el número, o el nombre del equipo
@@ -1389,12 +1390,12 @@ Objetivo: El ESCENARIO BFMIDI es el panel general: el preset de la BFMiDi en let
           imagen del preset y los íconos de los footswitches — iguales a los de la pantalla de la
           controladora.
 Cómo hacerlo:
-1. En la pantalla PRESET, toca PANTALLA EXTENDIDA — siempre es el primer botón de la fila de atajos
-   de la tarjeta PRINCIPAL.
-2. El escenario abre preguntando qué mostrar: ESCENARIO o SETLIST (ESC se queda en el ESCENARIO).
-   Para abrir siempre en la misma pantalla — ESCENARIO BFMIDI, ESCENARIO ESPECIAL, SETLIST o el
-   último usado — ve a CONFIGURACIÓN › EDITOR › GENERAL, tarjeta PANTALLA EXTENDIDA. En el celular
-   ocupa toda la pantalla y queda en horizontal.
+1. En la pantalla PRESET, toca MODO ESCENARIO. Junto con SETLIST, a su lado, son los primeros
+   botones de la fila de atajos de la tarjeta PRINCIPAL.
+2. El escenario ocupa toda la pantalla; en el celular, en horizontal. Cada botón abre directo en su
+   pantalla, sin preguntar. Para que el MODO ESCENARIO abra en el ESCENARIO ESPECIAL o en el último
+   usado, y para que la app ya inicie en el escenario, ve a CONFIGURACIÓN › EDITOR › GENERAL,
+   tarjeta PANTALLA EXTENDIDA.
 3. Toca un ícono de footswitch para encender o apagar el efecto; toca un preset de la fila de abajo
    para cambiar de canción.
 Campos e ítems:
@@ -1816,16 +1817,17 @@ Objetivo: La tercera pantalla de la Pantalla Extendida: la canción actual en le
           partes en orden (INTRO, ESTROFA, ESTRIBILLO…) con el preset que llama cada una, y los
           acordes o las notas de la parte que está sonando.
 Cómo hacerlo:
-1. Abre la PANTALLA EXTENDIDA y elige SETLIST. ¿Ya estás en el escenario? Usa el botón ESCENARIO ↔
+1. En la pantalla PRESET, toca SETLIST: se abre la lista del show, donde armas las canciones. El
+   botón Escenario entra en esta pantalla. ¿Ya estás en el escenario? Usa el botón ESCENARIO ↔
    SETLIST, en la esquina derecha.
-2. ¿Primera vez? La pantalla muestra dos bloques grandes, SETLISTS y MIS CANCIONES. En MIS
-   CANCIONES, NUEVA CANCIÓN abre la canción lista para armar y crea el setlist Mi setlist. Si ya
-   tienes setlists, elige uno.
+2. ¿Primera vez? La lista empieza vacía: + Canción recibe los acordes pegados y Nota guarda un
+   recordatorio. El primer setlist se llama Mi setlist, y puedes cambiarle el nombre.
 3. Toca una parte para ver sus acordes (o notas) y llamar su preset, si tiene uno. Las flechas del
    pie cambian de canción sin llamar preset — en la pantalla puede que solo estés mirando la
    próxima.
-4. EDITAR, en el encabezado, abre el Editor de la canción en la parte que está en la pantalla. El
-   botón ☰ de al lado lleva a MIS CANCIONES y MIS SETLISTS, o crea una canción o un setlist.
+4. EDITAR, en el encabezado, abre la página de la canción en la parte que está en la pantalla. El
+   botón ☰ de al lado lleva a MIS CANCIONES y MIS SETLISTS, o crea una canción, una nota o un
+   setlist.
 Campos e ítems:
 - El sello de la barra (estado)
   Descripción: EN LA CONTROLADORA: la controladora recibió las partes de la canción y los comandos
@@ -1840,8 +1842,8 @@ Campos e ítems:
              SETLIST: la pantalla queda en la parte que tocaste por último.
 - Consejos de la primera vez (ayuda)
   Descripción: En la primera canción abierta en el escenario, tres consejos cortos aparecen uno a la
-             vez (SALTAR los cierra). No vuelven solos: están en AYUDA, en el menú ⋯ del editor,
-             junto con los comandos del pie.
+             vez (SALTAR los cierra). No vuelven solos: están en AYUDA, en el menú ⋯ de la lista del
+             show, junto con los comandos del pie.
 - Solo con la app abierta (regla)
   Descripción: La controladora guarda solo la canción actual y las vecinas, en la memoria, y olvida
              todo al cerrar el escenario o después de 15 s sin noticias de la app (segundo plano,
@@ -1856,53 +1858,57 @@ Campos e ítems:
              preset — por ejemplo ESTRIBILLO sobre D4 — también cuando dos partes usan el mismo
              preset. El nombre va sin acentos y con hasta 12 letras.
 
-7.16. Crear una canción
-~~~~~~~~~~~~~~~~~~~~~~~
-Objetivo: Toda canción nueva se abre directo en el Editor de la canción, con un bloque vacío: ponle
-          nombre, elige el tono y ve agregando los bloques (INTRO, VERSO, ESTRIBILLO…). Solo el
-          nombre es obligatorio.
+7.16. Crear una canción: pega los acordes
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+Objetivo: Copia los acordes completos de cualquier lugar y pégalos: la app separa las partes,
+          encuentra el tono y pone cada acorde sobre su sílaba. Si prefieres, escríbela tú mismo o
+          empieza solo con las partes.
 Cómo hacerlo:
-1. En el escenario, toca ☰ › CREAR CANCIÓN. En el editor del setlist, + AGREGAR CANCIÓN o NUEVA
-   CANCIÓN.
-2. El nombre ya viene seleccionado: escribe encima.
-3. En Tono, toca ELEGIR. Con el tono, los acordes de la canción aparecen primero a la hora de
-   armarla.
-4. Arma el primer bloque: escribe los acordes y la letra en líneas, o cambia Muestra a solo acordes
-   o solo notas.
-5. En Sonido, elige el preset que la controladora llama cuando empieza el bloque. Es opcional.
-6. + NUEVO BLOQUE agrega el siguiente: elige el tipo. Un bloque del mismo tipo que otro nace como
-   copia de él; dos estribillos iguales se completan una sola vez.
-7. Toca LISTO. Todo ya se guardó mientras armabas.
+1. En la lista del show, toca + Canción. En el escenario, usa ☰ › CREAR CANCIÓN.
+2. Escribe el nombre, si quieres. Si los acordes pegados traen el nombre de la canción, viene
+   incluido.
+3. Copia los acordes de un sitio o de WhatsApp y, en Pegue los acordes aquí, toca Pegar.
+4. Revisa: la canción se abre ya separada, con un aviso que dice cuántas partes vinieron y cuál es
+   el tono.
+5. Toca Elegir los sonidos para decir qué preset suena en cada parte. Es opcional.
 Campos e ítems:
-- Cada bloque es una pantalla (regla)
-  Descripción: Lo que está en un bloque aparece entero en el escenario, de una vez, con la letra más
-             grande que quepa. ¿La letra del estribillo es muy larga? Divídela en dos bloques: la
-             letra queda más grande y el pie pasa de uno a otro.
-- En qué setlist entra (automático)
-  Descripción: En el setlist que estaba abierto, o en el que está en el escenario. Si aún no tienes
-             ninguno, la primera canción crea Mi setlist. Creada en MIS CANCIONES, queda guardada
-             allí hasta que la pongas en un setlist.
-- Tocar con pistas o playback (MIDI por bloque)
-  Descripción: Cada bloque puede enviar mensajes a otro equipo cuando empieza. Mira ENVIAR TAMBIÉN
-             en El Editor de la canción.
+- Separar las partes (automático)
+  Descripción: La app reconoce los nombres escritos en los acordes (Intro, Verso, Coro, Puente,
+             Solo…) y las líneas en blanco. Un coro que vuelve no se copia: es la misma parte
+             sonando otra vez, así que lo que cambias en ella cambia en todas las veces.
+             ¿Algo salió mal? Toca el nombre de la parte: puedes cambiarle el nombre, dividirla,
+             unirla y moverla. Una parte larga recibe el aviso de letra pequeña, con el botón
+             Dividir.
+- El botón + Sonido (aviso)
+  Descripción: El recuadro punteado en lugar del preset quiere decir que nadie eligió el sonido de
+             esa parte. En la lista del show, la canción aparece con falta sonido hasta que elijas
+             un preset o Mantener el sonido anterior.
+- Escribirla yo mismo (sin pegar)
+  Descripción: Abre una página en blanco. Escribe la letra; el nombre de una parte solo en la línea
+             (Coro, Puente) empieza esa parte. Una línea solo de acordes (G D Em) sube encima de la
+             letra que venga abajo.
+- Solo las partes, sin letra (para cambiar de sonido)
+  Descripción: Empieza con las partes de una canción común y va directo a elegir los sonidos. Es
+             para quien solo quiere que el pie cambie de preset en el momento justo.
+- Elegir de mis canciones (ya guardadas)
+  Descripción: Aparece cuando hay una canción guardada que no está en este setlist. Toca + en cada
+             una que entra en el show.
 
-7.17. El Editor de la canción: sonido, acordes y letra
-~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
-Objetivo: Un bloque a la vez, con la vista previa del escenario al lado: el preset que llama, lo que
-          aparece en la pantalla y los acordes.
+7.17. Más opciones de la parte: el Editor de la canción
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+Objetivo: Para el ajuste fino: una parte a la vez, con la vista previa del escenario al lado. Aquí
+          está lo que la página de la canción no muestra, como el color, los acordes en recuadros y
+          los mensajes para otros equipos.
 Cómo hacerlo:
-1. En el escenario, toca EDITAR. En el editor del setlist, toca la canción.
+1. En la página de la canción, toca el nombre de la parte y luego Más opciones.
 2. En la franja Bloque, elige la parte. El + del final agrega una.
-3. Ajusta el sonido, el tono y lo que muestra el bloque; abajo, escribe la hoja, toca los acordes o
-   escribe las notas.
-4. Revisa la vista previa. En el celular, el botón VER abre sus ajustes.
-5. LISTO vuelve a donde estabas. No existe un botón de guardar: cada cambio queda guardado en el
-   momento.
+3. Ajusta y revisa la vista previa. En el celular, el botón VER abre sus ajustes.
+4. LISTO vuelve a la página de la canción.
 Campos e ítems:
 - La franja de bloques (navegación)
   Descripción: Las partes de la canción en orden, con el número y el color de cada una; la que estás
-             editando queda encendida. CANCIÓN, arriba, abre la ficha: el orden de los bloques, el
-             tono en el escenario y los detalles.
+             editando queda encendida. Una parte que suena más de una vez es la misma: si la cambias
+             aquí, cambia en todas.
 - Sonido, Tono, Letra, Bloque y Muestra (tarjeta del bloque)
   Descripción: Sonido es el preset de la controladora que el bloque llama. Nace en SIN CAMBIO: el
              sonido sigue como estaba. Tono vale para toda la canción.
@@ -1943,67 +1949,88 @@ Campos e ítems:
              otro equipo. Salen cada vez que se lo llama. Cada uno elige la salida: BLUETOOTH DEL
              HOST (en las placas con USB host) o TODAS LAS SALIDAS.
 
-7.18. La ficha de la canción
-~~~~~~~~~~~~~~~~~~~~~~~~~~~~
-Objetivo: Donde se cambia una canción lista: el nombre, lo que aparece en el escenario y las partes,
-          cada una en un bloque con sus acordes y su preset.
+7.18. La página de la canción: partes, acordes y sonidos
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+Objetivo: La canción entera en una sola página, como en un cuaderno. Escribes directo en ella y usas
+          los botones de abajo para poner una parte, un acorde o un sonido.
 Cómo hacerlo:
-1. En el Editor de la canción, toca CANCIÓN, arriba.
-2. Toca el nombre para renombrarla. En EN EL ESCENARIO, ACORDES, ACORDES + NOTAS o NOTAS vale para
-   toda la canción. Nada se borra al cambiar.
-3. Toca un bloque para abrirlo en el editor. + PARTE agrega uno; ORGANIZAR muestra las asas para
-   cambiar el orden.
-4. DETALLES guarda el resto: artista, tono (con TRANSPONER para toda la canción), tono en el
-   escenario, BPM, etiquetas y las notas de la canción.
+1. En la lista del show, toca la canción. En el escenario, EDITAR abre la página ya en la parte que
+   está en la pantalla.
+2. Toca la letra y escribe, como en cualquier texto.
+3. Acorde: toca la sílaba y luego el acorde. Los del tono de la canción vienen primero.
+4. Parte: toca la línea donde empieza la parte y elige el tipo.
+5. Sonido: elige el preset de la parte. Con la controladora conectada, basta con pisar el preset.
 Campos e ítems:
-- El número de la parte (orden)
-  Descripción: Es la posición de la parte en la canción (1, 2, 3…), y es por él que funcionan los
-             comandos PARTE N y LLAMAR PARTE. Si cambias el orden, los números siguen el orden
-             nuevo. Las partes repetidas ganan número en la pantalla (ESTRIBILLO 1, ESTRIBILLO 2).
-             Hasta 32 partes por canción.
-- Ícono antes del preset (MIDI extra)
-  Descripción: Aparece en el bloque que también envía mensajes MIDI a otro equipo: el ENVIAR TAMBIÉN
-             del Editor de la canción.
-- Canción con acordes y notas (aviso)
-  Descripción: Si cada parte está de una forma, EN EL ESCENARIO queda sin nada marcado y avisa:
-             elige una para dejar toda la canción igual (nada se borra), o cambia bloque por bloque
-             en Muestra, en el Editor de la canción.
+- El tono (en lo alto de la página)
+  Descripción: Toca Tono: aparecen − y +, que bajan o suben medio tono todos los acordes de la
+             canción. Tocar otra vez el nombre del tono abre la lista, para corregir solo el nombre
+             cuando la app encontró el tono equivocado.
+             Para cambiar solo lo que aparece en el escenario una noche, sin tocar la canción
+             guardada, usa el Tono en el escenario (en los detalles de la canción, o la cápsula TONO
+             en la pantalla del setlist).
+- El nombre de la parte (toca para cambiar)
+  Descripción: Abre todo lo que se hace con una parte: cambiar el tipo (Intro, Verso, Pre-coro,
+             Coro, Puente, Solo, Interludio, Break, Final o un nombre tuyo), las Veces seguidas (el
+             ×2 que aparece en el escenario), Dividir en dos, Unir con la de arriba, Mover, Tocar
+             otra vez al final, Borrar y Más opciones.
+             En una parte que suena otra vez aparece Hacer diferente esta vez: desde ahí, cambia
+             sola. Hasta 32 partes por canción.
+- Pise el sonido (elegir los sonidos)
+  Descripción: Una parte a la vez, con el nombre en letra grande: pisa en la controladora el preset
+             que suena ahí, o tócalo en la pantalla, y la app pasa a la siguiente. Un coro que
+             vuelve se pregunta una sola vez. Mantener el sonido anterior deja la parte sin cambio
+             de preset.
+             Mientras esta elección está abierta los footswitches llaman los presets normalmente.
+             Sin controladora conectada (y en el editor del sitio), elige solo en la pantalla.
+- Más acordes (botón Otro)
+  Descripción: Otro arma cualquier acorde: nota, tipo y bajo, o escríbelo directo (F#m7(b5), D/F#).
+             Quitar elimina el acorde de la sílaba elegida.
 - El menú ⋯ de la canción (opciones)
-  Descripción: EXPORTAR CANCIÓN (un archivo solo con ella), DUPLICAR y BORRAR CANCIÓN. Borrar avisa
-             en qué setlists está, y el DESHACER (la flecha curva) de la cabecera la trae de vuelta.
-
-7.19. Setlists y mis canciones
-~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
-Objetivo: Cada canción se guarda una vez, en MIS CANCIONES; un setlist es una lista de esas
-          canciones en el orden del show. Todo queda en el aparato, sin necesitar el pedal.
-Cómo hacerlo:
-1. En la pantalla SETLIST, abre la barra superior y toca EDITAR SETLIST: el editor se abre al lado
-   del escenario, en el setlist que está en la pantalla.
-2. Toca una canción para abrir su editor; arrástrala por el asa para cambiar el orden; la × quita la
-   canción del setlist (sigue en MIS CANCIONES).
-3. + AGREGAR CANCIÓN crea una canción nueva o elige una de las que ya tienes.
-4. La flecha ‹ de la cabecera vuelve un paso; el comienzo del editor tiene dos bloques grandes,
-   SETLISTS y MIS CANCIONES. Dentro de cada uno, los bloques NUEVO SETLIST / NUEVA CANCIÓN y CARGAR
-   SETLIST / CARGAR CANCIÓN (de un archivo, que abre el resumen del BACKUP para elegir cómo juntar),
-   y debajo la lista de lo que ya existe. USAR EN EL ESCENARIO (dentro de un setlist) lo pone en la
-   pantalla.
-Campos e ítems:
+  Descripción: Detalles de la canción (artista, BPM, etiquetas, tono en el escenario y notas),
+             Elegir los sonidos, Duplicar, Guardar en un archivo, Quitar de este setlist (sigue en
+             Mis canciones) y Borrar canción, que dice en qué setlists está y pide un segundo toque.
 - Todo se guarda solo (regla)
-  Descripción: No hay botón de guardar: cada cambio queda guardado al instante. El DESHACER (la
-             flecha curva) de la cabecera revierte los cambios hechos desde que se abrió el editor —
-             incluso borrar una canción o un setlist.
+  Descripción: No existe un botón de guardar. Deshacer, en la barra de abajo, revierte los últimos
+             cambios de la canción.
+
+7.19. La lista del show, setlists y mis canciones
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+Objetivo: El setlist es la lista de lo que pasa en el show: las canciones y las notas, en orden. Es
+          la primera pantalla que se abre, en vertical y sin necesitar la controladora.
+Cómo hacerlo:
+1. En la pantalla PRESET, toca SETLIST. En el escenario, EDITAR SETLIST (en la barra de arriba) abre
+   la misma lista.
+2. + Canción pone una canción nueva; Nota pone un recordatorio entre una canción y otra.
+3. Arrastra por los puntitos de la derecha para cambiar el orden. Toca una canción para abrir su
+   página.
+4. Toca el nombre del setlist, arriba, para cambiar de setlist o crear otro.
+5. A la hora del show, Escenario abre la pantalla del setlist.
+Campos e ítems:
+- La nota (recordatorio en el show)
+  Descripción: “Afinar en Re”, “hablar con el público”, “cambiar de guitarra”: la nota ocupa un
+             lugar en la lista, como una canción. En el escenario aparece en letra grande, y la
+             PRÓXIMA CANCIÓN del pie se detiene en ella.
+- Celular o pantalla grande (disposición)
+  Descripción: En el celular, la lista y la canción son pantallas separadas; la flecha ‹ vuelve. En
+             la tableta en horizontal y en la computadora, la lista queda a la izquierda y la
+             canción abierta a la derecha.
 - El menú ⋯ del setlist (opciones)
-  Descripción: DUPLICAR, EXPORTAR (un archivo con el setlist y sus canciones), COMPARTIR COMO TEXTO
-             (la lista con el tono de cada canción, para enviar a la banda) y BORRAR SETLIST — las
-             canciones siguen en MIS CANCIONES.
-- MIS CANCIONES (pestaña)
-  Descripción: Todas las canciones en orden alfabético, con búsqueda por nombre, artista, tono o
-             etiqueta y el FILTRO (las que no están en ningún setlist, o una etiqueta). El ⋯ de cada
-             una la duplica o la borra; borrar avisa en qué setlists está.
-- El menú ⋯ del editor (backup y ayuda)
-  Descripción: Al comienzo del editor (donde están las pestañas), el ⋯ abre el BACKUP (tarjeta más
-             adelante) y la AYUDA, con los consejos del escenario y los comandos del pie. ESC vuelve
-             un nivel y, al comienzo, cierra el editor.
+  Descripción: Cambiar el nombre, Quitar canciones (siguen guardadas), Duplicar, Enviar la lista en
+             texto (con el tono de cada canción, para la banda) y Guardar en un archivo. Abajo, Mis
+             canciones, Backup, Ayuda (los consejos del escenario y los comandos del pie) y Borrar
+             setlist, que borra solo la lista: las canciones quedan.
+- Mis canciones (en el menú ⋯)
+  Descripción: Todas las canciones guardadas en este dispositivo, en orden alfabético, con búsqueda
+             por nombre, artista, tono o etiqueta y el filtro Fuera de los setlists. Cada canción se
+             guarda una sola vez: la misma puede estar en varios setlists, y lo que cambia en ella
+             cambia en todos. El ⋯ de cada una abre solo esa en el escenario, la duplica o la borra.
+- Abrir un archivo (setlist o canción)
+  Descripción: En Sus setlists (toca el nombre del setlist) o en Mis canciones, Abrir un archivo
+             recibe lo que otra persona te mandó o lo que hiciste en la computadora. La app muestra
+             un resumen antes de juntar.
+- Armar no cambia el pie (regla)
+  Descripción: Con la lista abierta, los footswitches de la controladora siguen como siempre. Los
+             comandos de setlist solo empiezan a valer cuando entras al escenario.
 
 7.20. Controlar el setlist con el pie
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
@@ -2026,6 +2053,8 @@ Campos e ítems:
   Descripción: PRÓXIMA PARTE y PARTE ANTERIOR avanzan dentro de la canción y se detienen en los
              extremos. PRÓXIMA CANCIÓN y CANCIÓN ANTERIOR cambian de canción y llaman su 1ª parte,
              al instante, sin esperar la app. Un comando disparado en el LIVE se queda en el LIVE.
+             Una nota del setlist cuenta como una canción: el pie se detiene en ella, y el siguiente
+             toque sigue adelante.
 - PARTE 1 a PARTE 8 (comandos)
   Descripción: Llaman la parte con ese número; en una canción con menos partes, no hacen nada.
              Llamar la parte que ya está sonando no reenvía el preset (solo sus disparos extra).
@@ -2053,8 +2082,9 @@ Campos e ítems:
              que muestra la pantalla (los cuadros de acordes, las líneas de acordes de la hoja y el
              tono del encabezado, que pasa a decir por ejemplo “Tono G (+2)”). La canción guardada
              no cambia: es para la noche en que la banda toca en otro tono. Tocar en TONO abre la
-             ventana con VOLVER AL ORIGINAL, que lo deshace. El mismo ajuste está en la ficha, en
-             DETALLES › Tono en el escenario; allí también están −½ y +½, que reescriben la canción.
+             ventana con VOLVER AL ORIGINAL, que lo deshace. El mismo ajuste está en la página de la
+             canción, en ⋯ › Detalles de la canción › Tono en el escenario. Para cambiar los acordes
+             de verdad, usa el − y el + del Tono, en lo alto de la página de la canción.
 - Tarjeta Hoja (tamaño de la letra y de los acordes)
   Descripción: En la categoría SETLIST de los ajustes del escenario. Tamaño de la letra y Tamaño de
              la cifra van de PP a GG y valen para las hojas con los acordes LIBRES. La letra ya
@@ -2089,8 +2119,8 @@ Campos e ítems:
 Objetivo: Tus canciones y setlists viven solo en el aparato, así que tienen un backup propio,
           separado del backup de la controladora.
 Cómo hacerlo:
-1. En el editor del setlist, vuelve al comienzo (los bloques SETLISTS y MIS CANCIONES) y toca ⋯ ›
-   BACKUP. En las apps y en el sitio también está en CONFIGURACIÓN › BACKUP › SETLIST.
+1. En la lista del show, toca ⋯ › Backup. En las apps y en la app abierta en el navegador también
+   está en CONFIGURACIÓN › BACKUP › SETLIST.
 2. Toca BACKUP COMPLETO y guarda el archivo.
 3. Para volver, ABRIR ARCHIVO: la app muestra un resumen (canciones y setlists nuevos, iguales y
    diferentes) antes de tocar nada. Elige SUMAR A LO QUE YA TENGO o REEMPLAZAR TODO y toca RESTAURAR
@@ -2117,14 +2147,14 @@ Campos e ítems:
 Objetivo: El mismo editor del setlist, en el navegador: arma tus canciones y setlists con teclado y
           pantalla grande y llévalos a la app con un archivo — y al revés también.
 Cómo hacerlo:
-1. Abre bfmidi.com.br/setlist en cualquier navegador (computadora, tablet o celular). No necesitas
-   cuenta ni la controladora. Sin nada guardado, la página ofrece CREAR LA PRIMERA CANCIÓN (abre el
-   mismo Editor de la canción de la app) y VER UN EJEMPLO.
+1. Abre bfmidi.com.br/setlist en cualquier navegador (computadora, tableta o celular). No necesitas
+   cuenta ni la controladora. Sin nada guardado, la página ofrece Crear la primera canción, Abrir un
+   archivo de la app, el Banco de canciones y Ver un ejemplo.
 2. Para traer lo que ya está en la app: en la app, CONFIGURACIÓN › BACKUP › SETLIST › BACKUP
-   COMPLETO; en el sitio, ABRIR ARCHIVO, revisa el resumen y toca RESTAURAR AHORA.
-3. Edita como en la app: setlists, canciones, bloques, acordes y ENVIAR TAMBIÉN. En la computadora
-   la lista queda a la izquierda y la canción abierta a la derecha.
-4. Para llevarlo a la app: en el sitio, DESCARGAR (en el celular, COMPARTIR); en la app,
+   COMPLETO; en el sitio, Abrir archivo, revisa el resumen y toca Restaurar ahora.
+3. Edita como en la app: pega los acordes, ajusta las partes y elige los sonidos en la pantalla. En
+   la computadora la lista del show queda a la izquierda y la canción abierta a la derecha.
+4. Para llevarlo a la app: en el sitio, Descargar (en el celular, Compartir); en la app,
    CONFIGURACIÓN › BACKUP › SETLIST › ABRIR ARCHIVO. Con SUMAR A LO QUE YA TENGO, queda la versión
    más reciente de cada canción y de cada setlist.
 Campos e ítems:
@@ -2142,13 +2172,18 @@ Campos e ítems:
 - Nombres de los presets (selector de preset)
   Descripción: Sin la controladora, el selector de preset muestra los nombres que vinieron en el
              archivo de la app. Un backup de la controladora (el de CONFIGURACIÓN › BACKUP ›
-             COMPLETO) también sirve: al abrirlo, el sitio ofrece USAR LOS NOMBRES DE LOS PRESETS.
+             COMPLETO) también sirve: al abrirlo, el sitio ofrece Usar los nombres de los presets.
              El preset de cada parte es solo la posición (B3): llama al B3 de la controladora donde
              se toque el setlist.
 - Tu controladora (ajuste)
   Descripción: El archivo de la app dice cuántos presets alcanza el pie en cada banco y si la placa
              tiene USB host (para el ENVIAR TAMBIÉN por el Bluetooth del host); el sitio se ajusta
-             solo al abrirlo. Para cambiarlo a mano, toca CÓMO LLEVARLO A LA APP.
+             solo al abrirlo. Para cambiarlo a mano, toca Cómo llevarlo a la app.
+- Banco de canciones (solo en el sitio)
+  Descripción: Canciones ya armadas por otros músicos, con partes y acordes: abre una, mírala y
+             tómala para editarla como quieras. Quien quiera puede mandar una suya, en ⋯ › Enviar al
+             banco de canciones: pasa por aprobación antes de aparecer. Los sonidos (presets) y los
+             mensajes para otros equipos no van incluidos.
 
 ========================================================================================
 
@@ -3080,10 +3115,13 @@ Campos e ítems:
              cada cambio. Desactivado, nada se graba hasta que tocas guardar — y salir del preset
              descarta el cambio.
 - PANTALLA EXTENDIDA (pestaña GENERAL)
-  Descripción: En las apps y en el sitio. ABRIR EN: PREGUNTAR AL ABRIR (el predeterminado: cada vez
-             eliges ESCENARIO o SETLIST), ESCENARIO BFMIDI, ESCENARIO ESPECIAL, SETLIST o EL ÚLTIMO
-             USADO. INICIAR PANTALLA EXTENDIDA AUTOMÁTICAMENTE: encendido, la app abre directo en la
-             Pantalla Extendida; para volver al editor, solo sal del escenario.
+  Descripción: En las apps y en el sitio. INICIAR PANTALLA EXTENDIDA AUTOMÁTICAMENTE: encendido, la
+             app abre directo en el escenario; para volver al editor, solo sal de él. ABRIR EN dice
+             en qué pantalla: PREGUNTAR AL ABRIR (el predeterminado), ESCENARIO BFMIDI, ESCENARIO
+             ESPECIAL, SETLIST o EL ÚLTIMO USADO.
+             Los botones MODO ESCENARIO y SETLIST de la pantalla PRESET abren directo, sin
+             preguntar. El MODO ESCENARIO sigue de aquí solo el ESCENARIO ESPECIAL y EL ÚLTIMO
+             USADO.
 - TEMA (pestaña APARIENCIA)
   Descripción: CLARO u OSCURO.
 - IDIOMA DE LA INTERFAZ (pestaña APARIENCIA)

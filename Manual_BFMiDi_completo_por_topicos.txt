@@ -65,10 +65,10 @@ SUMÁRIO
    7.13. Configurações do palco — AJUSTES
    7.14. Perfis e visuais prontos
    7.15. SETLIST: a música, as partes e as cifras
-   7.16. Criar uma música
-   7.17. O Editor da música: som, cifras e letra
-   7.18. A ficha da música
-   7.19. Setlists e minhas músicas
+   7.16. Criar uma música: cole a cifra
+   7.17. Mais opções da parte: o Editor da música
+   7.18. A página da música: partes, acordes e sons
+   7.19. A lista do show, setlists e minhas músicas
    7.20. Controlar o setlist com o pé
    7.21. Ajustar a tela do setlist
    7.22. Backup do setlist
@@ -588,9 +588,10 @@ Campos e itens:
   Descrição: Cada toque acrescenta um envio extra: uma mensagem a mais que sai junto com o PC
              (começa como PC no mesmo canal do preset). Com pelo menos um extra, a lista aparece
              logo embaixo. Veja o card seguinte.
-- TELA ESTENDIDA (atalho)
-  Descrição: O botão grande, nos aplicativos e no site: abre a tela cheia de palco (e o setlist).
-             Tem um capítulo só para ela neste manual.
+- MODO PALCO e SETLIST (atalhos)
+  Descrição: Os dois botões grandes, nos aplicativos e no site. MODO PALCO abre o painel do show em
+             tela cheia. SETLIST abre a lista do show, onde você monta as músicas. O capítulo Tela
+             Estendida deste manual explica os dois.
 - Editores dos aparelhos (atalhos automáticos)
   Descrição: Quando uma Valeton GP-5 ou GP-50, IK TONEX ONE, Neural DSP Nano Cortex, Hotone Ampero
              II Stomp ou BOSS GT-1000 está plugada no USB Host — ou quando o Modo Amigável tem um
@@ -598,7 +599,8 @@ Campos e itens:
 - Os seus atalhos (atalhos)
   Descrição: Só no editor aberto pela própria controladora (bfmidi.local): botões para as telas de
              configuração que você mais usa, escolhidos em CONFIGURAÇÕES › EDITOR › ATALHOS. Nos
-             aplicativos e no site a fileira tem só a TELA ESTENDIDA e os editores dos aparelhos.
+             aplicativos e no site a fileira tem só o MODO PALCO, o SETLIST e os editores dos
+             aparelhos.
 - CANAL (seleção)
   Descrição: Só aparece quando o Modo Amigável tem mais de um canal em uso (dois aparelhos, ou um
              canal acrescentado com + ADICIONAR CANAL). O campo mostra o número, ou o nome do
@@ -1339,11 +1341,11 @@ Introdução: A TELA ESTENDIDA transforma o editor num painel para o show. São 
 Objetivo: O PALCO BFMIDI é o painel genérico: o preset da BFMiDi em letra grande, a imagem do preset
           e os ícones dos footswitches — iguais aos da tela da controladora.
 Como fazer:
-1. Na tela PRESET, toque em TELA ESTENDIDA — é sempre o primeiro botão da fileira de atalhos do card
-   PRINCIPAL.
-2. O palco abre perguntando o que mostrar: PALCO ou SETLIST (ESC fica no PALCO). Para abrir sempre
-   na mesma tela — PALCO BFMIDI, PALCO ESPECIAL, SETLIST ou o último usado — vá em CONFIGURAÇÕES ›
-   EDITOR › GERAL, card TELA ESTENDIDA. No celular ele ocupa a tela inteira e fica deitado.
+1. Na tela PRESET, toque em MODO PALCO. Ele e o SETLIST, ao lado, são os primeiros botões da fileira
+   de atalhos do card PRINCIPAL.
+2. O palco ocupa a tela inteira; no celular, fica deitado. Cada botão abre direto na sua tela, sem
+   perguntar. Para o MODO PALCO abrir no PALCO ESPECIAL ou no último usado, e para o app já iniciar
+   no palco, vá em CONFIGURAÇÕES › EDITOR › GERAL, card TELA ESTENDIDA.
 3. Toque num ícone de footswitch para ligar ou desligar o efeito; toque num preset da fileira de
    baixo para trocar de música.
 Campos e itens:
@@ -1751,16 +1753,15 @@ Objetivo: A terceira tela da Tela Estendida: a música atual em letra grande, as
           (INTRO, VERSO, REFRÃO…) com o preset que cada uma chama, e as cifras ou as anotações da
           parte que está tocando.
 Como fazer:
-1. Abra a TELA ESTENDIDA e escolha SETLIST. Já está no palco? Use o botão PALCO ↔ SETLIST, no canto
-   direito.
-2. Primeira vez? A tela mostra dois blocos grandes, SETLISTS e MINHAS MÚSICAS. Em MINHAS MÚSICAS,
-   NOVA MÚSICA já abre a música para montar e cria o setlist Meu setlist. Se você já tem setlists,
-   escolha um.
+1. Na tela PRESET, toque em SETLIST: abre a lista do show, onde você monta as músicas. O botão Palco
+   entra nesta tela. Já está no palco? Use o botão PALCO ↔ SETLIST, no canto direito.
+2. Primeira vez? A lista começa vazia: + Música recebe a cifra colada e Nota guarda um lembrete. O
+   primeiro setlist se chama Meu setlist, e você pode mudar o nome.
 3. Toque numa parte para ver as cifras (ou as anotações) dela e chamar o preset, se ela tiver um. As
    setas do rodapé trocam de música sem chamar preset — pela tela você pode só estar olhando a
    próxima.
-4. EDITAR, no cabeçalho, abre o Editor da música na parte que está na tela. O botão ☰ ao lado leva a
-   MINHAS MÚSICAS e MEUS SETLISTS, ou cria uma música ou um setlist.
+4. EDITAR, no cabeçalho, abre a página da música na parte que está na tela. O botão ☰ ao lado leva a
+   MINHAS MÚSICAS e MEUS SETLISTS, ou cria uma música, uma nota ou um setlist.
 Campos e itens:
 - O selo da barra (estado)
   Descrição: NA CONTROLADORA: a controladora recebeu as partes da música e os comandos do pé
@@ -1775,8 +1776,8 @@ Campos e itens:
              a tela fica na parte que você tocou por último.
 - Dicas da primeira vez (ajuda)
   Descrição: Na primeira música aberta no palco, três dicas curtas aparecem uma de cada vez (PULAR
-             fecha). Elas não voltam sozinhas: estão em AJUDA, no menu ⋯ do editor, junto com os
-             comandos do pé.
+             fecha). Elas não voltam sozinhas: estão em AJUDA, no menu ⋯ da lista do show, junto com
+             os comandos do pé.
 - Só com o app aberto (regra)
   Descrição: A controladora guarda só a música atual e as vizinhas, na memória, e esquece tudo ao
              fechar o palco ou depois de 15 s sem notícia do app (segundo plano, tela apagada,
@@ -1790,49 +1791,54 @@ Campos e itens:
              — também quando duas partes usam o mesmo preset. O nome vai sem acento e com até 12
              letras.
 
-7.16. Criar uma música
-~~~~~~~~~~~~~~~~~~~~~~
-Objetivo: Toda música nova abre direto no Editor da música, com um bloco vazio: dê o nome, escolha o
-          tom e vá acrescentando os blocos (INTRO, VERSO, REFRÃO…). Só o nome é obrigatório.
+7.16. Criar uma música: cole a cifra
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+Objetivo: Copie a cifra inteira de qualquer lugar e cole: o app separa as partes, acha o tom e põe
+          cada acorde em cima da sílaba dele. Se preferir, escreva você mesmo ou comece só pelas
+          partes.
 Como fazer:
-1. No palco, toque em ☰ › CRIAR MÚSICA. No editor do setlist, em + ADICIONAR MÚSICA ou NOVA MÚSICA.
-2. O nome já vem selecionado: digite por cima.
-3. Em Tom, toque em ESCOLHER. Com o tom, os acordes da música aparecem primeiro na hora de montar.
-4. Monte o primeiro bloco: escreva a cifra e a letra em linhas, ou mude em Mostra para só cifras ou
-   só notas.
-5. Em Som, escolha o preset que a controladora chama quando o bloco começa. É opcional.
-6. + NOVO BLOCO acrescenta o próximo: escolha o tipo. Um bloco do mesmo tipo de outro nasce como
-   cópia dele; dois refrões iguais se preenchem uma vez só.
-7. Toque em CONCLUIR. Tudo já foi gravado enquanto você montava.
+1. Na lista do show, toque em + Música. No palco, use ☰ › CRIAR MÚSICA.
+2. Escreva o nome, se quiser. Se a cifra colada tiver o nome da música, ele vem junto.
+3. Copie a cifra de um site ou do WhatsApp e, em Cole a cifra aqui, toque em Colar.
+4. Confira: a música abre já separada, com um aviso dizendo quantas partes vieram e qual é o tom.
+5. Toque em Escolher os sons para dizer qual preset toca em cada parte. É opcional.
 Campos e itens:
-- Cada bloco é uma tela (regra)
-  Descrição: O que está num bloco aparece inteiro no palco, de uma vez, com a maior letra que
-             couber. A letra do refrão é comprida demais? Divida em dois blocos: a letra fica maior
-             e o pé passa de um para o outro.
-- Em qual setlist ela entra (automático)
-  Descrição: No setlist que estava aberto, ou no que está no palco. Se você ainda não tem nenhum, a
-             primeira música cria o Meu setlist. Criada em MINHAS MÚSICAS, fica guardada lá até você
-             colocá-la num setlist.
-- Tocar com VS ou playback (MIDI por bloco)
-  Descrição: Cada bloco pode mandar mensagens para outro aparelho quando começa. Veja MANDAR TAMBÉM
-             em O Editor da música.
+- Separar as partes (automático)
+  Descrição: O app reconhece os nomes escritos na cifra (Intro, Verso, Refrão, Ponte, Solo…) e as
+             linhas em branco. Um refrão que volta não é copiado: é a mesma parte tocando de novo,
+             então o que você muda nela muda em todas as vezes.
+             Algo veio errado? Toque no nome da parte: dá para trocar o nome, dividir, juntar e
+             mover. Uma parte comprida ganha o aviso de letra pequena, com o botão Dividir.
+- O botão + Som (aviso)
+  Descrição: A linha tracejada no lugar do preset quer dizer que ninguém escolheu o som daquela
+             parte. Na lista do show, a música aparece com falta som até você escolher um preset ou
+             Manter o som de antes.
+- Escrever eu mesmo (sem colar)
+  Descrição: Abre uma página em branco. Escreva a letra; o nome de uma parte sozinho na linha
+             (Refrão, Ponte) começa aquela parte. Uma linha só de acordes (G D Em) sobe para cima da
+             letra que vier embaixo.
+- Só as partes, sem letra (para trocar de som)
+  Descrição: Já começa com as partes de uma música comum e vai direto para a escolha dos sons. Serve
+             para quem só quer que o pé troque de preset na hora certa.
+- Escolher das minhas músicas (já guardadas)
+  Descrição: Aparece quando há música guardada que não está neste setlist. Toque em + em cada uma
+             que entra no show.
 
-7.17. O Editor da música: som, cifras e letra
-~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
-Objetivo: Um bloco por vez, com a prévia do palco ao lado: o preset que ele chama, o que aparece na
-          tela e as cifras.
+7.17. Mais opções da parte: o Editor da música
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+Objetivo: Para o ajuste fino: uma parte por vez, com a prévia do palco ao lado. Aqui ficam o que a
+          página da música não mostra, como a cor, as cifras em quadros e as mensagens para outros
+          aparelhos.
 Como fazer:
-1. No palco, toque em EDITAR. No editor do setlist, toque na música.
+1. Na página da música, toque no nome da parte e em Mais opções.
 2. Na faixa Bloco, escolha a parte. O + no fim acrescenta uma.
-3. Ajuste som, tom e o que o bloco mostra; embaixo, escreva a folha, toque os acordes ou digite as
-   notas.
-4. Confira na prévia. No celular, o botão VER abre os ajustes dela.
-5. CONCLUIR volta de onde você veio. Não existe botão de salvar: cada mudança fica guardada na hora.
+3. Ajuste e confira na prévia. No celular, o botão VER abre os ajustes dela.
+4. CONCLUIR volta para a página da música.
 Campos e itens:
 - A faixa de blocos (navegação)
   Descrição: As partes da música em ordem, com o número e a cor de cada uma; a que você está
-             editando fica acesa. MÚSICA, no alto, abre a ficha: a ordem dos blocos, o tom no palco
-             e os detalhes.
+             editando fica acesa. Uma parte que toca mais de uma vez é a mesma: mudou aqui, mudou em
+             todas.
 - Som, Tom, Letra, Bloco e Mostra (cartão do bloco)
   Descrição: Som é o preset da controladora que o bloco chama. Nasce em SEM TROCA: o som continua o
              que estava. Tom vale para a música inteira.
@@ -1871,65 +1877,82 @@ Campos e itens:
              outro aparelho. Saem toda vez que ele é chamado. Cada uma escolhe a saída: BLUETOOTH DO
              HOST (nas placas com USB host) ou TODAS AS SAÍDAS.
 
-7.18. A ficha da música
-~~~~~~~~~~~~~~~~~~~~~~~
-Objetivo: Onde se mexe numa música pronta: o nome, o que aparece no palco e as partes, cada uma num
-          bloco com os acordes e o preset.
+7.18. A página da música: partes, acordes e sons
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+Objetivo: A música inteira numa página só, como num caderno. Você escreve direto nela e usa os
+          botões de baixo para pôr uma parte, um acorde ou um som.
 Como fazer:
-1. No Editor da música, toque em MÚSICA, no alto.
-2. Toque no nome para renomear. Em NO PALCO, CIFRAS, CIFRAS + NOTAS ou NOTAS vale para a música
-   inteira. Nada se apaga ao trocar.
-3. Toque num bloco para abri-lo no editor. + PARTE acrescenta um; ORGANIZAR mostra as alças para
-   mudar a ordem.
-4. DETALHES guarda o resto: artista, tom (com o TRANSPOR da música inteira), tom no palco, BPM, tags
-   e as notas da música.
+1. Na lista do show, toque na música. No palco, EDITAR abre a página já na parte que está na tela.
+2. Toque na letra e escreva, como em qualquer texto.
+3. Acorde: toque na sílaba e depois no acorde. Os do tom da música vêm primeiro.
+4. Parte: toque na linha onde a parte começa e escolha o tipo.
+5. Som: escolha o preset da parte. Com a controladora ligada, é só pisar no preset.
 Campos e itens:
-- O número da parte (ordem)
-  Descrição: É a posição da parte na música (1, 2, 3…), e é por ele que os comandos PARTE N e CHAMAR
-             PARTE funcionam. Mudou a ordem, os números seguem a ordem nova. Partes repetidas ganham
-             número na tela (REFRÃO 1, REFRÃO 2). Até 32 partes por música.
-- Ícone antes do preset (MIDI extra)
-  Descrição: Aparece no bloco que também manda mensagens MIDI para outro aparelho: o MANDAR TAMBÉM
-             do Editor da música.
-- Música com cifras e notas (aviso)
-  Descrição: Se cada parte estiver de um jeito, NO PALCO fica sem nada marcado e avisa: escolha um
-             lado para deixar a música toda igual (nada se apaga), ou mude bloco por bloco em
-             Mostra, no Editor da música.
+- O tom (no alto da página)
+  Descrição: Toque em Tom: aparecem − e +, que sobem ou descem meio tom todos os acordes da música.
+             Tocar de novo no nome do tom abre a lista, para corrigir só o nome quando o app achou o
+             tom errado.
+             Para mudar só o que aparece no palco numa noite, sem mexer na música guardada, use o
+             Tom no palco (nos detalhes da música, ou a cápsula TOM na tela do setlist).
+- O nome da parte (toque para mudar)
+  Descrição: Abre tudo o que se faz com uma parte: trocar o tipo (Intro, Verso, Pré-refrão, Refrão,
+             Ponte, Solo, Interlúdio, Break, Final ou um nome seu), as Vezes seguidas (o ×2 que
+             aparece no palco), Dividir em duas, Juntar com a de cima, Mover, Tocar de novo no fim,
+             Apagar e Mais opções.
+             Numa parte que está tocando de novo aparece Deixar esta vez diferente: a partir daí,
+             ela muda sozinha. São até 32 partes por música.
+- Pise no som (escolher os sons)
+  Descrição: Uma parte por vez, com o nome em letra grande: pise na controladora no preset que toca
+             ali, ou toque nele na tela, e o app passa para a próxima. Um refrão que volta é
+             perguntado uma vez só. Manter o som de antes deixa a parte sem troca de preset.
+             Enquanto essa escolha está aberta os footswitches chamam os presets normalmente. Sem
+             controladora ligada (e no editor do site), escolha só na tela.
+- Mais acordes (botão Outro)
+  Descrição: Outro monta qualquer acorde: nota, tipo e baixo, ou digite direto (F#m7(b5), D/F#).
+             Tirar remove o acorde da sílaba escolhida.
 - O menu ⋯ da música (opções)
-  Descrição: EXPORTAR MÚSICA (um arquivo só com ela), DUPLICAR e APAGAR MÚSICA. Apagar avisa em
-             quais setlists ela está, e o DESFAZER (a seta curva) do cabeçalho traz de volta.
-
-7.19. Setlists e minhas músicas
-~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
-Objetivo: Cada música é guardada uma vez, em MINHAS MÚSICAS; um setlist é uma lista dessas músicas
-          na ordem do show. Tudo fica no aparelho, sem precisar do pedal.
-Como fazer:
-1. Na tela SETLIST, abra a barra de cima e toque em EDITAR SETLIST: o editor abre ao lado do palco,
-   no setlist que está na tela.
-2. Toque numa música para abrir o editor dela; arraste pela alça para mudar a ordem; o × tira a
-   música do setlist (ela continua em MINHAS MÚSICAS).
-3. + ADICIONAR MÚSICA cria uma música nova ou escolhe uma das que você já tem.
-4. A seta ‹ do cabeçalho volta um passo; no começo do editor ficam dois blocos grandes, SETLISTS e
-   MINHAS MÚSICAS. Dentro de cada um, os blocos NOVO SETLIST / NOVA MÚSICA e CARREGAR SETLIST /
-   CARREGAR MÚSICA (de um arquivo, que abre o resumo do BACKUP pra você escolher como juntar), e
-   embaixo a lista do que já existe. USAR NO PALCO (dentro de um setlist) põe esse na tela.
-Campos e itens:
+  Descrição: Detalhes da música (artista, BPM, etiquetas, tom no palco e anotações), Escolher os
+             sons, Duplicar, Salvar em arquivo, Tirar deste setlist (ela continua em Minhas músicas)
+             e Apagar música, que diz em quais setlists ela está e pede um segundo toque.
 - Tudo grava sozinho (regra)
-  Descrição: Não existe botão de salvar: cada mudança fica guardada na hora. O DESFAZER (a seta
-             curva) do cabeçalho volta as mudanças feitas desde que o editor abriu — inclusive
-             apagar uma música ou um setlist.
+  Descrição: Não existe botão de salvar. O Desfazer, na barra de baixo, volta as últimas mudanças da
+             música.
+
+7.19. A lista do show, setlists e minhas músicas
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+Objetivo: O setlist é a lista do que acontece no show: as músicas e as notas, na ordem. É a primeira
+          tela que abre, em pé e sem precisar da controladora.
+Como fazer:
+1. Na tela PRESET, toque em SETLIST. No palco, EDITAR SETLIST (na barra de cima) abre a mesma lista.
+2. + Música põe uma música nova; Nota põe um lembrete entre uma música e outra.
+3. Arraste pelos pontinhos à direita para mudar a ordem. Toque numa música para abrir a página dela.
+4. Toque no nome do setlist, no alto, para trocar de setlist ou criar outro.
+5. Na hora do show, Palco abre a tela do setlist.
+Campos e itens:
+- A nota (lembrete no show)
+  Descrição: “Afinar em Ré”, “falar com o público”, “trocar de guitarra”: a nota ocupa um lugar na
+             lista, como uma música. No palco ela aparece em letra grande, e a PRÓXIMA MÚSICA do pé
+             para nela.
+- Celular ou tela grande (arranjo)
+  Descrição: No celular, a lista e a música são telas separadas; a seta ‹ volta. No tablet deitado e
+             no computador, a lista fica à esquerda e a música aberta à direita.
 - O menu ⋯ do setlist (opções)
-  Descrição: DUPLICAR, EXPORTAR (um arquivo com o setlist e as músicas dele), COMPARTILHAR COMO
-             TEXTO (a lista com o tom de cada música, para mandar para a banda) e APAGAR SETLIST —
-             as músicas continuam em MINHAS MÚSICAS.
-- MINHAS MÚSICAS (aba)
-  Descrição: Todas as músicas em ordem alfabética, com busca por nome, artista, tom ou tag e o
-             FILTRO (as que não estão em nenhum setlist, ou uma tag). O ⋯ de cada uma duplica ou
-             apaga; apagar avisa em quais setlists ela está.
-- O menu ⋯ do editor (backup e ajuda)
-  Descrição: No começo do editor (onde ficam as abas), o ⋯ abre o BACKUP (card adiante) e a AJUDA,
-             com as dicas do palco e os comandos do pé. ESC volta um nível e, no começo, fecha o
-             editor.
+  Descrição: Mudar o nome, Tirar músicas (elas continuam guardadas), Duplicar, Mandar a lista em
+             texto (com o tom de cada música, para a banda) e Salvar em arquivo. Embaixo, Minhas
+             músicas, Backup, Ajuda (as dicas do palco e os comandos do pé) e Apagar setlist, que
+             apaga só a lista: as músicas ficam.
+- Minhas músicas (no menu ⋯)
+  Descrição: Todas as músicas guardadas neste aparelho, em ordem alfabética, com busca por nome,
+             artista, tom ou etiqueta e o filtro Fora dos setlists. Cada música é guardada uma vez
+             só: a mesma pode estar em vários setlists, e o que muda nela muda em todos. O ⋯ de cada
+             uma abre só ela no palco, duplica ou apaga.
+- Abrir um arquivo (setlist ou música)
+  Descrição: Em Seus setlists (toque no nome do setlist) ou em Minhas músicas, Abrir arquivo recebe
+             o que outra pessoa mandou ou o que você fez no computador. O app mostra um resumo antes
+             de juntar.
+- Montar não mexe no pé (regra)
+  Descrição: Com a lista aberta, os footswitches da controladora continuam como sempre. Os comandos
+             de setlist só passam a valer quando você entra no palco.
 
 7.20. Controlar o setlist com o pé
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
@@ -1951,6 +1974,8 @@ Campos e itens:
   Descrição: PRÓXIMA PARTE e PARTE ANTERIOR andam dentro da música e param nas pontas. PRÓXIMA
              MÚSICA e MÚSICA ANTERIOR trocam de música e chamam a 1ª parte dela, na hora, sem
              esperar o app. Comando disparado no LIVE fica no LIVE.
+             Uma nota do setlist conta como uma música: o pé para nela, e o próximo toque segue
+             adiante.
 - PARTE 1 a PARTE 8 (comandos)
   Descrição: Chamam a parte com aquele número; numa música com menos partes, não fazem nada. Chamar
              a parte que já está tocando não reenvia o preset (só os disparos extras dela).
@@ -1977,8 +2002,8 @@ Campos e itens:
              tela mostra (os quadros de cifras, as linhas de acordes da folha e o tom do cabeçalho,
              que passa a dizer por exemplo “Tom G (+2)”). A música gravada não muda: é para a noite
              em que a banda toca em outro tom. Tocar no TOM abre a janela com VOLTAR AO ORIGINAL,
-             que desfaz. O mesmo ajuste está na ficha, em DETALHES › Tom no palco; ali também ficam
-             −½ e +½, que reescrevem a música de vez.
+             que desfaz. O mesmo ajuste está na página da música, em ⋯ › Detalhes da música › Tom no
+             palco. Para mudar os acordes de vez, use o − e o + do Tom, no alto da página da música.
 - Cartão Folha (tamanho da letra e da cifra)
   Descrição: Na categoria SETLIST das configurações do palco. Tamanho da letra e Tamanho da cifra
              vão de PP a GG e valem para as folhas com as cifras LIVRES. A letra já cresce até
@@ -2009,8 +2034,8 @@ Campos e itens:
 Objetivo: Suas músicas e setlists moram só no aparelho, então têm um backup próprio, separado do
           backup da controladora.
 Como fazer:
-1. No editor do setlist, volte ao começo (os blocos SETLISTS e MINHAS MÚSICAS) e toque em ⋯ ›
-   BACKUP. Nos aplicativos e no site ele também está em CONFIGURAÇÕES › BACKUP › SETLIST.
+1. Na lista do show, toque em ⋯ › Backup. Nos aplicativos e no app aberto pelo navegador ele também
+   está em CONFIGURAÇÕES › BACKUP › SETLIST.
 2. Toque em BACKUP COMPLETO e guarde o arquivo.
 3. Para voltar, ABRIR ARQUIVO: o app mostra um resumo (músicas e setlists novos, iguais e
    diferentes) antes de mexer em qualquer coisa. Escolha SOMAR AO QUE JÁ TENHO ou SUBSTITUIR TUDO e
@@ -2038,15 +2063,15 @@ Objetivo: O mesmo editor do setlist, no navegador: monte suas músicas e setlist
           grande e leve para o app por um arquivo — e o contrário também.
 Como fazer:
 1. Abra bfmidi.com.br/setlist em qualquer navegador (computador, tablet ou celular). Não precisa de
-   conta nem da controladora. Sem nada salvo, a página oferece CRIAR A PRIMEIRA MÚSICA (abre o mesmo
-   Editor da música do app) e VER UM EXEMPLO.
+   conta nem da controladora. Sem nada salvo, a página oferece Criar a primeira música, Abrir
+   arquivo do app, o Banco de músicas e Ver um exemplo.
 2. Para trazer o que já está no app: no app, CONFIGURAÇÕES › BACKUP › SETLIST › BACKUP COMPLETO; no
-   site, ABRIR ARQUIVO, confira o resumo e toque em RESTAURAR AGORA.
-3. Edite como no app: setlists, músicas, blocos, cifras e o MANDAR TAMBÉM. No computador a lista
-   fica à esquerda e a música aberta à direita.
-4. Para levar ao app: no site, BAIXAR (no celular, COMPARTILHAR); no app, CONFIGURAÇÕES › BACKUP ›
-   SETLIST › ABRIR ARQUIVO. No SOMAR AO QUE JÁ TENHO, fica a versão mais recente de cada música e de
-   cada setlist.
+   site, Abrir arquivo, confira o resumo e toque em Restaurar agora.
+3. Edite como no app: cole a cifra, ajuste as partes e escolha os sons na tela. No computador a
+   lista do show fica à esquerda e a música aberta à direita.
+4. Para levar ao app: no site, Baixar (no celular, Compartilhar); no app, CONFIGURAÇÕES › BACKUP ›
+   SETLIST › ABRIR ARQUIVO. Com SOMAR AO QUE JÁ TENHO, fica a versão mais recente de cada música e
+   de cada setlist.
 Campos e itens:
 - Fica neste navegador (armazenamento)
   Descrição: O que você edita no site fica só no navegador em que editou: outro navegador, outro
@@ -2061,12 +2086,17 @@ Campos e itens:
 - Nomes dos presets (seletor de preset)
   Descrição: Sem a controladora, o seletor de preset mostra os nomes que vieram no arquivo do app.
              Um backup da controladora (o de CONFIGURAÇÕES › BACKUP › COMPLETO) também serve: ao
-             abri-lo, o site oferece USAR OS NOMES DOS PRESETS. O preset de cada parte é só a
+             abri-lo, o site oferece Usar os nomes dos presets. O preset de cada parte é só a
              posição (B3): ele chama o B3 da controladora em que o setlist for tocado.
 - A sua controladora (ajuste)
   Descrição: O arquivo do app diz quantos presets o pé alcança em cada banco e se a placa tem USB
              host (para o MANDAR TAMBÉM pelo Bluetooth do host); o site se acerta sozinho ao
-             abri-lo. Para mudar à mão, toque em COMO LEVAR PARA O APP.
+             abri-lo. Para mudar à mão, toque em Como levar para o app.
+- Banco de músicas (só no site)
+  Descrição: Músicas já montadas por outros músicos, com partes e acordes: abra uma, veja e pegue
+             para editar como quiser. Quem quiser pode mandar uma sua, em ⋯ › Enviar ao banco de
+             músicas: ela passa por aprovação antes de aparecer. Os sons (presets) e as mensagens
+             para outros aparelhos não vão junto.
 
 ========================================================================================
 
@@ -2953,10 +2983,11 @@ Campos e itens:
              Desligado, nada é gravado até você tocar em salvar — e sair do preset descarta a
              alteração.
 - TELA ESTENDIDA (aba GERAL)
-  Descrição: Nos aplicativos e no site. ABRIR EM: PERGUNTAR AO ABRIR (o padrão: a cada abertura você
-             escolhe PALCO ou SETLIST), PALCO BFMIDI, PALCO ESPECIAL, SETLIST ou O ÚLTIMO USADO.
-             INICIAR TELA ESTENDIDA AUTOMATICAMENTE: ligado, o app já abre na Tela Estendida; para
-             voltar ao editor, é só sair do palco.
+  Descrição: Nos aplicativos e no site. INICIAR TELA ESTENDIDA AUTOMATICAMENTE: ligado, o app já
+             abre no palco; para voltar ao editor, é só sair dele. ABRIR EM diz em qual tela:
+             PERGUNTAR AO ABRIR (o padrão), PALCO BFMIDI, PALCO ESPECIAL, SETLIST ou O ÚLTIMO USADO.
+             Os botões MODO PALCO e SETLIST da tela PRESET abrem direto, sem perguntar. O MODO PALCO
+             segue daqui só o PALCO ESPECIAL e O ÚLTIMO USADO.
 - TEMA (aba APARÊNCIA)
   Descrição: CLARO ou ESCURO.
 - IDIOMA DA INTERFACE (aba APARÊNCIA)

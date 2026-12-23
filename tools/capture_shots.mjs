@@ -54,6 +54,7 @@ const arg = (name, def) => {
   return i >= 0 && argv[i + 1] ? argv[i + 1] : def;
 };
 const EDITOR = path.resolve(arg('--editor', path.join(REPO, 'data')));
+const SITE = path.resolve(arg('--site', path.join(REPO, 'Site')));
 const THEMES = (() => {
   const t = arg('--theme', 'dark');
   return t === 'both' ? ['dark', 'light'] : [t === 'light' ? 'light' : 'dark'];
@@ -79,7 +80,7 @@ const CHROME_CANDIDATES = [
 const MIME = {
   '.html': 'text/html; charset=utf-8', '.js': 'text/javascript; charset=utf-8',
   '.css': 'text/css; charset=utf-8', '.json': 'application/json',
-  '.jpg': 'image/jpeg', '.jpeg': 'image/jpeg', '.png': 'image/png',
+  '.jpg': 'image/jpeg', '.jpeg': 'image/jpeg', '.png': 'image/png', '.webp': 'image/webp',
   '.svg': 'image/svg+xml', '.txt': 'text/plain; charset=utf-8',
   '.webmanifest': 'application/manifest+json',
 };
@@ -105,7 +106,14 @@ function serveEditor() {
       }
       fs.createReadStream(f).pipe(res); return;
     }
-    const base = url.startsWith('/stage_bg/') || url.startsWith('/stage_fonts/') || url.startsWith('/stage_real/') ? path.join(REPO, 'production') : EDITOR;
+    // o editor do setlist do SITE (vitrine), pro print dele; --site aponta outra pasta
+    if (url.startsWith('/__site/')) {
+      const f = path.join(SITE, url.slice(8));
+      if (!f.startsWith(SITE) || !fs.existsSync(f) || !fs.statSync(f).isFile()) { res.writeHead(404).end(); return; }
+      res.writeHead(200, { 'content-type': MIME[path.extname(f)] || 'application/octet-stream', 'cache-control': 'no-store' });
+      fs.createReadStream(f).pipe(res); return;
+    }
+    const base = url.startsWith('/stage_bg/') || url.startsWith('/stage_fonts/') || url.startsWith('/stage_tex/') || url.startsWith('/stage_real/') ? path.join(REPO, 'production') : EDITOR;
     const file = path.join(base, url === '/' ? 'index.html' : url);
     if (!file.startsWith(base)) { res.writeHead(404).end(); return; }
     const type = MIME[path.extname(file)] || 'application/octet-stream';
@@ -340,6 +348,7 @@ async function main() {
   //   opts.tall   — estica a janela até caber a página (configurações longas)
   //   opts.children — usa a união dos FILHOS do seletor (coluna de conteúdo)
   //   opts.kind   — 'phone' | 'landscape' (moldura de aparelho no manual)
+  //   opts.still  — não estica a janela na foto (tela que se refaz ao mudar de tamanho)
   //   opts.padB   — respiro só embaixo (o resto usa opts.pad)
   const shoot = async (id, sel, opts = {}) => {
     if (ONLY.length && !ONLY.includes(id)) return;
@@ -382,7 +391,7 @@ async function main() {
     }
     const hot = HOTS[id] ? await H(`hot(${JSON.stringify(clip)}, ${JSON.stringify(HOTS[id])})`) : {};
     const shot = await cdp.send('Page.captureScreenshot', {
-      format: 'webp', quality: QUALITY, captureBeyondViewport: true,
+      format: 'webp', quality: QUALITY, captureBeyondViewport: !opts.still,
       clip: { x: clip.x, y: clip.y, width: clip.w, height: clip.h, scale: 1 },
     });
     const file = id + (theme === 'light' ? '.light' : '') + '.webp';
@@ -596,8 +605,9 @@ const goPreset = async ({ H, sleep }) => {
 };
 
 // Setlist de exemplo do MODO SETLIST (músicas e banda fictícias), do jeito
-// que o assistente NOVA MÚSICA monta: partes em CIFRAS, com o tom, e uma
-// música em NOTAS PESSOAIS. O `target` de cada parte é o preset plano da
+// que a página da música monta: a letra com os acordes em cima, o refrão que
+// volta como a MESMA parte (same), só acordes na intro e no solo, uma música em
+// anotações e uma NOTA entre as músicas. O `target` de cada parte é o preset plano da
 // controladora (letra*6 + preset: 0 = A1). tipsSeen: as dicas da primeira vez
 // não cobrem a tela no print.
 const SL_SEED = (() => {
@@ -606,19 +616,23 @@ const SL_SEED = (() => {
     mode: 'chords', chords: [], extras: [], ...extra });
   const N = (id, type, target, notes) => P(id, type, target, { mode: 'notes', notes });
   const BT = [{ t: 'pc', ch: 16, n: 4, v: 0, o: 'bt' }];
-  const CHORUS = ['Em', 'C', 'G', 'D', 'Em', 'C', 'Am', 'B7'];
+  const S = (id, type, target, sheet, extra = {}) => P(id, type, target, { mode: 'sheet', sheet, ...extra });
+  const VERSE = 'Em               C\nA cidade dorme, a luz ficou pra trás\nG              D\nLevo no bolso o que a gente faz';
+  const CHORUS = 'Em            C\nQuando a noite cai na estrada\nG               D\nEu canto pra não me perder\nEm            C\nCada curva é uma chegada\nAm            B7\nCada passo leva a você';
   const songs = [
     { id: 'mnso1', name: 'Noite de Estrada', artist: 'Banda Aurora', key: 'Em', bpm: 120, tags: ['abertura'],
       notes: 'Afinação padrão. Começa sozinho no dedilhado.', notesMode: 'notes', chords: [], updated: now,
       parts: [
         P('mnp11', 'intro', 0, { chords: ['Em', 'C', 'G', 'D'] }),
-        P('mnp12', 'verse', 1, { chords: ['Em', 'C', 'G', 'D'], reps: 2 }),
+        S('mnp12', 'verse', 1, VERSE),
         P('mnp13', 'prechorus', 2, { chords: ['Am', 'C', 'D'] }),
-        P('mnp14', 'chorus', 3, { chords: CHORUS, extras: BT, lyric: 'Quando a noite cai na estrada' }),
+        S('mnp14', 'chorus', 3, CHORUS, { extras: BT }),
         P('mnp15', 'solo', 4, { chords: ['Em', 'D', 'C', 'B7'] }),
-        P('mnp16', 'chorus', 3, { chords: CHORUS, extras: BT }),
+        S('mnp16', 'chorus', 3, CHORUS, { extras: BT, same: 'mnp14' }),
         P('mnp17', 'outro', 0, { chords: ['Em', 'C', 'Em'] }),
       ] },
+    { id: 'mnso4', note: 1, name: 'Apresentar a banda', artist: '', key: '', bpm: 0, tags: [], notes: '', notesMode: 'notes', chords: [], updated: now,
+      parts: [P('mnp41', 'custom', -1, { mode: 'notes', notes: 'Apresentar a banda' })] },
     { id: 'mnso2', name: 'Céu de Vidro', artist: 'Banda Aurora', key: 'A', bpm: 96, tags: [],
       notes: '', notesMode: 'notes', chords: [], updated: now,
       parts: [
@@ -734,7 +748,7 @@ const STEPS = [
       }
       // devolve o SW1 ao STOMP (o resto das etapas usa o preset assim)
       await c.H(`click('.bf-sw-mode-field')`); await c.H(`wait('.bf-sw-mode-modal', 5000)`);
-      await c.H(`click('.bf-sw-mode', 'STOMP', true)`); await c.sleep(900);
+      await c.H(`click('.bf-sw-mode[data-mode="fx1"]')`); await c.sleep(900);
       // VALORES CUSTOM (disco ao lado do CANAL)
       if (!ONLY.length || ONLY.includes('sw-custom')) {
         const ok = await c.ev(`(function(){ var b=[...document.querySelectorAll('.bf-sw-card button')].find(function(x){
@@ -861,91 +875,99 @@ const STEPS = [
       await c.key('Escape'); await c.sleep(500);
       await c.key('Escape'); await c.sleep(500);
     } },
-  // MODO SETLIST (19/out/2026; editor guiado desde 20/out/2026, ver
-  // PLANO_SETLIST_GUIADO.md): a 3ª tela do palco, só no build dos apps (use
-  // --editor, ver o topo). As músicas moram no IndexedDB do app
-  // ('bfmidi-setlist'), então a etapa SEMEIA um setlist de exemplo antes de
-  // abrir. Prints: a tela; a FICHA da música (EDITAR); a TELA DA PARTE; a
-  // tela do setlist no editor (inteira, com o palco ao lado); o BACKUP (menu
-  // ⋯ do editor); a categoria SETLIST das configurações do palco; e o
-  // assistente NOVA MÚSICA — por último, porque ele cria uma música.
-  { name: 'MODO SETLIST', ids: ['stage-sl', 'stage-sl-editor', 'stage-sl-parte', 'stage-sl-lista', 'stage-sl-backup', 'stage-set-sl', 'stage-sl-nova'],
+  // MODO SETLIST (editor "montar o show" desde 22/dez/2026): só no build dos
+  // apps (use --editor, ver o topo). As músicas moram no IndexedDB do app
+  // ('bfmidi-setlist'), então a etapa SEMEIA um show de exemplo antes de abrir.
+  // O botão SETLIST abre a LISTA; o Palco entra na tela do setlist. A música
+  // colada fica por ÚLTIMO, porque ela cria uma música.
+  { name: 'MODO SETLIST', ids: ['stage-sl-lista', 'stage-sl-editor', 'stage-sl-menu', 'stage-sl-sons', 'stage-sl-parte', 'stage-sl-backup', 'stage-sl', 'stage-set-sl', 'stage-sl-nova'],
     async run(c) {
+      const SONG = '.bf-sl-pane.is-song', LIST = '.bf-sl-pane.is-list';
       await c.scenario('default');
       await c.open('desk');
       await seedSetlist(c);
       await c.open('desk');
       await c.H(`wait('.bf-np-shortcut.is-accent', 12000)`); await c.sleep(600);
-      // O atalho SETLIST do PRINCIPAL saiu em 21/out/2026 (só o MODO PALCO
-      // fica lá): o palco abre pelo MODO PALCO já na tela do setlist, pela
-      // preferência ABRIR EM = SETLIST — só nesta abertura, porque o open()
-      // devolve 'p1' na página seguinte.
-      await c.ev(`(function(){ try { var sd = JSON.parse(localStorage.getItem('bfmidi_stage_v2') || 'null') || { v: 2 }; sd.open = 'sl'; localStorage.setItem('bfmidi_stage_v2', JSON.stringify(sd)); } catch(e){} return 1; })()`);
-      if (!await c.H(`click('.bf-np-shortcut.is-accent')`)) { console.log('  ! atalho MODO PALCO ausente (use --editor com o build dos apps)'); return; }
-      if (!await c.H(`wait('.bf-sl-screen .bf-sl-part', 8000)`)) { console.log('  ! tela do setlist sem partes (a semente nao entrou?)'); await c.key('Escape'); return; }
-      await c.sleep(1200);
-      // chama o REFRÃO 1 (cifras na área de anotações) e espera o mapa chegar
-      // na controladora simulada; a barra de cima fica escondida (o selo e o
-      // EDITAR SETLIST moram nela — o marcador aponta a alcinha)
-      await c.tap('.bf-sl-part:nth-child(4)'); await c.sleep(4800);
-      await c.shoot('stage-sl', '.bf-stage');
-      // voltar um nível no editor (a seta do cabeçalho só existe fora do 1º nível)
-      const back = async () => { const ok = await c.H(`click('.bf-sl-dock-head > .bf-sl-x:first-child')`); await c.sleep(600); return ok; };
-      // abre a barra de cima só se ela estiver escondida (a alcinha ALTERNA:
-      // depois de fechar as configurações a barra ainda está aberta)
-      const showBar = async () => {
-        if (!await c.ev(`!!document.querySelector('.bf-stage-top.is-open')`)) { await c.H(`click('.bf-stage-handle')`); await c.sleep(600); }
+      const abre = async () => {
+        if (!await c.H(`click('.bf-np-shortcut[data-shortcut="setlist"]')`)) { console.log('  ! atalho SETLIST ausente (use --editor com o build dos apps)'); return false; }
+        const ok = await c.H(`wait('.bf-sl-e-li .bf-sl-e-lib', 8000)`); await c.sleep(900);
+        if (!ok) console.log('  ! lista do show vazia (a semente nao entrou?)');
+        return ok;
       };
-      // EDITAR (cabeçalho da música) abre o EDITOR DA MÚSICA na parte da tela (o
-      // REFRÃO 1); MÚSICA leva à FICHA; ESC volta um nível de cada vez.
-      const setl = async (sel, id, cut) => {
-        if (await c.H(`wait('${sel}', 5000)`)) { await c.sleep(700); await c.shoot(id, cut, cut ? { padB: 24 } : { full: true }); return true; }
-        console.log('  ! ' + id + ': nao abriu ' + sel); return false;
-      };
-      if (await c.H(`clickIn('.bf-sl-head-acts', '.bf-sl-chip', 'EDITAR')`)) {
-        await c.sleep(700);
-        await setl('.bf-sl-studio', 'stage-sl-parte', null);
-        await c.H(`click('.bf-sl-st-songbtn')`);
-        await setl('.bf-sl-dock .bf-sl-sec.is-sheet', 'stage-sl-editor', ['.bf-sl-dock-head', '.bf-sl-dock .bf-sl-sec.is-sheet']);
-        await c.key('Escape'); await c.sleep(500);
-        await setl('.bf-sl-dock .bf-sl-sec.is-setlist', 'stage-sl-lista', null);
-        // BACKUP: no menu ⋯ do 1º nível do editor
-        await c.key('Escape'); await c.sleep(600);
-        if (await c.H(`click('.bf-sl-dock-head .is-more')`) && await c.H(`wait('.bf-sl-menu', 3000)`)) {
-          await c.sleep(300); await c.H(`click('.bf-sl-menu-it', 'BACKUP')`);
-          await setl('.bf-sl-dock .bf-sl-bk', 'stage-sl-backup', ['.bf-sl-dock-head', '.bf-sl-dock .bf-sl-bk']);
-        } else console.log('  ! menu ⋯ do editor ausente');
-        for (let k = 0; k < 5 && await c.ev(`!!document.querySelector('.bf-sl-dock, .bf-sl-studio')`); k++) { await c.key('Escape'); await c.sleep(500); }
-      } else console.log('  ! EDITAR ausente no cabeçalho da musica');
-      // configurações do palco, categoria SETLIST (a 6ª do trilho)
-      await showBar();
-      if (await c.H(`click('.bf-stage-top button[aria-haspopup="dialog"]')`)) {
-        await c.H(`wait('.bf-stage-sheet', 4000)`); await c.sleep(700);
-        await c.H(`click('.bf-stage-rail [data-cat="sl"]')`); await c.sleep(1200);
-        await c.shoot('stage-set-sl', '.bf-stage');
-        await c.key('Escape'); await c.sleep(500);
-      }
-      // NOVA MÚSICA (☰ › CRIAR MÚSICA): abre direto no Editor da música, com um
-      // bloco vazio. O print mostra o nome, o tom e o primeiro VERSO escritos.
-      // Fica por ÚLTIMO: cria uma música no banco do navegador da captura.
-      if ((!ONLY.length || ONLY.includes('stage-sl-nova')) && await c.H(`click('.bf-sl-qm-b')`)) {
-        await c.sleep(400); await c.H(`click('.bf-sl-qm-list button', 'CRIAR MÚSICA')`);
-        if (await c.H(`wait('.bf-sl-studio .bf-sl-st-name', 5000)`)) {
+      const fecha = async () => { for (let k = 0; k < 8 && await c.ev(`!!document.querySelector('.bf-sl-dock, .bf-sl-studio, .bf-stage')`); k++) { await c.key('Escape'); await c.sleep(450); } };
+      const espera = async (sel, id) => { const ok = await c.H(`wait('${sel}', 5000)`); await c.sleep(700); if (!ok) console.log('  ! ' + id + ': nao abriu ' + sel); return ok; };
+      const menu = async (pane, txt) => { await c.H(`click('${pane} .bf-sl-e-topr button[aria-haspopup]')`); await c.sleep(500); const ok = await c.H(`click('.bf-sl-menu-it', '${txt}')`); await c.sleep(600); return ok; };
+      if (!await abre()) return;
+      // a lista do show com a 1ª música aberta ao lado
+      await c.H(`click('.bf-sl-e-li:nth-child(1) .bf-sl-e-lib')`);
+      if (await espera(SONG + ' .bf-sl-e-part', 'stage-sl-lista')) {
+        await c.shoot('stage-sl-lista', null, { full: true, still: true });
+        // a página da música com os acordes abertos: Acorde + uma sílaba
+        if (await c.H(`click('${SONG} .bf-sl-e-tools button', 'Acorde')`)) {
           await c.sleep(600);
-          await c.ev(`(function(){ var e=document.querySelector('.bf-sl-st-name'); e.focus(); e.select(); return 1; })()`);
-          await c.cdp.send('Input.insertText', { text: 'Luz da Manhã' }); await c.sleep(300);
-          await c.ev(`(function(){ document.activeElement.blur(); return 1; })()`); await c.sleep(500);
-          await c.H(`click('.bf-sl-st-key')`); await c.sleep(600); await c.H(`click('.bf-sl-key', 'G')`); await c.sleep(400); await c.H(`click('.bf-sl-pp .bf-sl-btn.is-primary, .bf-sl-btn.is-primary', 'PRONTO')`); await c.sleep(700);
-          await c.H(`click('.bf-sl-st-seg [role=radio]', 'TEXTO')`); await c.sleep(500);
-          await c.ev(`(function(){ var e=document.getElementById('bf-sl-st-text'); if(e) e.focus(); return !!e; })()`);
-          await c.cdp.send('Input.insertText', { text: 'G              D\nAbre a janela, deixa o sol entrar\nEm             C\nTem um dia novo querendo começar' });
+          await c.tap(SONG + ' .bf-sl-e-part:nth-child(2) .bf-sl-e-ly [data-w], ' + SONG + ' .bf-sl-e-part:nth-child(2) .bf-sl-e-ly span');
           await c.sleep(700);
-          await c.H(`click('.bf-sl-st-seg [role=radio]', 'LINHAS')`); await c.sleep(900);
-          await c.shoot('stage-sl-nova', null, { full: true });
-        } else console.log('  ! Editor da musica (nova) nao abriu');
-        for (let k = 0; k < 5 && await c.ev(`!!document.querySelector('.bf-sl-dock, .bf-sl-studio')`); k++) { await c.key('Escape'); await c.sleep(500); }
+        }
+        await c.shoot('stage-sl-editor', SONG, { still: true });
+        await c.H(`click('${SONG} .bf-sl-e-tools button', 'Acorde')`); await c.sleep(400);
+        // o nome da parte: tudo o que se faz com ela
+        await c.H(`click('${SONG} .bf-sl-e-part:nth-child(4) .bf-sl-e-pn')`);
+        if (await espera('.bf-sl-e-rise', 'stage-sl-menu')) {
+          await c.shoot('stage-sl-menu', '.bf-sl-e-rise', { still: true });
+          await c.H(`click('.bf-sl-e-rise button', 'Mais opções')`);
+          if (await espera('.bf-sl-studio', 'stage-sl-parte')) { await c.shoot('stage-sl-parte', null, { full: true, still: true }); await c.key('Escape'); await c.sleep(600); }
+        }
+        // PISE NO SOM
+        if (await menu(SONG, 'Escolher os sons') && await espera('.bf-sl-e-body.is-sounds', 'stage-sl-sons')) {
+          await c.H(`click('.bf-sl-e-steps li:nth-child(4) button')`); await c.sleep(600);
+          await c.shoot('stage-sl-sons', SONG, { still: true });
+          await c.key('Escape'); await c.sleep(500);
+        }
       }
-      await c.key('Escape'); await c.sleep(500);
+      if (await menu(LIST, 'Backup') && await espera(LIST + ' .bf-sl-bk', 'stage-sl-backup')) {
+        await c.shoot('stage-sl-backup', LIST, { still: true });
+        await c.H(`click('${LIST} .bf-sl-e-top button')`); await c.sleep(600);
+      }
+      // o PALCO: chama o REFRÃO 1 e espera o mapa chegar na controladora
+      // simulada; a barra de cima fica escondida (o selo e o EDITAR SETLIST
+      // moram nela — o marcador aponta a alcinha)
+      if (await c.H(`wait('${LIST} .bf-sl-e-b.is-stage', 4000)`) && await c.H(`click('${LIST} .bf-sl-e-b.is-stage')`) && await espera('.bf-sl-screen .bf-sl-part', 'stage-sl')) {
+        await c.sleep(1200);
+        await c.tap('.bf-sl-part:nth-child(4)'); await c.sleep(4800);
+        await c.shoot('stage-sl', '.bf-stage');
+        // configurações do palco, categoria SETLIST. A alcinha ALTERNA a barra
+        if (!await c.ev(`!!document.querySelector('.bf-stage-top.is-open')`)) { await c.H(`click('.bf-stage-handle')`); await c.sleep(600); }
+        if (await c.H(`click('.bf-stage-top button[aria-haspopup="dialog"]')`)) {
+          await c.H(`wait('.bf-stage-sheet', 4000)`); await c.sleep(700);
+          await c.H(`click('.bf-stage-rail [data-cat="sl"]')`); await c.sleep(1200);
+          await c.shoot('stage-set-sl', '.bf-stage');
+          await c.key('Escape'); await c.sleep(500);
+        }
+      }
+      await fecha();
+      // COLAR A CIFRA (letra fictícia): o app separa as partes e acha o tom
+      if ((!ONLY.length || ONLY.includes('stage-sl-nova')) && await abre()) {
+        await c.H(`click('${LIST} .bf-sl-e-foot button', 'Música')`);
+        if (await espera('.bf-sl-e-paste textarea, .bf-sl-pane textarea', 'stage-sl-nova')) {
+          await c.ev(`(function(){ document.querySelector('.bf-sl-pane.is-song textarea, .bf-sl-pane textarea').focus(); return 1; })()`);
+          await c.cdp.send('Input.insertText', { text: 'Luz da Manhã\nTom: G\n\n[Intro] G  D  Em  C\n\n[Verso]\nG              D\nAbre a janela, deixa o sol entrar\nEm             C\nTem um dia novo querendo começar\n\n[Refrão]\nG            D\nLuz da manhã, vem me chamar\nEm           C\nQue eu tenho muito pra cantar\n\n[Verso]\nG              D\nPega o violão, vem me acompanhar\nEm             C\nQue a rua inteira vai querer dançar\n\n[Refrão]\nG            D\nLuz da manhã, vem me chamar\nEm           C\nQue eu tenho muito pra cantar' });
+          await c.sleep(900);
+          if (await espera('.bf-sl-e-news', 'stage-sl-nova')) await c.shoot('stage-sl-nova', SONG, { still: true });
+        }
+        await fecha();
+      }
+    } },
+  // O EDITOR DO SETLIST NO SITE (Site/setlist/, gerada por
+  // webApp/build_setlist_site.mjs), com o exemplo da própria página.
+  { name: 'SETLIST · SITE', ids: ['site-setlist'],
+    async run(c) {
+      await c.setVP('desk');
+      if (theme_isLight(c)) return;   // a página do site só tem um tema
+      await c.cdp.send('Page.navigate', { url: 'http://127.0.0.1:' + PORT + '/__site/setlist/index.html' }); await c.sleep(2500);
+      await c.ev(PAGE_HELPERS);
+      if (await c.ev(`(function(){ var b=[...document.querySelectorAll('button')].find((x)=>/ver um exemplo/i.test(x.textContent)); if(b) b.click(); return !!b; })()`)) await c.sleep(1200);
+      await c.ev(`(function(){ var b=document.querySelector('.bf-sl-e-li:nth-child(1) .bf-sl-e-lib'); if(b) b.click(); return 1; })()`); await c.sleep(900);
+      await c.shoot('site-setlist', null, { full: true });
     } },
   // Os comandos de setlist na CHAMADA DE PRESETS (CONFIGURAÇÕES › BANCOS):
   // a lista de ações de uma célula aberta, com o grupo SETLIST no fim.

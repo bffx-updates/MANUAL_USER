@@ -77,8 +77,7 @@ const MN_SHOTS = {
     0.4375,
     0.0889
    ]
-  },
-  "light": "img/shots/preset-tela.light.webp"
+  }
  },
  "preset-console": {
   "img": "img/shots/preset-console.webp",
@@ -121,40 +120,39 @@ const MN_SHOTS = {
  "preset-principal": {
   "img": "img/shots/preset-principal.webp",
   "w": 404,
-  "h": 466,
+  "h": 476,
   "hot": {
    ".bf-studio-np-pill-l.is-pc": [
     0.0446,
-    0.3069,
+    0.3004,
     0.1238,
-    0.0944
+    0.0924
    ],
    ".bf-np-sendsto": [
     0.0421,
-    0.4249,
+    0.416,
     0.9158,
-    0.0775
+    0.0759
    ],
    ".bf-studio-np-extras-btn": [
     0.75,
-    0.3047,
+    0.2983,
     0.2079,
-    0.0987
+    0.0966
    ],
    ".bf-np-shortcut.is-accent": [
     0.0668,
-    0.5754,
-    0.8663,
-    0.2403
+    0.5633,
+    0.4233,
+    0.2563
    ],
    ".bf-np-shortcut.is-device": [
     0.0668,
-    0.8329,
+    0.8364,
     0.4233,
-    0.103
+    0.1008
    ]
-  },
-  "light": "img/shots/preset-principal.light.webp"
+  }
  },
  "preset-display": {
   "img": "img/shots/preset-display.webp",
@@ -432,22 +430,21 @@ const MN_SHOTS = {
  "preset-atalhos": {
   "img": "img/shots/preset-atalhos.webp",
   "w": 386,
-  "h": 204,
+  "h": 214,
   "hot": {
    ".bf-np-shortcut.is-gp5": [
     0.0466,
-    0.6771,
+    0.6922,
     0.443,
-    0.2353
+    0.2243
    ],
    ".bf-np-shortcut.is-tonex": [
     0.5104,
-    0.6771,
+    0.6922,
     0.443,
-    0.2353
+    0.2243
    ]
-  },
-  "light": "img/shots/preset-atalhos.light.webp"
+  }
  },
  "deved-gp5": {
   "img": "img/shots/deved-gp5.webp",
@@ -698,8 +695,7 @@ const MN_SHOTS = {
     0.0719,
     0.0289
    ]
-  },
-  "light": "img/shots/stage-sl.light.webp"
+  }
  },
  "stage-set-sl": {
   "img": "img/shots/stage-set-sl.webp",
@@ -716,11 +712,11 @@ const MN_SHOTS = {
     0.7305,
     0.1171,
     0.2586,
-    0.4797
+    0.4644
    ],
    "[data-k=\"#slCur\"]": [
     0.7305,
-    0.6124,
+    0.597,
     0.2586,
     0.4274
    ],
@@ -730,8 +726,7 @@ const MN_SHOTS = {
     0.612,
     0.6095
    ]
-  },
-  "light": "img/shots/stage-set-sl.light.webp"
+  }
  },
  "stage-sl-pe": {
   "img": "img/shots/stage-sl-pe.webp",
@@ -1254,13 +1249,13 @@ const MN_SHOTS = {
     0.0094,
     0.1333,
     0.3687,
-    0.2911
+    0.2356
    ],
-   ".bf-sl-st-modebody": [
+   ".bf-sl-st-card.is-text": [
     0.0094,
-    0.4356,
+    0.38,
     0.3687,
-    0.4889
+    0.5444
    ],
    ".bf-sl-st-area": [
     0.389,
@@ -1277,178 +1272,185 @@ const MN_SHOTS = {
    ".bf-sl-disc": [
     0.0094,
     0.9356,
-    0.3333,
+    0.3175,
     0.0533
    ]
-  },
-  "light": "img/shots/stage-sl-parte.light.webp"
+  }
  },
  "stage-sl-editor": {
   "img": "img/shots/stage-sl-editor.webp",
-  "w": 580,
-  "h": 899,
+  "w": 788,
+  "h": 900,
   "hot": {
-   ".bf-sl-sh-ttl": [
-    0.0241,
-    0.0834,
-    0.8759,
-    0.0571
+   ".bf-sl-e-name": [
+    0.082,
+    0.0711,
+    0.8376,
+    0.0476
    ],
-   ".bf-sl-sh-mode .bf-sl-seg": [
-    0.0241,
-    0.1752,
-    0.9517,
-    0.0601
+   ".bf-sl-e-facts .bf-sl-e-fact": [
+    0.082,
+    0.1209,
+    0.1293,
+    0.0444
    ],
-   ".bf-sl-blk-main": [
-    0.0241,
-    0.302,
-    0.9517,
-    0.069
+   ".bf-sl-e-part:nth-child(2) .bf-sl-e-pn": [
+    0.082,
+    0.3053,
+    0.6846,
+    0.0489
    ],
-   ".bf-sl-blk-pre": [
-    0.8414,
-    0.3226,
-    0.069,
-    0.0278
+   ".bf-sl-e-part:nth-child(2) .bf-sl-e-snd": [
+    0.7793,
+    0.3076,
+    0.1403,
+    0.0444
    ],
-   ".bf-sl-sh-sub .bf-sl-btn": [
-    0.8081,
-    0.2508,
-    0.1677,
-    0.0378
+   ".bf-sl-e-band .bf-sl-e-bandc": [
+    0.082,
+    0.7501,
+    0.8376,
+    0.161
    ],
-   ".bf-sl-sh-addbtn": [
-    0.0241,
-    0.8618,
-    0.1466,
-    0.0445
+   ".bf-sl-e-tools": [
+    0.082,
+    0.9244,
+    0.8376,
+    0.0667
    ],
-   ".bf-sl-disc": [
-    0.0241,
-    0.9197,
-    0.9517,
-    0.0534
+   ".bf-sl-pane.is-song .bf-sl-e-topr .bf-sl-e-ib": [
+    0.9264,
+    0.0111,
+    0.0558,
+    0.0489
    ]
-  },
-  "light": "img/shots/stage-sl-editor.light.webp"
+  }
  },
  "stage-sl-lista": {
   "img": "img/shots/stage-sl-lista.webp",
   "w": 1280,
   "h": 900,
   "hot": {
-   ".bf-sl-sh-head .bf-sl-sh-ttl": [
-    0.5578,
-    0.0833,
-    0.3969,
-    0.057
+   ".bf-sl-e-pick": [
+    0.0547,
+    0.0111,
+    0.1374,
+    0.0333
    ],
-   ".bf-sl-rows.is-songs .bf-sl-row-main": [
-    0.5859,
-    0.1559,
-    0.3234,
-    0.052
+   ".bf-sl-pane.is-list .bf-sl-e-li:nth-child(1) .bf-sl-e-lib": [
+    0.0117,
+    0.0799,
+    0.3252,
+    0.0844
    ],
-   ".bf-sl-rows.is-songs .bf-sl-grip": [
-    0.9141,
-    0.1574,
+   ".bf-sl-pane.is-list .bf-sl-e-li:nth-child(2) .bf-sl-e-lib": [
+    0.0117,
+    0.1643,
+    0.3252,
+    0.0844
+   ],
+   ".bf-sl-pane.is-list .bf-sl-e-li:nth-child(1) .bf-sl-e-grip": [
+    0.337,
+    0.0799,
+    0.0359,
+    0.0844
+   ],
+   ".bf-sl-pane.is-list .bf-sl-e-foot": [
+    0,
+    0.9133,
+    0.3846,
+    0.0867
+   ],
+   ".bf-sl-pane.is-list .bf-sl-e-topr .bf-sl-e-ib": [
+    0.3393,
+    0.0127,
     0.0344,
     0.0489
    ],
-   ".bf-sl-rows.is-songs .bf-sl-rx": [
-    0.9531,
-    0.1597,
-    0.0313,
-    0.0444
-   ],
-   ".bf-sl-addsong": [
-    0.5578,
-    0.3585,
-    0.4313,
-    0.0533
-   ],
-   ".bf-sl-sh-head .bf-sl-more": [
-    0.9594,
-    0.0833,
-    0.0297,
-    0.0422
-   ],
-   ".bf-sl-dock-head .is-undo": [
-    0.9219,
-    0.0133,
-    0.0313,
-    0.0444
+   ".bf-sl-pane.is-list .bf-sl-e-b.is-stage": [
+    0.2577,
+    0.0138,
+    0.0753,
+    0.0467
    ]
-  },
-  "light": "img/shots/stage-sl-lista.light.webp"
+  }
  },
  "stage-sl-backup": {
   "img": "img/shots/stage-sl-backup.webp",
-  "w": 580,
-  "h": 454,
+  "w": 493,
+  "h": 900,
   "hot": {
    ".bf-sl-bk-sec:first-child .bf-sl-acts .bf-sl-btn.is-primary": [
-    0.0448,
-    0.3918,
-    0.2826,
-    0.0881
+    0.0527,
+    0.1899,
+    0.3213,
+    0.0444
    ],
    ".bf-sl-bk-sec:first-child .bf-sl-acts .bf-sl-btn:not(.is-primary)": [
-    0.3412,
-    0.3918,
-    0.2366,
-    0.0881
+    0.3903,
+    0.1899,
+    0.275,
+    0.0444
    ],
    ".bf-sl-rows.is-snaps": [
-    0.0448,
-    0.798,
-    0.9103,
-    0.1207
+    0.0527,
+    0.4142,
+    0.8931,
+    0.0609
    ]
-  },
-  "light": "img/shots/stage-sl-backup.light.webp"
+  }
  },
  "stage-sl-nova": {
   "img": "img/shots/stage-sl-nova.webp",
-  "w": 1280,
+  "w": 788,
   "h": 900,
   "hot": {
-   ".bf-sl-st-name": [
-    0.0469,
-    0.0116,
-    0.7,
-    0.0297
+   ".bf-sl-e-news": [
+    0.082,
+    0.1787,
+    0.8376,
+    0.1433
    ],
-   ".bf-sl-st-strip": [
-    0.0094,
-    0.0711,
-    0.9812,
-    0.0511
+   ".bf-sl-e-newsb .is-main": [
+    0.0985,
+    0.2575,
+    0.2471,
+    0.0489
    ],
-   ".bf-sl-st-part": [
-    0.0094,
-    0.1333,
-    0.3687,
-    0.2356
+   ".bf-sl-e-part:nth-child(2) .bf-sl-e-pn": [
+    0.082,
+    0.4797,
+    0.7305,
+    0.0489
    ],
-   ".bf-sl-st-card.is-text": [
-    0.0094,
-    0.38,
-    0.3687,
-    0.5444
-   ],
-   ".bf-sl-st-area": [
-    0.389,
-    0.1956,
-    0.6016,
-    0.6354
+   ".bf-sl-e-part:nth-child(2) .bf-sl-e-snd": [
+    0.8252,
+    0.4819,
+    0.0944,
+    0.0444
    ]
-  },
-  "light": "img/shots/stage-sl-nova.light.webp"
+  }
  },
  "upd-host": {
   "img": "img/shots/upd-host.webp",
+  "w": 1280,
+  "h": 900,
+  "hot": {}
+ },
+ "stage-sl-menu": {
+  "img": "img/shots/stage-sl-menu.webp",
+  "w": 787,
+  "h": 501,
+  "hot": {}
+ },
+ "stage-sl-sons": {
+  "img": "img/shots/stage-sl-sons.webp",
+  "w": 788,
+  "h": 900,
+  "hot": {}
+ },
+ "site-setlist": {
+  "img": "img/shots/site-setlist.webp",
   "w": 1280,
   "h": 900,
   "hot": {}

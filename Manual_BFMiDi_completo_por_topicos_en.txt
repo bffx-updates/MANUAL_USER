@@ -65,10 +65,10 @@ CONTENTS
    7.13. Stage settings — SETTINGS
    7.14. Profiles and ready-made looks
    7.15. SETLIST: the song, its parts and chords
-   7.16. Creating a song
-   7.17. The Song editor: sound, chords and lyrics
-   7.18. The song page
-   7.19. Setlists and my songs
+   7.16. Creating a song: paste the chords
+   7.17. More options for a part: the Song editor
+   7.18. The song page: parts, chords and sounds
+   7.19. The show list, setlists and my songs
    7.20. Controlling the setlist with your foot
    7.21. Adjusting the setlist screen
    7.22. Setlist backup
@@ -597,9 +597,10 @@ Fields and items:
   Description: Each tap adds an extra message that goes out together with the PC (it starts as a PC
              on the preset's own channel). Once there is at least one extra, the list shows up right
              below. See the next card.
-- EXTENDED SCREEN (shortcut)
-  Description: The big button, in the apps and on the website: it opens the full-screen stage view
-             (and the setlist). It has its own chapter in this manual.
+- STAGE MODE and SETLIST (shortcuts)
+  Description: The two big buttons, in the apps and on the website. STAGE MODE opens the show panel
+             in full screen. SETLIST opens the show list, where you build the songs. The Extended
+             Screen chapter of this manual explains both.
 - Device editors (automatic shortcuts)
   Description: When a Valeton GP-5 or GP-50, IK TONEX ONE, Neural DSP Nano Cortex, Hotone Ampero II
              Stomp or BOSS GT-1000 is plugged into the USB Host — or when Friendly Mode has a Kemper
@@ -607,7 +608,7 @@ Fields and items:
 - Your shortcuts (shortcuts)
   Description: Only in the editor opened from the controller itself (bfmidi.local): buttons for the
              settings screens you use most, chosen in SETTINGS › EDITOR › SHORTCUTS. In the apps and
-             on the website the row only has EXTENDED SCREEN and the device editors.
+             on the website the row only has STAGE MODE, SETLIST and the device editors.
 - CHANNEL (selection)
   Description: Only shows up when Friendly Mode has more than one channel in use (two devices, or a
              channel added with + ADD CHANNEL). The field shows the number, or the device’s name
@@ -1367,11 +1368,11 @@ Introduction: EXTENDED SCREEN turns the editor into a panel for the show. There 
 Purpose: The BFMIDI STAGE is the general-purpose panel: the BFMiDi preset in big letters, the preset
           image and the footswitch icons — the same ones shown on the controller's screen.
 How to:
-1. On the PRESET screen, tap EXTENDED SCREEN — it's always the first button in the shortcut row of
-   the MAIN card.
-2. The stage opens asking what to show: STAGE or SETLIST (ESC stays on the STAGE). To always open on
-   the same screen — BFMIDI STAGE, SPECIAL STAGE, SETLIST or the last one used — go to SETTINGS ›
-   EDITOR › GENERAL, EXTENDED SCREEN card. On a phone it fills the whole screen in landscape.
+1. On the PRESET screen, tap STAGE MODE. It and SETLIST, right beside it, are the first buttons in
+   the shortcut row of the MAIN card.
+2. The stage fills the whole screen; on a phone, in landscape. Each button opens straight on its own
+   screen, without asking. To make STAGE MODE open on the SPECIAL STAGE or the last one used, and to
+   have the app start on the stage, go to SETTINGS › EDITOR › GENERAL, EXTENDED SCREEN card.
 3. Tap a footswitch icon to turn the effect on or off; tap a preset in the bottom row to switch
    songs.
 Fields and items:
@@ -1780,15 +1781,15 @@ Purpose: The third Extended Screen: the current song in big letters, its parts i
           VERSE, CHORUS…) with the preset each one calls, and the chords or notes of the part that
           is playing.
 How to:
-1. Open the EXTENDED SCREEN and choose SETLIST. Already on the stage? Use the STAGE ↔ SETLIST button
-   in the right corner.
-2. First time? The screen shows two big blocks, SETLISTS and MY SONGS. In MY SONGS, NEW SONG opens
-   the song ready to build and creates the My setlist setlist. If you already have setlists, pick
-   one.
+1. On the PRESET screen, tap SETLIST: the show list opens, where you build the songs. The Stage
+   button enters this screen. Already on the stage? Use the STAGE ↔ SETLIST button in the right
+   corner.
+2. First time? The list starts empty: + Song takes the pasted chords and Note keeps a reminder. The
+   first setlist is called My setlist, and you can rename it.
 3. Tap a part to see its chords (or notes) and call its preset, if it has one. The footer arrows
    change songs without calling a preset — on screen you may just be looking at the next one.
-4. EDIT, in the header, opens the Song editor on the part shown on screen. The ☰ button next to it
-   takes you to MY SONGS and MY SETLISTS, or creates a song or a setlist.
+4. EDIT, in the header, opens the song page at the part shown on screen. The ☰ button next to it
+   takes you to MY SONGS and MY SETLISTS, or creates a song, a note or a setlist.
 Fields and items:
 - The bar badge (status)
   Description: ON THE CONTROLLER: the controller received the song’s parts and the foot commands
@@ -1803,8 +1804,8 @@ Fields and items:
              the screen stays on the part you tapped last.
 - First-time tips (help)
   Description: On the first song opened on stage, three short tips show up one at a time (SKIP
-             closes them). They don’t come back on their own: they are in HELP, in the editor’s ⋯
-             menu, together with the foot commands.
+             closes them). They don’t come back on their own: they are in HELP, in the ⋯ menu of the
+             show list, together with the foot commands.
 - Only with the app open (rule)
   Description: The controller keeps only the current song and its neighbors, in memory, and forgets
              everything when you close the stage or after 15 s without hearing from the app
@@ -1819,50 +1820,55 @@ Fields and items:
              also when two parts use the same preset. The name goes without accents and with up to
              12 letters.
 
-7.16. Creating a song
-~~~~~~~~~~~~~~~~~~~~~
-Purpose: Every new song opens straight in the Song editor, with one empty block: give it a name,
-          choose the key and keep adding blocks (INTRO, VERSE, CHORUS…). Only the name is required.
+7.16. Creating a song: paste the chords
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+Purpose: Copy the whole chord sheet from anywhere and paste it: the app splits the parts, finds the
+          key and puts each chord over its syllable. If you prefer, write it yourself or start with
+          just the parts.
 How to:
-1. On the stage, tap ☰ › NEW SONG. In the setlist editor, tap + ADD SONG or NEW SONG.
-2. The name comes already selected: just type over it.
-3. In Key, tap CHOOSE. With the key set, the song’s own chords come first when you build it.
-4. Build the first block: write the chords and lyrics in lines, or change Shows to chords only or
-   notes only.
-5. In Sound, choose the preset the controller calls when the block starts. It’s optional.
-6. + NEW BLOCK adds the next one: choose the type. A block of the same type as another starts as a
-   copy of it, so two identical choruses are filled in only once.
-7. Tap DONE. Everything was already saved while you were building.
+1. In the show list, tap + Song. On the stage, use ☰ › NEW SONG.
+2. Type the name if you want. If the pasted sheet has the song name, it comes along.
+3. Copy the chords from a website or a message and, in Paste the chords here, tap Paste.
+4. Check it: the song opens already split, with a message saying how many parts came in and what the
+   key is.
+5. Tap Choose the sounds to say which preset plays in each part. It’s optional.
 Fields and items:
-- Each block is one screen (rule)
-  Description: Whatever is in a block appears on stage whole, all at once, in the biggest type that
-             fits. Chorus lyrics too long? Split them into two blocks: the type gets bigger and your
-             foot moves from one to the next.
-- Which setlist it goes into (automatic)
-  Description: The setlist that was open, or the one on stage. If you don’t have any yet, the first
-             song creates My setlist. Created in MY SONGS, it stays there until you add it to a
-             setlist.
-- Playing with backing tracks (MIDI per block)
-  Description: Each block can send messages to another device when it starts. See ALSO SEND in The
-             Song editor.
+- Splitting the parts (automatic)
+  Description: The app recognizes the names written in the sheet (Intro, Verse, Chorus, Bridge,
+             Solo…) and the blank lines. A chorus that comes back is not copied: it is the same part
+             playing again, so whatever you change in it changes every time.
+             Something came out wrong? Tap the part name: you can rename, split, join and move it. A
+             long part gets a small-text warning, with a Split button.
+- The + Sound button (notice)
+  Description: The dashed box in place of the preset means nobody has chosen the sound for that
+             part. In the show list the song shows needs a sound until you choose a preset or Keep
+             the previous sound.
+- Write it myself (without pasting)
+  Description: Opens a blank page. Write the lyrics; a part name alone on a line (Chorus, Bridge)
+             starts that part. A line with only chords (G D Em) moves over the lyrics that come
+             below it.
+- Only the parts, no lyrics (to change sounds)
+  Description: Starts with the parts of a common song and goes straight to choosing the sounds. It’s
+             for when you just want your foot to change presets at the right time.
+- Choose from my songs (already saved)
+  Description: Shows up when there is a saved song that is not in this setlist. Tap + on each one
+             that goes into the show.
 
-7.17. The Song editor: sound, chords and lyrics
-~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
-Purpose: One block at a time, with the stage preview beside it: the preset it calls, what appears on
-          screen and the chords.
+7.17. More options for a part: the Song editor
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+Purpose: For fine tuning: one part at a time, with the stage preview beside it. This is where you
+          find what the song page doesn’t show, such as the color, the chords in boxes and the
+          messages to other devices.
 How to:
-1. On the stage, tap EDIT. In the setlist editor, tap the song.
+1. On the song page, tap the part name and then More options.
 2. In the Block strip, choose the part. The + at the end adds one.
-3. Set the sound, the key and what the block shows; below, write the sheet, tap the chords or type
-   the notes.
-4. Check the preview. On a phone, the VIEW button opens its settings.
-5. DONE takes you back where you came from. There is no save button: every change is stored right
-   away.
+3. Adjust it and check the preview. On a phone, the VIEW button opens its settings.
+4. DONE goes back to the song page.
 Fields and items:
 - The block strip (navigation)
   Description: The song’s parts in order, each with its number and color; the one you are editing is
-             lit. SONG, at the top, opens the song sheet: the order of the blocks, the key on stage
-             and the details.
+             lit. A part that plays more than once is the same one: change it here and it changes
+             everywhere.
 - Sound, Key, Lyrics, Block and Shows (block card)
   Description: Sound is the controller preset the block calls. It starts as NO CHANGE: the sound
              stays as it was. Key applies to the whole song.
@@ -1902,65 +1908,85 @@ Fields and items:
              lights or another device. They go out every time the block is called. Each one chooses
              its output: HOST BLUETOOTH (on boards with USB host) or ALL OUTPUTS.
 
-7.18. The song page
-~~~~~~~~~~~~~~~~~~~
-Purpose: Where you change a finished song: the name, what shows on stage and the parts, each one in
-          a block with its chords and preset.
+7.18. The song page: parts, chords and sounds
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+Purpose: The whole song on a single page, like a notebook. You write right on it and use the buttons
+          at the bottom to add a part, a chord or a sound.
 How to:
-1. In the Song editor, tap SONG at the top.
-2. Tap the name to rename it. In ON STAGE, CHORDS, CHORDS + NOTES or NOTES applies to the whole
-   song. Nothing is erased when you switch.
-3. Tap a block to open it in the editor. + PART adds one; ARRANGE shows the handles to change the
-   order.
-4. DETAILS holds the rest: artist, key (with TRANSPOSE for the whole song), key on stage, BPM, tags
-   and the song’s notes.
+1. In the show list, tap the song. On the stage, EDIT opens the page right at the part shown on
+   screen.
+2. Tap the lyrics and type, as in any text.
+3. Chord: tap the syllable and then the chord. The ones in the song’s key come first.
+4. Part: tap the line where the part starts and choose the type.
+5. Sound: choose the part’s preset. With the controller connected, just step on the preset.
 Fields and items:
-- The part number (order)
-  Description: It’s the part’s position in the song (1, 2, 3…), and it’s what the PART N and CALL
-             PART commands use. Change the order and the numbers follow the new order. Repeated
-             parts get a number on screen (CHORUS 1, CHORUS 2). Up to 32 parts per song.
-- Icon before the preset (extra MIDI)
-  Description: Appears on a block that also sends MIDI messages to another device: ALSO SEND in the
-             Song editor.
-- A song with chords and notes (notice)
-  Description: If the parts differ, ON STAGE has nothing selected and tells you so: pick one to make
-             the whole song the same (nothing is erased), or change it block by block under Shows in
-             the Song editor.
+- The key (at the top of the page)
+  Description: Tap Key: − and + appear, moving every chord of the song down or up half a step.
+             Tapping the key name again opens the list, to correct only the name when the app found
+             the wrong key.
+             To change only what shows on stage for one night, without touching the saved song, use
+             Key on stage (in the song details, or the KEY capsule on the setlist screen).
+- The part name (tap to change)
+  Description: Opens everything you can do with a part: change the type (Intro, Verse, Pre-chorus,
+             Chorus, Bridge, Solo, Interlude, Break, Ending or a name of yours), the Times in a row
+             (the ×2 shown on stage), Split in two, Join with the one above, Move, Play again at the
+             end, Delete and More options.
+             On a part that is playing again you also get Make this time different: from then on it
+             changes on its own. Up to 32 parts per song.
+- Step on the sound (choosing the sounds)
+  Description: One part at a time, with its name in big type: step on the preset that plays there,
+             or tap it on screen, and the app moves to the next one. A chorus that comes back is
+             asked only once. Keep the previous sound leaves the part without a preset change.
+             While this is open the footswitches call presets as usual. With no controller connected
+             (and in the website editor), choose on screen only.
+- More chords (Other button)
+  Description: Other builds any chord: root, type and bass, or type it in (F#m7(b5), D/F#). Clear
+             removes the chord from the chosen syllable.
 - The song’s ⋯ menu (options)
-  Description: EXPORT SONG (a file with just this song), DUPLICATE and DELETE SONG. Deleting tells
-             you which setlists it is in, and the header’s UNDO (the curved arrow) brings it back.
+  Description: Song details (artist, BPM, tags, key on stage and notes), Choose the sounds,
+             Duplicate, Save to a file, Remove from this setlist (it stays in My songs) and Delete
+             song, which says which setlists it is in and asks for a second tap.
+- Everything saves by itself (rule)
+  Description: There is no save button. Undo, in the bottom bar, takes back the latest changes to
+             the song.
 
-7.19. Setlists and my songs
-~~~~~~~~~~~~~~~~~~~~~~~~~~~
-Purpose: Each song is stored once, in MY SONGS; a setlist is a list of those songs in show order.
-          Everything stays on the device, with no pedal needed.
+7.19. The show list, setlists and my songs
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+Purpose: A setlist is the list of what happens in the show: the songs and the notes, in order. It is
+          the first screen to open, upright and with no need for the controller.
 How to:
-1. On the SETLIST screen, open the top bar and tap EDIT SETLIST: the editor opens beside the stage,
-   on the setlist that is on screen.
-2. Tap a song to open its editor; drag the handle to change the order; the × removes the song from
-   the setlist (it stays in MY SONGS).
-3. + ADD SONG creates a new song or picks one you already have.
-4. The header’s ‹ arrow goes back one step; the start of the editor has two big blocks, SETLISTS and
-   MY SONGS. Inside each one, the NEW SETLIST / NEW SONG and LOAD SETLIST / LOAD SONG blocks (from a
-   file, which opens the BACKUP summary so you choose how to merge), and below them the list of what
-   already exists. USE ON STAGE (inside a setlist) puts it on screen.
+1. On the PRESET screen, tap SETLIST. On the stage, EDIT SETLIST (in the top bar) opens the same
+   list.
+2. + Song adds a new song; Note adds a reminder between songs.
+3. Drag by the dots on the right to change the order. Tap a song to open its page.
+4. Tap the setlist name, at the top, to switch setlists or create another.
+5. At show time, Stage opens the setlist screen.
 Fields and items:
-- Everything saves on its own (rule)
-  Description: There is no save button: every change is stored right away. The header’s UNDO (the
-             curved arrow) takes back the changes made since the editor opened — including deleting
-             a song or a setlist.
+- The note (reminder in the show)
+  Description: “Tune to D”, “talk to the crowd”, “change guitars”: the note takes a place in the
+             list, like a song. On stage it shows in large type, and your foot’s NEXT SONG stops on
+             it.
+- Phone or big screen (layout)
+  Description: On a phone, the list and the song are separate screens; the ‹ arrow goes back. On a
+             tablet in landscape and on a computer, the list stays on the left and the open song on
+             the right.
 - The setlist’s ⋯ menu (options)
-  Description: DUPLICATE, EXPORT (a file with the setlist and its songs), SHARE AS TEXT (the list
-             with each song’s key, to send to the band) and DELETE SETLIST — the songs stay in MY
-             SONGS.
-- MY SONGS (tab)
-  Description: All the songs in alphabetical order, with search by name, artist, key or tag and the
-             FILTER (those in no setlist, or a tag). Each one’s ⋯ duplicates or deletes it; deleting
-             tells you which setlists it is in.
-- The editor’s ⋯ menu (backup and help)
-  Description: At the start of the editor (where the tabs are), the ⋯ opens BACKUP (card further on)
-             and HELP, with the stage tips and the foot commands. ESC goes back one level and, at
-             the start, closes the editor.
+  Description: Rename, Remove songs (they stay saved), Duplicate, Share the list as text (with each
+             song’s key, for the band) and Save to a file. Below, My songs, Backup, Help (the stage
+             tips and the foot commands) and Delete setlist, which deletes only the list: the songs
+             stay.
+- My songs (in the ⋯ menu)
+  Description: All the songs saved on this device, in alphabetical order, with a search by name,
+             artist, key or tag and the Not in any setlist filter. Each song is stored only once:
+             the same one can be in several setlists, and a change to it shows in all of them. The ⋯
+             of each one opens only that song on stage, duplicates it or deletes it.
+- Opening a file (setlist or song)
+  Description: In Your setlists (tap the setlist name) or in My songs, Open a file takes what
+             someone sent you or what you made on the computer. The app shows a summary before
+             merging.
+- Building doesn’t change your feet (rule)
+  Description: With the list open, the controller’s footswitches work as always. The setlist
+             commands only take effect once you enter the stage.
 
 7.20. Controlling the setlist with your foot
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
@@ -1983,6 +2009,7 @@ Fields and items:
   Description: NEXT PART and PREVIOUS PART move within the song and stop at the ends. NEXT SONG and
              PREVIOUS SONG change the song and call its 1st part, right away, without waiting for
              the app. A command fired in LIVE stays in LIVE.
+             A setlist note counts as a song: your foot stops on it, and the next tap moves on.
 - PART 1 to PART 8 (commands)
   Description: Call the part with that number; in a song with fewer parts, they do nothing. Calling
              the part that is already playing doesn’t resend the preset (only its extra messages).
@@ -2009,8 +2036,9 @@ Fields and items:
              half step up or down (the chord boxes, the chord lines of the sheet and the key in the
              header, which then reads for example “Key G (+2)”). The saved song does not change: it
              is for the night the band plays in another key. Tapping KEY opens the window with BACK
-             TO ORIGINAL, which undoes it. The same setting is on the song page, under DETAILS › Key
-             on stage; −½ and +½, which rewrite the song for good, are there too.
+             TO ORIGINAL, which undoes it. The same setting is on the song page, under ⋯ › Song
+             details › Key on stage. To change the chords for good, use the − and + of the Key, at
+             the top of the song page.
 - Sheet card (lyrics and chord size)
   Description: In the SETLIST category of the stage settings. Lyrics size and Chord size go from XS
              to XL and apply to sheets with FREE chords. The type already grows to fill the screen;
@@ -2041,8 +2069,8 @@ Fields and items:
 Purpose: Your songs and setlists live only on the device, so they have their own backup, separate
           from the controller backup.
 How to:
-1. In the setlist editor, go back to the start (the SETLISTS and MY SONGS blocks) and tap ⋯ ›
-   BACKUP. In the apps and on the website it is also in SETTINGS › BACKUP › SETLIST.
+1. In the show list, tap ⋯ › Backup. In the apps and in the app opened in a browser it is also under
+   SETTINGS › BACKUP › SETLIST.
 2. Tap FULL BACKUP and keep the file.
 3. To bring it back, OPEN FILE: the app shows a summary (new, same and different songs and setlists)
    before touching anything. Choose ADD TO WHAT I HAVE or REPLACE EVERYTHING and tap RESTORE NOW; at
@@ -2070,13 +2098,13 @@ Purpose: The same setlist editor, in the browser: build your songs and setlists 
           a big screen and take them to the app with a file — and the other way around.
 How to:
 1. Open bfmidi.com.br/setlist in any browser (computer, tablet or phone). You don’t need an account
-   or the controller. With nothing saved yet, the page offers CREATE THE FIRST SONG (opens the same
-   Song editor as the app) and SEE AN EXAMPLE.
+   or the controller. With nothing saved yet, the page offers Create the first song, Open a file
+   from the app, the Song bank and See an example.
 2. To bring what is already in the app: in the app, SETTINGS › BACKUP › SETLIST › FULL BACKUP; on
-   the site, OPEN FILE, check the summary and tap RESTORE NOW.
-3. Edit just like in the app: setlists, songs, blocks, chords and ALSO SEND. On a computer the list
-   is on the left and the open song on the right.
-4. To take it to the app: on the site, DOWNLOAD (on a phone, SHARE); in the app, SETTINGS › BACKUP ›
+   the site, Open file, check the summary and tap Restore now.
+3. Edit just like in the app: paste the chords, adjust the parts and choose the sounds on screen. On
+   a computer the show list is on the left and the open song on the right.
+4. To take it to the app: on the site, Download (on a phone, Share); in the app, SETTINGS › BACKUP ›
    SETLIST › OPEN FILE. With ADD TO WHAT I HAVE, the newest version of each song and each setlist
    stays.
 Fields and items:
@@ -2093,12 +2121,17 @@ Fields and items:
 - Preset names (preset picker)
   Description: Without the controller, the preset picker shows the names that came in the app file.
              A controller backup (the one from SETTINGS › BACKUP › FULL) also works: when you open
-             it, the site offers USE THE PRESET NAMES. Each part's preset is just a position (B3):
+             it, the site offers Use the preset names. Each part's preset is just a position (B3):
              it calls B3 on the controller where the setlist is played.
 - Your controller (setting)
   Description: The app file says how many presets the foot reaches in each bank and whether the
              board has a USB host (for ALSO SEND over the host Bluetooth); the site sets itself when
-             you open it. To change it by hand, tap HOW TO TAKE IT TO THE APP.
+             you open it. To change it by hand, tap How to take it to the app.
+- Song bank (website only)
+  Description: Songs already built by other musicians, with parts and chords: open one, look and
+             take it to edit as you like. You can also send one of yours, under ⋯ › Send to the song
+             bank: it goes through approval before showing up. The sounds (presets) and the messages
+             to other devices don’t go along.
 
 ========================================================================================
 
@@ -3011,10 +3044,12 @@ Fields and items:
   Description: On (the default), the editor saves on its own less than a second after each change.
              Off, nothing is saved until you tap save — and leaving the preset discards the change.
 - EXTENDED SCREEN (GENERAL tab)
-  Description: In the apps and on the website. OPEN ON: ASK WHEN OPENING (the default: each time you
-             choose STAGE or SETLIST), BFMIDI STAGE, SPECIAL STAGE, SETLIST or LAST USED. START
-             EXTENDED SCREEN AUTOMATICALLY: when on, the app opens straight on the Extended Screen;
-             to get back to the editor, just leave the stage.
+  Description: In the apps and on the website. START EXTENDED SCREEN AUTOMATICALLY: when on, the app
+             opens straight on the stage; to get back to the editor, just leave it. OPEN ON says
+             which screen: ASK WHEN OPENING (the default), BFMIDI STAGE, SPECIAL STAGE, SETLIST or
+             LAST USED.
+             The STAGE MODE and SETLIST buttons on the PRESET screen open right away, without
+             asking. From here, STAGE MODE only follows SPECIAL STAGE and LAST USED.
 - THEME (APPEARANCE tab)
   Description: LIGHT or DARK.
 - INTERFACE LANGUAGE (APPEARANCE tab)

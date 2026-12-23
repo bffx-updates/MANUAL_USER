@@ -2263,9 +2263,9 @@ const MN_CONTENT = {
        "n": 4,
        "sel": ".bf-np-shortcut.is-accent",
        "label": {
-        "pt": "TELA ESTENDIDA",
-        "en": "EXTENDED SCREEN",
-        "es": "PANTALLA EXTENDIDA"
+        "pt": "MODO PALCO e SETLIST",
+        "en": "STAGE MODE and SETLIST",
+        "es": "MODO ESCENARIO y SETLIST"
        }
       },
       {
@@ -2332,19 +2332,19 @@ const MN_CONTENT = {
       },
       {
        "name": {
-        "pt": "TELA ESTENDIDA",
-        "en": "EXTENDED SCREEN",
-        "es": "PANTALLA EXTENDIDA"
+        "pt": "MODO PALCO e SETLIST",
+        "en": "STAGE MODE and SETLIST",
+        "es": "MODO ESCENARIO y SETLIST"
        },
        "type": {
-        "pt": "atalho",
-        "en": "shortcut",
-        "es": "atajo"
+        "pt": "atalhos",
+        "en": "shortcuts",
+        "es": "atajos"
        },
        "desc": {
-        "pt": "<p>O botão grande, nos aplicativos e no site: abre a tela cheia de palco (e o setlist). Tem um capítulo só para ela neste manual.</p>",
-        "en": "<p>The big button, in the apps and on the website: it opens the full-screen stage view (and the setlist). It has its own chapter in this manual.</p>",
-        "es": "<p>El botón grande, en las aplicaciones y en el sitio: abre la pantalla completa de escenario (y el setlist). Tiene su propio capítulo en este manual.</p>"
+        "pt": "<p>Os dois botões grandes, nos aplicativos e no site. <strong>MODO PALCO</strong> abre o painel do show em tela cheia. <strong>SETLIST</strong> abre a lista do show, onde você monta as músicas. O capítulo <strong>Tela Estendida</strong> deste manual explica os dois.</p>",
+        "en": "<p>The two big buttons, in the apps and on the website. <strong>STAGE MODE</strong> opens the show panel in full screen. <strong>SETLIST</strong> opens the show list, where you build the songs. The <strong>Extended Screen</strong> chapter of this manual explains both.</p>",
+        "es": "<p>Los dos botones grandes, en las aplicaciones y en el sitio. <strong>MODO ESCENARIO</strong> abre el panel del show en pantalla completa. <strong>SETLIST</strong> abre la lista del show, donde armas las canciones. El capítulo <strong>Pantalla Extendida</strong> de este manual explica los dos.</p>"
        }
       },
       {
@@ -2376,9 +2376,9 @@ const MN_CONTENT = {
         "es": "atajos"
        },
        "desc": {
-        "pt": "<p>Só no editor aberto pela própria controladora (<code>bfmidi.local</code>): botões para as telas de configuração que você mais usa, escolhidos em <strong>CONFIGURAÇÕES › EDITOR › ATALHOS</strong>. Nos aplicativos e no site a fileira tem só a TELA ESTENDIDA e os editores dos aparelhos.</p>",
-        "en": "<p>Only in the editor opened from the controller itself (<code>bfmidi.local</code>): buttons for the settings screens you use most, chosen in <strong>SETTINGS › EDITOR › SHORTCUTS</strong>. In the apps and on the website the row only has EXTENDED SCREEN and the device editors.</p>",
-        "es": "<p>Solo en el editor abierto desde la propia controladora (<code>bfmidi.local</code>): botones para las pantallas de configuración que más usas, elegidos en <strong>CONFIGURACIÓN › EDITOR › ATAJOS</strong>. En las aplicaciones y en el sitio la fila tiene solo la PANTALLA EXTENDIDA y los editores de los equipos.</p>"
+        "pt": "<p>Só no editor aberto pela própria controladora (<code>bfmidi.local</code>): botões para as telas de configuração que você mais usa, escolhidos em <strong>CONFIGURAÇÕES › EDITOR › ATALHOS</strong>. Nos aplicativos e no site a fileira tem só o MODO PALCO, o SETLIST e os editores dos aparelhos.</p>",
+        "en": "<p>Only in the editor opened from the controller itself (<code>bfmidi.local</code>): buttons for the settings screens you use most, chosen in <strong>SETTINGS › EDITOR › SHORTCUTS</strong>. In the apps and on the website the row only has STAGE MODE, SETLIST and the device editors.</p>",
+        "es": "<p>Solo en el editor abierto desde la propia controladora (<code>bfmidi.local</code>): botones para las pantallas de configuración que más usas, elegidos en <strong>CONFIGURACIÓN › EDITOR › ATAJOS</strong>. En las aplicaciones y en el sitio la fila tiene solo el MODO ESCENARIO, el SETLIST y los editores de los equipos.</p>"
        }
       },
       {
@@ -5426,14 +5426,14 @@ const MN_CONTENT = {
      },
      "howto": [
       {
-       "pt": "Na tela PRESET, toque em <strong>TELA ESTENDIDA</strong> — é sempre o primeiro botão da fileira de atalhos do card PRINCIPAL.",
-       "en": "On the PRESET screen, tap <strong>EXTENDED SCREEN</strong> — it's always the first button in the shortcut row of the MAIN card.",
-       "es": "En la pantalla PRESET, toca <strong>PANTALLA EXTENDIDA</strong> — siempre es el primer botón de la fila de atajos de la tarjeta PRINCIPAL."
+       "pt": "Na tela PRESET, toque em <strong>MODO PALCO</strong>. Ele e o <strong>SETLIST</strong>, ao lado, são os primeiros botões da fileira de atalhos do card PRINCIPAL.",
+       "en": "On the PRESET screen, tap <strong>STAGE MODE</strong>. It and <strong>SETLIST</strong>, right beside it, are the first buttons in the shortcut row of the MAIN card.",
+       "es": "En la pantalla PRESET, toca <strong>MODO ESCENARIO</strong>. Junto con <strong>SETLIST</strong>, a su lado, son los primeros botones de la fila de atajos de la tarjeta PRINCIPAL."
       },
       {
-       "pt": "O palco abre perguntando o que mostrar: <strong>PALCO</strong> ou <strong>SETLIST</strong> (ESC fica no PALCO). Para abrir sempre na mesma tela — PALCO BFMIDI, PALCO ESPECIAL, SETLIST ou o último usado — vá em <strong>CONFIGURAÇÕES › EDITOR › GERAL</strong>, card <strong>TELA ESTENDIDA</strong>. No celular ele ocupa a tela inteira e fica deitado.",
-       "en": "The stage opens asking what to show: <strong>STAGE</strong> or <strong>SETLIST</strong> (ESC stays on the STAGE). To always open on the same screen — BFMIDI STAGE, SPECIAL STAGE, SETLIST or the last one used — go to <strong>SETTINGS › EDITOR › GENERAL</strong>, <strong>EXTENDED SCREEN</strong> card. On a phone it fills the whole screen in landscape.",
-       "es": "El escenario abre preguntando qué mostrar: <strong>ESCENARIO</strong> o <strong>SETLIST</strong> (ESC se queda en el ESCENARIO). Para abrir siempre en la misma pantalla — ESCENARIO BFMIDI, ESCENARIO ESPECIAL, SETLIST o el último usado — ve a <strong>CONFIGURACIÓN › EDITOR › GENERAL</strong>, tarjeta <strong>PANTALLA EXTENDIDA</strong>. En el celular ocupa toda la pantalla y queda en horizontal."
+       "pt": "O palco ocupa a tela inteira; no celular, fica deitado. Cada botão abre direto na sua tela, sem perguntar. Para o MODO PALCO abrir no PALCO ESPECIAL ou no último usado, e para o app já iniciar no palco, vá em <strong>CONFIGURAÇÕES › EDITOR › GERAL</strong>, card <strong>TELA ESTENDIDA</strong>.",
+       "en": "The stage fills the whole screen; on a phone, in landscape. Each button opens straight on its own screen, without asking. To make STAGE MODE open on the SPECIAL STAGE or the last one used, and to have the app start on the stage, go to <strong>SETTINGS › EDITOR › GENERAL</strong>, <strong>EXTENDED SCREEN</strong> card.",
+       "es": "El escenario ocupa toda la pantalla; en el celular, en horizontal. Cada botón abre directo en su pantalla, sin preguntar. Para que el MODO ESCENARIO abra en el ESCENARIO ESPECIAL o en el último usado, y para que la app ya inicie en el escenario, ve a <strong>CONFIGURACIÓN › EDITOR › GENERAL</strong>, tarjeta <strong>PANTALLA EXTENDIDA</strong>."
       },
       {
        "pt": "Toque num ícone de footswitch para ligar ou desligar o efeito; toque num preset da fileira de baixo para trocar de música.",
@@ -5603,7 +5603,8 @@ const MN_CONTENT = {
       "pt": "Abrir e PALCO BFMIDI",
       "en": "Opening it",
       "es": "Abrir y ESCENARIO BFMIDI"
-     }
+     },
+     "words": "modo palco stage mode"
     },
     {
      "id": "palco-swedit",
@@ -7162,14 +7163,14 @@ const MN_CONTENT = {
      },
      "howto": [
       {
-       "pt": "Abra a <strong>TELA ESTENDIDA</strong> e escolha <strong>SETLIST</strong>. Já está no palco? Use o botão <strong>PALCO ↔ SETLIST</strong>, no canto direito.",
-       "en": "Open the <strong>EXTENDED SCREEN</strong> and choose <strong>SETLIST</strong>. Already on the stage? Use the <strong>STAGE ↔ SETLIST</strong> button in the right corner.",
-       "es": "Abre la <strong>PANTALLA EXTENDIDA</strong> y elige <strong>SETLIST</strong>. ¿Ya estás en el escenario? Usa el botón <strong>ESCENARIO ↔ SETLIST</strong>, en la esquina derecha."
+       "pt": "Na tela PRESET, toque em <strong>SETLIST</strong>: abre a lista do show, onde você monta as músicas. O botão <strong>Palco</strong> entra nesta tela. Já está no palco? Use o botão <strong>PALCO ↔ SETLIST</strong>, no canto direito.",
+       "en": "On the PRESET screen, tap <strong>SETLIST</strong>: the show list opens, where you build the songs. The <strong>Stage</strong> button enters this screen. Already on the stage? Use the <strong>STAGE ↔ SETLIST</strong> button in the right corner.",
+       "es": "En la pantalla PRESET, toca <strong>SETLIST</strong>: se abre la lista del show, donde armas las canciones. El botón <strong>Escenario</strong> entra en esta pantalla. ¿Ya estás en el escenario? Usa el botón <strong>ESCENARIO ↔ SETLIST</strong>, en la esquina derecha."
       },
       {
-       "pt": "Primeira vez? A tela mostra dois blocos grandes, <strong>SETLISTS</strong> e <strong>MINHAS MÚSICAS</strong>. Em MINHAS MÚSICAS, <strong>NOVA MÚSICA</strong> já abre a música para montar e cria o setlist <strong>Meu setlist</strong>. Se você já tem setlists, escolha um.",
-       "en": "First time? The screen shows two big blocks, <strong>SETLISTS</strong> and <strong>MY SONGS</strong>. In MY SONGS, <strong>NEW SONG</strong> opens the song ready to build and creates the <strong>My setlist</strong> setlist. If you already have setlists, pick one.",
-       "es": "¿Primera vez? La pantalla muestra dos bloques grandes, <strong>SETLISTS</strong> y <strong>MIS CANCIONES</strong>. En MIS CANCIONES, <strong>NUEVA CANCIÓN</strong> abre la canción lista para armar y crea el setlist <strong>Mi setlist</strong>. Si ya tienes setlists, elige uno."
+       "pt": "Primeira vez? A lista começa vazia: <strong>+ Música</strong> recebe a cifra colada e <strong>Nota</strong> guarda um lembrete. O primeiro setlist se chama <strong>Meu setlist</strong>, e você pode mudar o nome.",
+       "en": "First time? The list starts empty: <strong>+ Song</strong> takes the pasted chords and <strong>Note</strong> keeps a reminder. The first setlist is called <strong>My setlist</strong>, and you can rename it.",
+       "es": "¿Primera vez? La lista empieza vacía: <strong>+ Canción</strong> recibe los acordes pegados y <strong>Nota</strong> guarda un recordatorio. El primer setlist se llama <strong>Mi setlist</strong>, y puedes cambiarle el nombre."
       },
       {
        "pt": "Toque numa parte para ver as cifras (ou as anotações) dela e chamar o preset, se ela tiver um. As setas do rodapé trocam de música <strong>sem</strong> chamar preset — pela tela você pode só estar olhando a próxima.",
@@ -7177,9 +7178,9 @@ const MN_CONTENT = {
        "es": "Toca una parte para ver sus acordes (o notas) y llamar su preset, si tiene uno. Las flechas del pie cambian de canción <strong>sin</strong> llamar preset — en la pantalla puede que solo estés mirando la próxima."
       },
       {
-       "pt": "<strong>EDITAR</strong>, no cabeçalho, abre o Editor da música na parte que está na tela. O botão <strong>☰</strong> ao lado leva a MINHAS MÚSICAS e MEUS SETLISTS, ou cria uma música ou um setlist.",
-       "en": "<strong>EDIT</strong>, in the header, opens the Song editor on the part shown on screen. The <strong>☰</strong> button next to it takes you to MY SONGS and MY SETLISTS, or creates a song or a setlist.",
-       "es": "<strong>EDITAR</strong>, en el encabezado, abre el Editor de la canción en la parte que está en la pantalla. El botón <strong>☰</strong> de al lado lleva a MIS CANCIONES y MIS SETLISTS, o crea una canción o un setlist."
+       "pt": "<strong>EDITAR</strong>, no cabeçalho, abre a página da música na parte que está na tela. O botão <strong>☰</strong> ao lado leva a MINHAS MÚSICAS e MEUS SETLISTS, ou cria uma música, uma nota ou um setlist.",
+       "en": "<strong>EDIT</strong>, in the header, opens the song page at the part shown on screen. The <strong>☰</strong> button next to it takes you to MY SONGS and MY SETLISTS, or creates a song, a note or a setlist.",
+       "es": "<strong>EDITAR</strong>, en el encabezado, abre la página de la canción en la parte que está en la pantalla. El botón <strong>☰</strong> de al lado lleva a MIS CANCIONES y MIS SETLISTS, o crea una canción, una nota o un setlist."
       }
      ],
      "shot": "stage-sl",
@@ -7287,9 +7288,9 @@ const MN_CONTENT = {
         "es": "ayuda"
        },
        "desc": {
-        "pt": "<p>Na primeira música aberta no palco, três dicas curtas aparecem uma de cada vez (<strong>PULAR</strong> fecha). Elas não voltam sozinhas: estão em <strong>AJUDA</strong>, no menu ⋯ do editor, junto com os comandos do pé.</p>",
-        "en": "<p>On the first song opened on stage, three short tips show up one at a time (<strong>SKIP</strong> closes them). They don’t come back on their own: they are in <strong>HELP</strong>, in the editor’s ⋯ menu, together with the foot commands.</p>",
-        "es": "<p>En la primera canción abierta en el escenario, tres consejos cortos aparecen uno a la vez (<strong>SALTAR</strong> los cierra). No vuelven solos: están en <strong>AYUDA</strong>, en el menú ⋯ del editor, junto con los comandos del pie.</p>"
+        "pt": "<p>Na primeira música aberta no palco, três dicas curtas aparecem uma de cada vez (<strong>PULAR</strong> fecha). Elas não voltam sozinhas: estão em <strong>AJUDA</strong>, no menu ⋯ da lista do show, junto com os comandos do pé.</p>",
+        "en": "<p>On the first song opened on stage, three short tips show up one at a time (<strong>SKIP</strong> closes them). They don’t come back on their own: they are in <strong>HELP</strong>, in the ⋯ menu of the show list, together with the foot commands.</p>",
+        "es": "<p>En la primera canción abierta en el escenario, tres consejos cortos aparecen uno a la vez (<strong>SALTAR</strong> los cierra). No vuelven solos: están en <strong>AYUDA</strong>, en el menú ⋯ de la lista del show, junto con los comandos del pie.</p>"
        }
       },
       {
@@ -7341,123 +7342,87 @@ const MN_CONTENT = {
     {
      "id": "palco-setlist-assistente",
      "title": {
-      "pt": "Criar uma música",
-      "en": "Creating a song",
-      "es": "Crear una canción"
+      "pt": "Criar uma música: cole a cifra",
+      "en": "Creating a song: paste the chords",
+      "es": "Crear una canción: pega los acordes"
      },
      "purpose": {
-      "pt": "Toda música nova abre direto no Editor da música, com um bloco vazio: dê o nome, escolha o tom e vá acrescentando os blocos (INTRO, VERSO, REFRÃO…). Só o nome é obrigatório.",
-      "en": "Every new song opens straight in the Song editor, with one empty block: give it a name, choose the key and keep adding blocks (INTRO, VERSE, CHORUS…). Only the name is required.",
-      "es": "Toda canción nueva se abre directo en el Editor de la canción, con un bloque vacío: ponle nombre, elige el tono y ve agregando los bloques (INTRO, VERSO, ESTRIBILLO…). Solo el nombre es obligatorio."
+      "pt": "Copie a cifra inteira de qualquer lugar e cole: o app separa as partes, acha o tom e põe cada acorde em cima da sílaba dele. Se preferir, escreva você mesmo ou comece só pelas partes.",
+      "en": "Copy the whole chord sheet from anywhere and paste it: the app splits the parts, finds the key and puts each chord over its syllable. If you prefer, write it yourself or start with just the parts.",
+      "es": "Copia los acordes completos de cualquier lugar y pégalos: la app separa las partes, encuentra el tono y pone cada acorde sobre su sílaba. Si prefieres, escríbela tú mismo o empieza solo con las partes."
      },
      "howto": [
       {
-       "pt": "No palco, toque em <strong>☰ › CRIAR MÚSICA</strong>. No editor do setlist, em <strong>+ ADICIONAR MÚSICA</strong> ou <strong>NOVA MÚSICA</strong>.",
-       "en": "On the stage, tap <strong>☰ › NEW SONG</strong>. In the setlist editor, tap <strong>+ ADD SONG</strong> or <strong>NEW SONG</strong>.",
-       "es": "En el escenario, toca <strong>☰ › CREAR CANCIÓN</strong>. En el editor del setlist, <strong>+ AGREGAR CANCIÓN</strong> o <strong>NUEVA CANCIÓN</strong>."
+       "pt": "Na lista do show, toque em <strong>+ Música</strong>. No palco, use <strong>☰ › CRIAR MÚSICA</strong>.",
+       "en": "In the show list, tap <strong>+ Song</strong>. On the stage, use <strong>☰ › NEW SONG</strong>.",
+       "es": "En la lista del show, toca <strong>+ Canción</strong>. En el escenario, usa <strong>☰ › CREAR CANCIÓN</strong>."
       },
       {
-       "pt": "O nome já vem selecionado: digite por cima.",
-       "en": "The name comes already selected: just type over it.",
-       "es": "El nombre ya viene seleccionado: escribe encima."
+       "pt": "Escreva o nome, se quiser. Se a cifra colada tiver o nome da música, ele vem junto.",
+       "en": "Type the name if you want. If the pasted sheet has the song name, it comes along.",
+       "es": "Escribe el nombre, si quieres. Si los acordes pegados traen el nombre de la canción, viene incluido."
       },
       {
-       "pt": "Em <strong>Tom</strong>, toque em <strong>ESCOLHER</strong>. Com o tom, os acordes da música aparecem primeiro na hora de montar.",
-       "en": "In <strong>Key</strong>, tap <strong>CHOOSE</strong>. With the key set, the song’s own chords come first when you build it.",
-       "es": "En <strong>Tono</strong>, toca <strong>ELEGIR</strong>. Con el tono, los acordes de la canción aparecen primero a la hora de armarla."
+       "pt": "Copie a cifra de um site ou do WhatsApp e, em <strong>Cole a cifra aqui</strong>, toque em <strong>Colar</strong>.",
+       "en": "Copy the chords from a website or a message and, in <strong>Paste the chords here</strong>, tap <strong>Paste</strong>.",
+       "es": "Copia los acordes de un sitio o de WhatsApp y, en <strong>Pegue los acordes aquí</strong>, toca <strong>Pegar</strong>."
       },
       {
-       "pt": "Monte o primeiro bloco: escreva a cifra e a letra em linhas, ou mude em <strong>Mostra</strong> para só cifras ou só notas.",
-       "en": "Build the first block: write the chords and lyrics in lines, or change <strong>Shows</strong> to chords only or notes only.",
-       "es": "Arma el primer bloque: escribe los acordes y la letra en líneas, o cambia <strong>Muestra</strong> a solo acordes o solo notas."
+       "pt": "Confira: a música abre já separada, com um aviso dizendo quantas partes vieram e qual é o tom.",
+       "en": "Check it: the song opens already split, with a message saying how many parts came in and what the key is.",
+       "es": "Revisa: la canción se abre ya separada, con un aviso que dice cuántas partes vinieron y cuál es el tono."
       },
       {
-       "pt": "Em <strong>Som</strong>, escolha o preset que a controladora chama quando o bloco começa. É opcional.",
-       "en": "In <strong>Sound</strong>, choose the preset the controller calls when the block starts. It’s optional.",
-       "es": "En <strong>Sonido</strong>, elige el preset que la controladora llama cuando empieza el bloque. Es opcional."
-      },
-      {
-       "pt": "<strong>+ NOVO BLOCO</strong> acrescenta o próximo: escolha o tipo. Um bloco do mesmo tipo de outro nasce como cópia dele; dois refrões iguais se preenchem uma vez só.",
-       "en": "<strong>+ NEW BLOCK</strong> adds the next one: choose the type. A block of the same type as another starts as a copy of it, so two identical choruses are filled in only once.",
-       "es": "<strong>+ NUEVO BLOQUE</strong> agrega el siguiente: elige el tipo. Un bloque del mismo tipo que otro nace como copia de él; dos estribillos iguales se completan una sola vez."
-      },
-      {
-       "pt": "Toque em <strong>CONCLUIR</strong>. Tudo já foi gravado enquanto você montava.",
-       "en": "Tap <strong>DONE</strong>. Everything was already saved while you were building.",
-       "es": "Toca <strong>LISTO</strong>. Todo ya se guardó mientras armabas."
+       "pt": "Toque em <strong>Escolher os sons</strong> para dizer qual preset toca em cada parte. É opcional.",
+       "en": "Tap <strong>Choose the sounds</strong> to say which preset plays in each part. It’s optional.",
+       "es": "Toca <strong>Elegir los sonidos</strong> para decir qué preset suena en cada parte. Es opcional."
       }
      ],
      "shot": "stage-sl-nova",
      "hot": [
       {
+       "n": 1,
+       "sel": ".bf-sl-e-news",
+       "label": {
+        "pt": "o que o app entendeu",
+        "en": "what the app understood",
+        "es": "lo que la app entendió"
+       }
+      },
+      {
+       "n": 2,
+       "sel": ".bf-sl-e-newsb .is-main",
+       "label": {
+        "pt": "escolher os sons",
+        "en": "choose the sounds",
+        "es": "elegir los sonidos"
+       }
+      },
+      {
+       "n": 3,
+       "sel": ".bf-sl-e-part:nth-child(2) .bf-sl-e-pn",
+       "label": {
+        "pt": "o nome da parte: toque para corrigir",
+        "en": "the part name: tap to correct",
+        "es": "el nombre de la parte: toca para corregir"
+       }
+      },
+      {
        "n": 4,
-       "sel": ".bf-sl-st-name",
+       "sel": ".bf-sl-e-part:nth-child(2) .bf-sl-e-snd",
        "label": {
-        "pt": "o nome da música",
-        "en": "the song’s name",
-        "es": "el nombre de la canción"
-       }
-      },
-      {
-       "n": 5,
-       "sel": ".bf-sl-st-strip",
-       "label": {
-        "pt": "os blocos",
-        "en": "the blocks",
-        "es": "los bloques"
-       }
-      },
-      {
-       "n": 6,
-       "sel": ".bf-sl-st-part",
-       "label": {
-        "pt": "som, tom e o que o bloco mostra",
-        "en": "sound, key and what the block shows",
-        "es": "sonido, tono y lo que muestra el bloque"
-       }
-      },
-      {
-       "n": 7,
-       "sel": ".bf-sl-st-card.is-text",
-       "label": {
-        "pt": "a cifra e a letra",
-        "en": "the chords and lyrics",
-        "es": "los acordes y la letra"
-       }
-      },
-      {
-       "n": 8,
-       "sel": ".bf-sl-st-area",
-       "label": {
-        "pt": "como fica no palco",
-        "en": "how it looks on stage",
-        "es": "cómo queda en el escenario"
+        "pt": "o som da parte",
+        "en": "the part’s sound",
+        "es": "el sonido de la parte"
        }
       }
      ],
      "fields": [
       {
        "name": {
-        "pt": "Cada bloco é uma tela",
-        "en": "Each block is one screen",
-        "es": "Cada bloque es una pantalla"
-       },
-       "type": {
-        "pt": "regra",
-        "en": "rule",
-        "es": "regla"
-       },
-       "desc": {
-        "pt": "<p>O que está num bloco aparece inteiro no palco, de uma vez, com a maior letra que couber. A letra do refrão é comprida demais? Divida em dois blocos: a letra fica maior e o pé passa de um para o outro.</p>",
-        "en": "<p>Whatever is in a block appears on stage whole, all at once, in the biggest type that fits. Chorus lyrics too long? Split them into two blocks: the type gets bigger and your foot moves from one to the next.</p>",
-        "es": "<p>Lo que está en un bloque aparece entero en el escenario, de una vez, con la letra más grande que quepa. ¿La letra del estribillo es muy larga? Divídela en dos bloques: la letra queda más grande y el pie pasa de uno a otro.</p>"
-       }
-      },
-      {
-       "name": {
-        "pt": "Em qual setlist ela entra",
-        "en": "Which setlist it goes into",
-        "es": "En qué setlist entra"
+        "pt": "Separar as partes",
+        "en": "Splitting the parts",
+        "es": "Separar las partes"
        },
        "type": {
         "pt": "automático",
@@ -7465,26 +7430,77 @@ const MN_CONTENT = {
         "es": "automático"
        },
        "desc": {
-        "pt": "<p>No setlist que estava aberto, ou no que está no palco. Se você ainda não tem nenhum, a primeira música cria o <strong>Meu setlist</strong>. Criada em MINHAS MÚSICAS, fica guardada lá até você colocá-la num setlist.</p>",
-        "en": "<p>The setlist that was open, or the one on stage. If you don’t have any yet, the first song creates <strong>My setlist</strong>. Created in MY SONGS, it stays there until you add it to a setlist.</p>",
-        "es": "<p>En el setlist que estaba abierto, o en el que está en el escenario. Si aún no tienes ninguno, la primera canción crea <strong>Mi setlist</strong>. Creada en MIS CANCIONES, queda guardada allí hasta que la pongas en un setlist.</p>"
+        "pt": "<p>O app reconhece os nomes escritos na cifra (Intro, Verso, Refrão, Ponte, Solo…) e as linhas em branco. Um refrão que volta não é copiado: é a <strong>mesma parte</strong> tocando de novo, então o que você muda nela muda em todas as vezes.</p><p>Algo veio errado? Toque no nome da parte: dá para trocar o nome, dividir, juntar e mover. Uma parte comprida ganha o aviso de letra pequena, com o botão <strong>Dividir</strong>.</p>",
+        "en": "<p>The app recognizes the names written in the sheet (Intro, Verse, Chorus, Bridge, Solo…) and the blank lines. A chorus that comes back is not copied: it is the <strong>same part</strong> playing again, so whatever you change in it changes every time.</p><p>Something came out wrong? Tap the part name: you can rename, split, join and move it. A long part gets a small-text warning, with a <strong>Split</strong> button.</p>",
+        "es": "<p>La app reconoce los nombres escritos en los acordes (Intro, Verso, Coro, Puente, Solo…) y las líneas en blanco. Un coro que vuelve no se copia: es la <strong>misma parte</strong> sonando otra vez, así que lo que cambias en ella cambia en todas las veces.</p><p>¿Algo salió mal? Toca el nombre de la parte: puedes cambiarle el nombre, dividirla, unirla y moverla. Una parte larga recibe el aviso de letra pequeña, con el botón <strong>Dividir</strong>.</p>"
        }
       },
       {
        "name": {
-        "pt": "Tocar com VS ou playback",
-        "en": "Playing with backing tracks",
-        "es": "Tocar con pistas o playback"
+        "pt": "O botão + Som",
+        "en": "The + Sound button",
+        "es": "El botón + Sonido"
        },
        "type": {
-        "pt": "MIDI por bloco",
-        "en": "MIDI per block",
-        "es": "MIDI por bloque"
+        "pt": "aviso",
+        "en": "notice",
+        "es": "aviso"
        },
        "desc": {
-        "pt": "<p>Cada bloco pode mandar mensagens para outro aparelho quando começa. Veja <strong>MANDAR TAMBÉM</strong> em <a href=\"#palco/palco-setlist-parte\">O Editor da música</a>.</p>",
-        "en": "<p>Each block can send messages to another device when it starts. See <strong>ALSO SEND</strong> in <a href=\"#palco/palco-setlist-parte\">The Song editor</a>.</p>",
-        "es": "<p>Cada bloque puede enviar mensajes a otro equipo cuando empieza. Mira <strong>ENVIAR TAMBIÉN</strong> en <a href=\"#palco/palco-setlist-parte\">El Editor de la canción</a>.</p>"
+        "pt": "<p>A linha tracejada no lugar do preset quer dizer que ninguém escolheu o som daquela parte. Na lista do show, a música aparece com <strong>falta som</strong> até você escolher um preset ou <strong>Manter o som de antes</strong>.</p>",
+        "en": "<p>The dashed box in place of the preset means nobody has chosen the sound for that part. In the show list the song shows <strong>needs a sound</strong> until you choose a preset or <strong>Keep the previous sound</strong>.</p>",
+        "es": "<p>El recuadro punteado en lugar del preset quiere decir que nadie eligió el sonido de esa parte. En la lista del show, la canción aparece con <strong>falta sonido</strong> hasta que elijas un preset o <strong>Mantener el sonido anterior</strong>.</p>"
+       }
+      },
+      {
+       "name": {
+        "pt": "Escrever eu mesmo",
+        "en": "Write it myself",
+        "es": "Escribirla yo mismo"
+       },
+       "type": {
+        "pt": "sem colar",
+        "en": "without pasting",
+        "es": "sin pegar"
+       },
+       "desc": {
+        "pt": "<p>Abre uma página em branco. Escreva a letra; o nome de uma parte sozinho na linha (Refrão, Ponte) começa aquela parte. Uma linha só de acordes (<code>G  D  Em</code>) sobe para cima da letra que vier embaixo.</p>",
+        "en": "<p>Opens a blank page. Write the lyrics; a part name alone on a line (Chorus, Bridge) starts that part. A line with only chords (<code>G  D  Em</code>) moves over the lyrics that come below it.</p>",
+        "es": "<p>Abre una página en blanco. Escribe la letra; el nombre de una parte solo en la línea (Coro, Puente) empieza esa parte. Una línea solo de acordes (<code>G  D  Em</code>) sube encima de la letra que venga abajo.</p>"
+       }
+      },
+      {
+       "name": {
+        "pt": "Só as partes, sem letra",
+        "en": "Only the parts, no lyrics",
+        "es": "Solo las partes, sin letra"
+       },
+       "type": {
+        "pt": "para trocar de som",
+        "en": "to change sounds",
+        "es": "para cambiar de sonido"
+       },
+       "desc": {
+        "pt": "<p>Já começa com as partes de uma música comum e vai direto para a escolha dos sons. Serve para quem só quer que o pé troque de preset na hora certa.</p>",
+        "en": "<p>Starts with the parts of a common song and goes straight to choosing the sounds. It’s for when you just want your foot to change presets at the right time.</p>",
+        "es": "<p>Empieza con las partes de una canción común y va directo a elegir los sonidos. Es para quien solo quiere que el pie cambie de preset en el momento justo.</p>"
+       }
+      },
+      {
+       "name": {
+        "pt": "Escolher das minhas músicas",
+        "en": "Choose from my songs",
+        "es": "Elegir de mis canciones"
+       },
+       "type": {
+        "pt": "já guardadas",
+        "en": "already saved",
+        "es": "ya guardadas"
+       },
+       "desc": {
+        "pt": "<p>Aparece quando há música guardada que não está neste setlist. Toque em <strong>+</strong> em cada uma que entra no show.</p>",
+        "en": "<p>Shows up when there is a saved song that is not in this setlist. Tap <strong>+</strong> on each one that goes into the show.</p>",
+        "es": "<p>Aparece cuando hay una canción guardada que no está en este setlist. Toca <strong>+</strong> en cada una que entra en el show.</p>"
        }
       }
      ],
@@ -7499,28 +7515,29 @@ const MN_CONTENT = {
       "es": "Crear una canción"
      },
      "see": [
-      "palco-setlist-parte",
+      "palco-setlist-ficha",
       "palco-setlist-editor",
       "palco-setlist-pe"
-     ]
+     ],
+     "words": "colar cifra club letra whatsapp importar paste chords pegar acordes"
     },
     {
      "id": "palco-setlist-parte",
      "title": {
-      "pt": "O Editor da música: som, cifras e letra",
-      "en": "The Song editor: sound, chords and lyrics",
-      "es": "El Editor de la canción: sonido, acordes y letra"
+      "pt": "Mais opções da parte: o Editor da música",
+      "en": "More options for a part: the Song editor",
+      "es": "Más opciones de la parte: el Editor de la canción"
      },
      "purpose": {
-      "pt": "Um bloco por vez, com a prévia do palco ao lado: o preset que ele chama, o que aparece na tela e as cifras.",
-      "en": "One block at a time, with the stage preview beside it: the preset it calls, what appears on screen and the chords.",
-      "es": "Un bloque a la vez, con la vista previa del escenario al lado: el preset que llama, lo que aparece en la pantalla y los acordes."
+      "pt": "Para o ajuste fino: uma parte por vez, com a prévia do palco ao lado. Aqui ficam o que a página da música não mostra, como a cor, as cifras em quadros e as mensagens para outros aparelhos.",
+      "en": "For fine tuning: one part at a time, with the stage preview beside it. This is where you find what the song page doesn’t show, such as the color, the chords in boxes and the messages to other devices.",
+      "es": "Para el ajuste fino: una parte a la vez, con la vista previa del escenario al lado. Aquí está lo que la página de la canción no muestra, como el color, los acordes en recuadros y los mensajes para otros equipos."
      },
      "howto": [
       {
-       "pt": "No palco, toque em <strong>EDITAR</strong>. No editor do setlist, toque na música.",
-       "en": "On the stage, tap <strong>EDIT</strong>. In the setlist editor, tap the song.",
-       "es": "En el escenario, toca <strong>EDITAR</strong>. En el editor del setlist, toca la canción."
+       "pt": "Na página da música, toque no nome da parte e em <strong>Mais opções</strong>.",
+       "en": "On the song page, tap the part name and then <strong>More options</strong>.",
+       "es": "En la página de la canción, toca el nombre de la parte y luego <strong>Más opciones</strong>."
       },
       {
        "pt": "Na faixa <strong>Bloco</strong>, escolha a parte. O <strong>+</strong> no fim acrescenta uma.",
@@ -7528,19 +7545,14 @@ const MN_CONTENT = {
        "es": "En la franja <strong>Bloque</strong>, elige la parte. El <strong>+</strong> del final agrega una."
       },
       {
-       "pt": "Ajuste som, tom e o que o bloco mostra; embaixo, escreva a folha, toque os acordes ou digite as notas.",
-       "en": "Set the sound, the key and what the block shows; below, write the sheet, tap the chords or type the notes.",
-       "es": "Ajusta el sonido, el tono y lo que muestra el bloque; abajo, escribe la hoja, toca los acordes o escribe las notas."
+       "pt": "Ajuste e confira na prévia. No celular, o botão <strong>VER</strong> abre os ajustes dela.",
+       "en": "Adjust it and check the preview. On a phone, the <strong>VIEW</strong> button opens its settings.",
+       "es": "Ajusta y revisa la vista previa. En el celular, el botón <strong>VER</strong> abre sus ajustes."
       },
       {
-       "pt": "Confira na prévia. No celular, o botão <strong>VER</strong> abre os ajustes dela.",
-       "en": "Check the preview. On a phone, the <strong>VIEW</strong> button opens its settings.",
-       "es": "Revisa la vista previa. En el celular, el botón <strong>VER</strong> abre sus ajustes."
-      },
-      {
-       "pt": "<strong>CONCLUIR</strong> volta de onde você veio. Não existe botão de salvar: cada mudança fica guardada na hora.",
-       "en": "<strong>DONE</strong> takes you back where you came from. There is no save button: every change is stored right away.",
-       "es": "<strong>LISTO</strong> vuelve a donde estabas. No existe un botón de guardar: cada cambio queda guardado en el momento."
+       "pt": "<strong>CONCLUIR</strong> volta para a página da música.",
+       "en": "<strong>DONE</strong> goes back to the song page.",
+       "es": "<strong>LISTO</strong> vuelve a la página de la canción."
       }
      ],
      "shot": "stage-sl-parte",
@@ -7565,7 +7577,7 @@ const MN_CONTENT = {
       },
       {
        "n": 3,
-       "sel": ".bf-sl-st-modebody",
+       "sel": ".bf-sl-st-card.is-text",
        "label": {
         "pt": "os acordes do bloco",
         "en": "the block’s chords",
@@ -7613,9 +7625,9 @@ const MN_CONTENT = {
         "es": "navegación"
        },
        "desc": {
-        "pt": "<p>As partes da música em ordem, com o número e a cor de cada uma; a que você está editando fica acesa. <strong>MÚSICA</strong>, no alto, abre a ficha: a ordem dos blocos, o tom no palco e os detalhes.</p>",
-        "en": "<p>The song’s parts in order, each with its number and color; the one you are editing is lit. <strong>SONG</strong>, at the top, opens the song sheet: the order of the blocks, the key on stage and the details.</p>",
-        "es": "<p>Las partes de la canción en orden, con el número y el color de cada una; la que estás editando queda encendida. <strong>CANCIÓN</strong>, arriba, abre la ficha: el orden de los bloques, el tono en el escenario y los detalles.</p>"
+        "pt": "<p>As partes da música em ordem, com o número e a cor de cada uma; a que você está editando fica acesa. Uma parte que toca mais de uma vez é a mesma: mudou aqui, mudou em todas.</p>",
+        "en": "<p>The song’s parts in order, each with its number and color; the one you are editing is lit. A part that plays more than once is the same one: change it here and it changes everywhere.</p>",
+        "es": "<p>Las partes de la canción en orden, con el número y el color de cada una; la que estás editando queda encendida. Una parte que suena más de una vez es la misma: si la cambias aquí, cambia en todas.</p>"
        }
       },
       {
@@ -7744,56 +7756,60 @@ const MN_CONTENT = {
       "es": "Setlist"
      },
      "nav": {
-      "pt": "Editor da música",
-      "en": "Song editor",
-      "es": "Editor de la canción"
+      "pt": "Mais opções da parte",
+      "en": "More options",
+      "es": "Más opciones de la parte"
      },
      "see": [
       "palco-setlist-ficha",
-      "palco-setlist-tela",
-      "palco-setlist-pe"
+      "palco-setlist-tela"
      ],
      "words": "folha estudio cifra letra acordes parte bloco transpor vs playback"
     },
     {
      "id": "palco-setlist-ficha",
      "title": {
-      "pt": "A ficha da música",
-      "en": "The song page",
-      "es": "La ficha de la canción"
+      "pt": "A página da música: partes, acordes e sons",
+      "en": "The song page: parts, chords and sounds",
+      "es": "La página de la canción: partes, acordes y sonidos"
      },
      "purpose": {
-      "pt": "Onde se mexe numa música pronta: o nome, o que aparece no palco e as partes, cada uma num bloco com os acordes e o preset.",
-      "en": "Where you change a finished song: the name, what shows on stage and the parts, each one in a block with its chords and preset.",
-      "es": "Donde se cambia una canción lista: el nombre, lo que aparece en el escenario y las partes, cada una en un bloque con sus acordes y su preset."
+      "pt": "A música inteira numa página só, como num caderno. Você escreve direto nela e usa os botões de baixo para pôr uma parte, um acorde ou um som.",
+      "en": "The whole song on a single page, like a notebook. You write right on it and use the buttons at the bottom to add a part, a chord or a sound.",
+      "es": "La canción entera en una sola página, como en un cuaderno. Escribes directo en ella y usas los botones de abajo para poner una parte, un acorde o un sonido."
      },
      "howto": [
       {
-       "pt": "No Editor da música, toque em <strong>MÚSICA</strong>, no alto.",
-       "en": "In the Song editor, tap <strong>SONG</strong> at the top.",
-       "es": "En el Editor de la canción, toca <strong>CANCIÓN</strong>, arriba."
+       "pt": "Na lista do show, toque na música. No palco, <strong>EDITAR</strong> abre a página já na parte que está na tela.",
+       "en": "In the show list, tap the song. On the stage, <strong>EDIT</strong> opens the page right at the part shown on screen.",
+       "es": "En la lista del show, toca la canción. En el escenario, <strong>EDITAR</strong> abre la página ya en la parte que está en la pantalla."
       },
       {
-       "pt": "Toque no nome para renomear. Em <strong>NO PALCO</strong>, CIFRAS, CIFRAS + NOTAS ou NOTAS vale para a música inteira. Nada se apaga ao trocar.",
-       "en": "Tap the name to rename it. In <strong>ON STAGE</strong>, CHORDS, CHORDS + NOTES or NOTES applies to the whole song. Nothing is erased when you switch.",
-       "es": "Toca el nombre para renombrarla. En <strong>EN EL ESCENARIO</strong>, ACORDES, ACORDES + NOTAS o NOTAS vale para toda la canción. Nada se borra al cambiar."
+       "pt": "Toque na letra e escreva, como em qualquer texto.",
+       "en": "Tap the lyrics and type, as in any text.",
+       "es": "Toca la letra y escribe, como en cualquier texto."
       },
       {
-       "pt": "Toque num bloco para abri-lo no editor. <strong>+ PARTE</strong> acrescenta um; <strong>ORGANIZAR</strong> mostra as alças para mudar a ordem.",
-       "en": "Tap a block to open it in the editor. <strong>+ PART</strong> adds one; <strong>ARRANGE</strong> shows the handles to change the order.",
-       "es": "Toca un bloque para abrirlo en el editor. <strong>+ PARTE</strong> agrega uno; <strong>ORGANIZAR</strong> muestra las asas para cambiar el orden."
+       "pt": "<strong>Acorde</strong>: toque na sílaba e depois no acorde. Os do tom da música vêm primeiro.",
+       "en": "<strong>Chord</strong>: tap the syllable and then the chord. The ones in the song’s key come first.",
+       "es": "<strong>Acorde</strong>: toca la sílaba y luego el acorde. Los del tono de la canción vienen primero."
       },
       {
-       "pt": "<strong>DETALHES</strong> guarda o resto: artista, tom (com o TRANSPOR da música inteira), tom no palco, BPM, tags e as notas da música.",
-       "en": "<strong>DETAILS</strong> holds the rest: artist, key (with TRANSPOSE for the whole song), key on stage, BPM, tags and the song’s notes.",
-       "es": "<strong>DETALLES</strong> guarda el resto: artista, tono (con TRANSPONER para toda la canción), tono en el escenario, BPM, etiquetas y las notas de la canción."
+       "pt": "<strong>Parte</strong>: toque na linha onde a parte começa e escolha o tipo.",
+       "en": "<strong>Part</strong>: tap the line where the part starts and choose the type.",
+       "es": "<strong>Parte</strong>: toca la línea donde empieza la parte y elige el tipo."
+      },
+      {
+       "pt": "<strong>Som</strong>: escolha o preset da parte. Com a controladora ligada, é só <strong>pisar</strong> no preset.",
+       "en": "<strong>Sound</strong>: choose the part’s preset. With the controller connected, just <strong>step</strong> on the preset.",
+       "es": "<strong>Sonido</strong>: elige el preset de la parte. Con la controladora conectada, basta con <strong>pisar</strong> el preset."
       }
      ],
      "shot": "stage-sl-editor",
      "hot": [
       {
        "n": 1,
-       "sel": ".bf-sl-sh-ttl",
+       "sel": ".bf-sl-e-name",
        "label": {
         "pt": "nome da música",
         "en": "song name",
@@ -7802,109 +7818,128 @@ const MN_CONTENT = {
       },
       {
        "n": 2,
-       "sel": ".bf-sl-sh-mode .bf-sl-seg",
+       "sel": ".bf-sl-e-facts .bf-sl-e-fact",
        "label": {
-        "pt": "no palco: cifras ou notas",
-        "en": "on stage: chords or notes",
-        "es": "en el escenario: acordes o notas"
+        "pt": "tom",
+        "en": "key",
+        "es": "tono"
        }
       },
       {
        "n": 3,
-       "sel": ".bf-sl-blk-main",
+       "sel": ".bf-sl-e-part:nth-child(2) .bf-sl-e-pn",
        "label": {
-        "pt": "uma parte (toque para abrir)",
-        "en": "a part (tap to open)",
-        "es": "una parte (toca para abrir)"
+        "pt": "a parte (toque para mudar)",
+        "en": "the part (tap to change)",
+        "es": "la parte (toca para cambiar)"
        }
       },
       {
        "n": 4,
-       "sel": ".bf-sl-blk-pre",
+       "sel": ".bf-sl-e-part:nth-child(2) .bf-sl-e-snd",
        "label": {
-        "pt": "preset da parte",
-        "en": "part preset",
-        "es": "preset de la parte"
+        "pt": "o som da parte",
+        "en": "the part’s sound",
+        "es": "el sonido de la parte"
        }
       },
       {
        "n": 5,
-       "sel": ".bf-sl-sh-sub .bf-sl-btn",
+       "sel": ".bf-sl-e-band .bf-sl-e-bandc",
        "label": {
-        "pt": "organizar",
-        "en": "arrange",
-        "es": "organizar"
+        "pt": "os acordes do tom",
+        "en": "the chords of the key",
+        "es": "los acordes del tono"
        }
       },
       {
        "n": 6,
-       "sel": ".bf-sl-sh-addbtn",
+       "sel": ".bf-sl-e-tools",
        "label": {
-        "pt": "+ parte",
-        "en": "+ part",
-        "es": "+ parte"
+        "pt": "Parte, Acorde, Som e Desfazer",
+        "en": "Part, Chord, Sound and Undo",
+        "es": "Parte, Acorde, Sonido y Deshacer"
        }
       },
       {
        "n": 7,
-       "sel": ".bf-sl-disc",
+       "sel": ".bf-sl-pane.is-song .bf-sl-e-topr .bf-sl-e-ib",
        "label": {
-        "pt": "detalhes",
-        "en": "details",
-        "es": "detalles"
+        "pt": "opções da música",
+        "en": "song options",
+        "es": "opciones de la canción"
        }
       }
      ],
      "fields": [
       {
        "name": {
-        "pt": "O número da parte",
-        "en": "The part number",
-        "es": "El número de la parte"
+        "pt": "O tom",
+        "en": "The key",
+        "es": "El tono"
        },
        "type": {
-        "pt": "ordem",
-        "en": "order",
-        "es": "orden"
+        "pt": "no alto da página",
+        "en": "at the top of the page",
+        "es": "en lo alto de la página"
        },
        "desc": {
-        "pt": "<p>É a posição da parte na música (1, 2, 3…), e é por ele que os comandos <strong>PARTE N</strong> e <strong>CHAMAR PARTE</strong> funcionam. Mudou a ordem, os números seguem a ordem nova. Partes repetidas ganham número na tela (REFRÃO 1, REFRÃO 2). Até 32 partes por música.</p>",
-        "en": "<p>It’s the part’s position in the song (1, 2, 3…), and it’s what the <strong>PART N</strong> and <strong>CALL PART</strong> commands use. Change the order and the numbers follow the new order. Repeated parts get a number on screen (CHORUS 1, CHORUS 2). Up to 32 parts per song.</p>",
-        "es": "<p>Es la posición de la parte en la canción (1, 2, 3…), y es por él que funcionan los comandos <strong>PARTE N</strong> y <strong>LLAMAR PARTE</strong>. Si cambias el orden, los números siguen el orden nuevo. Las partes repetidas ganan número en la pantalla (ESTRIBILLO 1, ESTRIBILLO 2). Hasta 32 partes por canción.</p>"
+        "pt": "<p>Toque em <strong>Tom</strong>: aparecem <strong>−</strong> e <strong>+</strong>, que sobem ou descem meio tom <strong>todos os acordes</strong> da música. Tocar de novo no nome do tom abre a lista, para corrigir só o nome quando o app achou o tom errado.</p><p>Para mudar só o que aparece no palco numa noite, sem mexer na música guardada, use o <strong>Tom no palco</strong> (nos detalhes da música, ou a cápsula <strong>TOM</strong> na tela do setlist).</p>",
+        "en": "<p>Tap <strong>Key</strong>: <strong>−</strong> and <strong>+</strong> appear, moving <strong>every chord</strong> of the song down or up half a step. Tapping the key name again opens the list, to correct only the name when the app found the wrong key.</p><p>To change only what shows on stage for one night, without touching the saved song, use <strong>Key on stage</strong> (in the song details, or the <strong>KEY</strong> capsule on the setlist screen).</p>",
+        "es": "<p>Toca <strong>Tono</strong>: aparecen <strong>−</strong> y <strong>+</strong>, que bajan o suben medio tono <strong>todos los acordes</strong> de la canción. Tocar otra vez el nombre del tono abre la lista, para corregir solo el nombre cuando la app encontró el tono equivocado.</p><p>Para cambiar solo lo que aparece en el escenario una noche, sin tocar la canción guardada, usa el <strong>Tono en el escenario</strong> (en los detalles de la canción, o la cápsula <strong>TONO</strong> en la pantalla del setlist).</p>"
        }
       },
       {
        "name": {
-        "pt": "Ícone antes do preset",
-        "en": "Icon before the preset",
-        "es": "Ícono antes del preset"
+        "pt": "O nome da parte",
+        "en": "The part name",
+        "es": "El nombre de la parte"
        },
        "type": {
-        "pt": "MIDI extra",
-        "en": "extra MIDI",
-        "es": "MIDI extra"
+        "pt": "toque para mudar",
+        "en": "tap to change",
+        "es": "toca para cambiar"
        },
        "desc": {
-        "pt": "<p>Aparece no bloco que também manda mensagens MIDI para outro aparelho: o <strong>MANDAR TAMBÉM</strong> do Editor da música.</p>",
-        "en": "<p>Appears on a block that also sends MIDI messages to another device: <strong>ALSO SEND</strong> in the Song editor.</p>",
-        "es": "<p>Aparece en el bloque que también envía mensajes MIDI a otro equipo: el <strong>ENVIAR TAMBIÉN</strong> del Editor de la canción.</p>"
-       }
+        "pt": "<p>Abre tudo o que se faz com uma parte: trocar o tipo (Intro, Verso, Pré-refrão, Refrão, Ponte, Solo, Interlúdio, Break, Final ou um nome seu), as <strong>Vezes seguidas</strong> (o ×2 que aparece no palco), <strong>Dividir em duas</strong>, <strong>Juntar com a de cima</strong>, <strong>Mover</strong>, <strong>Tocar de novo no fim</strong>, <strong>Apagar</strong> e <strong>Mais opções</strong>.</p><p>Numa parte que está tocando de novo aparece <strong>Deixar esta vez diferente</strong>: a partir daí, ela muda sozinha. São até 32 partes por música.</p>",
+        "en": "<p>Opens everything you can do with a part: change the type (Intro, Verse, Pre-chorus, Chorus, Bridge, Solo, Interlude, Break, Ending or a name of yours), the <strong>Times in a row</strong> (the ×2 shown on stage), <strong>Split in two</strong>, <strong>Join with the one above</strong>, <strong>Move</strong>, <strong>Play again at the end</strong>, <strong>Delete</strong> and <strong>More options</strong>.</p><p>On a part that is playing again you also get <strong>Make this time different</strong>: from then on it changes on its own. Up to 32 parts per song.</p>",
+        "es": "<p>Abre todo lo que se hace con una parte: cambiar el tipo (Intro, Verso, Pre-coro, Coro, Puente, Solo, Interludio, Break, Final o un nombre tuyo), las <strong>Veces seguidas</strong> (el ×2 que aparece en el escenario), <strong>Dividir en dos</strong>, <strong>Unir con la de arriba</strong>, <strong>Mover</strong>, <strong>Tocar otra vez al final</strong>, <strong>Borrar</strong> y <strong>Más opciones</strong>.</p><p>En una parte que suena otra vez aparece <strong>Hacer diferente esta vez</strong>: desde ahí, cambia sola. Hasta 32 partes por canción.</p>"
+       },
+       "shot": "stage-sl-menu"
       },
       {
        "name": {
-        "pt": "Música com cifras e notas",
-        "en": "A song with chords and notes",
-        "es": "Canción con acordes y notas"
+        "pt": "Pise no som",
+        "en": "Step on the sound",
+        "es": "Pise el sonido"
        },
        "type": {
-        "pt": "aviso",
-        "en": "notice",
-        "es": "aviso"
+        "pt": "escolher os sons",
+        "en": "choosing the sounds",
+        "es": "elegir los sonidos"
        },
        "desc": {
-        "pt": "<p>Se cada parte estiver de um jeito, NO PALCO fica sem nada marcado e avisa: escolha um lado para deixar a música toda igual (nada se apaga), ou mude bloco por bloco em <strong>Mostra</strong>, no Editor da música.</p>",
-        "en": "<p>If the parts differ, ON STAGE has nothing selected and tells you so: pick one to make the whole song the same (nothing is erased), or change it block by block under <strong>Shows</strong> in the Song editor.</p>",
-        "es": "<p>Si cada parte está de una forma, EN EL ESCENARIO queda sin nada marcado y avisa: elige una para dejar toda la canción igual (nada se borra), o cambia bloque por bloque en <strong>Muestra</strong>, en el Editor de la canción.</p>"
+        "pt": "<p>Uma parte por vez, com o nome em letra grande: pise na controladora no preset que toca ali, ou toque nele na tela, e o app passa para a próxima. Um refrão que volta é perguntado uma vez só. <strong>Manter o som de antes</strong> deixa a parte sem troca de preset.</p><p>Enquanto essa escolha está aberta os footswitches chamam os presets normalmente. Sem controladora ligada (e no editor do site), escolha só na tela.</p>",
+        "en": "<p>One part at a time, with its name in big type: step on the preset that plays there, or tap it on screen, and the app moves to the next one. A chorus that comes back is asked only once. <strong>Keep the previous sound</strong> leaves the part without a preset change.</p><p>While this is open the footswitches call presets as usual. With no controller connected (and in the website editor), choose on screen only.</p>",
+        "es": "<p>Una parte a la vez, con el nombre en letra grande: pisa en la controladora el preset que suena ahí, o tócalo en la pantalla, y la app pasa a la siguiente. Un coro que vuelve se pregunta una sola vez. <strong>Mantener el sonido anterior</strong> deja la parte sin cambio de preset.</p><p>Mientras esta elección está abierta los footswitches llaman los presets normalmente. Sin controladora conectada (y en el editor del sitio), elige solo en la pantalla.</p>"
+       },
+       "shot": "stage-sl-sons"
+      },
+      {
+       "name": {
+        "pt": "Mais acordes",
+        "en": "More chords",
+        "es": "Más acordes"
+       },
+       "type": {
+        "pt": "botão Outro",
+        "en": "Other button",
+        "es": "botón Otro"
+       },
+       "desc": {
+        "pt": "<p><strong>Outro</strong> monta qualquer acorde: nota, tipo e baixo, ou digite direto (<code>F#m7(b5)</code>, <code>D/F#</code>). <strong>Tirar</strong> remove o acorde da sílaba escolhida.</p>",
+        "en": "<p><strong>Other</strong> builds any chord: root, type and bass, or type it in (<code>F#m7(b5)</code>, <code>D/F#</code>). <strong>Clear</strong> removes the chord from the chosen syllable.</p>",
+        "es": "<p><strong>Otro</strong> arma cualquier acorde: nota, tipo y bajo, o escríbelo directo (<code>F#m7(b5)</code>, <code>D/F#</code>). <strong>Quitar</strong> elimina el acorde de la sílaba elegida.</p>"
        }
       },
       {
@@ -7919,9 +7954,26 @@ const MN_CONTENT = {
         "es": "opciones"
        },
        "desc": {
-        "pt": "<p><strong>EXPORTAR MÚSICA</strong> (um arquivo só com ela), <strong>DUPLICAR</strong> e <strong>APAGAR MÚSICA</strong>. Apagar avisa em quais setlists ela está, e o DESFAZER (a seta curva) do cabeçalho traz de volta.</p>",
-        "en": "<p><strong>EXPORT SONG</strong> (a file with just this song), <strong>DUPLICATE</strong> and <strong>DELETE SONG</strong>. Deleting tells you which setlists it is in, and the header’s UNDO (the curved arrow) brings it back.</p>",
-        "es": "<p><strong>EXPORTAR CANCIÓN</strong> (un archivo solo con ella), <strong>DUPLICAR</strong> y <strong>BORRAR CANCIÓN</strong>. Borrar avisa en qué setlists está, y el DESHACER (la flecha curva) de la cabecera la trae de vuelta.</p>"
+        "pt": "<p><strong>Detalhes da música</strong> (artista, BPM, etiquetas, tom no palco e anotações), <strong>Escolher os sons</strong>, <strong>Duplicar</strong>, <strong>Salvar em arquivo</strong>, <strong>Tirar deste setlist</strong> (ela continua em Minhas músicas) e <strong>Apagar música</strong>, que diz em quais setlists ela está e pede um segundo toque.</p>",
+        "en": "<p><strong>Song details</strong> (artist, BPM, tags, key on stage and notes), <strong>Choose the sounds</strong>, <strong>Duplicate</strong>, <strong>Save to a file</strong>, <strong>Remove from this setlist</strong> (it stays in My songs) and <strong>Delete song</strong>, which says which setlists it is in and asks for a second tap.</p>",
+        "es": "<p><strong>Detalles de la canción</strong> (artista, BPM, etiquetas, tono en el escenario y notas), <strong>Elegir los sonidos</strong>, <strong>Duplicar</strong>, <strong>Guardar en un archivo</strong>, <strong>Quitar de este setlist</strong> (sigue en Mis canciones) y <strong>Borrar canción</strong>, que dice en qué setlists está y pide un segundo toque.</p>"
+       }
+      },
+      {
+       "name": {
+        "pt": "Tudo grava sozinho",
+        "en": "Everything saves by itself",
+        "es": "Todo se guarda solo"
+       },
+       "type": {
+        "pt": "regra",
+        "en": "rule",
+        "es": "regla"
+       },
+       "desc": {
+        "pt": "<p>Não existe botão de salvar. O <strong>Desfazer</strong>, na barra de baixo, volta as últimas mudanças da música.</p>",
+        "en": "<p>There is no save button. <strong>Undo</strong>, in the bottom bar, takes back the latest changes to the song.</p>",
+        "es": "<p>No existe un botón de guardar. <strong>Deshacer</strong>, en la barra de abajo, revierte los últimos cambios de la canción.</p>"
        }
       }
      ],
@@ -7931,67 +7983,88 @@ const MN_CONTENT = {
       "es": "Setlist"
      },
      "see": [
+      "palco-setlist-assistente",
       "palco-setlist-parte",
-      "palco-setlist-editor"
-     ]
+      "palco-setlist-pe"
+     ],
+     "nav": {
+      "pt": "A página da música",
+      "en": "The song page",
+      "es": "La página de la canción"
+     },
+     "words": "dividir juntar refrão tom transpor pisar"
     },
     {
      "id": "palco-setlist-editor",
      "title": {
-      "pt": "Setlists e minhas músicas",
-      "en": "Setlists and my songs",
-      "es": "Setlists y mis canciones"
+      "pt": "A lista do show, setlists e minhas músicas",
+      "en": "The show list, setlists and my songs",
+      "es": "La lista del show, setlists y mis canciones"
      },
      "purpose": {
-      "pt": "Cada música é guardada uma vez, em MINHAS MÚSICAS; um setlist é uma lista dessas músicas na ordem do show. Tudo fica no aparelho, sem precisar do pedal.",
-      "en": "Each song is stored once, in MY SONGS; a setlist is a list of those songs in show order. Everything stays on the device, with no pedal needed.",
-      "es": "Cada canción se guarda una vez, en MIS CANCIONES; un setlist es una lista de esas canciones en el orden del show. Todo queda en el aparato, sin necesitar el pedal."
+      "pt": "O setlist é a lista do que acontece no show: as músicas e as notas, na ordem. É a primeira tela que abre, em pé e sem precisar da controladora.",
+      "en": "A setlist is the list of what happens in the show: the songs and the notes, in order. It is the first screen to open, upright and with no need for the controller.",
+      "es": "El setlist es la lista de lo que pasa en el show: las canciones y las notas, en orden. Es la primera pantalla que se abre, en vertical y sin necesitar la controladora."
      },
      "howto": [
       {
-       "pt": "Na tela SETLIST, abra a barra de cima e toque em <strong>EDITAR SETLIST</strong>: o editor abre ao lado do palco, no setlist que está na tela.",
-       "en": "On the SETLIST screen, open the top bar and tap <strong>EDIT SETLIST</strong>: the editor opens beside the stage, on the setlist that is on screen.",
-       "es": "En la pantalla SETLIST, abre la barra superior y toca <strong>EDITAR SETLIST</strong>: el editor se abre al lado del escenario, en el setlist que está en la pantalla."
+       "pt": "Na tela PRESET, toque em <strong>SETLIST</strong>. No palco, <strong>EDITAR SETLIST</strong> (na barra de cima) abre a mesma lista.",
+       "en": "On the PRESET screen, tap <strong>SETLIST</strong>. On the stage, <strong>EDIT SETLIST</strong> (in the top bar) opens the same list.",
+       "es": "En la pantalla PRESET, toca <strong>SETLIST</strong>. En el escenario, <strong>EDITAR SETLIST</strong> (en la barra de arriba) abre la misma lista."
       },
       {
-       "pt": "Toque numa música para abrir o editor dela; arraste pela alça para mudar a ordem; o × tira a música do setlist (ela continua em MINHAS MÚSICAS).",
-       "en": "Tap a song to open its editor; drag the handle to change the order; the × removes the song from the setlist (it stays in MY SONGS).",
-       "es": "Toca una canción para abrir su editor; arrástrala por el asa para cambiar el orden; la × quita la canción del setlist (sigue en MIS CANCIONES)."
+       "pt": "<strong>+ Música</strong> põe uma música nova; <strong>Nota</strong> põe um lembrete entre uma música e outra.",
+       "en": "<strong>+ Song</strong> adds a new song; <strong>Note</strong> adds a reminder between songs.",
+       "es": "<strong>+ Canción</strong> pone una canción nueva; <strong>Nota</strong> pone un recordatorio entre una canción y otra."
       },
       {
-       "pt": "<strong>+ ADICIONAR MÚSICA</strong> cria uma música nova ou escolhe uma das que você já tem.",
-       "en": "<strong>+ ADD SONG</strong> creates a new song or picks one you already have.",
-       "es": "<strong>+ AGREGAR CANCIÓN</strong> crea una canción nueva o elige una de las que ya tienes."
+       "pt": "Arraste pelos pontinhos à direita para mudar a ordem. Toque numa música para abrir a página dela.",
+       "en": "Drag by the dots on the right to change the order. Tap a song to open its page.",
+       "es": "Arrastra por los puntitos de la derecha para cambiar el orden. Toca una canción para abrir su página."
       },
       {
-       "pt": "A seta ‹ do cabeçalho volta um passo; no começo do editor ficam dois blocos grandes, <strong>SETLISTS</strong> e <strong>MINHAS MÚSICAS</strong>. Dentro de cada um, os blocos <strong>NOVO SETLIST</strong> / <strong>NOVA MÚSICA</strong> e <strong>CARREGAR SETLIST</strong> / <strong>CARREGAR MÚSICA</strong> (de um arquivo, que abre o resumo do BACKUP pra você escolher como juntar), e embaixo a lista do que já existe. <strong>USAR NO PALCO</strong> (dentro de um setlist) põe esse na tela.",
-       "en": "The header’s ‹ arrow goes back one step; the start of the editor has two big blocks, <strong>SETLISTS</strong> and <strong>MY SONGS</strong>. Inside each one, the <strong>NEW SETLIST</strong> / <strong>NEW SONG</strong> and <strong>LOAD SETLIST</strong> / <strong>LOAD SONG</strong> blocks (from a file, which opens the BACKUP summary so you choose how to merge), and below them the list of what already exists. <strong>USE ON STAGE</strong> (inside a setlist) puts it on screen.",
-       "es": "La flecha ‹ de la cabecera vuelve un paso; el comienzo del editor tiene dos bloques grandes, <strong>SETLISTS</strong> y <strong>MIS CANCIONES</strong>. Dentro de cada uno, los bloques <strong>NUEVO SETLIST</strong> / <strong>NUEVA CANCIÓN</strong> y <strong>CARGAR SETLIST</strong> / <strong>CARGAR CANCIÓN</strong> (de un archivo, que abre el resumen del BACKUP para elegir cómo juntar), y debajo la lista de lo que ya existe. <strong>USAR EN EL ESCENARIO</strong> (dentro de un setlist) lo pone en la pantalla."
+       "pt": "Toque no <strong>nome do setlist</strong>, no alto, para trocar de setlist ou criar outro.",
+       "en": "Tap the <strong>setlist name</strong>, at the top, to switch setlists or create another.",
+       "es": "Toca el <strong>nombre del setlist</strong>, arriba, para cambiar de setlist o crear otro."
+      },
+      {
+       "pt": "Na hora do show, <strong>Palco</strong> abre a tela do setlist.",
+       "en": "At show time, <strong>Stage</strong> opens the setlist screen.",
+       "es": "A la hora del show, <strong>Escenario</strong> abre la pantalla del setlist."
       }
      ],
      "shot": "stage-sl-lista",
      "hot": [
       {
        "n": 1,
-       "sel": ".bf-sl-sh-head .bf-sl-sh-ttl",
+       "sel": ".bf-sl-e-pick",
        "label": {
-        "pt": "nome do setlist",
-        "en": "setlist name",
-        "es": "nombre del setlist"
+        "pt": "nome do setlist: trocar ou criar",
+        "en": "setlist name: switch or create",
+        "es": "nombre del setlist: cambiar o crear"
        }
       },
       {
        "n": 2,
-       "sel": ".bf-sl-rows.is-songs .bf-sl-row-main",
+       "sel": ".bf-sl-pane.is-list .bf-sl-e-li:nth-child(1) .bf-sl-e-lib",
        "label": {
-        "pt": "música (abre a ficha)",
-        "en": "song (opens its page)",
-        "es": "canción (abre la ficha)"
+        "pt": "música, com as partes em cores",
+        "en": "song, with its parts in color",
+        "es": "canción, con las partes en colores"
        }
       },
       {
        "n": 3,
-       "sel": ".bf-sl-rows.is-songs .bf-sl-grip",
+       "sel": ".bf-sl-pane.is-list .bf-sl-e-li:nth-child(2) .bf-sl-e-lib",
+       "label": {
+        "pt": "nota",
+        "en": "note",
+        "es": "nota"
+       }
+      },
+      {
+       "n": 4,
+       "sel": ".bf-sl-pane.is-list .bf-sl-e-li:nth-child(1) .bf-sl-e-grip",
        "label": {
         "pt": "arrastar",
         "en": "drag",
@@ -7999,26 +8072,17 @@ const MN_CONTENT = {
        }
       },
       {
-       "n": 4,
-       "sel": ".bf-sl-rows.is-songs .bf-sl-rx",
-       "label": {
-        "pt": "tirar do setlist",
-        "en": "remove from the setlist",
-        "es": "quitar del setlist"
-       }
-      },
-      {
        "n": 5,
-       "sel": ".bf-sl-addsong",
+       "sel": ".bf-sl-pane.is-list .bf-sl-e-foot",
        "label": {
-        "pt": "adicionar música",
-        "en": "add song",
-        "es": "agregar canción"
+        "pt": "nova música ou nota",
+        "en": "new song or note",
+        "es": "nueva canción o nota"
        }
       },
       {
        "n": 6,
-       "sel": ".bf-sl-sh-head .bf-sl-more",
+       "sel": ".bf-sl-pane.is-list .bf-sl-e-topr .bf-sl-e-ib",
        "label": {
         "pt": "opções do setlist",
         "en": "setlist options",
@@ -8027,30 +8091,47 @@ const MN_CONTENT = {
       },
       {
        "n": 7,
-       "sel": ".bf-sl-dock-head .is-undo",
+       "sel": ".bf-sl-pane.is-list .bf-sl-e-b.is-stage",
        "label": {
-        "pt": "desfazer",
-        "en": "undo",
-        "es": "deshacer"
+        "pt": "abrir o palco",
+        "en": "open the stage",
+        "es": "abrir el escenario"
        }
       }
      ],
      "fields": [
       {
        "name": {
-        "pt": "Tudo grava sozinho",
-        "en": "Everything saves on its own",
-        "es": "Todo se guarda solo"
+        "pt": "A nota",
+        "en": "The note",
+        "es": "La nota"
        },
        "type": {
-        "pt": "regra",
-        "en": "rule",
-        "es": "regla"
+        "pt": "lembrete no show",
+        "en": "reminder in the show",
+        "es": "recordatorio en el show"
        },
        "desc": {
-        "pt": "<p>Não existe botão de salvar: cada mudança fica guardada na hora. O DESFAZER (a seta curva) do cabeçalho volta as mudanças feitas desde que o editor abriu — inclusive apagar uma música ou um setlist.</p>",
-        "en": "<p>There is no save button: every change is stored right away. The header’s UNDO (the curved arrow) takes back the changes made since the editor opened — including deleting a song or a setlist.</p>",
-        "es": "<p>No hay botón de guardar: cada cambio queda guardado al instante. El DESHACER (la flecha curva) de la cabecera revierte los cambios hechos desde que se abrió el editor — incluso borrar una canción o un setlist.</p>"
+        "pt": "<p>“Afinar em Ré”, “falar com o público”, “trocar de guitarra”: a nota ocupa um lugar na lista, como uma música. No palco ela aparece em letra grande, e a <strong>PRÓXIMA MÚSICA</strong> do pé para nela.</p>",
+        "en": "<p>“Tune to D”, “talk to the crowd”, “change guitars”: the note takes a place in the list, like a song. On stage it shows in large type, and your foot’s <strong>NEXT SONG</strong> stops on it.</p>",
+        "es": "<p>“Afinar en Re”, “hablar con el público”, “cambiar de guitarra”: la nota ocupa un lugar en la lista, como una canción. En el escenario aparece en letra grande, y la <strong>PRÓXIMA CANCIÓN</strong> del pie se detiene en ella.</p>"
+       }
+      },
+      {
+       "name": {
+        "pt": "Celular ou tela grande",
+        "en": "Phone or big screen",
+        "es": "Celular o pantalla grande"
+       },
+       "type": {
+        "pt": "arranjo",
+        "en": "layout",
+        "es": "disposición"
+       },
+       "desc": {
+        "pt": "<p>No celular, a lista e a música são telas separadas; a seta ‹ volta. No tablet deitado e no computador, a lista fica à esquerda e a música aberta à direita.</p>",
+        "en": "<p>On a phone, the list and the song are separate screens; the ‹ arrow goes back. On a tablet in landscape and on a computer, the list stays on the left and the open song on the right.</p>",
+        "es": "<p>En el celular, la lista y la canción son pantallas separadas; la flecha ‹ vuelve. En la tableta en horizontal y en la computadora, la lista queda a la izquierda y la canción abierta a la derecha.</p>"
        }
       },
       {
@@ -8065,43 +8146,60 @@ const MN_CONTENT = {
         "es": "opciones"
        },
        "desc": {
-        "pt": "<p><strong>DUPLICAR</strong>, <strong>EXPORTAR</strong> (um arquivo com o setlist e as músicas dele), <strong>COMPARTILHAR COMO TEXTO</strong> (a lista com o tom de cada música, para mandar para a banda) e <strong>APAGAR SETLIST</strong> — as músicas continuam em MINHAS MÚSICAS.</p>",
-        "en": "<p><strong>DUPLICATE</strong>, <strong>EXPORT</strong> (a file with the setlist and its songs), <strong>SHARE AS TEXT</strong> (the list with each song’s key, to send to the band) and <strong>DELETE SETLIST</strong> — the songs stay in MY SONGS.</p>",
-        "es": "<p><strong>DUPLICAR</strong>, <strong>EXPORTAR</strong> (un archivo con el setlist y sus canciones), <strong>COMPARTIR COMO TEXTO</strong> (la lista con el tono de cada canción, para enviar a la banda) y <strong>BORRAR SETLIST</strong> — las canciones siguen en MIS CANCIONES.</p>"
+        "pt": "<p><strong>Mudar o nome</strong>, <strong>Tirar músicas</strong> (elas continuam guardadas), <strong>Duplicar</strong>, <strong>Mandar a lista em texto</strong> (com o tom de cada música, para a banda) e <strong>Salvar em arquivo</strong>. Embaixo, <strong>Minhas músicas</strong>, <strong>Backup</strong>, <strong>Ajuda</strong> (as dicas do palco e os comandos do pé) e <strong>Apagar setlist</strong>, que apaga só a lista: as músicas ficam.</p>",
+        "en": "<p><strong>Rename</strong>, <strong>Remove songs</strong> (they stay saved), <strong>Duplicate</strong>, <strong>Share the list as text</strong> (with each song’s key, for the band) and <strong>Save to a file</strong>. Below, <strong>My songs</strong>, <strong>Backup</strong>, <strong>Help</strong> (the stage tips and the foot commands) and <strong>Delete setlist</strong>, which deletes only the list: the songs stay.</p>",
+        "es": "<p><strong>Cambiar el nombre</strong>, <strong>Quitar canciones</strong> (siguen guardadas), <strong>Duplicar</strong>, <strong>Enviar la lista en texto</strong> (con el tono de cada canción, para la banda) y <strong>Guardar en un archivo</strong>. Abajo, <strong>Mis canciones</strong>, <strong>Backup</strong>, <strong>Ayuda</strong> (los consejos del escenario y los comandos del pie) y <strong>Borrar setlist</strong>, que borra solo la lista: las canciones quedan.</p>"
        }
       },
       {
        "name": {
-        "pt": "MINHAS MÚSICAS",
-        "en": "MY SONGS",
-        "es": "MIS CANCIONES"
+        "pt": "Minhas músicas",
+        "en": "My songs",
+        "es": "Mis canciones"
        },
        "type": {
-        "pt": "aba",
-        "en": "tab",
-        "es": "pestaña"
+        "pt": "no menu ⋯",
+        "en": "in the ⋯ menu",
+        "es": "en el menú ⋯"
        },
        "desc": {
-        "pt": "<p>Todas as músicas em ordem alfabética, com busca por nome, artista, tom ou tag e o <strong>FILTRO</strong> (as que não estão em nenhum setlist, ou uma tag). O ⋯ de cada uma duplica ou apaga; apagar avisa em quais setlists ela está.</p>",
-        "en": "<p>All the songs in alphabetical order, with search by name, artist, key or tag and the <strong>FILTER</strong> (those in no setlist, or a tag). Each one’s ⋯ duplicates or deletes it; deleting tells you which setlists it is in.</p>",
-        "es": "<p>Todas las canciones en orden alfabético, con búsqueda por nombre, artista, tono o etiqueta y el <strong>FILTRO</strong> (las que no están en ningún setlist, o una etiqueta). El ⋯ de cada una la duplica o la borra; borrar avisa en qué setlists está.</p>"
+        "pt": "<p>Todas as músicas guardadas neste aparelho, em ordem alfabética, com busca por nome, artista, tom ou etiqueta e o filtro <strong>Fora dos setlists</strong>. Cada música é guardada uma vez só: a mesma pode estar em vários setlists, e o que muda nela muda em todos. O ⋯ de cada uma abre só ela no palco, duplica ou apaga.</p>",
+        "en": "<p>All the songs saved on this device, in alphabetical order, with a search by name, artist, key or tag and the <strong>Not in any setlist</strong> filter. Each song is stored only once: the same one can be in several setlists, and a change to it shows in all of them. The ⋯ of each one opens only that song on stage, duplicates it or deletes it.</p>",
+        "es": "<p>Todas las canciones guardadas en este dispositivo, en orden alfabético, con búsqueda por nombre, artista, tono o etiqueta y el filtro <strong>Fuera de los setlists</strong>. Cada canción se guarda una sola vez: la misma puede estar en varios setlists, y lo que cambia en ella cambia en todos. El ⋯ de cada una abre solo esa en el escenario, la duplica o la borra.</p>"
        }
       },
       {
        "name": {
-        "pt": "O menu ⋯ do editor",
-        "en": "The editor’s ⋯ menu",
-        "es": "El menú ⋯ del editor"
+        "pt": "Abrir um arquivo",
+        "en": "Opening a file",
+        "es": "Abrir un archivo"
        },
        "type": {
-        "pt": "backup e ajuda",
-        "en": "backup and help",
-        "es": "backup y ayuda"
+        "pt": "setlist ou música",
+        "en": "setlist or song",
+        "es": "setlist o canción"
        },
        "desc": {
-        "pt": "<p>No começo do editor (onde ficam as abas), o ⋯ abre o <strong>BACKUP</strong> (card adiante) e a <strong>AJUDA</strong>, com as dicas do palco e os comandos do pé. <strong>ESC</strong> volta um nível e, no começo, fecha o editor.</p>",
-        "en": "<p>At the start of the editor (where the tabs are), the ⋯ opens <strong>BACKUP</strong> (card further on) and <strong>HELP</strong>, with the stage tips and the foot commands. <strong>ESC</strong> goes back one level and, at the start, closes the editor.</p>",
-        "es": "<p>Al comienzo del editor (donde están las pestañas), el ⋯ abre el <strong>BACKUP</strong> (tarjeta más adelante) y la <strong>AYUDA</strong>, con los consejos del escenario y los comandos del pie. <strong>ESC</strong> vuelve un nivel y, al comienzo, cierra el editor.</p>"
+        "pt": "<p>Em <strong>Seus setlists</strong> (toque no nome do setlist) ou em <strong>Minhas músicas</strong>, <strong>Abrir arquivo</strong> recebe o que outra pessoa mandou ou o que você fez no computador. O app mostra um resumo antes de juntar.</p>",
+        "en": "<p>In <strong>Your setlists</strong> (tap the setlist name) or in <strong>My songs</strong>, <strong>Open a file</strong> takes what someone sent you or what you made on the computer. The app shows a summary before merging.</p>",
+        "es": "<p>En <strong>Sus setlists</strong> (toca el nombre del setlist) o en <strong>Mis canciones</strong>, <strong>Abrir un archivo</strong> recibe lo que otra persona te mandó o lo que hiciste en la computadora. La app muestra un resumen antes de juntar.</p>"
+       }
+      },
+      {
+       "name": {
+        "pt": "Montar não mexe no pé",
+        "en": "Building doesn’t change your feet",
+        "es": "Armar no cambia el pie"
+       },
+       "type": {
+        "pt": "regra",
+        "en": "rule",
+        "es": "regla"
+       },
+       "desc": {
+        "pt": "<p>Com a lista aberta, os footswitches da controladora continuam como sempre. Os comandos de setlist só passam a valer quando você entra no palco.</p>",
+        "en": "<p>With the list open, the controller’s footswitches work as always. The setlist commands only take effect once you enter the stage.</p>",
+        "es": "<p>Con la lista abierta, los footswitches de la controladora siguen como siempre. Los comandos de setlist solo empiezan a valer cuando entras al escenario.</p>"
        }
       }
      ],
@@ -8109,7 +8207,18 @@ const MN_CONTENT = {
       "pt": "Setlist",
       "en": "Setlist",
       "es": "Setlist"
-     }
+     },
+     "nav": {
+      "pt": "A lista do show",
+      "en": "The show list",
+      "es": "La lista del show"
+     },
+     "see": [
+      "palco-setlist-assistente",
+      "palco-setlist-ficha",
+      "palco-setlist"
+     ],
+     "words": "nota lembrete ordem minhas músicas"
     },
     {
      "id": "palco-setlist-pe",
@@ -8200,9 +8309,9 @@ const MN_CONTENT = {
         "es": "partes y canciones"
        },
        "desc": {
-        "pt": "<p>PRÓXIMA PARTE e PARTE ANTERIOR andam dentro da música e param nas pontas. PRÓXIMA MÚSICA e MÚSICA ANTERIOR trocam de música e chamam a 1ª parte dela, na hora, sem esperar o app. Comando disparado no LIVE fica no LIVE.</p>",
-        "en": "<p>NEXT PART and PREVIOUS PART move within the song and stop at the ends. NEXT SONG and PREVIOUS SONG change the song and call its 1st part, right away, without waiting for the app. A command fired in LIVE stays in LIVE.</p>",
-        "es": "<p>PRÓXIMA PARTE y PARTE ANTERIOR avanzan dentro de la canción y se detienen en los extremos. PRÓXIMA CANCIÓN y CANCIÓN ANTERIOR cambian de canción y llaman su 1ª parte, al instante, sin esperar la app. Un comando disparado en el LIVE se queda en el LIVE.</p>"
+        "pt": "<p>PRÓXIMA PARTE e PARTE ANTERIOR andam dentro da música e param nas pontas. PRÓXIMA MÚSICA e MÚSICA ANTERIOR trocam de música e chamam a 1ª parte dela, na hora, sem esperar o app. Comando disparado no LIVE fica no LIVE.</p><p>Uma <strong>nota</strong> do setlist conta como uma música: o pé para nela, e o próximo toque segue adiante.</p>",
+        "en": "<p>NEXT PART and PREVIOUS PART move within the song and stop at the ends. NEXT SONG and PREVIOUS SONG change the song and call its 1st part, right away, without waiting for the app. A command fired in LIVE stays in LIVE.</p><p>A setlist <strong>note</strong> counts as a song: your foot stops on it, and the next tap moves on.</p>",
+        "es": "<p>PRÓXIMA PARTE y PARTE ANTERIOR avanzan dentro de la canción y se detienen en los extremos. PRÓXIMA CANCIÓN y CANCIÓN ANTERIOR cambian de canción y llaman su 1ª parte, al instante, sin esperar la app. Un comando disparado en el LIVE se queda en el LIVE.</p><p>Una <strong>nota</strong> del setlist cuenta como una canción: el pie se detiene en ella, y el siguiente toque sigue adelante.</p>"
        }
       },
       {
@@ -8327,9 +8436,9 @@ const MN_CONTENT = {
         "es": "botón"
        },
        "desc": {
-        "pt": "<p>No cabeçalho, a cápsula <strong>− TOM +</strong>: cada toque em − ou + sobe ou desce meio tom o que a tela mostra (os quadros de cifras, as linhas de acordes da folha e o tom do cabeçalho, que passa a dizer por exemplo “Tom G (+2)”). <strong>A música gravada não muda</strong>: é para a noite em que a banda toca em outro tom. Tocar no TOM abre a janela com VOLTAR AO ORIGINAL, que desfaz. O mesmo ajuste está na ficha, em DETALHES › Tom no palco; ali também ficam −½ e +½, que reescrevem a música de vez.</p>",
-        "en": "<p>In the header, the <strong>− KEY +</strong> capsule: each tap on − or + moves what the screen shows a half step up or down (the chord boxes, the chord lines of the sheet and the key in the header, which then reads for example “Key G (+2)”). <strong>The saved song does not change</strong>: it is for the night the band plays in another key. Tapping KEY opens the window with BACK TO ORIGINAL, which undoes it. The same setting is on the song page, under DETAILS › Key on stage; −½ and +½, which rewrite the song for good, are there too.</p>",
-        "es": "<p>En el encabezado, la cápsula <strong>− TONO +</strong>: cada toque en − o + sube o baja medio tono lo que muestra la pantalla (los cuadros de acordes, las líneas de acordes de la hoja y el tono del encabezado, que pasa a decir por ejemplo “Tono G (+2)”). <strong>La canción guardada no cambia</strong>: es para la noche en que la banda toca en otro tono. Tocar en TONO abre la ventana con VOLVER AL ORIGINAL, que lo deshace. El mismo ajuste está en la ficha, en DETALLES › Tono en el escenario; allí también están −½ y +½, que reescriben la canción.</p>"
+        "pt": "<p>No cabeçalho, a cápsula <strong>− TOM +</strong>: cada toque em − ou + sobe ou desce meio tom o que a tela mostra (os quadros de cifras, as linhas de acordes da folha e o tom do cabeçalho, que passa a dizer por exemplo “Tom G (+2)”). <strong>A música gravada não muda</strong>: é para a noite em que a banda toca em outro tom. Tocar no TOM abre a janela com VOLTAR AO ORIGINAL, que desfaz. O mesmo ajuste está na página da música, em <strong>⋯ › Detalhes da música › Tom no palco</strong>. Para mudar os acordes de vez, use o <strong>−</strong> e o <strong>+</strong> do <strong>Tom</strong>, no alto da página da música.</p>",
+        "en": "<p>In the header, the <strong>− KEY +</strong> capsule: each tap on − or + moves what the screen shows a half step up or down (the chord boxes, the chord lines of the sheet and the key in the header, which then reads for example “Key G (+2)”). <strong>The saved song does not change</strong>: it is for the night the band plays in another key. Tapping KEY opens the window with BACK TO ORIGINAL, which undoes it. The same setting is on the song page, under <strong>⋯ › Song details › Key on stage</strong>. To change the chords for good, use the <strong>−</strong> and <strong>+</strong> of the <strong>Key</strong>, at the top of the song page.</p>",
+        "es": "<p>En el encabezado, la cápsula <strong>− TONO +</strong>: cada toque en − o + sube o baja medio tono lo que muestra la pantalla (los cuadros de acordes, las líneas de acordes de la hoja y el tono del encabezado, que pasa a decir por ejemplo “Tono G (+2)”). <strong>La canción guardada no cambia</strong>: es para la noche en que la banda toca en otro tono. Tocar en TONO abre la ventana con VOLVER AL ORIGINAL, que lo deshace. El mismo ajuste está en la página de la canción, en <strong>⋯ › Detalles de la canción › Tono en el escenario</strong>. Para cambiar los acordes de verdad, usa el <strong>−</strong> y el <strong>+</strong> del <strong>Tono</strong>, en lo alto de la página de la canción.</p>"
        }
       },
       {
@@ -8421,9 +8530,9 @@ const MN_CONTENT = {
      },
      "howto": [
       {
-       "pt": "No editor do setlist, volte ao começo (os blocos SETLISTS e MINHAS MÚSICAS) e toque em <strong>⋯ › BACKUP</strong>. Nos aplicativos e no site ele também está em <strong>CONFIGURAÇÕES › BACKUP › SETLIST</strong>.",
-       "en": "In the setlist editor, go back to the start (the SETLISTS and MY SONGS blocks) and tap <strong>⋯ › BACKUP</strong>. In the apps and on the website it is also in <strong>SETTINGS › BACKUP › SETLIST</strong>.",
-       "es": "En el editor del setlist, vuelve al comienzo (los bloques SETLISTS y MIS CANCIONES) y toca <strong>⋯ › BACKUP</strong>. En las apps y en el sitio también está en <strong>CONFIGURACIÓN › BACKUP › SETLIST</strong>."
+       "pt": "Na lista do show, toque em <strong>⋯ › Backup</strong>. Nos aplicativos e no app aberto pelo navegador ele também está em <strong>CONFIGURAÇÕES › BACKUP › SETLIST</strong>.",
+       "en": "In the show list, tap <strong>⋯ › Backup</strong>. In the apps and in the app opened in a browser it is also under <strong>SETTINGS › BACKUP › SETLIST</strong>.",
+       "es": "En la lista del show, toca <strong>⋯ › Backup</strong>. En las apps y en la app abierta en el navegador también está en <strong>CONFIGURACIÓN › BACKUP › SETLIST</strong>."
       },
       {
        "pt": "Toque em <strong>BACKUP COMPLETO</strong> e guarde o arquivo.",
@@ -8539,24 +8648,24 @@ const MN_CONTENT = {
      },
      "howto": [
       {
-       "pt": "Abra <a href=\"https://bfmidi.com.br/setlist/\" target=\"_blank\" rel=\"noopener\">bfmidi.com.br/setlist</a> em qualquer navegador (computador, tablet ou celular). Não precisa de conta nem da controladora. Sem nada salvo, a página oferece <strong>CRIAR A PRIMEIRA MÚSICA</strong> (abre o mesmo Editor da música do app) e <strong>VER UM EXEMPLO</strong>.",
-       "en": "Open <a href=\"https://bfmidi.com.br/setlist/\" target=\"_blank\" rel=\"noopener\">bfmidi.com.br/setlist</a> in any browser (computer, tablet or phone). You don’t need an account or the controller. With nothing saved yet, the page offers <strong>CREATE THE FIRST SONG</strong> (opens the same Song editor as the app) and <strong>SEE AN EXAMPLE</strong>.",
-       "es": "Abre <a href=\"https://bfmidi.com.br/setlist/\" target=\"_blank\" rel=\"noopener\">bfmidi.com.br/setlist</a> en cualquier navegador (computadora, tablet o celular). No necesitas cuenta ni la controladora. Sin nada guardado, la página ofrece <strong>CREAR LA PRIMERA CANCIÓN</strong> (abre el mismo Editor de la canción de la app) y <strong>VER UN EJEMPLO</strong>."
+       "pt": "Abra <a href=\"https://bfmidi.com.br/setlist/\" target=\"_blank\" rel=\"noopener\">bfmidi.com.br/setlist</a> em qualquer navegador (computador, tablet ou celular). Não precisa de conta nem da controladora. Sem nada salvo, a página oferece <strong>Criar a primeira música</strong>, <strong>Abrir arquivo do app</strong>, o <strong>Banco de músicas</strong> e <strong>Ver um exemplo</strong>.",
+       "en": "Open <a href=\"https://bfmidi.com.br/setlist/\" target=\"_blank\" rel=\"noopener\">bfmidi.com.br/setlist</a> in any browser (computer, tablet or phone). You don’t need an account or the controller. With nothing saved yet, the page offers <strong>Create the first song</strong>, <strong>Open a file from the app</strong>, the <strong>Song bank</strong> and <strong>See an example</strong>.",
+       "es": "Abre <a href=\"https://bfmidi.com.br/setlist/\" target=\"_blank\" rel=\"noopener\">bfmidi.com.br/setlist</a> en cualquier navegador (computadora, tableta o celular). No necesitas cuenta ni la controladora. Sin nada guardado, la página ofrece <strong>Crear la primera canción</strong>, <strong>Abrir un archivo de la app</strong>, el <strong>Banco de canciones</strong> y <strong>Ver un ejemplo</strong>."
       },
       {
-       "pt": "Para trazer o que já está no app: no app, <strong>CONFIGURAÇÕES › BACKUP › SETLIST › BACKUP COMPLETO</strong>; no site, <strong>ABRIR ARQUIVO</strong>, confira o resumo e toque em <strong>RESTAURAR AGORA</strong>.",
-       "en": "To bring what is already in the app: in the app, <strong>SETTINGS › BACKUP › SETLIST › FULL BACKUP</strong>; on the site, <strong>OPEN FILE</strong>, check the summary and tap <strong>RESTORE NOW</strong>.",
-       "es": "Para traer lo que ya está en la app: en la app, <strong>CONFIGURACIÓN › BACKUP › SETLIST › BACKUP COMPLETO</strong>; en el sitio, <strong>ABRIR ARCHIVO</strong>, revisa el resumen y toca <strong>RESTAURAR AHORA</strong>."
+       "pt": "Para trazer o que já está no app: no app, <strong>CONFIGURAÇÕES › BACKUP › SETLIST › BACKUP COMPLETO</strong>; no site, <strong>Abrir arquivo</strong>, confira o resumo e toque em <strong>Restaurar agora</strong>.",
+       "en": "To bring what is already in the app: in the app, <strong>SETTINGS › BACKUP › SETLIST › FULL BACKUP</strong>; on the site, <strong>Open file</strong>, check the summary and tap <strong>Restore now</strong>.",
+       "es": "Para traer lo que ya está en la app: en la app, <strong>CONFIGURACIÓN › BACKUP › SETLIST › BACKUP COMPLETO</strong>; en el sitio, <strong>Abrir archivo</strong>, revisa el resumen y toca <strong>Restaurar ahora</strong>."
       },
       {
-       "pt": "Edite como no app: setlists, músicas, blocos, cifras e o MANDAR TAMBÉM. No computador a lista fica à esquerda e a música aberta à direita.",
-       "en": "Edit just like in the app: setlists, songs, blocks, chords and ALSO SEND. On a computer the list is on the left and the open song on the right.",
-       "es": "Edita como en la app: setlists, canciones, bloques, acordes y ENVIAR TAMBIÉN. En la computadora la lista queda a la izquierda y la canción abierta a la derecha."
+       "pt": "Edite como no app: cole a cifra, ajuste as partes e escolha os sons na tela. No computador a lista do show fica à esquerda e a música aberta à direita.",
+       "en": "Edit just like in the app: paste the chords, adjust the parts and choose the sounds on screen. On a computer the show list is on the left and the open song on the right.",
+       "es": "Edita como en la app: pega los acordes, ajusta las partes y elige los sonidos en la pantalla. En la computadora la lista del show queda a la izquierda y la canción abierta a la derecha."
       },
       {
-       "pt": "Para levar ao app: no site, <strong>BAIXAR</strong> (no celular, <strong>COMPARTILHAR</strong>); no app, <strong>CONFIGURAÇÕES › BACKUP › SETLIST › ABRIR ARQUIVO</strong>. No <strong>SOMAR AO QUE JÁ TENHO</strong>, fica a versão mais recente de cada música e de cada setlist.",
-       "en": "To take it to the app: on the site, <strong>DOWNLOAD</strong> (on a phone, <strong>SHARE</strong>); in the app, <strong>SETTINGS › BACKUP › SETLIST › OPEN FILE</strong>. With <strong>ADD TO WHAT I HAVE</strong>, the newest version of each song and each setlist stays.",
-       "es": "Para llevarlo a la app: en el sitio, <strong>DESCARGAR</strong> (en el celular, <strong>COMPARTIR</strong>); en la app, <strong>CONFIGURACIÓN › BACKUP › SETLIST › ABRIR ARCHIVO</strong>. Con <strong>SUMAR A LO QUE YA TENGO</strong>, queda la versión más reciente de cada canción y de cada setlist."
+       "pt": "Para levar ao app: no site, <strong>Baixar</strong> (no celular, <strong>Compartilhar</strong>); no app, <strong>CONFIGURAÇÕES › BACKUP › SETLIST › ABRIR ARQUIVO</strong>. Com <strong>SOMAR AO QUE JÁ TENHO</strong>, fica a versão mais recente de cada música e de cada setlist.",
+       "en": "To take it to the app: on the site, <strong>Download</strong> (on a phone, <strong>Share</strong>); in the app, <strong>SETTINGS › BACKUP › SETLIST › OPEN FILE</strong>. With <strong>ADD TO WHAT I HAVE</strong>, the newest version of each song and each setlist stays.",
+       "es": "Para llevarlo a la app: en el sitio, <strong>Descargar</strong> (en el celular, <strong>Compartir</strong>); en la app, <strong>CONFIGURACIÓN › BACKUP › SETLIST › ABRIR ARCHIVO</strong>. Con <strong>SUMAR A LO QUE YA TENGO</strong>, queda la versión más reciente de cada canción y de cada setlist."
       }
      ],
      "fields": [
@@ -8606,9 +8715,9 @@ const MN_CONTENT = {
         "es": "selector de preset"
        },
        "desc": {
-        "pt": "<p>Sem a controladora, o seletor de preset mostra os nomes que vieram no arquivo do app. Um backup da controladora (o de <strong>CONFIGURAÇÕES › BACKUP › COMPLETO</strong>) também serve: ao abri-lo, o site oferece <strong>USAR OS NOMES DOS PRESETS</strong>. O preset de cada parte é só a posição (B3): ele chama o B3 da controladora em que o setlist for tocado.</p>",
-        "en": "<p>Without the controller, the preset picker shows the names that came in the app file. A controller backup (the one from <strong>SETTINGS › BACKUP › FULL</strong>) also works: when you open it, the site offers <strong>USE THE PRESET NAMES</strong>. Each part's preset is just a position (B3): it calls B3 on the controller where the setlist is played.</p>",
-        "es": "<p>Sin la controladora, el selector de preset muestra los nombres que vinieron en el archivo de la app. Un backup de la controladora (el de <strong>CONFIGURACIÓN › BACKUP › COMPLETO</strong>) también sirve: al abrirlo, el sitio ofrece <strong>USAR LOS NOMBRES DE LOS PRESETS</strong>. El preset de cada parte es solo la posición (B3): llama al B3 de la controladora donde se toque el setlist.</p>"
+        "pt": "<p>Sem a controladora, o seletor de preset mostra os nomes que vieram no arquivo do app. Um backup da controladora (o de <strong>CONFIGURAÇÕES › BACKUP › COMPLETO</strong>) também serve: ao abri-lo, o site oferece <strong>Usar os nomes dos presets</strong>. O preset de cada parte é só a posição (B3): ele chama o B3 da controladora em que o setlist for tocado.</p>",
+        "en": "<p>Without the controller, the preset picker shows the names that came in the app file. A controller backup (the one from <strong>SETTINGS › BACKUP › FULL</strong>) also works: when you open it, the site offers <strong>Use the preset names</strong>. Each part's preset is just a position (B3): it calls B3 on the controller where the setlist is played.</p>",
+        "es": "<p>Sin la controladora, el selector de preset muestra los nombres que vinieron en el archivo de la app. Un backup de la controladora (el de <strong>CONFIGURACIÓN › BACKUP › COMPLETO</strong>) también sirve: al abrirlo, el sitio ofrece <strong>Usar los nombres de los presets</strong>. El preset de cada parte es solo la posición (B3): llama al B3 de la controladora donde se toque el setlist.</p>"
        }
       },
       {
@@ -8623,9 +8732,26 @@ const MN_CONTENT = {
         "es": "ajuste"
        },
        "desc": {
-        "pt": "<p>O arquivo do app diz quantos presets o pé alcança em cada banco e se a placa tem USB host (para o MANDAR TAMBÉM pelo Bluetooth do host); o site se acerta sozinho ao abri-lo. Para mudar à mão, toque em <strong>COMO LEVAR PARA O APP</strong>.</p>",
-        "en": "<p>The app file says how many presets the foot reaches in each bank and whether the board has a USB host (for ALSO SEND over the host Bluetooth); the site sets itself when you open it. To change it by hand, tap <strong>HOW TO TAKE IT TO THE APP</strong>.</p>",
-        "es": "<p>El archivo de la app dice cuántos presets alcanza el pie en cada banco y si la placa tiene USB host (para el ENVIAR TAMBIÉN por el Bluetooth del host); el sitio se ajusta solo al abrirlo. Para cambiarlo a mano, toca <strong>CÓMO LLEVARLO A LA APP</strong>.</p>"
+        "pt": "<p>O arquivo do app diz quantos presets o pé alcança em cada banco e se a placa tem USB host (para o MANDAR TAMBÉM pelo Bluetooth do host); o site se acerta sozinho ao abri-lo. Para mudar à mão, toque em <strong>Como levar para o app</strong>.</p>",
+        "en": "<p>The app file says how many presets the foot reaches in each bank and whether the board has a USB host (for ALSO SEND over the host Bluetooth); the site sets itself when you open it. To change it by hand, tap <strong>How to take it to the app</strong>.</p>",
+        "es": "<p>El archivo de la app dice cuántos presets alcanza el pie en cada banco y si la placa tiene USB host (para el ENVIAR TAMBIÉN por el Bluetooth del host); el sitio se ajusta solo al abrirlo. Para cambiarlo a mano, toca <strong>Cómo llevarlo a la app</strong>.</p>"
+       }
+      },
+      {
+       "name": {
+        "pt": "Banco de músicas",
+        "en": "Song bank",
+        "es": "Banco de canciones"
+       },
+       "type": {
+        "pt": "só no site",
+        "en": "website only",
+        "es": "solo en el sitio"
+       },
+       "desc": {
+        "pt": "<p>Músicas já montadas por outros músicos, com partes e acordes: abra uma, veja e pegue para editar como quiser. Quem quiser pode mandar uma sua, em <strong>⋯ › Enviar ao banco de músicas</strong>: ela passa por aprovação antes de aparecer. Os sons (presets) e as mensagens para outros aparelhos não vão junto.</p>",
+        "en": "<p>Songs already built by other musicians, with parts and chords: open one, look and take it to edit as you like. You can also send one of yours, under <strong>⋯ › Send to the song bank</strong>: it goes through approval before showing up. The sounds (presets) and the messages to other devices don’t go along.</p>",
+        "es": "<p>Canciones ya armadas por otros músicos, con partes y acordes: abre una, mírala y tómala para editarla como quieras. Quien quiera puede mandar una suya, en <strong>⋯ › Enviar al banco de canciones</strong>: pasa por aprobación antes de aparecer. Los sonidos (presets) y los mensajes para otros equipos no van incluidos.</p>"
        }
       }
      ],
@@ -8638,7 +8764,8 @@ const MN_CONTENT = {
       "pt": "Editar no computador",
       "en": "Editing on a computer",
       "es": "Editar en la computadora"
-     }
+     },
+     "shot": "site-setlist"
     }
    ]
   },
@@ -12107,9 +12234,9 @@ const MN_CONTENT = {
         "es": "pestaña GENERAL"
        },
        "desc": {
-        "pt": "<p>Nos aplicativos e no site. <strong>ABRIR EM</strong>: <strong>PERGUNTAR AO ABRIR</strong> (o padrão: a cada abertura você escolhe PALCO ou SETLIST), <strong>PALCO BFMIDI</strong>, <strong>PALCO ESPECIAL</strong>, <strong>SETLIST</strong> ou <strong>O ÚLTIMO USADO</strong>. <strong>INICIAR TELA ESTENDIDA AUTOMATICAMENTE</strong>: ligado, o app já abre na Tela Estendida; para voltar ao editor, é só sair do palco.</p>",
-        "en": "<p>In the apps and on the website. <strong>OPEN ON</strong>: <strong>ASK WHEN OPENING</strong> (the default: each time you choose STAGE or SETLIST), <strong>BFMIDI STAGE</strong>, <strong>SPECIAL STAGE</strong>, <strong>SETLIST</strong> or <strong>LAST USED</strong>. <strong>START EXTENDED SCREEN AUTOMATICALLY</strong>: when on, the app opens straight on the Extended Screen; to get back to the editor, just leave the stage.</p>",
-        "es": "<p>En las apps y en el sitio. <strong>ABRIR EN</strong>: <strong>PREGUNTAR AL ABRIR</strong> (el predeterminado: cada vez eliges ESCENARIO o SETLIST), <strong>ESCENARIO BFMIDI</strong>, <strong>ESCENARIO ESPECIAL</strong>, <strong>SETLIST</strong> o <strong>EL ÚLTIMO USADO</strong>. <strong>INICIAR PANTALLA EXTENDIDA AUTOMÁTICAMENTE</strong>: encendido, la app abre directo en la Pantalla Extendida; para volver al editor, solo sal del escenario.</p>"
+        "pt": "<p>Nos aplicativos e no site. <strong>INICIAR TELA ESTENDIDA AUTOMATICAMENTE</strong>: ligado, o app já abre no palco; para voltar ao editor, é só sair dele. <strong>ABRIR EM</strong> diz em qual tela: <strong>PERGUNTAR AO ABRIR</strong> (o padrão), <strong>PALCO BFMIDI</strong>, <strong>PALCO ESPECIAL</strong>, <strong>SETLIST</strong> ou <strong>O ÚLTIMO USADO</strong>.</p><p>Os botões MODO PALCO e SETLIST da tela PRESET abrem direto, sem perguntar. O MODO PALCO segue daqui só o PALCO ESPECIAL e O ÚLTIMO USADO.</p>",
+        "en": "<p>In the apps and on the website. <strong>START EXTENDED SCREEN AUTOMATICALLY</strong>: when on, the app opens straight on the stage; to get back to the editor, just leave it. <strong>OPEN ON</strong> says which screen: <strong>ASK WHEN OPENING</strong> (the default), <strong>BFMIDI STAGE</strong>, <strong>SPECIAL STAGE</strong>, <strong>SETLIST</strong> or <strong>LAST USED</strong>.</p><p>The STAGE MODE and SETLIST buttons on the PRESET screen open right away, without asking. From here, STAGE MODE only follows SPECIAL STAGE and LAST USED.</p>",
+        "es": "<p>En las apps y en el sitio. <strong>INICIAR PANTALLA EXTENDIDA AUTOMÁTICAMENTE</strong>: encendido, la app abre directo en el escenario; para volver al editor, solo sal de él. <strong>ABRIR EN</strong> dice en qué pantalla: <strong>PREGUNTAR AL ABRIR</strong> (el predeterminado), <strong>ESCENARIO BFMIDI</strong>, <strong>ESCENARIO ESPECIAL</strong>, <strong>SETLIST</strong> o <strong>EL ÚLTIMO USADO</strong>.</p><p>Los botones MODO ESCENARIO y SETLIST de la pantalla PRESET abren directo, sin preguntar. El MODO ESCENARIO sigue de aquí solo el ESCENARIO ESPECIAL y EL ÚLTIMO USADO.</p>"
        }
       },
       {
