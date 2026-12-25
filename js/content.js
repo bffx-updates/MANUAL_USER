@@ -12326,19 +12326,19 @@ const MN_CONTENT = {
        "es": "Conecta el cable USB en el puerto <strong>DEVICE</strong> de la controladora, con la fuente de 9 V conectada. Cierra el editor, si está usando el cable."
       },
       {
-       "pt": "Toque em <strong>CONECTAR</strong> e escolha a controladora na janela do navegador. A página mostra o modelo e as versões.",
-       "en": "Click <strong>CONECTAR</strong> (Connect) and choose the controller in the browser window. The page shows the model and the versions.",
-       "es": "Toca <strong>CONECTAR</strong> y elige la controladora en la ventana del navegador. La página muestra el modelo y las versiones."
+       "pt": "Clique em <strong>Procurar a controladora</strong>. Na janela do navegador, escolha a <strong>BFMiDi</strong> e clique em <strong>Conectar</strong>. A página mostra o modelo e as versões.",
+       "en": "Click <strong>Procurar a controladora</strong> (Find the controller). In the browser window, choose the <strong>BFMiDi</strong> and click <strong>Connect</strong>. The page shows the model and the versions.",
+       "es": "Haz clic en <strong>Procurar a controladora</strong> (buscar la controladora). En la ventana del navegador, elige la <strong>BFMiDi</strong> y haz clic en <strong>Conectar</strong>. La página muestra el modelo y las versiones."
       },
       {
-       "pt": "Toque em <strong>ATUALIZAR</strong> e não tire o cabo. Se o navegador pedir para autorizar a porta de novo, no meio do caminho, é normal: escolha a que apareceu.",
-       "en": "Click <strong>ATUALIZAR</strong> (Update) and don't unplug the cable. If the browser asks you to authorize the port again halfway through, that's normal: choose the one that appeared.",
-       "es": "Toca <strong>ATUALIZAR</strong> (actualizar) y no quites el cable. Si a mitad de camino el navegador pide autorizar el puerto de nuevo, es normal: elige el que apareció."
+       "pt": "Clique no botão azul (<strong>Atualizar tudo</strong>) e não tire o cabo. No meio do caminho o navegador pode pedir uma confirmação: clique em <strong>Abrir a janela</strong>, escolha a linha que aparece e clique em <strong>Conectar</strong>.",
+       "en": "Click the blue button (<strong>Atualizar tudo</strong>, Update everything) and don't unplug the cable. Halfway through, the browser may ask for a confirmation: click <strong>Abrir a janela</strong> (Open the window), choose the line that appears and click <strong>Connect</strong>.",
+       "es": "Haz clic en el botón azul (<strong>Atualizar tudo</strong>, actualizar todo) y no quites el cable. A mitad de camino el navegador puede pedir una confirmación: haz clic en <strong>Abrir a janela</strong> (abrir la ventana), elige la línea que aparece y haz clic en <strong>Conectar</strong>."
       },
       {
-       "pt": "Espere o <strong>PRONTO</strong>: a controladora já ligou de novo, com os seus presets.",
-       "en": "Wait for <strong>PRONTO</strong> (Done): the controller has already restarted, with your presets.",
-       "es": "Espera el <strong>PRONTO</strong> (listo): la controladora ya se encendió de nuevo, con tus presets."
+       "pt": "Espere a página chegar em <strong>Pronto</strong>: a controladora já ligou de novo, com os seus presets.",
+       "en": "Wait until the page reaches <strong>Pronto</strong> (Done): the controller has already restarted, with your presets.",
+       "es": "Espera a que la página llegue a <strong>Pronto</strong> (listo): la controladora ya se encendió de nuevo, con tus presets."
       }
      ],
      "shot": "upd-identificada",
@@ -12355,9 +12355,9 @@ const MN_CONTENT = {
         "es": "conectar → listo"
        },
        "desc": {
-        "pt": "<p><strong>CONECTAR</strong>, <strong>IDENTIFICAR</strong> (lê o modelo e as versões), <strong>PREPARAR</strong> (baixa e confere os arquivos e guarda os seus dados), <strong>GRAVAR</strong>, <strong>USB HOST</strong> (quando ele também tem versão nova) e <strong>PRONTO</strong>. Durante a gravação a tela da controladora pode ficar parada ou apagada: é normal.</p>",
-        "en": "<p><strong>CONECTAR</strong> (connect), <strong>IDENTIFICAR</strong> (identify: reads the model and the versions), <strong>PREPARAR</strong> (prepare: downloads and checks the files and saves your data), <strong>GRAVAR</strong> (write), <strong>USB HOST</strong> (when it also has a new version) and <strong>PRONTO</strong> (done). While it's writing, the controller's screen may freeze or go dark: that's normal.</p>",
-        "es": "<p><strong>CONECTAR</strong>, <strong>IDENTIFICAR</strong> (lee el modelo y las versiones), <strong>PREPARAR</strong> (descarga y verifica los archivos y guarda tus datos), <strong>GRAVAR</strong> (grabar), <strong>USB HOST</strong> (cuando también tiene versión nueva) y <strong>PRONTO</strong> (listo). Durante la grabación la pantalla de la controladora puede quedar congelada o apagada: es normal.</p>"
+        "pt": "<p><strong>Conectar</strong>, <strong>Identificar</strong> (lê o modelo e as versões), <strong>Preparar</strong> (baixa e confere os arquivos e guarda os seus dados), <strong>Gravar</strong>, <strong>USB Host</strong> (quando ele também tem versão nova) e <strong>Pronto</strong>. Uma única barra mostra o andamento da atualização inteira, e as novidades da versão passam na tela enquanto você espera. Durante a gravação a tela da controladora pode ficar parada ou apagada: é normal.</p>",
+        "en": "<p><strong>Conectar</strong> (connect), <strong>Identificar</strong> (identify: reads the model and the versions), <strong>Preparar</strong> (prepare: downloads and checks the files and saves your data), <strong>Gravar</strong> (write), <strong>USB Host</strong> (when it also has a new version) and <strong>Pronto</strong> (done). A single bar shows the progress of the whole update, and what's new in the version plays on screen while you wait. While it's writing, the controller's screen may freeze or go dark: that's normal.</p>",
+        "es": "<p><strong>Conectar</strong>, <strong>Identificar</strong> (lee el modelo y las versiones), <strong>Preparar</strong> (descarga y verifica los archivos y guarda tus datos), <strong>Gravar</strong> (grabar), <strong>USB Host</strong> (cuando también tiene versión nueva) y <strong>Pronto</strong> (listo). Una sola barra muestra el avance de toda la actualización, y las novedades de la versión pasan en la pantalla mientras esperas. Durante la grabación la pantalla de la controladora puede quedar congelada o apagada: es normal.</p>"
        },
        "shot": "upd-gravar"
       },
@@ -12390,9 +12390,9 @@ const MN_CONTENT = {
         "es": "BFMIDI-3 y BFMIDI-S3"
        },
        "desc": {
-        "pt": "<p>Pelo mesmo cabo, sem trocar nada de lugar. Só tire o que estiver ligado no <strong>MIDI OUT</strong> durante essa parte, se a página pedir.</p>",
-        "en": "<p>Through the same cable, without moving anything. Just unplug whatever is connected to <strong>MIDI OUT</strong> during this part, if the page asks.</p>",
-        "es": "<p>Por el mismo cable, sin mover nada de lugar. Solo desconecta lo que esté en el <strong>MIDI OUT</strong> durante esa parte, si la página lo pide.</p>"
+        "pt": "<p>Pelo mesmo cabo, sem trocar nada de lugar: depois da controladora, clique em <strong>Atualizar o USB Host</strong>. Se houver um cabo no <strong>MIDI OUT</strong>, tire durante essa parte.</p>",
+        "en": "<p>Through the same cable, without moving anything: after the controller, click <strong>Atualizar o USB Host</strong> (Update the USB Host). If there's a cable in <strong>MIDI OUT</strong>, unplug it during this part.</p>",
+        "es": "<p>Por el mismo cable, sin mover nada de lugar: después de la controladora, haz clic en <strong>Atualizar o USB Host</strong> (actualizar el USB Host). Si hay un cable en el <strong>MIDI OUT</strong>, quítalo durante esa parte.</p>"
        }
       },
       {
@@ -12402,14 +12402,14 @@ const MN_CONTENT = {
         "es": "Actualizar un solo ítem"
        },
        "type": {
-        "pt": "botões das linhas",
-        "en": "row buttons",
-        "es": "botones de las filas"
+        "pt": "ao lado das versões",
+        "en": "next to the versions",
+        "es": "al lado de las versiones"
        },
        "desc": {
-        "pt": "<p>Na tela de identificação, a controladora e o USB Host têm cada um o seu botão. O mesmo botão reinstala quando já está em dia.</p>",
-        "en": "<p>On the identification screen, the controller and the USB Host each have their own button. The same button reinstalls when it's already up to date.</p>",
-        "es": "<p>En la pantalla de identificación, la controladora y el USB Host tienen cada uno su botón. El mismo botón reinstala cuando ya está al día.</p>"
+        "pt": "<p>Na tela de identificação, use <strong>Só a controladora</strong> ou <strong>Só o USB Host</strong>, ao lado das versões. Com tudo em dia, no mesmo lugar aparecem <strong>Reinstalar</strong> e <strong>Regravar</strong>.</p>",
+        "en": "<p>On the identification screen, use <strong>Só a controladora</strong> (Controller only) or <strong>Só o USB Host</strong> (USB Host only), next to the versions. When everything is up to date, <strong>Reinstalar</strong> (Reinstall) and <strong>Regravar</strong> (Rewrite) appear in the same place.</p>",
+        "es": "<p>En la pantalla de identificación, usa <strong>Só a controladora</strong> (solo la controladora) o <strong>Só o USB Host</strong> (solo el USB Host), al lado de las versiones. Con todo al día, en el mismo lugar aparecen <strong>Reinstalar</strong> y <strong>Regravar</strong> (regrabar).</p>"
        }
       },
       {
@@ -12468,9 +12468,9 @@ const MN_CONTENT = {
      ],
      "notes": [
       {
-       "pt": "No celular e no Safari dá para ver as versões, mas não para gravar: a atualização precisa do cabo e do Chrome ou Edge num computador.",
-       "en": "On a phone and in Safari you can see the versions, but you can't write them: the update needs the cable and Chrome or Edge on a computer.",
-       "es": "En el celular y en Safari puedes ver las versiones, pero no grabar: la actualización necesita el cable y Chrome o Edge en una computadora."
+       "pt": "No celular e no Safari a página só avisa onde abrir: a atualização precisa do cabo e do Chrome ou Edge num computador.",
+       "en": "On a phone and in Safari the page only tells you where to open it: the update needs the cable and Chrome or Edge on a computer.",
+       "es": "En el celular y en Safari la página solo avisa dónde abrirla: la actualización necesita el cable y Chrome o Edge en una computadora."
       }
      ],
      "see": [
@@ -12540,9 +12540,9 @@ const MN_CONTENT = {
       },
       {
        "name": {
-        "pt": "“Escolheu a linha errada?”",
-        "en": "“Did you choose the wrong line?”",
-        "es": "“Escolheu a linha errada?” (¿Elegiste la línea equivocada?)"
+        "pt": "“Apareceram duas linhas?”",
+        "en": "“Apareceram duas linhas?” (Did two lines appear?)",
+        "es": "“Apareceram duas linhas?” (¿Aparecieron dos líneas?)"
        },
        "type": {
         "pt": "dois aparelhos",
@@ -12584,9 +12584,9 @@ const MN_CONTENT = {
         "es": "sin internet en el escenario"
        },
        "desc": {
-        "pt": "<p>Em <strong>Ferramentas</strong> há também um programa que leva os arquivos dentro dele e atualiza sem navegador e sem internet, guardando e devolvendo os seus dados.</p>",
-        "en": "<p>In <strong>Ferramentas</strong> (Tools) there's also a program that carries the files inside it and updates without a browser and without internet, saving your data and putting it back.</p>",
-        "es": "<p>En <strong>Ferramentas</strong> (Herramientas) hay también un programa que lleva los archivos adentro y actualiza sin navegador y sin internet, guardando y devolviendo tus datos.</p>"
+        "pt": "<p>Em <strong>Ferramentas</strong> há também um programa que leva os arquivos dentro dele e atualiza sem navegador e sem internet. <strong>Ele apaga tudo antes de gravar</strong>: presets, imagens, configurações e a rede Wi-Fi. Faça antes um backup no editor (<strong>CONFIGURAÇÕES › BACKUP</strong>) e restaure depois.</p>",
+        "en": "<p>In <strong>Ferramentas</strong> (Tools) there's also a program that carries the files inside it and updates without a browser and without internet. <strong>It erases everything before writing</strong>: presets, images, settings and the Wi-Fi network. Make a backup in the editor first (<strong>SETTINGS › BACKUP</strong>) and restore it afterwards.</p>",
+        "es": "<p>En <strong>Ferramentas</strong> (Herramientas) hay también un programa que lleva los archivos adentro y actualiza sin navegador y sin internet. <strong>Borra todo antes de grabar</strong>: presets, imágenes, configuración y la red Wi-Fi. Haz antes un backup en el editor (<strong>CONFIGURACIÓN › BACKUP</strong>) y restáuralo después.</p>"
        }
       },
       {

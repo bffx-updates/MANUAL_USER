@@ -3141,28 +3141,34 @@ Cómo hacerlo:
    › ACTUALIZAR revisa las versiones y tiene el botón que abre esa página.)
 2. Conecta el cable USB en el puerto DEVICE de la controladora, con la fuente de 9 V conectada.
    Cierra el editor, si está usando el cable.
-3. Toca CONECTAR y elige la controladora en la ventana del navegador. La página muestra el modelo y
-   las versiones.
-4. Toca ATUALIZAR (actualizar) y no quites el cable. Si a mitad de camino el navegador pide
-   autorizar el puerto de nuevo, es normal: elige el que apareció.
-5. Espera el PRONTO (listo): la controladora ya se encendió de nuevo, con tus presets.
+3. Haz clic en Procurar a controladora (buscar la controladora). En la ventana del navegador, elige
+   la BFMiDi y haz clic en Conectar. La página muestra el modelo y las versiones.
+4. Haz clic en el botón azul (Atualizar tudo, actualizar todo) y no quites el cable. A mitad de
+   camino el navegador puede pedir una confirmación: haz clic en Abrir a janela (abrir la ventana),
+   elige la línea que aparece y haz clic en Conectar.
+5. Espera a que la página llegue a Pronto (listo): la controladora ya se encendió de nuevo, con tus
+   presets.
 Campos e ítems:
 - Los pasos en la pantalla (conectar → listo)
-  Descripción: CONECTAR, IDENTIFICAR (lee el modelo y las versiones), PREPARAR (descarga y verifica
-             los archivos y guarda tus datos), GRAVAR (grabar), USB HOST (cuando también tiene
-             versión nueva) y PRONTO (listo). Durante la grabación la pantalla de la controladora
-             puede quedar congelada o apagada: es normal.
+  Descripción: Conectar, Identificar (lee el modelo y las versiones), Preparar (descarga y verifica
+             los archivos y guarda tus datos), Gravar (grabar), USB Host (cuando también tiene
+             versión nueva) y Pronto (listo). Una sola barra muestra el avance de toda la
+             actualización, y las novedades de la versión pasan en la pantalla mientras esperas.
+             Durante la grabación la pantalla de la controladora puede quedar congelada o apagada:
+             es normal.
 - Tus presets (backup automático)
   Descripción: La página copia presets, imágenes, íconos y aparatos personalizados antes de grabar y
              devuelve todo al final. La configuración global y tu red Wi-Fi ni se tocan. Si la
              devolución falla, descarga la copia en un archivo, para que lo uses en BACKUP ›
              RESTAURAR.
 - El USB Host va junto (BFMIDI-3 y BFMIDI-S3)
-  Descripción: Por el mismo cable, sin mover nada de lugar. Solo desconecta lo que esté en el MIDI
-             OUT durante esa parte, si la página lo pide.
-- Actualizar un solo ítem (botones de las filas)
-  Descripción: En la pantalla de identificación, la controladora y el USB Host tienen cada uno su
-             botón. El mismo botón reinstala cuando ya está al día.
+  Descripción: Por el mismo cable, sin mover nada de lugar: después de la controladora, haz clic en
+             Atualizar o USB Host (actualizar el USB Host). Si hay un cable en el MIDI OUT, quítalo
+             durante esa parte.
+- Actualizar un solo ítem (al lado de las versiones)
+  Descripción: En la pantalla de identificación, usa Só a controladora (solo la controladora) o Só o
+             USB Host (solo el USB Host), al lado de las versiones. Con todo al día, en el mismo
+             lugar aparecen Reinstalar y Regravar (regrabar).
 - La pantalla del editor (CONFIGURACIÓN › ACTUALIZAR)
   Descripción: Muestra la versión instalada y la publicada de la controladora y del USB Host. ABRIR
              EL ACTUALIZADOR lleva a la página, COPIAR ENLACE sirve para abrirla en la computadora,
@@ -3175,8 +3181,8 @@ Campos e ítems:
              Mantén la aplicación y la controladora al día: una función nueva suele necesitar las
              dos.
 Observaciones:
-- En el celular y en Safari puedes ver las versiones, pero no grabar: la actualización necesita el
-   cable y Chrome o Edge en una computadora.
+- En el celular y en Safari la página solo avisa dónde abrirla: la actualización necesita el cable y
+   Chrome o Edge en una computadora.
 
 9.25. La actualización se detuvo a la mitad — y otras salidas
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
@@ -3191,7 +3197,7 @@ Campos e ítems:
   Descripción: Cierra el editor y cualquier programa que use el puerto. Cambia el puerto USB o el
              cable (tiene que ser un cable de datos) y conéctalo directo a la computadora, sin hub.
              En Windows, reinicia el navegador entero.
-- “Escolheu a linha errada?” (¿Elegiste la línea equivocada?) (dos equipos)
+- “Apareceram duas linhas?” (¿Aparecieron dos líneas?) (dos equipos)
   Descripción: Con el USB Host conectado por otro cable aparecen dos líneas parecidas. La página
              verifica el equipo antes de grabar y vuelve a pedirlo si es el equivocado: nada se
              graba en el lugar equivocado.
@@ -3201,7 +3207,9 @@ Campos e ítems:
              não liga? (¿Por qué no enciende?), que descubre por qué una controladora no inicia.
 - Instalador para Windows (sin internet en el escenario)
   Descripción: En Ferramentas (Herramientas) hay también un programa que lleva los archivos adentro
-             y actualiza sin navegador y sin internet, guardando y devolviendo tus datos.
+             y actualiza sin navegador y sin internet. Borra todo antes de grabar: presets,
+             imágenes, configuración y la red Wi-Fi. Haz antes un backup en el editor (CONFIGURACIÓN
+             › BACKUP) y restáuralo después.
 - Verificar si entró (pantalla de inicio)
   Descripción: Al encender, la controladora muestra el modelo de la placa y la versión del firmware.
              Es la forma más rápida de verificar.

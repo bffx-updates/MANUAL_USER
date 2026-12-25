@@ -3069,28 +3069,33 @@ How to:
    checks the versions and has the button that opens this page.)
 2. Plug the USB cable into the controller's DEVICE port, with the 9 V power supply on. Close the
    editor if it's using the cable.
-3. Click CONECTAR (Connect) and choose the controller in the browser window. The page shows the
-   model and the versions.
-4. Click ATUALIZAR (Update) and don't unplug the cable. If the browser asks you to authorize the
-   port again halfway through, that's normal: choose the one that appeared.
-5. Wait for PRONTO (Done): the controller has already restarted, with your presets.
+3. Click Procurar a controladora (Find the controller). In the browser window, choose the BFMiDi and
+   click Connect. The page shows the model and the versions.
+4. Click the blue button (Atualizar tudo, Update everything) and don't unplug the cable. Halfway
+   through, the browser may ask for a confirmation: click Abrir a janela (Open the window), choose
+   the line that appears and click Connect.
+5. Wait until the page reaches Pronto (Done): the controller has already restarted, with your
+   presets.
 Fields and items:
 - The steps on screen (connect → done)
-  Description: CONECTAR (connect), IDENTIFICAR (identify: reads the model and the versions),
-             PREPARAR (prepare: downloads and checks the files and saves your data), GRAVAR (write),
-             USB HOST (when it also has a new version) and PRONTO (done). While it's writing, the
-             controller's screen may freeze or go dark: that's normal.
+  Description: Conectar (connect), Identificar (identify: reads the model and the versions),
+             Preparar (prepare: downloads and checks the files and saves your data), Gravar (write),
+             USB Host (when it also has a new version) and Pronto (done). A single bar shows the
+             progress of the whole update, and what's new in the version plays on screen while you
+             wait. While it's writing, the controller's screen may freeze or go dark: that's normal.
 - Your presets (automatic backup)
   Description: The page copies presets, images, icons and custom devices before writing and puts
              everything back at the end. The global settings and your Wi-Fi network aren't touched
              at all. If putting them back fails, it downloads the copy as a file, for you to use in
              BACKUP › RESTORE.
 - The USB Host goes along (BFMIDI-3 and BFMIDI-S3)
-  Description: Through the same cable, without moving anything. Just unplug whatever is connected to
-             MIDI OUT during this part, if the page asks.
-- Update just one item (row buttons)
-  Description: On the identification screen, the controller and the USB Host each have their own
-             button. The same button reinstalls when it's already up to date.
+  Description: Through the same cable, without moving anything: after the controller, click
+             Atualizar o USB Host (Update the USB Host). If there's a cable in MIDI OUT, unplug it
+             during this part.
+- Update just one item (next to the versions)
+  Description: On the identification screen, use Só a controladora (Controller only) or Só o USB
+             Host (USB Host only), next to the versions. When everything is up to date, Reinstalar
+             (Reinstall) and Regravar (Rewrite) appear in the same place.
 - The editor screen (SETTINGS › UPDATES)
   Description: Shows the installed and the published version of the controller and the USB Host.
              OPEN THE UPDATER takes you to the page, COPY LINK is for opening it on a computer, and
@@ -3101,8 +3106,8 @@ Fields and items:
   Description: The store updates the app (Google Play, App Store, Microsoft Store). Keep both the
              app and the controller up to date: a new feature usually needs both.
 Notes:
-- On a phone and in Safari you can see the versions, but you can't write them: the update needs the
-   cable and Chrome or Edge on a computer.
+- On a phone and in Safari the page only tells you where to open it: the update needs the cable and
+   Chrome or Edge on a computer.
 
 9.25. The update stopped halfway — and other ways out
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
@@ -3116,7 +3121,7 @@ Fields and items:
   Description: Close the editor and any program using the port. Try another USB port or cable (it
              must be a data cable) and plug straight into the computer, without a hub. On Windows,
              restart the whole browser.
-- “Did you choose the wrong line?” (two devices)
+- “Apareceram duas linhas?” (Did two lines appear?) (two devices)
   Description: With the USB Host connected by another cable, two similar lines appear. The page
              checks the device before writing and asks again if it's the wrong one: nothing is
              written to the wrong place.
@@ -3126,7 +3131,9 @@ Fields and items:
              liga? (Why won't it start?), which finds out why a controller doesn't start.
 - Installer for Windows (no internet at the venue)
   Description: In Ferramentas (Tools) there's also a program that carries the files inside it and
-             updates without a browser and without internet, saving your data and putting it back.
+             updates without a browser and without internet. It erases everything before writing:
+             presets, images, settings and the Wi-Fi network. Make a backup in the editor first
+             (SETTINGS › BACKUP) and restore it afterwards.
 - Check that it worked (startup screen)
   Description: When it turns on, the controller shows the board model and the firmware version. It's
              the quickest way to check.

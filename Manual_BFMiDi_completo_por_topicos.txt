@@ -3007,26 +3007,29 @@ Como fazer:
    ATUALIZAR confere as versões e tem o botão que abre essa página.)
 2. Ligue o cabo USB na porta DEVICE da controladora, com a fonte de 9 V ligada. Feche o editor, se
    ele estiver usando o cabo.
-3. Toque em CONECTAR e escolha a controladora na janela do navegador. A página mostra o modelo e as
-   versões.
-4. Toque em ATUALIZAR e não tire o cabo. Se o navegador pedir para autorizar a porta de novo, no
-   meio do caminho, é normal: escolha a que apareceu.
-5. Espere o PRONTO: a controladora já ligou de novo, com os seus presets.
+3. Clique em Procurar a controladora. Na janela do navegador, escolha a BFMiDi e clique em Conectar.
+   A página mostra o modelo e as versões.
+4. Clique no botão azul (Atualizar tudo) e não tire o cabo. No meio do caminho o navegador pode
+   pedir uma confirmação: clique em Abrir a janela, escolha a linha que aparece e clique em
+   Conectar.
+5. Espere a página chegar em Pronto: a controladora já ligou de novo, com os seus presets.
 Campos e itens:
 - Os passos na tela (conectar → pronto)
-  Descrição: CONECTAR, IDENTIFICAR (lê o modelo e as versões), PREPARAR (baixa e confere os arquivos
-             e guarda os seus dados), GRAVAR, USB HOST (quando ele também tem versão nova) e PRONTO.
-             Durante a gravação a tela da controladora pode ficar parada ou apagada: é normal.
+  Descrição: Conectar, Identificar (lê o modelo e as versões), Preparar (baixa e confere os arquivos
+             e guarda os seus dados), Gravar, USB Host (quando ele também tem versão nova) e Pronto.
+             Uma única barra mostra o andamento da atualização inteira, e as novidades da versão
+             passam na tela enquanto você espera. Durante a gravação a tela da controladora pode
+             ficar parada ou apagada: é normal.
 - Os seus presets (backup automático)
   Descrição: A página copia presets, imagens, ícones e aparelhos personalizados antes de gravar e
              devolve tudo no fim. As configurações globais e a sua rede Wi-Fi nem são tocadas. Se a
              devolução falhar, ela baixa a cópia em arquivo, para você usar em BACKUP › RESTAURAR.
 - O USB Host vai junto (BFMIDI-3 e BFMIDI-S3)
-  Descrição: Pelo mesmo cabo, sem trocar nada de lugar. Só tire o que estiver ligado no MIDI OUT
-             durante essa parte, se a página pedir.
-- Atualizar um item só (botões das linhas)
-  Descrição: Na tela de identificação, a controladora e o USB Host têm cada um o seu botão. O mesmo
-             botão reinstala quando já está em dia.
+  Descrição: Pelo mesmo cabo, sem trocar nada de lugar: depois da controladora, clique em Atualizar
+             o USB Host. Se houver um cabo no MIDI OUT, tire durante essa parte.
+- Atualizar um item só (ao lado das versões)
+  Descrição: Na tela de identificação, use Só a controladora ou Só o USB Host, ao lado das versões.
+             Com tudo em dia, no mesmo lugar aparecem Reinstalar e Regravar.
 - A tela do editor (CONFIGURAÇÕES › ATUALIZAR)
   Descrição: Mostra a versão instalada e a publicada da controladora e do USB Host. ABRIR O
              ATUALIZADOR leva à página, COPIAR LINK serve para abrir no computador, e NOTAS DE
@@ -3037,8 +3040,8 @@ Campos e itens:
   Descrição: Quem atualiza o aplicativo é a loja (Google Play, App Store, Microsoft Store). Mantenha
              o aplicativo e a controladora em dia: um recurso novo costuma precisar dos dois.
 Observações:
-- No celular e no Safari dá para ver as versões, mas não para gravar: a atualização precisa do cabo
-   e do Chrome ou Edge num computador.
+- No celular e no Safari a página só avisa onde abrir: a atualização precisa do cabo e do Chrome ou
+   Edge num computador.
 
 9.25. A atualização parou no meio — e outras saídas
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
@@ -3052,7 +3055,7 @@ Campos e itens:
   Descrição: Feche o editor e qualquer programa que use a porta. Troque a porta USB ou o cabo
              (precisa ser cabo de dados) e ligue direto no computador, sem hub. No Windows, reinicie
              o navegador inteiro.
-- “Escolheu a linha errada?” (dois aparelhos)
+- “Apareceram duas linhas?” (dois aparelhos)
   Descrição: Com o USB Host ligado por outro cabo aparecem duas linhas parecidas. A página confere o
              aparelho antes de gravar e pede de novo se for o errado: nada é gravado no lugar
              errado.
@@ -3062,7 +3065,9 @@ Campos e itens:
              que descobre por que uma controladora não inicia.
 - Instalador para Windows (sem internet no palco)
   Descrição: Em Ferramentas há também um programa que leva os arquivos dentro dele e atualiza sem
-             navegador e sem internet, guardando e devolvendo os seus dados.
+             navegador e sem internet. Ele apaga tudo antes de gravar: presets, imagens,
+             configurações e a rede Wi-Fi. Faça antes um backup no editor (CONFIGURAÇÕES › BACKUP) e
+             restaure depois.
 - Conferir se entrou (tela de abertura)
   Descrição: Ao ligar, a controladora mostra o modelo da placa e a versão do firmware. É o jeito
              mais rápido de conferir.
