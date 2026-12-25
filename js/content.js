@@ -40,7 +40,7 @@ const MN_ICONS = {
 };
 
 const MN_LINKS = {
- "updater": "https://bffx-updates.github.io/Update_BFMiDi_v16/",
+ "updater": "https://bffx-updates.github.io/Update_BFMiDi_v17/",
  "site": "https://bfmidi.com.br/"
 };
 
@@ -9738,9 +9738,9 @@ const MN_CONTENT = {
         "es": "guía"
        },
        "desc": {
-        "pt": "<p>Atualize o USB Host pelo <a href=\"https://bffx-updates.github.io/Update_BFMiDi_v16/\" target=\"_blank\" rel=\"noopener\">atualizador online</a>. Confira se a controladora está na fonte de 9 V. Na Nano Cortex, desconecte o Cortex Cloud.</p>",
-        "en": "<p>Update the USB Host with the <a href=\"https://bffx-updates.github.io/Update_BFMiDi_v16/\" target=\"_blank\" rel=\"noopener\">online updater</a>. Check that the controller is on the 9 V power supply. On the Nano Cortex, disconnect Cortex Cloud.</p>",
-        "es": "<p>Actualiza el USB Host con el <a href=\"https://bffx-updates.github.io/Update_BFMiDi_v16/\" target=\"_blank\" rel=\"noopener\">actualizador online</a>. Revisa que la controladora esté conectada a la fuente de 9 V. En la Nano Cortex, desconecta Cortex Cloud.</p>"
+        "pt": "<p>Atualize o USB Host pelo <a href=\"https://bffx-updates.github.io/Update_BFMiDi_v17/\" target=\"_blank\" rel=\"noopener\">atualizador online</a>. Confira se a controladora está na fonte de 9 V. Na Nano Cortex, desconecte o Cortex Cloud.</p>",
+        "en": "<p>Update the USB Host with the <a href=\"https://bffx-updates.github.io/Update_BFMiDi_v17/\" target=\"_blank\" rel=\"noopener\">online updater</a>. Check that the controller is on the 9 V power supply. On the Nano Cortex, disconnect Cortex Cloud.</p>",
+        "es": "<p>Actualiza el USB Host con el <a href=\"https://bffx-updates.github.io/Update_BFMiDi_v17/\" target=\"_blank\" rel=\"noopener\">actualizador online</a>. Revisa que la controladora esté conectada a la fuente de 9 V. En la Nano Cortex, desconecta Cortex Cloud.</p>"
        }
       },
       {
@@ -12316,9 +12316,9 @@ const MN_CONTENT = {
      },
      "howto": [
       {
-       "pt": "No computador, abra o <a href=\"https://bffx-updates.github.io/Update_BFMiDi_v16/\" target=\"_blank\" rel=\"noopener\">atualizador online</a> no <strong>Chrome</strong> ou no <strong>Edge</strong>. (No editor, <strong>CONFIGURAÇÕES › ATUALIZAR</strong> confere as versões e tem o botão que abre essa página.)",
-       "en": "On a computer, open the <a href=\"https://bffx-updates.github.io/Update_BFMiDi_v16/\" target=\"_blank\" rel=\"noopener\">online updater</a> in <strong>Chrome</strong> or <strong>Edge</strong>. (In the editor, <strong>SETTINGS › UPDATES</strong> checks the versions and has the button that opens this page.)",
-       "es": "En la computadora, abre el <a href=\"https://bffx-updates.github.io/Update_BFMiDi_v16/\" target=\"_blank\" rel=\"noopener\">actualizador online</a> en <strong>Chrome</strong> o en <strong>Edge</strong>. (En el editor, <strong>CONFIGURACIÓN › ACTUALIZAR</strong> revisa las versiones y tiene el botón que abre esa página.)"
+       "pt": "No computador, abra o <a href=\"https://bffx-updates.github.io/Update_BFMiDi_v17/\" target=\"_blank\" rel=\"noopener\">atualizador online</a> no <strong>Chrome</strong> ou no <strong>Edge</strong>. (No editor, <strong>CONFIGURAÇÕES › ATUALIZAR</strong> confere as versões e tem o botão que abre essa página.)",
+       "en": "On a computer, open the <a href=\"https://bffx-updates.github.io/Update_BFMiDi_v17/\" target=\"_blank\" rel=\"noopener\">online updater</a> in <strong>Chrome</strong> or <strong>Edge</strong>. (In the editor, <strong>SETTINGS › UPDATES</strong> checks the versions and has the button that opens this page.)",
+       "es": "En la computadora, abre el <a href=\"https://bffx-updates.github.io/Update_BFMiDi_v17/\" target=\"_blank\" rel=\"noopener\">actualizador online</a> en <strong>Chrome</strong> o en <strong>Edge</strong>. (En el editor, <strong>CONFIGURACIÓN › ACTUALIZAR</strong> revisa las versiones y tiene el botón que abre esa página.)"
       },
       {
        "pt": "Ligue o cabo USB na porta <strong>DEVICE</strong> da controladora, com a fonte de 9 V ligada. Feche o editor, se ele estiver usando o cabo.",

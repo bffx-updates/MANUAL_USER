@@ -376,7 +376,7 @@
     if (fetched) return;
     fetched = true;
     try {
-      const j = await (await fetch(MN_LINKS.updater + "release_history.json", { cache: "no-cache" })).json();
+      const j = await (await fetch("https://bffx-updates.github.io/Update_BFMiDi_v16/release_history.json", { cache: "no-cache" })).json();
       const have = new Set(releases.map((r) => r.v));
       const add = j.releases.filter((r) => !have.has(r.version)).map((r) => ({ v: r.version, d: r.date || "", t: r.title ? { pt: r.title } : null, i: r.items.map((x) => ({ pt: x })), l: [] }));
       if (!add.length) return;
