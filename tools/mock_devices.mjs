@@ -15,7 +15,7 @@
 //
 // API:
 //   createMockDevices(opts?)            -> estado ({ editorsAlwaysLoaded })
-//   setScenario(state, name)            -> 'default' | 'nano' | 'kemper' | 'none'
+//   setScenario(state, name)            -> 'default' | 'nano' | 'tankg' | 'kemper' | 'none'
 //                                          (tambem REINICIA os presets/rig)
 //   handleMock(state, method, pathname, query, body) -> objeto JSON ou null
 //   MOCK_STATUS (Symbol): o status HTTP que o firmware daria, quando nao e 200
@@ -295,6 +295,14 @@ function buildGtValues() {
   return v;
 }
 
+// ─── M-VAVE Tank-G (kind 5) ──────────────────────────────────────────────────
+// 0..20 editaveis, 21 estado (0 LIVE, 1 normal, 2 afinador, 3 bypass), 22
+// firmware, 23 versao, 24 escrita (0 bloqueada, 1 liberada, 2 pra teste).
+const buildTankValues = () => [1, 0, 1, 1, 30, 3, 82, 64, 58, 70, 90, 0, 18, 45, 1, 14, 60, 0, 12, 40, 2, 1, 96, 2, 1];
+// O que cada cenario muda na Tank-G (os estados em que a tela muda).
+const TANK_SCENARIO = { tankglive: { 21: 0 }, tankgtuner: { 21: 2 }, tankg97: { 22: 97, 24: 0 } };
+const tankBusy = (v) => v[24] === 0 || v[21] > 1;
+
 const FLAG_READY = 0x01, FLAG_DIRTY = 0x02, FLAG_SAVE_FAIL = 0x04, FLAG_LOST = 0x08,
   FLAG_INDEX = 0x10, FLAG_TIMEOUT = 0x20, FLAG_BUSY = 0x40;
 const EDITOR_DEFAULTS = {
@@ -304,6 +312,7 @@ const EDITOR_DEFAULTS = {
   '2:0': () => ({ preset: 2, name: 'Crunch', values: buildNanoValues(2) }),
   '3:0': () => ({ preset: 4, name: 'Brit Crunch', values: buildAmperoValues() }),
   '4:0': () => ({ preset: 11, name: 'PREMIUM DRIVE', values: buildGtValues() }),
+  '5:0': () => ({ preset: 6, name: '', values: buildTankValues() }),
 };
 function freshEditor(key) {
   const d = EDITOR_DEFAULTS[key]();
@@ -314,7 +323,7 @@ function freshEditor(key) {
     flags: FLAG_READY | FLAG_INDEX, dumps: 3, seq: 3, dumpMs: now - 1500, readMs: 0,
   };
 }
-const SAVE_NAME_MAX = { 1: 10, 2: 32, 3: 16 };
+const SAVE_NAME_MAX = { 1: 10, 2: 32, 3: 16, 5: 0 };
 
 // ─── Kemper Player ───────────────────────────────────────────────────────────
 // Secoes fixas: copia do KED_FIXED do kempereditor.jsx (so o que o mock usa).
@@ -468,6 +477,8 @@ const DEV_TONEX = { kind: 'tonex', index: 0, port: 4, vid: '1963', pid: '00D1', 
   editor: true, manufacturer: 'IK Multimedia', product: 'TONEX ONE', diag: '' };
 const DEV_GT1000 = { kind: 'midi', index: 0, port: 0, vid: '0582', pid: '0000', ready: true, vendor: true,
   editor: true, manufacturer: 'BOSS', product: 'GT-1000CORE', diag: '' };
+const DEV_TANKG = { kind: 'midi', index: 0, port: 0, vid: '4C4A', pid: 'C755', ready: true, vendor: false,
+  editor: true, manufacturer: 'M-VAVE', product: 'TANK-Gv2 fw 96', diag: '' };
 const DEV_AMPERO = { kind: 'midi', index: 0, port: 0, vid: '84EF', pid: '0030', ready: true, vendor: false,
   editor: true, manufacturer: 'Hotone', product: 'Ampero II Stomp Audio', diag: '' };
 const DEV_NANO = { kind: 'midi', index: 0, port: 0, vid: '152A', pid: '88E7', ready: true, vendor: false,
@@ -484,6 +495,10 @@ const SCENARIOS = {
   nano: { devices: [DEV_NANO], kemper: true },
   ampero: { devices: [DEV_AMPERO], kemper: false },
   gt1000: { devices: [DEV_GT1000], kemper: false },
+  tankg: { devices: [DEV_TANKG], kemper: false },
+  tankglive: { devices: [DEV_TANKG], kemper: false },
+  tankgtuner: { devices: [DEV_TANKG], kemper: false },
+  tankg97: { devices: [{ ...DEV_TANKG, product: 'TANK-Gv2 fw 97' }], kemper: false },
   kemper: { devices: [], kemper: true },
   none: { devices: [], kemper: false },
 };
@@ -521,6 +536,9 @@ export function setScenario(state, name) {
   state.kemperPresent = SCENARIOS[sc].kemper;
   state.editors = {};
   for (const k of Object.keys(EDITOR_DEFAULTS)) state.editors[k] = freshEditor(k);
+  const tank = state.editors['5:0'];
+  Object.assign(tank.values, TANK_SCENARIO[sc] || {});
+  if (tankBusy(tank.values)) tank.flags |= FLAG_BUSY;
   if (sc === 'gp50') {
     const e = state.editors['1:0'];
     e.values = buildGp5Values(true);
@@ -610,7 +628,7 @@ function editorKey(a) {
   if (!has(a, 'kind') || !has(a, 'slot')) return { err: 'KIND/SLOT REQUIRED' };
   const kind = toInt(a.kind);
   const slot = toInt(a.slot);
-  if ((kind === 0 && (slot === 0 || slot === 1)) || (kind >= 1 && kind <= 4 && slot === 0)) {
+  if ((kind === 0 && (slot === 0 || slot === 1)) || (kind >= 1 && kind <= 5 && slot === 0)) {
     return { kind, slot, key: `${kind}:${slot}` };
   }
   return { err: 'INVALID KIND/SLOT' };
@@ -621,7 +639,8 @@ function editorSupported(state, kind, slot) {
     || (kind === 1 && d.kind !== 'tonex' && d.vid === '84EF' && (d.pid === '0184' || d.pid === '018A'))
     || (kind === 2 && d.kind !== 'tonex' && d.vid === '152A' && d.pid === '88E7')
     || (kind === 3 && d.kind !== 'tonex' && d.vid === '84EF' && d.pid === '0030')
-    || (kind === 4 && d.kind !== 'tonex' && d.vid === '0582')));
+    || (kind === 4 && d.kind !== 'tonex' && d.vid === '0582')
+    || (kind === 5 && d.kind !== 'tonex' && d.vid === '4C4A' && d.pid === 'C755')));
 }
 function editorParamsJson(state, kind, slot) {
   const e = state.editors[`${kind}:${slot}`];
@@ -949,6 +968,16 @@ export function handleMock(state, method, pathname, query, body) {
       const value = Number(a.value);
       const maxIdx = ks.kind === 3 ? AMP_COUNT : ks.kind === 4 ? GTL.GT1000_ROWS.length : 120;
       if (idx < 0 || idx >= maxIdx || !Number.isFinite(value)) return withStatus(400, { error: 'INVALID PARAM' });
+      if (ks.kind === 5) {
+        if (idx === 24) { e.values[24] = 2; e.flags &= ~FLAG_BUSY; }
+        else if (idx < 21 && !tankBusy(e.values)) {
+          e.values[idx] = value;
+          // LIVE do pedal: nao ha preset pra comparar.
+          if (e.values[21] === 1) e.flags |= FLAG_DIRTY;
+        }
+        editorDump(state, e);
+        return { sent: true };
+      }
       if (ks.kind === 3 && idx < 12 * AMP_STRIDE && idx % AMP_STRIDE === 3) {
         // Ampero: troca de modelo = categoria e tipo recebidos antes + o numero;
         // o pedal devolve os parametros no padrao do efeito novo.

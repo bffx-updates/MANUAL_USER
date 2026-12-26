@@ -63,13 +63,14 @@ export function buildDemoSeed(seedPath = path.join(REPO, 'production', 'backup_p
     // editor mostra "atualize o firmware" no card ENTRADA AUTOMÁTICA NO LIVE
     auto_live: '0', auto_live_ms: '2000',
     // idem no card BANK NA TROCA DE PRESET (GLOBAL > TELA > GERAL)
-    preset_card: '0', preset_card_ms: '2000', usb_thru: '0', dev_ctrl_enabled: '0', dev_ctrl_channel: '16',
+    preset_card: '0', preset_card_ms: '2000', usb_thru: '0', wifi_auto_off_sec: '90', dev_ctrl_enabled: '0', dev_ctrl_channel: '16',
     ampero_get_names: '0', ampero_follow: '0', nano_cortex_follow: '0', kemper_tuner_auto: '0',
     // idem no card GIRAR ÍCONES (GLOBAL > TELA)
     icon_rotation: '0',
     // DESIGN MINIMALISTA (v64): desligado, opcoes no padrao.
     min_ui: '0', min_theme: '0', min_accent: '0', min_bar_color: '0', min_bar: '0', min_on: '0',
     min_icon: '0', min_caption: '0', min_header: '0', min_corners: '1', min_preset_label: '0',
+    min_gestures: '0', min_values: '0', min_press: '0', min_fit: '0', min_info: '0', min_big_name: '0',
     // idem no AJUSTE FINO do card BPM NO DISPLAY (GLOBAL > TELA)
     bpm_card_trim: '0',
     exp_enabled: '1', exp_cc: '7', exp_channel: '1',
@@ -130,6 +131,10 @@ export async function startMockPedal({ port = 8932, seedPath, quiet = false } = 
 
   // valores de demonstração que o dispositivo virtual não tem
   const live = { bpm: 120, pedalName: '' };
+  // Redes salvas (a primeira é a preferida). BFMIDI_MOCK_OLDFW=1 = firmware até a
+  // 16.11: sem os contadores de mudança, sem a lista de redes e sem o tempo do Wi-Fi.
+  const oldFw = process.env.BFMIDI_MOCK_OLDFW === '1';
+  let nets = ['MINHA REDE', 'ESTUDIO 2.4G'];
   const identity = {
     // mac + device_id_legacy: o firmware publica desde out/2026 (o ID antigo era o
     // prefixo da MAC, repetido entre placas). BFMIDI_MOCK_OLDID=1 imita o de antes.
@@ -144,8 +149,9 @@ export async function startMockPedal({ port = 8932, seedPath, quiet = false } = 
       fs_total: 5242880, fs_used: 1182000 }),
     '/wifi/status': () => ({ product: 'BFMIDI', device_id: 'A1B2C3', mdns: 'bfmidi.local',
       mdns_short: 'bfmidi.local', ap_ssid: 'BFMIDI_WIFI', ap_ip: '192.168.4.1', sta_connected: true,
-      sta_ssid: 'MINHA REDE', sta_ip: '192.168.0.100', rssi: -54, status_code: 3, reason: 0,
+      sta_ssid: nets[0] || '', sta_ip: '192.168.0.100', rssi: -54, status_code: 3, reason: 0,
       saved: true, sta_state: 'connected', attempt: 1, legacy: false,
+      ...(oldFw ? {} : { nets_max: 4, nets }),
       mac: '30EDA0A1B2C3', device_id_legacy: 'A0ED30' }),
     '/wifi/scan': () => ({ scanning: false, networks: [
       { ssid: 'MINHA REDE', rssi: -54, secure: true, enc: 3 },
@@ -190,6 +196,14 @@ export async function startMockPedal({ port = 8932, seedPath, quiet = false } = 
           else live.pgn = ((live.pgn || 0) + 1) & 255;
         }
         return send(200, { ok: true });
+      }
+      if (!oldFw && u.pathname === '/wifi/forget') {
+        nets = nets.filter((n) => n !== bodyObj.ssid);
+        return send(200, identity['/wifi/status']());
+      }
+      if (!oldFw && u.pathname === '/wifi/connect') {
+        nets = [bodyObj.ssid, ...nets.filter((n) => n !== bodyObj.ssid)].slice(0, 4);
+        return send(202, identity['/wifi/status']());
       }
       if (u.pathname === '/__mock/global') {
         const p = new URLSearchParams(u.search);
@@ -310,6 +324,7 @@ export async function startMockPedal({ port = 8932, seedPath, quiet = false } = 
         const j = await r.json();
         if (j && typeof j === 'object' && !Array.isArray(j)) {
           delete j.offline;   // o editor trataria a resposta como "sem pedal"
+          if (oldFw) for (const k of ['rev', 'preset_rev', 'global_rev', 'wifi_auto_off_sec']) delete j[k];
           if (u.pathname === '/bank/live' || u.pathname === '/bank/current') {
             j.tap_bpm = live.bpm; j.tap_ms = Math.round(60000 / live.bpm);
             if (live.pedalName) j.pedal_name = live.pedalName;

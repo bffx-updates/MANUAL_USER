@@ -1,49 +1,213 @@
 {
- "16.11": ["ed-nano", "ed-kemper", "adv-socorro"],
- "16.10": ["ed-gt1000"],
- "16.9": ["live-comando", "adv-integracoes", "live-autoconfig"],
- "16.8": ["sw-sysex"],
- "16.7": ["cfg-tempos", "cfg-host", "cfg-afinador", "adv-aparelhos"],
- "16.6": ["live-foco", "tela-console", "adv-integracoes"],
- "16.5": ["sw-ramp"],
- "16.4": ["sw-stomp", "cfg-exp"],
- "16.3": ["sw-single"],
- "16.2": ["tela-posicionar", "sw-tap", "cfg-footswitches", "cfg-kemper", "cfg-afinador"],
- "16.1": ["live-comando"],
- "16.0": ["palco-abrir", "cfg-tela", "cfg-chamada"],
- "15.21": ["cfg-tela", "tela-posicionar"],
- "15.20": ["palco-setlist-parte"],
- "15.19": ["ed-abrir", "ed-tonex"],
- "15.18": ["ed-ampero", "cfg-kemper"],
- "15.17": ["adv-comandos"],
- "15.16": ["cfg-footswitches", "cfg-externos"],
- "15.15": ["palco-setlist-pe", "palco-setlist-tela"],
- "15.14": ["palco-setlist-parte", "palco-setlist-tela", "palco-abrir"],
- "15.13": ["adv-aparelhos", "sw-custom"],
- "15.12": ["cfg-tempos"],
- "15.11": ["cfg-host", "cfg-leds"],
- "15.10": ["cfg-host-avancado", "cfg-chamada", "cfg-atualizar", "cfg-suporte"],
- "15.9": ["sw-increment"],
- "15.8": ["sw-increment", "tela-barra", "cfg-chamada"],
- "15.7": ["cfg-status", "adv-backup-view"],
- "15.6": ["cfg-host", "cfg-amigavel", "sw-spin", "sw-tap"],
- "15.5": ["cfg-perfis", "live-comando", "cfg-atualizar"],
- "15.4": ["cfg-amigavel", "cfg-exp", "ed-kemper", "palco-kemper"],
- "15.3": ["live-autoconfig", "tela-lote", "cfg-atualizar"],
- "15.2": ["cfg-tela", "ed-tonex", "cfg-testes"],
- "15.1": ["palco-setlist-assistente", "palco-setlist-parte"],
- "15.0": ["palco-setlist", "sw-increment", "sw-spring", "sw-wave", "tela-posicionar", "cfg-testes"],
- "14.9": ["cfg-atualizar"],
- "14.8": ["cfg-testes"],
- "14.7": ["palco-visual", "palco-swedit", "palco-favoritos", "cfg-imagens"],
- "14.6": ["cfg-host"],
- "14.5": ["palco-abrir", "ed-nano", "ed-kemper", "sw-control"],
- "14.2": ["ed-tonex", "ed-gp5"],
- "14.1": ["cfg-exp", "cfg-tempos"],
- "14.0": ["sw-custom", "cfg-editor"],
- "13.10": ["acesso-janela", "tela-barra"],
- "13.8": ["acesso-wifi"],
- "13.7": ["cfg-wifi"],
- "13.6": ["acesso-wifi"],
- "12.8": ["cfg-atualizar"]
+ "17.0": [
+  "primeiros-checklist", "tela-geral",
+  "palco-visual",
+  "palco-setlist",
+  "acesso-caiu",
+  "acesso-dois",
+  "cfg-wifi",
+  "tela-display",
+  "cfg-tela",
+  "ed-tankg"
+ ],
+ "16.11": [
+  "ed-nano",
+  "ed-kemper",
+  "adv-socorro"
+ ],
+ "16.10": [
+  "ed-gt1000"
+ ],
+ "16.9": [
+  "live-comando",
+  "adv-integracoes",
+  "live-autoconfig"
+ ],
+ "16.8": [
+  "sw-sysex"
+ ],
+ "16.7": [
+  "cfg-tempos",
+  "cfg-host",
+  "cfg-afinador",
+  "adv-aparelhos"
+ ],
+ "16.6": [
+  "live-foco",
+  "tela-console",
+  "adv-integracoes"
+ ],
+ "16.5": [
+  "sw-ramp"
+ ],
+ "16.4": [
+  "sw-stomp",
+  "cfg-exp"
+ ],
+ "16.3": [
+  "sw-single"
+ ],
+ "16.2": [
+  "tela-posicionar",
+  "sw-tap",
+  "cfg-footswitches",
+  "cfg-kemper",
+  "cfg-afinador"
+ ],
+ "16.1": [
+  "live-comando"
+ ],
+ "16.0": [
+  "palco-abrir",
+  "cfg-tela",
+  "cfg-chamada"
+ ],
+ "15.21": [
+  "cfg-tela",
+  "tela-posicionar"
+ ],
+ "15.20": [
+  "palco-setlist-parte"
+ ],
+ "15.19": [
+  "ed-abrir",
+  "ed-tonex"
+ ],
+ "15.18": [
+  "ed-ampero",
+  "cfg-kemper"
+ ],
+ "15.17": [
+  "adv-comandos"
+ ],
+ "15.16": [
+  "cfg-footswitches",
+  "cfg-externos"
+ ],
+ "15.15": [
+  "palco-setlist-pe",
+  "palco-setlist-tela"
+ ],
+ "15.14": [
+  "palco-setlist-parte",
+  "palco-setlist-tela",
+  "palco-abrir"
+ ],
+ "15.13": [
+  "adv-aparelhos",
+  "sw-custom"
+ ],
+ "15.12": [
+  "cfg-tempos"
+ ],
+ "15.11": [
+  "cfg-host",
+  "cfg-leds"
+ ],
+ "15.10": [
+  "cfg-host-avancado",
+  "cfg-chamada",
+  "cfg-atualizar",
+  "cfg-suporte"
+ ],
+ "15.9": [
+  "sw-increment"
+ ],
+ "15.8": [
+  "sw-increment",
+  "tela-barra",
+  "cfg-chamada"
+ ],
+ "15.7": [
+  "cfg-status",
+  "adv-backup-view"
+ ],
+ "15.6": [
+  "cfg-host",
+  "cfg-amigavel",
+  "sw-spin",
+  "sw-tap"
+ ],
+ "15.5": [
+  "cfg-perfis",
+  "live-comando",
+  "cfg-atualizar"
+ ],
+ "15.4": [
+  "cfg-amigavel",
+  "cfg-exp",
+  "ed-kemper",
+  "palco-kemper"
+ ],
+ "15.3": [
+  "live-autoconfig",
+  "tela-lote",
+  "cfg-atualizar"
+ ],
+ "15.2": [
+  "cfg-tela",
+  "ed-tonex",
+  "cfg-testes"
+ ],
+ "15.1": [
+  "palco-setlist-assistente",
+  "palco-setlist-parte"
+ ],
+ "15.0": [
+  "palco-setlist",
+  "sw-increment",
+  "sw-spring",
+  "sw-wave",
+  "tela-posicionar",
+  "cfg-testes"
+ ],
+ "14.9": [
+  "cfg-atualizar"
+ ],
+ "14.8": [
+  "cfg-testes"
+ ],
+ "14.7": [
+  "palco-visual",
+  "palco-swedit",
+  "palco-favoritos",
+  "cfg-imagens"
+ ],
+ "14.6": [
+  "cfg-host"
+ ],
+ "14.5": [
+  "palco-abrir",
+  "ed-nano",
+  "ed-kemper",
+  "sw-control"
+ ],
+ "14.2": [
+  "ed-tonex",
+  "ed-gp5"
+ ],
+ "14.1": [
+  "cfg-exp",
+  "cfg-tempos"
+ ],
+ "14.0": [
+  "sw-custom",
+  "cfg-editor"
+ ],
+ "13.10": [
+  "acesso-janela",
+  "tela-barra"
+ ],
+ "13.8": [
+  "acesso-wifi"
+ ],
+ "13.7": [
+  "cfg-wifi"
+ ],
+ "13.6": [
+  "acesso-wifi"
+ ],
+ "12.8": [
+  "cfg-atualizar"
+ ]
 }

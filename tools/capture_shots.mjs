@@ -42,8 +42,8 @@ import { fileURLToPath } from 'node:url';
 // O pedal simulado se diz na versão ATUAL do firmware (a do .ino), senão as
 // telas que olham a versão apareceriam como "atualize".
 process.env.BFMIDI_MOCK_FW ||= (() => { try {
-  return /BFMIDI_FW_VERSION\s+"([^"]+)"/.exec(fs.readFileSync(new URL('../../BFMiDi_v16.ino', import.meta.url), 'utf8'))[1];
-} catch { return '16.0'; } })();
+  return /BFMIDI_FW_VERSION\s+"([^"]+)"/.exec(fs.readFileSync(new URL('../../BFMiDi_V17.ino', import.meta.url), 'utf8'))[1];
+} catch { return '17.0'; } })();
 const { startMockPedal } = await import('./mock_pedal.mjs');
 
 const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
@@ -100,10 +100,13 @@ function serveEditor() {
       // o demo do atualizador nasceu na 15.1/host 3.5: nos prints ele mostra
       // versões de hoje. Só a RESPOSTA muda; o arquivo de production/ não.
       if (path.basename(f) === 'updater_demo.js') {
-        res.end(fs.readFileSync(f, 'utf8').replace("const HOST_PUB = '3.7'", "const HOST_PUB = '4.15'").replaceAll("'3.5'", "'4.12'")
-          .replaceAll("fw: '15.1', webapp: '15.1+", "fw: '16.7', webapp: '16.7+").replace("let pubVersion = '15.2'", "let pubVersion = '16.11'"));
+        res.end(fs.readFileSync(f, 'utf8').replace("const HOST_PUB = '3.7'", "const HOST_PUB = '4.16'").replaceAll("'3.5'", "'4.12'")
+          .replaceAll("fw: '15.1', webapp: '15.1+", "fw: '16.11', webapp: '16.11+").replace("let pubVersion = '15.2'", "let pubVersion = '17.0'")
+          .replace('pubVersion = m.version || pubVersion', "pubVersion = '17.0'"));
         return;
       }
+      // o version.json do disco é o da última PUBLICAÇÃO: nos prints vale a versão nova
+      if (path.basename(f) === 'version.json') { res.end(fs.readFileSync(f, 'utf8').replaceAll('16.11', '17.0')); return; }
       fs.createReadStream(f).pipe(res); return;
     }
     // o editor do setlist do SITE (vitrine), pro print dele; --site aponta outra pasta
@@ -316,6 +319,10 @@ async function main() {
   const ev = (js) => cdp.eval(js);
   const H = (call) => ev('window.__mn.' + call);
 
+  // O popup ESCOLHA O TEMA cobriria os prints: a preferência entra ANTES de a
+  // página carregar (o app só a lê ao abrir). &tema=1 na URL deixa ele abrir.
+  await cdp.send('Page.enable');
+  await cdp.send('Page.addScriptToEvaluateOnNewDocument', { source: `try { if (/[?&]tema=1/.test(location.search)) { localStorage.removeItem('bfmidi_theme_prompt_off_v1'); sessionStorage.clear(); } else localStorage.setItem('bfmidi_theme_prompt_off_v1', '1'); } catch (e) {}` });
   let theme = 'dark';
   const open = async (vp, query = '') => {
     await setVP(vp);
@@ -518,7 +525,7 @@ async function runBoth() {
 }
 
 function readVersion() {
-  try { return /BFMIDI_FW_VERSION\s+"([^"]+)"/.exec(fs.readFileSync(path.join(REPO, 'BFMiDi_v16.ino'), 'utf8'))[1]; }
+  try { return /BFMIDI_FW_VERSION\s+"([^"]+)"/.exec(fs.readFileSync(path.join(REPO, 'BFMiDi_V17.ino'), 'utf8'))[1]; }
   catch { return '?'; }
 }
 
@@ -560,7 +567,7 @@ const SETTINGS = [
   ['BANCOS', 'cfg-bancos', null], ['BANCOS', 'cfg-chamada', 'CHAMADA'], ['BANCOS', 'cfg-combos', 'COMBOS'],
   ['TELA', 'cfg-tela', null], ['LEDS', 'cfg-leds', 'CORES'], ['IMAGENS', 'cfg-imagens', null],
   ['HARDWARE', 'cfg-hardware', null], ['HARDWARE', 'cfg-tempos', 'TEMPOS'], ['HARDWARE', 'cfg-status', 'STATUS'],
-  ['WIFI', 'cfg-wifi', null], ['WIFI', 'cfg-wifi-conectar', 'CONECTAR'],
+  ['WIFI', 'cfg-wifi', null], ['WIFI', 'cfg-wifi-conectar', 'CONECTAR'], ['WIFI', 'cfg-wifi-redes', 'REDES'],
   ['HOST', 'cfg-host', null], ['HOST', 'cfg-host-aparelhos', 'APARELHOS'], ['BLUETOOTH', 'cfg-bluetooth', 'FUNÇÃO'], ['EDITOR', 'cfg-editor', null],
   ['ATUALIZAR', 'cfg-atualizar', null], ['BACKUP', 'cfg-backup', null], ['TESTES', 'cfg-testes', null],
   ['RESTAURAR', 'cfg-restaurar', null], ['SUPORTE', 'cfg-suporte', null],
@@ -686,7 +693,7 @@ const seedSetlist = (c) => c.ev(`(async function(){
 
 const theme_isLight = (c) => c.theme() === 'light';
 const STEPS = [
-  { name: 'PRESET', ids: ['preset-tela', 'preset-console', 'preset-principal', 'preset-display', 'preset-tabbar', 'preset-extras', 'preset-swlist', 'preset-bancos', 'preset-acoes', 'preset-configurar-display'],
+  { name: 'PRESET', ids: ['preset-tela', 'preset-console', 'preset-principal', 'preset-display', 'preset-tabbar', 'preset-extras', 'preset-swlist', 'preset-bancos', 'preset-acoes', 'preset-configurar-display', 'preset-sai'],
     async run(c) {
       await c.open('desk');
       await c.H(`wait('.bf-bank-console .bf-preset', 8000)`);
@@ -698,6 +705,7 @@ const STEPS = [
       await c.shoot('preset-principal', '.bf-bank-center-stack', { fit: '.bf-bank-center-stack' });
       await c.shoot('preset-display', '.bf-bank-slot-display', { fit: '.bf-bank-slot-display' });
       await c.shoot('preset-tabbar', '.bf-tabbar', { pad: 8 });
+      await c.sleep(1500); await c.shoot('preset-sai', '.bf-pcall', { pad: 6 });
       if (await c.H(`click('.bf-studio-np-extras-btn')`)) {
         await c.sleep(900);
         await c.shoot('preset-extras', '.bf-bank-center-stack');   // EXTRAS acrescenta uma linha
@@ -971,6 +979,58 @@ const STEPS = [
     } },
   // Os comandos de setlist na CHAMADA DE PRESETS (CONFIGURAÇÕES › BANCOS):
   // a lista de ações de uma célula aberta, com o grupo SETLIST no fim.
+  // MODO SETLIST: a barra aberta, o celular deitado e a imagem de fundo.
+  // A imagem mexe nas configurações do palco: o documento volta no fim.
+  { name: 'SETLIST · BARRA, CELULAR E IMAGEM', ids: ['stage-sl-barra', 'stage-sl-land', 'stage-sl-foto'],
+    async run(c) {
+      const LIST = '.bf-sl-pane.is-list', quer = (...ids) => !ONLY.length || ids.some((i) => ONLY.includes(i));
+      const palco = async (vp) => {
+        await c.open(vp);
+        if (!await c.H(`wait('.bf-np-shortcut[data-shortcut="setlist"]', 12000)`)) { console.log('  ! atalho SETLIST ausente (use --editor com o build dos apps)'); return false; }
+        await c.sleep(600);
+        await c.H(`click('.bf-np-shortcut[data-shortcut="setlist"]')`);
+        await c.H(`wait('${LIST} .bf-sl-e-b.is-stage', 8000)`); await c.sleep(700);
+        await c.H(`click('${LIST} .bf-sl-e-b.is-stage')`); await c.sleep(1200);
+        // a lista demora a sair da frente: insiste no botão PALCO
+        for (let k = 0; k < 4 && await c.ev(`!!document.querySelector('.bf-sl-dock')`); k++) {
+          await c.H(`click('.bf-sl-dock .bf-sl-e-b.is-stage')`); await c.sleep(1200);
+        }
+        const ok = await c.H(`wait('.bf-sl-screen .bf-sl-part', 8000)`);
+        if (!ok) { console.log('  ! a tela do setlist nao abriu'); return false; }
+        await c.H(`click('.bf-sl-part:nth-child(4)')`); await c.sleep(4800);
+        if (await c.ev(`!!document.querySelector('.bf-sl-dock')`)) { console.log('  ! a lista ficou por cima do palco'); return false; }
+        return true;
+      };
+      await c.scenario('default');
+      await c.mockSet('bpm=118');
+      await c.open('desk');
+      await seedSetlist(c);
+      const { identifier } = await c.cdp.send('Page.addScriptToEvaluateOnNewDocument',
+        { source: 'window.__BFMIDI_WINDOWS_APP = true;' });
+      const antes = await c.ev(`localStorage.getItem('bfmidi_stage_v2')`);
+      try {
+        if (quer('stage-sl-barra', 'stage-sl-foto') && await palco('desk')) {
+          await c.H(`click('.bf-stage-handle')`); await c.sleep(700);
+          await c.shoot('stage-sl-barra', '.bf-stage');
+          await c.H(`click('.bf-stage-top button[title="Configurações do palco"]')`);
+          await c.H(`wait('.bf-stage-sheet', 4000)`); await c.sleep(700);
+          await c.H(`click('.bf-stage-rail [data-cat="v"]')`); await c.sleep(900);
+          const bg = await c.ev(`(function(){ var b=[...document.querySelectorAll('.bf-stage-sheet .bf-stage-bg')].find(function(x){ return /imagem/i.test(x.innerText||''); }); if(b){ b.click(); return true; } return false; })()`);
+          if (!bg) console.log('  ! cartao Fundo: IMAGEM ausente');
+          await c.sleep(500);
+          await c.H(`click('.bf-stage-rail [data-cat="img"]')`); await c.sleep(1400);
+          const ok = await c.ev(`(function(){ var t=[...document.querySelectorAll('.bf-stage-imgtile')].find(function(x){ return (x.innerText||'').trim() === 'Holofotes'; }); var b = t && (t.querySelector('button') || t); if(b){ b.click(); return true;} return false; })()`);
+          if (!ok) console.log('  ! galeria sem a imagem Holofotes');
+          await c.sleep(900);
+          await c.key('Escape'); await c.sleep(4800);
+          if (bg && ok) await c.shoot('stage-sl-foto', '.bf-stage');
+        }
+        await c.ev(`(function(v){ if(v===null) localStorage.removeItem('bfmidi_stage_v2'); else localStorage.setItem('bfmidi_stage_v2', v); return 1; })(${JSON.stringify(antes)})`);
+        if (quer('stage-sl-land') && await palco('land')) await c.shoot('stage-sl-land', null, { full: true, kind: 'landscape' });
+      } finally {
+        await c.cdp.send('Page.removeScriptToEvaluateOnNewDocument', { identifier });
+      }
+    } },
   { name: 'SETLIST · CHAMADA', ids: ['stage-sl-pe'],
     async run(c) {
       await c.scenario('default');
@@ -1067,6 +1127,19 @@ const STEPS = [
       } else console.log('  ! popup de conexao nao abriu');
       await c.shoot('tabbar-offline', '.bf-tabbar', { pad: 8 });
     } },
+  { name: 'AVISOS', ids: ['aviso-virtual', 'tema-popup'],
+    async run(c) {
+      const base = 'http://127.0.0.1:' + PORT + '/index.html?api=';
+      const css = () => c.ev(`(function(){ var s=document.getElementById('mn-cap-css'); if(!s){ s=document.createElement('style'); s.id='mn-cap-css'; document.head.appendChild(s);} s.textContent=${JSON.stringify(CAPTURE_CSS)}; return 1; })()`);
+      await c.open('desk');
+      // a faixa do pedal virtual aparece 6 s depois de entrar no modo offline
+      await c.cdp.send('Page.navigate', { url: base + 'offline' }); await c.sleep(2500); await c.ev(PAGE_HELPERS); await css();
+      if (await c.H(`wait('.bf-unit-note.is-virtual', 14000)`)) { await c.sleep(700); await c.shoot('aviso-virtual', '.bf-unit-note.is-virtual', { pad: 8 }); }
+      else console.log('  ! faixa do pedal virtual nao apareceu');
+      await c.cdp.send('Page.navigate', { url: base + encodeURIComponent(c.pedal.base) + '&palco=1&tema=1' }); await c.sleep(2500); await c.ev(PAGE_HELPERS); await css();
+      if (await c.H(`wait('.bf-tp-opts', 9000)`)) { await c.sleep(900); await c.shoot('tema-popup', '.bf-modal:has(.bf-tp-opts)'); }
+      else console.log('  ! popup do tema nao abriu');
+    } },
   { name: 'CELULAR', ids: ['phone-preset', 'phone-live'],
     async run(c) {
       await c.open('phone');
@@ -1148,9 +1221,10 @@ const STEPS = [
       await c.H(`click('.bf-bank-keys button:nth-child(2)')`); await c.sleep(900);
       await c.shoot('sw-sysex', '.bf-bank-slot-center', { fit: '.bf-bank-slot-center' });
     } },
-  { name: 'EDITORES · GT-1000 E AMPERO', ids: ['deved-gt1000', 'deved-ampero'],
+  { name: 'EDITORES · GT-1000, AMPERO E TANK-G', ids: ['deved-gt1000', 'deved-ampero', 'deved-tankg'],
     async run(c) {
-      for (const sc of ['gt1000', 'ampero']) {
+      for (const sc of ['gt1000', 'ampero', 'tankg']) {
+        if (ONLY.length && !ONLY.includes('deved-' + sc)) continue;
         await c.scenario(sc); await c.open('desk');
         if (!await c.H(`wait('.bf-np-shortcut.is-device', 15000)`)) { console.log('  ! atalho ausente: ' + sc); continue; }
         await c.sleep(700);
@@ -1160,7 +1234,7 @@ const STEPS = [
         await c.key('Escape'); await c.sleep(500);
       }
     } },
-  { name: 'DESIGN MINIMALISTA', ids: ['preset-minimal', 'cfg-tela-mini'],
+  { name: 'DESIGN MINIMALISTA', ids: ['preset-minimal', 'cfg-tela-mini', 'cfg-tela-extras'],
     async run(c) {
       await c.mockGlobal('min_ui=1&min_accent=6');
       await c.open('desk'); await c.H(`wait('.bf-bank-slot-display .bf-dcfg-open', 8000)`); await c.sleep(900);
@@ -1168,7 +1242,10 @@ const STEPS = [
       await c.shoot('preset-minimal', '.bf-bank-slot-display', { fit: '.bf-bank-slot-display' });
       if (await settingsOpen(c, 'TELA')) { await c.sleep(700);
         const card = await c.H(`markCard('DESIGN MINIMALISTA', 'mini')`);
-        if (card) await c.shoot('cfg-tela-mini', card, { tall: true }); else console.log('  ! card DESIGN MINIMALISTA ausente'); }
+        // as opções ficam recolhidas no card: abre antes dos prints
+        if (card) { await c.H(`clickIn(${JSON.stringify(card)}, 'button', 'VISUAL MINIMALISTA')`); await c.sleep(600); }
+        if (card) await c.shoot('cfg-tela-mini', card, { tall: true }); else console.log('  ! card DESIGN MINIMALISTA ausente');
+        if (card && await c.H(`clickIn(${JSON.stringify(card)}, 'button', 'EXTRAS')`)) { await c.sleep(700); await c.shoot('cfg-tela-extras', card, { tall: true }); } else console.log('  ! aba EXTRAS ausente'); }
     } },
   { name: 'MENUS NOVOS', ids: ['preset-lote', 'cfg-busca', 'cfg-notas', 'pedal-popup', 'host-avancado'],
     async run(c) {
@@ -1195,7 +1272,7 @@ const STEPS = [
     } },
   { name: 'ATUALIZADOR ONLINE', ids: ['upd-host', 'upd-identificada', 'upd-gravar', 'upd-pronto'],
     async run(c) {
-      if (theme_isLight(c)) return;   // a página só tem tema escuro
+      if (theme_isLight(c)) return;   // a página só tem um tema (claro, desde 25/dez/2026)
       await c.setVP('desk');
       await c.cdp.send('Page.navigate', { url: 'http://127.0.0.1:' + PORT + '/__upd/index.html?demo=hostonly' });
       await c.sleep(2500); await c.ev(PAGE_HELPERS);
@@ -1207,7 +1284,7 @@ const STEPS = [
       if (!await until(mode('ready'), 15000)) { console.log('  ! demo nao identificou'); return; }
       await c.sleep(1200); await c.shoot('upd-identificada', null, { full: true });
       await c.ev(`(function(){ var b=[...document.querySelectorAll('.actions-main button, .actions button')].find(function(x){ return /atualizar/i.test(x.innerText); }); if(b) b.click(); return !!b; })()`);
-      if (await until(`(function(){ var m=document.querySelector('.mem'); return !!m && /[4-7][0-9]/.test(m.innerText); })()`, 40000)) await c.shoot('upd-gravar', null, { full: true });
+      if (await until(`(function(){ var m=document.querySelector('#progN'); return !!m && +m.textContent >= 30; })()`, 40000)) await c.shoot('upd-gravar', null, { full: true });
       else console.log('  ! gravacao nao apareceu');
       if (await until(mode('done'), 60000)) { await c.sleep(1200); await c.shoot('upd-pronto', null, { full: true }); }
     } },

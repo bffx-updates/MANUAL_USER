@@ -2,6 +2,79 @@
 "use strict";
 const MN_RELEASES = [
  {
+  "v": "17.0",
+  "d": "2026-12-25",
+  "t": {
+   "pt": "Visual novo, setlist mais fácil e conexão mais firme",
+   "en": "New look, easier setlist and a steadier connection",
+   "es": "Aspecto nuevo, setlist más fácil y conexión más firme"
+  },
+  "i": [
+   {
+    "pt": "VISUAL NOVO: o app ganhou acabamento de aço e vidro nos dois temas, e a Tela Estendida, um palco de metal, couro e luz. Nada mudou de lugar. Na abertura o app pergunta o tema, claro ou escuro.",
+    "en": "NEW LOOK: the app has a steel and glass finish in both themes, and the Extended Screen has a stage of metal, leather and light. Nothing has moved. When it opens, the app asks which theme you want, light or dark.",
+    "es": "ASPECTO NUEVO: la app tiene un acabado de acero y vidrio en los dos temas, y la Pantalla Extendida, un escenario de metal, cuero y luz. Nada cambió de lugar. Al abrirse, la app pregunta el tema, claro u oscuro."
+   },
+   {
+    "pt": "ABERTURA NOVA: ao ligar, a tela mostra uma animação com o 17 no centro. O círculo se fecha enquanto os presets carregam, e os anéis dos footswitches acendem junto. Aparecem também o pedal ligado na porta HOST e a rede Wi-Fi. Na primeira pisada ela sai e o preset entra.",
+    "en": "NEW STARTUP SCREEN: when you turn it on, the screen shows an animation with the 17 in the center. The circle closes while the presets load, and the footswitch rings light up with it. It also shows the device connected to the HOST port and the Wi-Fi network. The first time you step on a footswitch, it goes away and the preset comes in.",
+    "es": "INICIO NUEVO: al encender, la pantalla muestra una animación con el 17 en el centro. El círculo se cierra mientras se cargan los presets, y los anillos de los footswitches se encienden a la vez. También aparecen el aparato conectado al puerto HOST y la red Wi-Fi. Con la primera pisada desaparece y entra el preset."
+   },
+   {
+    "pt": "SETLIST: monte o show numa lista só. Cole a cifra inteira e o app separa as partes e acha o tom. Para escolher o som de uma parte, pise no preset. Dá para pôr notas entre as músicas.",
+    "en": "SETLIST: build the show in a single list. Paste the whole chord sheet and the app splits the parts and finds the key. To choose the sound of a part, step on the preset. You can put notes between songs.",
+    "es": "SETLIST: arma el show en una sola lista. Pega el cifrado entero y la app separa las partes y encuentra el tono. Para elegir el sonido de una parte, pisa el preset. Puedes poner notas entre las canciones."
+   },
+   {
+    "pt": "CONEXÃO: o app volta sozinho depois de uma queda do Wi-Fi ou do cabo e confere em qual controladora está antes de gravar. O que não chegou é guardado e enviado quando ela volta.",
+    "en": "CONNECTION: the app comes back on its own after a Wi-Fi or cable drop and checks which controller it is on before saving. What did not get through is kept and sent when it comes back.",
+    "es": "CONEXIÓN: la app vuelve sola después de una caída del Wi-Fi o del cable y comprueba en qué controladora está antes de guardar. Lo que no llegó queda guardado y se envía cuando ella vuelve."
+   },
+   {
+    "pt": "DOIS APARELHOS: com dois aparelhos na mesma controladora, um mostra o que o outro mudou.",
+    "en": "TWO DEVICES: with two devices on the same controller, each one shows what the other changed.",
+    "es": "DOS APARATOS: con dos aparatos en la misma controladora, uno muestra lo que cambió el otro."
+   },
+   {
+    "pt": "WI-FI: a controladora guarda até 4 redes, e você escolhe quando o Wi-Fi se desliga: 90 segundos, 5 minutos ou nunca.",
+    "en": "WI-FI: the controller stores up to 4 networks, and you choose when Wi-Fi turns itself off: 90 seconds, 5 minutes or never.",
+    "es": "WI-FI: la controladora guarda hasta 4 redes, y tú eliges cuándo se apaga el Wi-Fi: 90 segundos, 5 minutos o nunca."
+   },
+   {
+    "pt": "FOOTSWITCHES: um celular com sinal ruim não deixa mais a controladora sem responder ao pé.",
+    "en": "FOOTSWITCHES: a phone with a weak signal no longer keeps the controller from responding to your foot.",
+    "es": "FOOTSWITCHES: un celular con mala señal ya no deja a la controladora sin responder al pie."
+   },
+   {
+    "pt": "O QUE SAI AO PISAR: no computador, a tela do preset lista tudo o que a controladora manda ao chamá-lo.",
+    "en": "WHAT GOES OUT WHEN YOU STEP: on a computer, the preset screen lists everything the controller sends when it calls the preset.",
+    "es": "QUÉ SALE AL PISAR: en la computadora, la pantalla del preset lista todo lo que la controladora envía al llamarlo."
+   },
+   {
+    "pt": "TELA MINIMALISTA: aba EXTRAS, com aviso grande ao pisar, valores na barra, BPM e próxima parte do setlist.",
+    "en": "MINIMALIST SCREEN: EXTRAS tab, with a large notice when you step, values on the bar, BPM and the next setlist part.",
+    "es": "PANTALLA MINIMALISTA: pestaña EXTRAS, con aviso grande al pisar, valores en la barra, BPM y próxima parte del setlist."
+   },
+   {
+    "pt": "M-VAVE TANK-G: entra no modo amigável e ganha editor de preset. É a primeira versão deste editor. Precisa do USB HOST 4.16.",
+    "en": "M-VAVE TANK-G: now in friendly mode, with a preset editor. This is the first version of this editor. It needs USB HOST 4.16.",
+    "es": "M-VAVE TANK-G: entra en el modo amigable y tiene editor de preset. Es la primera versión de este editor. Necesita el USB HOST 4.16."
+   }
+  ],
+  "l": [
+   "primeiros-checklist",
+   "tela-geral",
+   "palco-visual",
+   "palco-setlist",
+   "acesso-caiu",
+   "acesso-dois",
+   "cfg-wifi",
+   "tela-display",
+   "cfg-tela",
+   "ed-tankg"
+  ]
+ },
+ {
   "v": "16.11",
   "d": "2026-12-21",
   "t": {

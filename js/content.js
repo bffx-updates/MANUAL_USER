@@ -1,4 +1,4 @@
-/* BFMiDi · Manual do Usuário — conteúdo (v16.11)
+/* BFMiDi · Manual do Usuário — conteúdo (v17.0)
    ------------------------------------------------------------------
    Escrito PARA a versão atual: descreve a controladora como ela é hoje,
    sem comparar com versões anteriores (a história mora na linha do tempo,
@@ -36,6 +36,7 @@ const MN_ICONS = {
   primeiro: '<svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M10 8.5l5 3.5-5 3.5z" fill="currentColor" stroke="none"/></svg>',
   plug: '<svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 7V3M15 7V3"/><path d="M6 7h12v4a6 6 0 0 1-6 6 6 6 0 0 1-6-6z"/><path d="M12 17v4"/></svg>',
   palco: '<svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 20h18"/><path d="M5 20l2-7h10l2 7"/><path d="M12 3v6"/><path d="M8.5 5.5L12 9l3.5-3.5"/></svg>',
+  setlist: '<svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 6h9M4 11h6M4 16h5"/><circle cx="15.5" cy="17" r="2.6"/><path d="M18.1 17V6.5l2.9 1.6"/></svg>',
   editores: '<svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="13" r="7"/><path d="M12 13l3.5-3.5"/><path d="M12 3v1.5M3.5 13H5M19 13h1.5M6 7l1 1M18 7l-1 1"/></svg>'
 };
 
@@ -67,7 +68,8 @@ const MN_GROUPS = [
   "sections": [
    "tela-editor",
    "modo-live",
-   "palco"
+   "palco",
+   "setlist"
   ]
  },
  {
@@ -313,9 +315,9 @@ const MN_CONTENT = {
   "es": "Manual de la BFMiDi"
  },
  "tagline": {
-  "pt": "Tudo o que você precisa para configurar e tocar com a sua controladora BFMiDi (versão 16.11): do primeiro acesso ao editor até os footswitches, a Tela Estendida, o setlist e os editores de preset da Valeton GP-5 e GP-50, IK TONEX ONE, Neural DSP Nano Cortex, Hotone Ampero II Stomp, BOSS GT-1000 e Kemper. Os prints são da tela real do editor; os números neles casam com a lista de campos logo abaixo.",
-  "en": "Everything you need to set up and play with your BFMiDi controller (version 16.11): from opening the editor for the first time to the footswitches, the Extended Screen, the setlist and the preset editors for the Valeton GP-5 and GP-50, IK TONEX ONE, Neural DSP Nano Cortex, Hotone Ampero II Stomp, BOSS GT-1000 and Kemper. The screenshots come from the real editor screen; the numbers on them match the list of fields right below.",
-  "es": "Todo lo que necesitas para configurar y tocar con tu controladora BFMiDi (versión 16.11): del primer acceso al editor hasta los footswitches, la Pantalla Extendida, el setlist y los editores de preset de la Valeton GP-5 y GP-50, IK TONEX ONE, Neural DSP Nano Cortex, Hotone Ampero II Stomp, BOSS GT-1000 y Kemper. Las capturas son de la pantalla real del editor; los números en ellas corresponden a la lista de campos justo debajo."
+  "pt": "Tudo o que você precisa para configurar e tocar com a sua controladora BFMiDi (versão 17.0): do primeiro acesso ao editor até os footswitches, o Modo Palco, o Modo Setlist e os editores de preset da Valeton GP-5 e GP-50, IK TONEX ONE, Neural DSP Nano Cortex, Hotone Ampero II Stomp, BOSS GT-1000 e Kemper. Os prints são da tela real do editor; os números neles casam com a lista de campos logo abaixo.",
+  "en": "Everything you need to set up and play with your BFMiDi controller (version 17.0): from opening the editor for the first time to the footswitches, Stage Mode, Setlist Mode and the preset editors for the Valeton GP-5 and GP-50, IK TONEX ONE, Neural DSP Nano Cortex, Hotone Ampero II Stomp, BOSS GT-1000 and Kemper. The screenshots come from the real editor screen; the numbers on them match the list of fields right below.",
+  "es": "Todo lo que necesitas para configurar y tocar con tu controladora BFMiDi (versión 17.0): del primer acceso al editor hasta los footswitches, el Modo Escenario, el Modo Setlist y los editores de preset de la Valeton GP-5 y GP-50, IK TONEX ONE, Neural DSP Nano Cortex, Hotone Ampero II Stomp, BOSS GT-1000 y Kemper. Las capturas son de la pantalla real del editor; los números en ellas corresponden a la lista de campos justo debajo."
  },
  "sections": [
   {
@@ -568,9 +570,9 @@ const MN_CONTENT = {
         "es": "camino"
        },
        "desc": {
-        "pt": "<p>Nos aplicativos, este cartão entra sozinho na rede <strong>BFMIDI_WIFI</strong> (o sistema pede permissão na primeira vez). No navegador, ele mostra a rede e a senha para você entrar pelos ajustes do aparelho.</p>",
-        "en": "<p>In the apps, this card joins the <strong>BFMIDI_WIFI</strong> network by itself (the system asks for permission the first time). In the browser, it shows the network and password so you can join through your device's settings.</p>",
-        "es": "<p>En las aplicaciones, esta tarjeta entra sola en la red <strong>BFMIDI_WIFI</strong> (el sistema pide permiso la primera vez). En el navegador, muestra la red y la contraseña para que entres desde los ajustes del dispositivo.</p>"
+        "pt": "<p>Procura a controladora primeiro na rede em que o aparelho já está. Só se ela não responder ali é que entra na rede dela, a <strong>BFMIDI_WIFI</strong>: nos aplicativos, sozinho (o sistema pede permissão na primeira vez); no navegador, mostrando a rede e a senha para você entrar pelos ajustes do aparelho.</p>",
+        "en": "<p>It first looks for the controller on the network the device is already on. Only if nothing answers there does it join the controller’s own network, <strong>BFMIDI_WIFI</strong>: by itself in the apps (the system asks for permission the first time); in the browser, by showing the network and password so you can join through your device’s settings.</p>",
+        "es": "<p>Busca primero la controladora en la red en la que ya está el dispositivo. Solo si no responde ahí entra en la red de ella, la <strong>BFMIDI_WIFI</strong>: en las aplicaciones, sola (el sistema pide permiso la primera vez); en el navegador, mostrando la red y la contraseña para que entres desde los ajustes del dispositivo.</p>"
        }
       },
       {
@@ -640,6 +642,23 @@ const MN_CONTENT = {
         "en": "<p>The window also opens with the editor already connected — including over the USB cable. It highlights the path in use, and tapping another one switches: choosing WI-FI or OFFLINE while the cable is connected releases the cable first.</p>",
         "es": "<p>La ventana también se abre con el editor ya conectado — incluso por el cable USB. Marca el camino en uso, y tocar otro lo cambia: elegir WI-FI u OFFLINE con el cable conectado suelta el cable antes.</p>"
        }
+      },
+      {
+       "name": {
+        "pt": "COPIAR DIAGNÓSTICO",
+        "en": "COPY DIAGNOSTICS (COPIAR DIAGNÓSTICO)",
+        "es": "COPIAR DIAGNÓSTICO"
+       },
+       "type": {
+        "pt": "suporte",
+        "en": "support",
+        "es": "soporte"
+       },
+       "desc": {
+        "pt": "<p>Não conectou? Este botão copia o que o aplicativo tentou e o que aconteceu em cada tentativa. Cole na conversa com o suporte. Não leva senha nem nome de rede.</p>",
+        "en": "<p>Didn’t connect? This button copies what the app tried and what happened each time. Paste it in the chat with support. It carries no password and no network name.</p>",
+        "es": "<p>¿No conectó? Este botón copia lo que la aplicación intentó y lo que pasó en cada intento. Pégalo en el chat con el soporte. No lleva contraseña ni nombre de red.</p>"
+       }
       }
      ],
      "notes": [
@@ -648,6 +667,11 @@ const MN_CONTENT = {
        "en": "Closed the window without connecting? The editor stays open in offline mode: nothing locks up.",
        "es": "¿Cerraste la ventana sin conectar? El editor sigue abierto en modo offline: nada se bloquea."
       }
+     ],
+     "see": [
+      "acesso-caiu",
+      "acesso-wifi",
+      "acesso-usb"
      ]
     },
     {
@@ -664,9 +688,9 @@ const MN_CONTENT = {
      },
      "howto": [
       {
-       "pt": "<strong>Ligue a controladora.</strong> O Wi-Fi sobe sozinho e fica no ar por <span class=\"range\">90 segundos</span> esperando alguém conectar.",
-       "en": "<strong>Turn the controller on.</strong> The Wi-Fi comes up by itself and stays on for <span class=\"range\">90 seconds</span> waiting for someone to connect.",
-       "es": "<strong>Enciende la controladora.</strong> El Wi-Fi se activa solo y queda al aire durante <span class=\"range\">90 segundos</span> esperando que alguien se conecte."
+       "pt": "<strong>Ligue a controladora.</strong> O Wi-Fi sobe sozinho e fica no ar por <span class=\"range\">90 segundos</span> esperando alguém conectar. O tempo se muda em CONFIGURAÇÕES › WIFI › CONECTAR.",
+       "en": "<strong>Turn the controller on.</strong> The Wi-Fi comes up by itself and stays on for <span class=\"range\">90 seconds</span> waiting for someone to connect. You can change the time in SETTINGS › WIFI › CONNECT.",
+       "es": "<strong>Enciende la controladora.</strong> El Wi-Fi se activa solo y queda al aire durante <span class=\"range\">90 segundos</span> esperando que alguien se conecte. El tiempo se cambia en CONFIGURACIÓN › WIFI › CONECTAR."
       },
       {
        "pt": "No celular, abra <strong>Ajustes › Wi-Fi</strong> e entre na rede <strong>BFMIDI_WIFI</strong>. A senha é <code>bfmidi@editor</code> — a mesma em todas as controladoras.",
@@ -760,9 +784,26 @@ const MN_CONTENT = {
         "es": "ayuda"
        },
        "desc": {
-        "pt": "<p>Sem ninguém conectado, o rádio desliga depois de <span class=\"range\">90 segundos</span>. Para trazer de volta: desligue e ligue a controladora, ou use um <strong>combo</strong> de footswitches configurado com <strong>LIGAR/DESLIGAR WI-FI</strong> (em CONFIGURAÇÕES › BANCOS › COMBOS). Ao ligar pelo combo, a tela do pedal mostra a rede, a senha e o endereço por alguns segundos.</p>",
-        "en": "<p>With nobody connected, the radio turns off after <span class=\"range\">90 seconds</span>. To bring it back: turn the controller off and on again, or use a footswitch <strong>combo</strong> set to <strong>WI-FI ON/OFF</strong> (in SETTINGS › BANKS › COMBOS). When you turn it on with the combo, the pedal's display shows the network, the password and the address for a few seconds.</p>",
-        "es": "<p>Sin nadie conectado, la radio se apaga después de <span class=\"range\">90 segundos</span>. Para recuperarla: apaga y enciende la controladora, o usa un <strong>combo</strong> de footswitches configurado con <strong>ENCENDER/APAGAR WI-FI</strong> (en CONFIGURACIÓN › BANCOS › COMBOS). Al encenderlo con el combo, la pantalla del pedal muestra la red, la contraseña y la dirección durante unos segundos.</p>"
+        "pt": "<p>Sem ninguém conectado, o rádio desliga depois de <span class=\"range\">90 segundos</span> (dá para escolher 5 minutos ou nunca). Para trazer de volta: desligue e ligue a controladora, ou use um <strong>combo</strong> de footswitches configurado com <strong>LIGAR/DESLIGAR WI-FI</strong> (em CONFIGURAÇÕES › BANCOS › COMBOS). Ao ligar pelo combo, a tela do pedal mostra a rede, a senha e o endereço por alguns segundos.</p>",
+        "en": "<p>With nobody connected, the radio turns off after <span class=\"range\">90 seconds</span> (you can choose 5 minutes or never). To bring it back: turn the controller off and on again, or use a footswitch <strong>combo</strong> set to <strong>WI-FI ON/OFF</strong> (in SETTINGS › BANKS › COMBOS). When you turn it on with the combo, the pedal's display shows the network, the password and the address for a few seconds.</p>",
+        "es": "<p>Sin nadie conectado, la radio se apaga después de <span class=\"range\">90 segundos</span> (puedes elegir 5 minutos o nunca). Para recuperarla: apaga y enciende la controladora, o usa un <strong>combo</strong> de footswitches configurado con <strong>ENCENDER/APAGAR WI-FI</strong> (en CONFIGURACIÓN › BANCOS › COMBOS). Al encenderlo con el combo, la pantalla del pedal muestra la red, la contraseña y la dirección durante unos segundos.</p>"
+       }
+      },
+      {
+       "name": {
+        "pt": "Voltar para a internet no iPhone e no iPad",
+        "en": "Back to the internet on iPhone and iPad",
+        "es": "Volver a internet en el iPhone y el iPad"
+       },
+       "type": {
+        "pt": "aplicativo",
+        "en": "app",
+        "es": "aplicación"
+       },
+       "desc": {
+        "pt": "<p>Terminou? Toque em <strong>SAIR DA REDE DO PEDAL</strong>, em CONFIGURAÇÕES › WIFI › ESTADO. O aparelho sai da BFMIDI_WIFI e volta para a sua rede com internet. Se ainda houver algo gravando, o botão pede para esperar.</p>",
+        "en": "<p>Finished? Tap <strong>LEAVE THE PEDAL NETWORK</strong> in SETTINGS › WIFI › STATUS. The device leaves BFMIDI_WIFI and goes back to your network with internet. If something is still being saved, the button asks you to wait.</p>",
+        "es": "<p>¿Terminaste? Toca <strong>SALIR DE LA RED DEL PEDAL</strong>, en CONFIGURACIÓN › WIFI › ESTADO. El dispositivo sale de BFMIDI_WIFI y vuelve a tu red con internet. Si todavía hay algo guardándose, el botón pide esperar.</p>"
        }
       },
       {
@@ -792,6 +833,7 @@ const MN_CONTENT = {
      ],
      "see": [
       "cfg-wifi",
+      "acesso-caiu",
       "adv-socorro"
      ]
     },
@@ -809,9 +851,9 @@ const MN_CONTENT = {
      },
      "howto": [
       {
-       "pt": "Use o <strong>aplicativo de Mac ou de Windows</strong>, ou abra o <a href=\"https://bffx-updates.github.io/Editor_BFMiDi_v16/\" target=\"_blank\" rel=\"noopener\">editor online</a> no <strong>Chrome</strong> ou no <strong>Edge</strong>.",
-       "en": "Use the <strong>Mac or Windows app</strong>, or open the <a href=\"https://bffx-updates.github.io/Editor_BFMiDi_v16/\" target=\"_blank\" rel=\"noopener\">online editor</a> in <strong>Chrome</strong> or <strong>Edge</strong>.",
-       "es": "Usa la <strong>aplicación de Mac o de Windows</strong>, o abre el <a href=\"https://bffx-updates.github.io/Editor_BFMiDi_v16/\" target=\"_blank\" rel=\"noopener\">editor online</a> en <strong>Chrome</strong> o en <strong>Edge</strong>."
+       "pt": "Use o <strong>aplicativo de Mac ou de Windows</strong>, ou abra o <a href=\"https://bffx-updates.github.io/Editor_BFMiDi_v17/\" target=\"_blank\" rel=\"noopener\">editor online</a> no <strong>Chrome</strong> ou no <strong>Edge</strong>.",
+       "en": "Use the <strong>Mac or Windows app</strong>, or open the <a href=\"https://bffx-updates.github.io/Editor_BFMiDi_v17/\" target=\"_blank\" rel=\"noopener\">online editor</a> in <strong>Chrome</strong> or <strong>Edge</strong>.",
+       "es": "Usa la <strong>aplicación de Mac o de Windows</strong>, o abre el <a href=\"https://bffx-updates.github.io/Editor_BFMiDi_v17/\" target=\"_blank\" rel=\"noopener\">editor online</a> en <strong>Chrome</strong> o en <strong>Edge</strong>."
       },
       {
        "pt": "Ligue o cabo USB na porta <strong>DEVICE</strong> da controladora.",
@@ -854,9 +896,9 @@ const MN_CONTENT = {
         "es": "dirección"
        },
        "desc": {
-        "pt": "<p>O endereço <code>https://bffx-updates.github.io/Editor_BFMiDi_v16/</code> funciona <strong>só pelo cabo</strong>: por ser um site seguro (https), o navegador não deixa ele falar com o Wi-Fi local do pedal.</p>",
-        "en": "<p>The address <code>https://bffx-updates.github.io/Editor_BFMiDi_v16/</code> works <strong>over the cable only</strong>: because it's a secure site (https), the browser won't let it talk to the pedal over the local Wi-Fi.</p>",
-        "es": "<p>La dirección <code>https://bffx-updates.github.io/Editor_BFMiDi_v16/</code> funciona <strong>solo por cable</strong>: como es un sitio seguro (https), el navegador no lo deja hablar con el pedal por el Wi-Fi local.</p>"
+        "pt": "<p>O endereço <code>https://bffx-updates.github.io/Editor_BFMiDi_v17/</code> funciona <strong>só pelo cabo</strong>: por ser um site seguro (https), o navegador não deixa ele falar com o Wi-Fi local do pedal.</p>",
+        "en": "<p>The address <code>https://bffx-updates.github.io/Editor_BFMiDi_v17/</code> works <strong>over the cable only</strong>: because it's a secure site (https), the browser won't let it talk to the pedal over the local Wi-Fi.</p>",
+        "es": "<p>La dirección <code>https://bffx-updates.github.io/Editor_BFMiDi_v17/</code> funciona <strong>solo por cable</strong>: como es un sitio seguro (https), el navegador no lo deja hablar con el pedal por el Wi-Fi local.</p>"
        }
       },
       {
@@ -968,6 +1010,41 @@ const MN_CONTENT = {
       },
       {
        "name": {
+        "pt": "A faixa do pedal virtual",
+        "en": "The virtual pedal strip",
+        "es": "La franja del pedal virtual"
+       },
+       "type": {
+        "pt": "aviso",
+        "en": "notice",
+        "es": "aviso"
+       },
+       "desc": {
+        "pt": "<p>Enquanto você edita sem a controladora, uma faixa lembra: <strong>Você está editando o pedal virtual. Isto não vai para a sua BFMiDi.</strong> O botão CONECTAR, na própria faixa, abre a janela de conexão.</p>",
+        "en": "<p>While you edit without the controller, a strip reminds you: <strong>You are editing the virtual pedal. This does not go to your BFMiDi.</strong> The CONNECT button on the strip opens the connection window.</p>",
+        "es": "<p>Mientras editas sin la controladora, una franja te recuerda: <strong>Estás editando el pedal virtual. Esto no va a tu BFMiDi.</strong> El botón CONECTAR, en la propia franja, abre la ventana de conexión.</p>"
+       },
+       "shot": "aviso-virtual"
+      },
+      {
+       "name": {
+        "pt": "Escolheu OFFLINE? Fica offline",
+        "en": "Chose OFFLINE? It stays offline",
+        "es": "¿Elegiste OFFLINE? Queda offline"
+       },
+       "type": {
+        "pt": "comportamento",
+        "en": "behavior",
+        "es": "comportamiento"
+       },
+       "desc": {
+        "pt": "<p>Quando é você que escolhe OFFLINE, o aplicativo não troca sozinho para a controladora, mesmo que ela apareça. Para voltar, toque no indicador de conexão e escolha WI-FI ou USB.</p>",
+        "en": "<p>When you choose OFFLINE yourself, the app does not switch to the controller on its own, even if it shows up. To go back, tap the connection indicator and choose WI-FI or USB.</p>",
+        "es": "<p>Cuando eres tú quien elige OFFLINE, la aplicación no cambia sola a la controladora, aunque aparezca. Para volver, toca el indicador de conexión y elige WI-FI o USB.</p>"
+       }
+      },
+      {
+       "name": {
         "pt": "Zerar a cópia",
         "en": "Resetting the copy",
         "es": "Reiniciar la copia"
@@ -991,6 +1068,210 @@ const MN_CONTENT = {
        "es": "Lo que depende del hardware (pruebas, actualización, dispositivos USB, editores de preset) no está disponible en el modo offline, y la pantalla indica el motivo."
       }
      ]
+    },
+    {
+     "id": "acesso-caiu",
+     "title": {
+      "pt": "Quando a conexão cai",
+      "en": "When the connection drops",
+      "es": "Cuando se cae la conexión"
+     },
+     "nav": {
+      "pt": "A conexão caiu",
+      "en": "Connection dropped",
+      "es": "Se cayó la conexión"
+     },
+     "purpose": {
+      "pt": "O editor volta sozinho e não perde o que você fez. Aqui está o que cada aviso quer dizer e o que responder.",
+      "en": "The editor comes back by itself and doesn’t lose what you did. Here is what each notice means and how to answer it.",
+      "es": "El editor vuelve solo y no pierde lo que hiciste. Aquí está lo que quiere decir cada aviso y qué responder."
+     },
+     "howto": [
+      {
+       "pt": "<strong>Espere um instante.</strong> Uma falha curta aparece só como <strong>RECONECTANDO</strong> no indicador de conexão, e o editor volta sozinho.",
+       "en": "<strong>Wait a moment.</strong> A short failure only shows as <strong>RECONECTANDO</strong> (reconnecting) in the connection indicator, and the editor comes back by itself.",
+       "es": "<strong>Espera un instante.</strong> Una falla corta aparece solo como <strong>RECONECTANDO</strong> en el indicador de conexión, y el editor vuelve solo."
+      },
+      {
+       "pt": "<strong>Caiu de vez?</strong> A faixa diz <strong>A BFMiDi saiu do ar</strong>. Confira se ela está ligada e toque em CONECTAR.",
+       "en": "<strong>Really gone?</strong> The strip says <strong>The BFMiDi went offline</strong>. Check that it is on and tap CONNECT.",
+       "es": "<strong>¿Se cayó del todo?</strong> La franja dice <strong>La BFMiDi se desconectó</strong>. Revisa que esté encendida y toca CONECTAR."
+      },
+      {
+       "pt": "<strong>Ela voltou.</strong> Com o salvamento automático ligado, o que você acabou de mudar vai para ela sozinho. Se já faz tempo, a faixa pergunta: <strong>ENVIAR AGORA</strong> ou <strong>DESCARTAR</strong>.",
+       "en": "<strong>It’s back.</strong> With automatic saving on, what you just changed goes to it by itself. If it has been a while, the strip asks: <strong>SEND NOW</strong> or <strong>DISCARD</strong>.",
+       "es": "<strong>Volvió.</strong> Con el guardado automático activado, lo que acabas de cambiar va solo a ella. Si pasó un buen rato, la franja pregunta: <strong>ENVIAR AHORA</strong> o <strong>DESCARTAR</strong>."
+      }
+     ],
+     "fields": [
+      {
+       "name": {
+        "pt": "O que não chegou fica guardado",
+        "en": "What didn’t arrive is kept",
+        "es": "Lo que no llegó queda guardado"
+       },
+       "type": {
+        "pt": "segurança",
+        "en": "safety",
+        "es": "seguridad"
+       },
+       "desc": {
+        "pt": "<p>A conexão caiu antes de salvar? O editor guarda a mudança neste aparelho e oferece quando a <strong>mesma</strong> controladora volta. O aviso diz o que ficou por enviar, por exemplo <strong>preset A1</strong> ou <strong>LIVE do A1</strong>.</p>",
+        "en": "<p>Did the connection drop before saving? The editor keeps the change on this device and offers it when the <strong>same</strong> controller comes back. The notice says what is waiting, for example <strong>preset A1</strong> or <strong>LIVE of A1</strong>.</p>",
+        "es": "<p>¿La conexión se cortó antes de guardar? El editor guarda el cambio en este dispositivo y lo ofrece cuando vuelve la <strong>misma</strong> controladora. El aviso dice qué quedó por enviar, por ejemplo <strong>preset A1</strong> o <strong>LIVE de A1</strong>.</p>"
+       }
+      },
+      {
+       "name": {
+        "pt": "USAR A MINHA ou FICAR COM A DELA",
+        "en": "USE MINE or KEEP ITS OWN",
+        "es": "USAR LA MÍA o DEJAR LA DE ELLA"
+       },
+       "type": {
+        "pt": "pergunta",
+        "en": "question",
+        "es": "pregunta"
+       },
+       "desc": {
+        "pt": "<p>Aparece quando a controladora também mudou depois, no mesmo ponto. <strong>USAR A MINHA</strong> grava o que você fez aqui; <strong>FICAR COM A DELA</strong> mantém o que está nela.</p>",
+        "en": "<p>It appears when the controller also changed afterwards, at the same spot. <strong>USE MINE</strong> saves what you did here; <strong>KEEP ITS OWN</strong> keeps what is on it.</p>",
+        "es": "<p>Aparece cuando la controladora también cambió después, en el mismo punto. <strong>USAR LA MÍA</strong> guarda lo que hiciste aquí; <strong>DEJAR LA DE ELLA</strong> mantiene lo que hay en ella.</p>"
+       }
+      },
+      {
+       "name": {
+        "pt": "O cabo USB",
+        "en": "The USB cable",
+        "es": "El cable USB"
+       },
+       "type": {
+        "pt": "RECONECTAR O CABO",
+        "en": "RECONNECT CABLE",
+        "es": "RECONECTAR EL CABLE"
+       },
+       "desc": {
+        "pt": "<p>Tirou e pôs o cabo, ou reiniciou a controladora? O editor reconecta sozinho em segundos. Se não voltar, a faixa mostra o botão <strong>RECONECTAR O CABO</strong>. O aviso de que outro programa está usando a controladora quer dizer isso mesmo: feche o outro programa.</p>",
+        "en": "<p>Unplugged and replugged the cable, or restarted the controller? The editor reconnects by itself within seconds. If it doesn’t, the strip shows the <strong>RECONNECT CABLE</strong> button. The notice that another program is using the controller means exactly that: close the other program.</p>",
+        "es": "<p>¿Quitaste y pusiste el cable, o reiniciaste la controladora? El editor se reconecta solo en segundos. Si no vuelve, la franja muestra el botón <strong>RECONECTAR EL CABLE</strong>. El aviso de que otro programa está usando la controladora quiere decir eso mismo: cierra el otro programa.</p>"
+       }
+      },
+      {
+       "name": {
+        "pt": "Outra controladora",
+        "en": "Another controller",
+        "es": "Otra controladora"
+       },
+       "type": {
+        "pt": "aviso",
+        "en": "notice",
+        "es": "aviso"
+       },
+       "desc": {
+        "pt": "<p>Quem respondeu não é a de antes? O aviso diz o nome dela, e a tela passa a mostrar os presets dela. O que era da outra continua guardado para a outra: nada é gravado na controladora errada.</p>",
+        "en": "<p>The one that answered isn’t the previous one? The notice says its name, and the screen now shows its presets. What belonged to the other one stays kept for the other one: nothing is saved to the wrong controller.</p>",
+        "es": "<p>¿La que respondió no es la de antes? El aviso dice su nombre, y la pantalla pasa a mostrar sus presets. Lo que era de la otra sigue guardado para la otra: nada se graba en la controladora equivocada.</p>"
+       }
+      }
+     ],
+     "notes": [
+      {
+       "pt": "O que está esperando fica guardado por 30 dias, só neste aparelho.",
+       "en": "What is waiting is kept for 30 days, only on this device.",
+       "es": "Lo que está esperando queda guardado por 30 días, solo en este dispositivo."
+      }
+     ],
+     "see": [
+      "acesso-dois",
+      "acesso-janela",
+      "adv-socorro"
+     ],
+     "words": {
+      "pt": "caiu queda reconectar perdeu sumiu saiu do ar não salvou",
+      "en": "drop lost reconnect offline not saved",
+      "es": "cayó caída reconectar perdió desconectó no guardó"
+     }
+    },
+    {
+     "id": "acesso-dois",
+     "title": {
+      "pt": "Dois aparelhos na mesma controladora",
+      "en": "Two devices on the same controller",
+      "es": "Dos dispositivos en la misma controladora"
+     },
+     "nav": {
+      "pt": "Dois aparelhos juntos",
+      "en": "Two devices together",
+      "es": "Dos dispositivos juntos"
+     },
+     "purpose": {
+      "pt": "Celular no palco e computador na mesa, ou você e um amigo editando juntos: o que um muda aparece no outro.",
+      "en": "Phone on stage and computer at the desk, or you and a friend editing together: what one changes shows up on the other.",
+      "es": "Celular en el escenario y computadora en la mesa, o tú y un amigo editando juntos: lo que uno cambia aparece en el otro."
+     },
+     "howto": [
+      {
+       "pt": "Conecte os dois à controladora: pela rede de casa, os dois pela rede dela, ou um pelo cabo e outro pelo Wi-Fi.",
+       "en": "Connect both to the controller: over the home network, both over its own network, or one by cable and the other by Wi-Fi.",
+       "es": "Conecta los dos a la controladora: por la red de casa, los dos por la red de ella, o uno por cable y otro por Wi-Fi."
+      },
+      {
+       "pt": "Edite normalmente. Em poucos segundos a tela do outro acompanha, sem recarregar.",
+       "en": "Edit as usual. Within seconds the other screen follows, without reloading.",
+       "es": "Edita normalmente. En pocos segundos la pantalla del otro acompaña, sin recargar."
+      }
+     ],
+     "fields": [
+      {
+       "name": {
+        "pt": "O que você ainda não salvou",
+        "en": "What you haven’t saved yet",
+        "es": "Lo que aún no guardaste"
+       },
+       "type": {
+        "pt": "comportamento",
+        "en": "behavior",
+        "es": "comportamiento"
+       },
+       "desc": {
+        "pt": "<p>Continua na sua tela. O editor grava só o que <strong>você</strong> mudou, então um não apaga o trabalho do outro.</p>",
+        "en": "<p>It stays on your screen. The editor saves only what <strong>you</strong> changed, so one doesn’t erase the other’s work.</p>",
+        "es": "<p>Sigue en tu pantalla. El editor guarda solo lo que <strong>tú</strong> cambiaste, así que uno no borra el trabajo del otro.</p>"
+       }
+      },
+      {
+       "name": {
+        "pt": "Os dois no mesmo footswitch",
+        "en": "Both on the same footswitch",
+        "es": "Los dos en el mismo footswitch"
+       },
+       "type": {
+        "pt": "regra",
+        "en": "rule",
+        "es": "regla"
+       },
+       "desc": {
+        "pt": "<p>Vale quem salvar por último. Quando isso pode acontecer, uma faixa avisa: <strong>Outro aparelho também está mudando esta controladora.</strong></p>",
+        "en": "<p>The last one to save wins. When that can happen, a strip warns you: <strong>Another device is also changing this controller.</strong></p>",
+        "es": "<p>Vale quien guarde último. Cuando eso puede pasar, una franja avisa: <strong>Otro dispositivo también está cambiando esta controladora.</strong></p>"
+       }
+      }
+     ],
+     "notes": [
+      {
+       "pt": "Precisa da controladora na versão 17.0 ou mais nova.",
+       "en": "Needs the controller on version 17.0 or newer.",
+       "es": "Necesita la controladora en la versión 17.0 o más nueva."
+      }
+     ],
+     "see": [
+      "acesso-caiu",
+      "cfg-suporte"
+     ],
+     "words": {
+      "pt": "dois celulares tablet computador ao mesmo tempo amigo",
+      "en": "two phones tablet computer same time",
+      "es": "dos celulares tableta computadora al mismo tiempo"
+     }
     }
    ]
   },
@@ -1054,6 +1335,24 @@ const MN_CONTENT = {
       }
      ],
      "fields": [
+      {
+       "name": {
+        "pt": "A tela de abertura",
+        "en": "The startup screen",
+        "es": "La pantalla de inicio"
+       },
+       "type": {
+        "pt": "ao ligar",
+        "en": "at power-on",
+        "es": "al encender"
+       },
+       "desc": {
+        "pt": "<p>Enquanto os presets carregam, o círculo em volta da versão se fecha. Quando aparece <strong>SELECT PRESET</strong>, a controladora está pronta: pise num footswitch e o preset entra. Com o <strong>INÍCIO AUTOMÁTICO</strong> ligado, ela vai direto para o preset escolhido.</p><p>Em volta ficam o modelo, quantos presets estão em uso, o aparelho ligado na porta HOST e a rede Wi-Fi.</p>",
+        "en": "<p>While the presets load, the circle around the version closes. When <strong>SELECT PRESET</strong> appears, the controller is ready: step on a footswitch and the preset comes in. With <strong>AUTO START</strong> on, it goes straight to the preset you chose.</p><p>Around it are the model, how many presets are in use, the device connected to the HOST port and the Wi-Fi network.</p>",
+        "es": "<p>Mientras se cargan los presets, el círculo alrededor de la versión se cierra. Cuando aparece <strong>SELECT PRESET</strong>, la controladora está lista: pisa un footswitch y entra el preset. Con el <strong>INICIO AUTOMÁTICO</strong> encendido, va directo al preset elegido.</p><p>Alrededor están el modelo, cuántos presets están en uso, el aparato conectado al puerto HOST y la red Wi-Fi.</p>"
+       },
+       "shot": "boot-abertura"
+      },
       {
        "name": {
         "pt": "Por que o modelo importa",
@@ -1643,9 +1942,9 @@ const MN_CONTENT = {
         "es": "resumen"
        },
        "desc": {
-        "pt": "<p>Só no computador: os footswitches na mesma posição do pedal (4, 5 e 6 em cima; 1, 2 e 3 embaixo). Cada cartão mostra o ícone, o modo e uma luz na cor do LED: forte quando ele começa ligado, fraca quando começa desligado.</p><p>Tocar num cartão leva direto ao modo LIVE, com aquele footswitch aberto para editar.</p>",
-        "en": "<p>Computer only: the footswitches in the same position as on the pedal (4, 5 and 6 on top; 1, 2 and 3 below). Each card shows the icon, the mode and a light in the LED color: bright when it starts on, dim when it starts off.</p><p>Tapping a card takes you straight to LIVE mode, with that footswitch open for editing.</p>",
-        "es": "<p>Solo en la computadora: los footswitches en la misma posición que en el pedal (4, 5 y 6 arriba; 1, 2 y 3 abajo). Cada tarjeta muestra el ícono, el modo y una luz con el color del LED: fuerte cuando empieza encendido, débil cuando empieza apagado.</p><p>Tocar una tarjeta te lleva directo al modo LIVE, con ese footswitch abierto para editar.</p>"
+        "pt": "<p>Só no computador: os footswitches na mesma posição do pedal (4, 5 e 6 em cima; 1, 2 e 3 embaixo). Cada cartão mostra o ícone, o modo e uma luz na cor do LED: forte quando ele começa ligado, fraca quando começa desligado. No design minimalista, um footswitch sem comando mostra <strong>SEM FUNÇÃO</strong>.</p><p>Tocar num cartão leva direto ao modo LIVE, com aquele footswitch aberto para editar.</p>",
+        "en": "<p>Computer only: the footswitches in the same position as on the pedal (4, 5 and 6 on top; 1, 2 and 3 below). Each card shows the icon, the mode and a light in the LED color: bright when it starts on, dim when it starts off. In the minimalist design, a footswitch with no command shows <strong>NO FUNCTION</strong>.</p><p>Tapping a card takes you straight to LIVE mode, with that footswitch open for editing.</p>",
+        "es": "<p>Solo en la computadora: los footswitches en la misma posición que en el pedal (4, 5 y 6 arriba; 1, 2 y 3 abajo). Cada tarjeta muestra el ícono, el modo y una luz con el color del LED: fuerte cuando empieza encendido, débil cuando empieza apagado. En el diseño minimalista, un footswitch sin comando muestra <strong>SIN FUNCIÓN</strong>.</p><p>Tocar una tarjeta te lleva directo al modo LIVE, con ese footswitch abierto para editar.</p>"
        }
       },
       {
@@ -2342,9 +2641,9 @@ const MN_CONTENT = {
         "es": "atajos"
        },
        "desc": {
-        "pt": "<p>Os dois botões grandes, nos aplicativos e no site. <strong>MODO PALCO</strong> abre o painel do show em tela cheia. <strong>SETLIST</strong> abre a lista do show, onde você monta as músicas. O capítulo <strong>Tela Estendida</strong> deste manual explica os dois.</p>",
-        "en": "<p>The two big buttons, in the apps and on the website. <strong>STAGE MODE</strong> opens the show panel in full screen. <strong>SETLIST</strong> opens the show list, where you build the songs. The <strong>Extended Screen</strong> chapter of this manual explains both.</p>",
-        "es": "<p>Los dos botones grandes, en las aplicaciones y en el sitio. <strong>MODO ESCENARIO</strong> abre el panel del show en pantalla completa. <strong>SETLIST</strong> abre la lista del show, donde armas las canciones. El capítulo <strong>Pantalla Extendida</strong> de este manual explica los dos.</p>"
+        "pt": "<p>Os dois botões grandes, nos aplicativos e no site. <strong>MODO PALCO</strong> abre o painel do show em tela cheia. <strong>SETLIST</strong> abre a lista do show, onde você monta as músicas. Cada um tem o seu capítulo neste manual: <a href=\"#palco\">Modo Palco</a> e <a href=\"#setlist\">Modo Setlist</a>.</p>",
+        "en": "<p>The two big buttons, in the apps and on the website. <strong>STAGE MODE</strong> opens the show panel in full screen. <strong>SETLIST</strong> opens the show list, where you build the songs. Each one has its own chapter in this manual: <a href=\"#palco\">Stage Mode</a> and <a href=\"#setlist\">Setlist Mode</a>.</p>",
+        "es": "<p>Los dos botones grandes, en las aplicaciones y en el sitio. <strong>MODO ESCENARIO</strong> abre el panel del show en pantalla completa. <strong>SETLIST</strong> abre la lista del show, donde armas las canciones. Cada uno tiene su capítulo en este manual: <a href=\"#palco\">Modo Escenario</a> y <a href=\"#setlist\">Modo Setlist</a>.</p>"
        }
       },
       {
@@ -2359,7 +2658,7 @@ const MN_CONTENT = {
         "es": "atajos automáticos"
        },
        "desc": {
-        "pt": "<p>Quando uma <strong>Valeton GP-5 ou GP-50</strong>, <strong>IK TONEX ONE</strong>, <strong>Neural DSP Nano Cortex</strong>, <strong>Hotone Ampero II Stomp</strong> ou <strong>BOSS GT-1000</strong> está plugada no USB Host — ou quando o Modo Amigável tem um <strong>Kemper</strong> —, aparece um botão com a cor do aparelho que abre o editor de preset dele.</p>",
+        "pt": "<p>Quando uma <strong>Valeton GP-5 ou GP-50</strong>, <strong>IK TONEX ONE</strong>, <strong>Neural DSP Nano Cortex</strong>, <strong>Hotone Ampero II Stomp</strong> ou <strong>BOSS GT-1000</strong> ou <strong>M-VAVE Tank-G</strong> está plugada no USB Host — ou quando o Modo Amigável tem um <strong>Kemper</strong> —, aparece um botão com a cor do aparelho que abre o editor de preset dele.</p>",
         "en": "<p>When a <strong>Valeton GP-5 or GP-50</strong>, <strong>IK TONEX ONE</strong>, <strong>Neural DSP Nano Cortex</strong>, <strong>Hotone Ampero II Stomp</strong> or <strong>BOSS GT-1000</strong> is plugged into the USB Host — or when Friendly Mode has a <strong>Kemper</strong> — a button in the device's color appears that opens its preset editor.</p>",
         "es": "<p>Cuando una <strong>Valeton GP-5 o GP-50</strong>, <strong>IK TONEX ONE</strong>, <strong>Neural DSP Nano Cortex</strong>, <strong>Hotone Ampero II Stomp</strong> o <strong>BOSS GT-1000</strong> está conectada al USB Host — o cuando el Modo Amigable tiene un <strong>Kemper</strong> —, aparece un botón con el color del equipo que abre su editor de presets.</p>"
        }
@@ -2530,9 +2829,9 @@ const MN_CONTENT = {
        "es": "Toca la vista previa o <strong>CONFIGURAR PANTALLA</strong> para ajustar el layout, los íconos, el nombre y el fondo."
       },
       {
-       "pt": "O resumo embaixo do botão diz como a tela está (layout, nome e fundo). Tocar numa linha abre a janela já naquele ponto.",
-       "en": "The summary below the button tells you how the screen is set (layout, name and background). Tapping a line opens the window right at that spot.",
-       "es": "El resumen debajo del botón dice cómo está la pantalla (layout, nombre y fondo). Tocar una línea abre la ventana justo en ese punto."
+       "pt": "No celular, o resumo embaixo do botão diz como a tela está, e tocar numa linha abre a janela naquele ponto. No computador, no lugar dele fica a lista <strong>O que sai ao pisar</strong>.",
+       "en": "On the phone, the summary under the button says how the screen is set, and tapping a line opens the window at that point. On the computer, its place is taken by the list <strong>What A1 sends when pressed</strong>.",
+       "es": "En el celular, el resumen debajo del botón dice cómo está la pantalla, y tocar una línea abre la ventana en ese punto. En la computadora, en su lugar está la lista <strong>Qué sale al pisar</strong>."
       }
      ],
      "shot": "preset-display",
@@ -2557,11 +2856,11 @@ const MN_CONTENT = {
       },
       {
        "n": 3,
-       "sel": ".bf-dcfg-sum",
+       "sel": ".bf-pcall",
        "label": {
-        "pt": "resumo",
-        "en": "summary",
-        "es": "resumen"
+        "pt": "o que sai ao pisar",
+        "en": "what goes out",
+        "es": "qué sale al pisar"
        }
       }
      ],
@@ -2602,14 +2901,32 @@ const MN_CONTENT = {
       },
       {
        "name": {
+        "pt": "O que sai ao pisar",
+        "en": "What it sends when pressed",
+        "es": "Qué sale al pisar"
+       },
+       "type": {
+        "pt": "no computador",
+        "en": "on the computer",
+        "es": "en la computadora"
+       },
+       "desc": {
+        "pt": "<p>Tudo o que a controladora manda quando você chama este preset, na ordem: o PC, os envios extras e os footswitches que disparam na chamada, com os nomes do seu aparelho.</p><p>O botão <strong>LIGA / DESLIGA</strong> de uma linha muda como aquele footswitch começa. <strong>ENVIAR DE NOVO</strong> manda tudo outra vez, para você conferir no aparelho sem pisar.</p>",
+        "en": "<p>Everything the controller sends when you call this preset, in order: the PC, the extra messages and the footswitches that fire on the call, with your device’s names.</p><p>The <strong>ON / OFF</strong> button on a line changes how that footswitch starts. <strong>SEND AGAIN</strong> sends everything once more, so you can check it on the device without stepping.</p>",
+        "es": "<p>Todo lo que manda la controladora cuando llamas este preset, en orden: el PC, los envíos extra y los footswitches que disparan en la llamada, con los nombres de tu aparato.</p><p>El botón <strong>ACTIVA / DESACTIVA</strong> de una línea cambia cómo empieza ese footswitch. <strong>ENVIAR DE NUEVO</strong> manda todo otra vez, para que lo compruebes en el aparato sin pisar.</p>"
+       },
+       "shot": "preset-sai"
+      },
+      {
+       "name": {
         "pt": "O resumo",
         "en": "The summary",
         "es": "El resumen"
        },
        "type": {
-        "pt": "leitura",
-        "en": "read-only",
-        "es": "lectura"
+        "pt": "no celular",
+        "en": "on the phone",
+        "es": "en el celular"
        },
        "desc": {
         "pt": "<p>Linhas só de leitura: o visual (padrão, minimalista ou híbrido), o layout, o tamanho e o estilo do nome, e o fundo. Tocar numa linha abre o CONFIGURAR DISPLAY já naquela parte.</p>",
@@ -2627,6 +2944,11 @@ const MN_CONTENT = {
       "pt": "A tela do pedal",
       "en": "The pedal screen",
       "es": "La pantalla del pedal"
+     },
+     "words": {
+      "pt": " comandos lista enviar de novo o que sai",
+      "en": " commands list send again what it sends",
+      "es": " comandos lista enviar de nuevo qué sale"
      }
     },
     {
@@ -2643,14 +2965,19 @@ const MN_CONTENT = {
      },
      "howto": [
       {
+       "pt": "A janela tem o palco grande de um lado e três abas do outro: <strong>TELA</strong> (visual, layout e fundo), <strong>NOME</strong> e <strong>ÍCONES</strong>. Tocar no nome ou num ícone do palco já abre a aba dele.",
+       "en": "The window has the big stage on one side and three tabs on the other: <strong>SCREEN</strong> (look, layout and background), <strong>NAME</strong> and <strong>ICONS</strong>. Tapping the name or an icon on the stage opens its tab.",
+       "es": "La ventana tiene el escenario grande de un lado y tres pestañas del otro: <strong>PANTALLA</strong> (visual, layout y fondo), <strong>NOMBRE</strong> e <strong>ÍCONOS</strong>. Tocar el nombre o un ícono del escenario ya abre su pestaña."
+      },
+      {
        "pt": "Arraste o nome e os ícones no palco. Arrastar um ícone num layout fixo (L1 a L4) passa a tela para Custom, com a mesma aparência.",
        "en": "Drag the name and the icons on the stage. Dragging an icon in a fixed layout (L1 to L4) switches the screen to Custom, with the same look.",
        "es": "Arrastra el nombre y los íconos en el escenario. Arrastrar un ícono en un layout fijo (L1 a L4) pasa la pantalla a Custom, con el mismo aspecto."
       },
       {
-       "pt": "Escolha o layout nas fichas embaixo do palco. Ele vale só para este preset.",
-       "en": "Pick the layout in the tiles below the stage. It applies only to this preset.",
-       "es": "Elige el layout en las fichas debajo del escenario. Vale solo para este preset."
+       "pt": "Escolha o layout na aba TELA. Ele vale só para este preset.",
+       "en": "Pick the layout in the SCREEN tab. It applies only to this preset.",
+       "es": "Elige el layout en la pestaña PANTALLA. Vale solo para este preset."
       },
       {
        "pt": "Use <strong>PRESET</strong> e <strong>LIVE</strong> no alto da janela para ajustar as duas telas sem fechar.",
@@ -2712,9 +3039,9 @@ const MN_CONTENT = {
         "es": "Custom"
        },
        "desc": {
-        "pt": "<p>No Custom, escolha o ícone (no palco ou nas fichas FS1 a G2), se ele aparece e o tamanho.</p><p>O botão <strong>TODOS OS PRESETS</strong> abre as opções que valem para todos: o <strong>formato do ícone</strong> (padrão, círculo ou octógono, um para cada tela), na tela PRESET os <strong>nomes dos presets do banco</strong> no lugar dos ícones (com as cores e o tamanho), e na LIVE o <strong>Somente atual</strong>: no Custom, a tela mostra só o ícone do último footswitch pisado, na posição e no tamanho do quadro ATUAL do palco.</p>",
-        "en": "<p>In Custom, pick the icon (on the stage or in the FS1 to G2 tiles), whether it shows and its size.</p><p>The <strong>ALL PRESETS</strong> button opens the options that apply to every preset: the <strong>icon shape</strong> (default, circle or octagon, one for each screen), on the PRESET screen the <strong>bank preset names</strong> in place of the icons (with their colors and size), and on LIVE <strong>Current only</strong>: in Custom, the screen shows only the icon of the last footswitch pressed, at the position and size of the CURRENT tile on the stage.</p>",
-        "es": "<p>En Custom, elige el ícono (en el escenario o en las fichas FS1 a G2), si aparece y el tamaño.</p><p>El botón <strong>TODOS LOS PRESETS</strong> abre las opciones que valen para todos: la <strong>forma del ícono</strong> (estándar, círculo u octógono, una para cada pantalla), en la pantalla PRESET los <strong>nombres de los presets del banco</strong> en lugar de los íconos (con sus colores y tamaño), y en LIVE <strong>Solo el actual</strong>: en Custom, la pantalla muestra solo el ícono del último footswitch pisado, en la posición y el tamaño del cuadro ACTUAL del escenario.</p>"
+        "pt": "<p>No Custom, escolha o ícone (no palco ou nas fichas FS1 a G2), se ele aparece e o tamanho.</p><p>Na mesma aba, <strong>Aparência dos ícones · todos os presets</strong> traz as opções que valem para todos: o <strong>formato do ícone</strong> (padrão, círculo ou octógono, um para cada tela), na tela PRESET os <strong>nomes dos presets do banco</strong> no lugar dos ícones (com as cores e o tamanho), e na LIVE o <strong>Somente atual</strong>: no Custom, a tela mostra só o ícone do último footswitch pisado, na posição e no tamanho do quadro ATUAL do palco.</p>",
+        "en": "<p>In Custom, pick the icon (on the stage or in the FS1 to G2 tiles), whether it shows and its size.</p><p>In the same tab, <strong>Icon appearance · all presets</strong> holds the options that apply to every preset: the <strong>icon shape</strong> (default, circle or octagon, one for each screen), on the PRESET screen the <strong>bank preset names</strong> in place of the icons (with their colors and size), and on LIVE <strong>Current only</strong>: in Custom, the screen shows only the icon of the last footswitch pressed, at the position and size of the CURRENT tile on the stage.</p>",
+        "es": "<p>En Custom, elige el ícono (en el escenario o en las fichas FS1 a G2), si aparece y el tamaño.</p><p>En la misma pestaña, <strong>Apariencia de los íconos · todos los presets</strong> trae las opciones que valen para todos: la <strong>forma del ícono</strong> (estándar, círculo u octógono, una para cada pantalla), en la pantalla PRESET los <strong>nombres de los presets del banco</strong> en lugar de los íconos (con sus colores y tamaño), y en LIVE <strong>Solo el actual</strong>: en Custom, la pantalla muestra solo el ícono del último footswitch pisado, en la posición y el tamaño del cuadro ACTUAL del escenario.</p>"
        }
       },
       {
@@ -2746,9 +3073,9 @@ const MN_CONTENT = {
         "es": "fondos"
        },
        "desc": {
-        "pt": "<p>Os dois fundos de tela cheia, PRESET e LIVE, com a miniatura de cada um; o contorno aceso marca o da tela mostrada. Cada um pode ser cor, degradê ou uma imagem enviada em <strong>CONFIGURAÇÕES › IMAGENS</strong>.</p>",
-        "en": "<p>The two full-screen backgrounds, PRESET and LIVE, each with its thumbnail; the lit outline marks the one for the screen shown. Each can be a color, a gradient or an image uploaded in <strong>SETTINGS › IMAGES</strong>.</p>",
-        "es": "<p>Los dos fondos de pantalla completa, PRESET y LIVE, con la miniatura de cada uno; el contorno encendido marca el de la pantalla mostrada. Cada uno puede ser un color, un degradado o una imagen subida en <strong>CONFIGURACIÓN › IMÁGENES</strong>.</p>"
+        "pt": "<p>Na aba TELA fica o fundo da tela que está no palco; troque PRESET e LIVE no alto da janela para ajustar o outro. Pode ser cor, degradê ou uma imagem enviada em <strong>CONFIGURAÇÕES › IMAGENS</strong>.</p>",
+        "en": "<p>The SCREEN tab has the background of the screen shown on the stage; switch PRESET and LIVE at the top of the window to set the other one. It can be a color, a gradient or an image uploaded in <strong>SETTINGS › IMAGES</strong>.</p>",
+        "es": "<p>En la pestaña PANTALLA está el fondo de la pantalla que se ve en el escenario; cambia PRESET y LIVE arriba de la ventana para ajustar el otro. Puede ser un color, un degradado o una imagen subida en <strong>CONFIGURACIÓN › IMÁGENES</strong>.</p>"
        }
       },
       {
@@ -3211,9 +3538,9 @@ const MN_CONTENT = {
         "es": "canal"
        },
        "desc": {
-        "pt": "<p>Com um aparelho só no Modo Amigável (ou nenhum, e aí vale o canal 1), os editores dos modos <strong>não mostram o campo CANAL</strong>: escolher o comando já o manda no canal desse aparelho, e <strong>NENHUM</strong>, no topo da lista do comando, deixa o gesto sem função. Com dois ou mais canais em uso, o campo CANAL aparece em cada comando.</p><p>Se um footswitch manda num canal que não está no Modo Amigável (de um preset antigo, por exemplo), o campo daquele comando aparece e o card avisa no topo, com <strong>USAR O CANAL n</strong> (passa tudo para o seu canal) e <strong>ADICIONAR O CANAL n</strong> (passa a usar os dois). O mesmo vale nos cards FS GLOBAL e External FS e no editor que abre ao segurar um footswitch na TELA ESTENDIDA.</p>",
-        "en": "<p>With a single device in Friendly Mode (or none, and then channel 1 applies), the mode editors <strong>don't show the CHANNEL field</strong>: choosing the command already sends it on that device's channel, and <strong>NONE</strong>, at the top of the command list, leaves the gesture with no function. With two or more channels in use, the CHANNEL field shows up on each command.</p><p>If a footswitch sends on a channel that isn't in Friendly Mode (from an older preset, for example), that command's field shows up and the card warns at the top, with <strong>USE CHANNEL n</strong> (moves everything to your channel) and <strong>ADD CHANNEL n</strong> (starts using both). The same goes for the GLOBAL FS and External FS cards and for the editor that opens when you hold a footswitch in EXTENDED SCREEN.</p>",
-        "es": "<p>Con un solo equipo en el Modo Amigable (o ninguno, y entonces vale el canal 1), los editores de los modos <strong>no muestran el campo CANAL</strong>: elegir el comando ya lo envía en el canal de ese equipo, y <strong>NINGUNO</strong>, arriba en la lista del comando, deja el gesto sin función. Con dos o más canales en uso, el campo CANAL aparece en cada comando.</p><p>Si un footswitch envía en un canal que no está en el Modo Amigable (de un preset antiguo, por ejemplo), el campo de ese comando aparece y la tarjeta avisa arriba, con <strong>USAR EL CANAL n</strong> (pasa todo a tu canal) y <strong>AGREGAR EL CANAL n</strong> (pasa a usar los dos). Lo mismo vale en las tarjetas FS GLOBAL y External FS y en el editor que se abre al mantener un footswitch en la PANTALLA EXTENDIDA.</p>"
+        "pt": "<p>Com um aparelho só no Modo Amigável (ou nenhum, e aí vale o canal 1), os editores dos modos <strong>não mostram o campo CANAL</strong>: escolher o comando já o manda no canal desse aparelho, e <strong>NENHUM</strong>, no topo da lista do comando, deixa o gesto sem função. Com dois ou mais canais em uso, o campo CANAL aparece em cada comando.</p><p>Se um footswitch manda num canal que não está no Modo Amigável (de um preset antigo, por exemplo), o campo daquele comando aparece e o card avisa no topo, com <strong>USAR O CANAL n</strong> (passa tudo para o seu canal) e <strong>ADICIONAR O CANAL n</strong> (passa a usar os dois). O mesmo vale nos cards FS GLOBAL e External FS e no editor que abre ao segurar um footswitch no MODO PALCO.</p>",
+        "en": "<p>With a single device in Friendly Mode (or none, and then channel 1 applies), the mode editors <strong>don't show the CHANNEL field</strong>: choosing the command already sends it on that device's channel, and <strong>NONE</strong>, at the top of the command list, leaves the gesture with no function. With two or more channels in use, the CHANNEL field shows up on each command.</p><p>If a footswitch sends on a channel that isn't in Friendly Mode (from an older preset, for example), that command's field shows up and the card warns at the top, with <strong>USE CHANNEL n</strong> (moves everything to your channel) and <strong>ADD CHANNEL n</strong> (starts using both). The same goes for the GLOBAL FS and External FS cards and for the editor that opens when you hold a footswitch in STAGE MODE.</p>",
+        "es": "<p>Con un solo equipo en el Modo Amigable (o ninguno, y entonces vale el canal 1), los editores de los modos <strong>no muestran el campo CANAL</strong>: elegir el comando ya lo envía en el canal de ese equipo, y <strong>NINGUNO</strong>, arriba en la lista del comando, deja el gesto sin función. Con dos o más canales en uso, el campo CANAL aparece en cada comando.</p><p>Si un footswitch envía en un canal que no está en el Modo Amigable (de un preset antiguo, por ejemplo), el campo de ese comando aparece y la tarjeta avisa arriba, con <strong>USAR EL CANAL n</strong> (pasa todo a tu canal) y <strong>AGREGAR EL CANAL n</strong> (pasa a usar los dos). Lo mismo vale en las tarjetas FS GLOBAL y External FS y en el editor que se abre al mantener un footswitch en el MODO ESCENARIO.</p>"
        }
       }
      ],
@@ -4144,9 +4471,9 @@ const MN_CONTENT = {
         "es": "integración"
        },
        "desc": {
-        "pt": "<p>O STEPS e a ONDA em <strong>NO TEMPO</strong> seguem o tempo batido, e a <strong>TELA ESTENDIDA</strong> mostra o BPM na barra de cima. Com uma Valeton GP-5 no USB Host, um destino <strong>CC 119</strong> manda o tempo do delay em milissegundos. Na <strong>GP-50</strong>, o tap manda o próprio BPM (CC 73 + CC 74), que é como ela recebe o tempo.</p>",
-        "en": "<p>STEPS and ONDA in <strong>IN TIME</strong> follow the tapped tempo, and <strong>EXTENDED SCREEN</strong> shows the BPM on the top bar. With a Valeton GP-5 on the USB Host, a <strong>CC 119</strong> target sends the delay time in milliseconds. On the <strong>GP-50</strong>, the tap sends the BPM itself (CC 73 + CC 74), which is how it receives the tempo.</p>",
-        "es": "<p>El STEPS y la ONDA en <strong>A TEMPO</strong> siguen el tempo marcado, y la <strong>PANTALLA EXTENDIDA</strong> muestra el BPM en la barra de arriba. Con una Valeton GP-5 en el USB Host, un destino <strong>CC 119</strong> envía el tiempo del delay en milisegundos. En la <strong>GP-50</strong>, el tap envía el propio BPM (CC 73 + CC 74), que es como ella recibe el tempo.</p>"
+        "pt": "<p>O STEPS e a ONDA em <strong>NO TEMPO</strong> seguem o tempo batido, e o <strong>MODO PALCO</strong> mostra o BPM na barra de cima. Com uma Valeton GP-5 no USB Host, um destino <strong>CC 119</strong> manda o tempo do delay em milissegundos. Na <strong>GP-50</strong>, o tap manda o próprio BPM (CC 73 + CC 74), que é como ela recebe o tempo.</p>",
+        "en": "<p>STEPS and ONDA in <strong>IN TIME</strong> follow the tapped tempo, and <strong>STAGE MODE</strong> shows the BPM on the top bar. With a Valeton GP-5 on the USB Host, a <strong>CC 119</strong> target sends the delay time in milliseconds. On the <strong>GP-50</strong>, the tap sends the BPM itself (CC 73 + CC 74), which is how it receives the tempo.</p>",
+        "es": "<p>El STEPS y la ONDA en <strong>A TEMPO</strong> siguen el tempo marcado, y el <strong>MODO ESCENARIO</strong> muestra el BPM en la barra de arriba. Con una Valeton GP-5 en el USB Host, un destino <strong>CC 119</strong> envía el tiempo del delay en milisegundos. En la <strong>GP-50</strong>, el tap envía el propio BPM (CC 73 + CC 74), que es como ella recibe el tempo.</p>"
        }
       }
      ],
@@ -4948,9 +5275,9 @@ const MN_CONTENT = {
        "es": "En el FS GLOBAL y en los footswitches externos no sale nada al llamar un preset: la primera pisada envía el inicio. Para volver al inicio en cada cambio de preset, activa VOLVER AL INICIO AL CAMBIAR DE PRESET."
       },
       {
-       "pt": "Na Tela Estendida, tocar no ícone sobe o número, como uma pisada.",
-       "en": "In Extended Screen, tapping the icon raises the number, like a press.",
-       "es": "En la Pantalla Extendida, tocar el ícono sube el número, como una pisada."
+       "pt": "No Modo Palco, tocar no ícone sobe o número, como uma pisada.",
+       "en": "In Stage Mode, tapping the icon raises the number, like a press.",
+       "es": "En el Modo Escenario, tocar el ícono sube el número, como una pisada."
       }
      ],
      "group": {
@@ -5059,9 +5386,9 @@ const MN_CONTENT = {
        "es": "Cambiar de preset con el pie todavía encima envía el REPOSO antes — el equipo nunca queda trabado en la ACCIÓN."
       },
       {
-       "pt": "Na Tela Estendida, tocar no ícone não aciona o RETORNO: ele depende de pisar e soltar.",
-       "en": "In Extended Screen, tapping the icon doesn't trigger RETORNO: it depends on pressing and releasing.",
-       "es": "En la Pantalla Extendida, tocar el ícono no acciona el RETORNO: depende de pisar y soltar."
+       "pt": "No Modo Palco, tocar no ícone não aciona o RETORNO: ele depende de pisar e soltar.",
+       "en": "In Stage Mode, tapping the icon doesn't trigger RETORNO: it depends on pressing and releasing.",
+       "es": "En el Modo Escenario, tocar el ícono no acciona el RETORNO: depende de pisar y soltar."
       }
      ],
      "group": {
@@ -5192,9 +5519,9 @@ const MN_CONTENT = {
        "es": "La onda sigue corriendo en la pantalla de PRESET. Envía como máximo un mensaje cada 15 ms, y solo cuando cambia el valor."
       },
       {
-       "pt": "Na Tela Estendida, tocar no ícone liga e desliga a onda (no On/Off).",
-       "en": "In Extended Screen, tapping the icon starts and stops the wave (in On/Off).",
-       "es": "En la Pantalla Extendida, tocar el ícono enciende y apaga la onda (en On/Off)."
+       "pt": "No Modo Palco, tocar no ícone liga e desliga a onda (no On/Off).",
+       "en": "In Stage Mode, tapping the icon starts and stops the wave (in On/Off).",
+       "es": "En el Modo Escenario, tocar el ícono enciende y apaga la onda (en On/Off)."
       }
      ],
      "group": {
@@ -5397,27 +5724,27 @@ const MN_CONTENT = {
    "icon": "palco",
    "page": 4,
    "title": {
-    "pt": "Tela Estendida",
-    "en": "Extended Screen",
-    "es": "Pantalla Extendida"
+    "pt": "Modo Palco",
+    "en": "Stage Mode",
+    "es": "Modo Escenario"
    },
    "summary": {
-    "pt": "Uma tela cheia, deitada e de letra grande para deixar o celular ou o tablet na estante durante o show: o preset que está tocando, os footswitches e o aparelho plugado.",
-    "en": "A full-screen landscape view with big lettering, so you can leave your phone or tablet on the stand during the show: the preset that's playing, the footswitches and the plugged-in device.",
-    "es": "Una pantalla completa, en horizontal y con letras grandes para dejar el celular o la tablet en el atril durante el show: el preset que está sonando, los footswitches y el aparato conectado."
+    "pt": "O preset que está tocando em letra grande, os footswitches e o aparelho plugado, em tela cheia, para deixar o celular ou o tablet na estante.",
+    "en": "The preset that's playing in big letters, the footswitches and the plugged-in device, in full screen, to leave your phone or tablet on the stand.",
+    "es": "El preset que está sonando en letras grandes, los footswitches y el aparato conectado, en pantalla completa, para dejar el celular o la tablet en el atril."
    },
    "intro": {
-    "pt": "<p>A <strong>TELA ESTENDIDA</strong> transforma o editor num painel para o show. São três telas: o <strong>PALCO BFMIDI</strong> mostra a BFMiDi — o nome do preset em letra enorme, a imagem de fundo e os footswitches, que você pode ligar e desligar com o dedo — e o <strong>PALCO ESPECIAL</strong> mostra o pedal dedicado plugado na controladora — a cadeia de efeitos e os knobs da GP-5, da TONEX ONE, da Nano Cortex ou do rig do Kemper, editáveis ao vivo — e o <strong>SETLIST</strong> mostra a música do show, as partes dela e as cifras ou anotações de cada uma.</p><p>A Tela Estendida existe nos <strong>aplicativos</strong> da BFMiDi (Android, iPhone/iPad, Mac e Windows) e no <strong>editor do site</strong>, inclusive instalado como ícone. O único lugar onde ele não aparece é o editor aberto pela própria controladora (<code>http://192.168.4.1</code> ou <code>http://bfmidi.local</code>). No site, o palco fala com o pedal pelo <strong>cabo USB</strong> (Chrome ou Edge no computador); sem cabo, abre no modo offline.</p><p>As configurações do palco (cores, fonte, imagens) ficam só no aparelho onde você abriu: nada disso vai para a controladora.</p>",
-    "en": "<p><strong>EXTENDED SCREEN</strong> turns the editor into a panel for the show. There are three screens: the <strong>BFMIDI STAGE</strong> shows the BFMiDi — the preset name in huge letters, the background image and the footswitches, which you can turn on and off with your finger — and the <strong>SPECIAL STAGE</strong> shows the dedicated pedal plugged into the controller — the effect chain and the knobs of the GP-5, the TONEX ONE, the Nano Cortex or the Kemper rig, editable live — and the <strong>SETLIST</strong> shows the song of the show, its parts and the chords or notes of each one.</p><p>Extended Screen exists in the BFMiDi <strong>apps</strong> (Android, iPhone/iPad, Mac and Windows) and in the <strong>website editor</strong>, installed as an icon or not. The only place it does not appear is the editor opened from the controller itself (<code>http://192.168.4.1</code> or <code>http://bfmidi.local</code>). On the website, the stage talks to the pedal over the <strong>USB cable</strong> (Chrome or Edge on a computer); without the cable, it opens in offline mode.</p><p>The stage settings (colors, font, images) stay only on the device where you opened it: none of it goes to the controller.</p>",
-    "es": "<p>La <strong>PANTALLA EXTENDIDA</strong> convierte el editor en un panel para el show. Son tres pantallas: el <strong>ESCENARIO BFMIDI</strong> muestra la BFMiDi — el nombre del preset en letras enormes, la imagen de fondo y los footswitches, que puedes encender y apagar con el dedo — y el <strong>ESCENARIO ESPECIAL</strong> muestra el pedal dedicado conectado a la controladora — la cadena de efectos y los knobs de la GP-5, la TONEX ONE, la Nano Cortex o el rig del Kemper, editables en vivo — y el <strong>SETLIST</strong> muestra la canción del show, sus partes y los acordes o notas de cada una.</p><p>La Pantalla Extendida existe en las <strong>apps</strong> de la BFMiDi (Android, iPhone/iPad, Mac y Windows) y en el <strong>editor del sitio web</strong>, también instalado como icono. El único lugar donde no aparece es el editor abierto desde la propia controladora (<code>http://192.168.4.1</code> o <code>http://bfmidi.local</code>). En el sitio, el escenario habla con el pedal por el <strong>cable USB</strong> (Chrome o Edge en la computadora); sin cable, abre en modo offline.</p><p>La configuración del escenario (colores, fuente, imágenes) queda solo en el aparato donde lo abriste: nada de esto va a la controladora.</p>"
+    "pt": "<p>O <strong>MODO PALCO</strong> transforma o editor num painel para o show, com duas telas. O <strong>PALCO BFMIDI</strong> mostra a BFMiDi: o nome do preset em letra enorme, a imagem de fundo e os footswitches, que você pode ligar e desligar com o dedo. O <strong>PALCO ESPECIAL</strong> mostra o pedal plugado na controladora: a cadeia de efeitos e os knobs da GP-5, da GP-50, da TONEX ONE, da Nano Cortex, da Ampero II Stomp ou do rig do Kemper, editáveis ao vivo.</p><p>O Modo Palco existe nos <strong>aplicativos</strong> da BFMiDi (Android, iPhone/iPad, Mac e Windows) e no <strong>editor do site</strong>, inclusive instalado como ícone. O único lugar onde ele não aparece é o editor aberto pela própria controladora (<code>http://192.168.4.1</code> ou <code>http://bfmidi.local</code>). No site, o palco fala com o pedal pelo <strong>cabo USB</strong> (Chrome ou Edge no computador); sem cabo, abre no modo offline.</p><p>As configurações do palco (cores, letra, imagens) ficam só no aparelho onde você abriu: nada disso vai para a controladora.</p><p>As músicas, as partes e as cifras do show ficam no <a href=\"#setlist\">Modo Setlist</a>, que tem capítulo próprio.</p>",
+    "en": "<p><strong>STAGE MODE</strong> turns the editor into a panel for the show, with two screens. The <strong>BFMIDI STAGE</strong> shows the BFMiDi: the preset name in huge letters, the background image and the footswitches, which you can turn on and off with your finger. The <strong>SPECIAL STAGE</strong> shows the pedal plugged into the controller: the effect chain and the knobs of the GP-5, the GP-50, the TONEX ONE, the Nano Cortex, the Ampero II Stomp or the Kemper rig, editable live.</p><p>Stage Mode exists in the BFMiDi <strong>apps</strong> (Android, iPhone/iPad, Mac and Windows) and in the <strong>website editor</strong>, installed as an icon or not. The only place it does not appear is the editor opened from the controller itself (<code>http://192.168.4.1</code> or <code>http://bfmidi.local</code>). On the website, the stage talks to the pedal over the <strong>USB cable</strong> (Chrome or Edge on a computer); without the cable, it opens in offline mode.</p><p>The stage settings (colors, font, images) stay only on the device where you opened it: none of it goes to the controller.</p><p>The songs, parts and chords of the show live in <a href=\"#setlist\">Setlist Mode</a>, which has its own chapter.</p>",
+    "es": "<p>El <strong>MODO ESCENARIO</strong> convierte el editor en un panel para el show, con dos pantallas. El <strong>ESCENARIO BFMIDI</strong> muestra la BFMiDi: el nombre del preset en letras enormes, la imagen de fondo y los footswitches, que puedes encender y apagar con el dedo. El <strong>ESCENARIO ESPECIAL</strong> muestra el pedal conectado a la controladora: la cadena de efectos y los knobs de la GP-5, la GP-50, la TONEX ONE, la Nano Cortex, la Ampero II Stomp o el rig del Kemper, editables en vivo.</p><p>El Modo Escenario existe en las <strong>apps</strong> de la BFMiDi (Android, iPhone/iPad, Mac y Windows) y en el <strong>editor del sitio web</strong>, también instalado como icono. El único lugar donde no aparece es el editor abierto desde la propia controladora (<code>http://192.168.4.1</code> o <code>http://bfmidi.local</code>). En el sitio, el escenario habla con el pedal por el <strong>cable USB</strong> (Chrome o Edge en la computadora); sin cable, abre en modo offline.</p><p>La configuración del escenario (colores, letra, imágenes) queda solo en el aparato donde lo abriste: nada de esto va a la controladora.</p><p>Las canciones, las partes y los acordes del show están en el <a href=\"#setlist\">Modo Setlist</a>, que tiene su propio capítulo.</p>"
    },
    "cards": [
     {
      "id": "palco-abrir",
      "title": {
-      "pt": "Abrir a Tela Estendida e o PALCO BFMIDI",
-      "en": "Opening Extended Screen and the BFMIDI STAGE",
-      "es": "Abrir la Pantalla Extendida y el ESCENARIO BFMIDI"
+      "pt": "Abrir o Modo Palco e o PALCO BFMIDI",
+      "en": "Opening Stage Mode and the BFMIDI STAGE",
+      "es": "Abrir el Modo Escenario y el ESCENARIO BFMIDI"
      },
      "purpose": {
       "pt": "O PALCO BFMIDI é o painel genérico: o preset da BFMiDi em letra grande, a imagem do preset e os ícones dos footswitches — iguais aos da tela da controladora.",
@@ -5426,14 +5753,14 @@ const MN_CONTENT = {
      },
      "howto": [
       {
-       "pt": "Na tela PRESET, toque em <strong>MODO PALCO</strong>. Ele e o <strong>SETLIST</strong>, ao lado, são os primeiros botões da fileira de atalhos do card PRINCIPAL.",
-       "en": "On the PRESET screen, tap <strong>STAGE MODE</strong>. It and <strong>SETLIST</strong>, right beside it, are the first buttons in the shortcut row of the MAIN card.",
-       "es": "En la pantalla PRESET, toca <strong>MODO ESCENARIO</strong>. Junto con <strong>SETLIST</strong>, a su lado, son los primeros botones de la fila de atajos de la tarjeta PRINCIPAL."
+       "pt": "Na tela PRESET, toque em <strong>MODO PALCO</strong>, um dos dois botões grandes do card PRINCIPAL.",
+       "en": "On the PRESET screen, tap <strong>STAGE MODE</strong>, one of the two big buttons on the MAIN card.",
+       "es": "En la pantalla PRESET, toca <strong>MODO ESCENARIO</strong>, uno de los dos botones grandes de la tarjeta PRINCIPAL."
       },
       {
-       "pt": "O palco ocupa a tela inteira; no celular, fica deitado. Cada botão abre direto na sua tela, sem perguntar. Para o MODO PALCO abrir no PALCO ESPECIAL ou no último usado, e para o app já iniciar no palco, vá em <strong>CONFIGURAÇÕES › EDITOR › GERAL</strong>, card <strong>TELA ESTENDIDA</strong>.",
-       "en": "The stage fills the whole screen; on a phone, in landscape. Each button opens straight on its own screen, without asking. To make STAGE MODE open on the SPECIAL STAGE or the last one used, and to have the app start on the stage, go to <strong>SETTINGS › EDITOR › GENERAL</strong>, <strong>EXTENDED SCREEN</strong> card.",
-       "es": "El escenario ocupa toda la pantalla; en el celular, en horizontal. Cada botón abre directo en su pantalla, sin preguntar. Para que el MODO ESCENARIO abra en el ESCENARIO ESPECIAL o en el último usado, y para que la app ya inicie en el escenario, ve a <strong>CONFIGURACIÓN › EDITOR › GENERAL</strong>, tarjeta <strong>PANTALLA EXTENDIDA</strong>."
+       "pt": "O palco ocupa a tela inteira; no celular, fica deitado. Para ele abrir no PALCO ESPECIAL ou no último usado, e para o app já iniciar no palco, vá em <strong>CONFIGURAÇÕES › EDITOR › GERAL</strong>, card <strong>TELA ESTENDIDA</strong> (é o nome que o app dá ao palco e ao setlist juntos).",
+       "en": "The stage fills the whole screen; on a phone, in landscape. To make it open on the SPECIAL STAGE or the last one used, and to have the app start on the stage, go to <strong>SETTINGS › EDITOR › GENERAL</strong>, <strong>EXTENDED SCREEN</strong> card (that is the name the app gives the stage and the setlist together).",
+       "es": "El escenario ocupa toda la pantalla; en el celular, en horizontal. Para que abra en el ESCENARIO ESPECIAL o en el último usado, y para que la app ya inicie en el escenario, ve a <strong>CONFIGURACIÓN › EDITOR › GENERAL</strong>, tarjeta <strong>PANTALLA EXTENDIDA</strong> (es el nombre que la app da al escenario y al setlist juntos)."
       },
       {
        "pt": "Toque num ícone de footswitch para ligar ou desligar o efeito; toque num preset da fileira de baixo para trocar de música.",
@@ -5715,9 +6042,9 @@ const MN_CONTENT = {
       "es": "La barra de controles"
      },
      "purpose": {
-      "pt": "Sair, trocar entre PALCO BFMIDI e PALCO ESPECIAL, ver o preset, abrir as configurações e acompanhar a conexão e o BPM.",
-      "en": "Exit, switch between the BFMIDI STAGE and the SPECIAL STAGE, see the preset, open the settings and keep an eye on the connection and the BPM.",
-      "es": "Salir, cambiar entre ESCENARIO BFMIDI y ESCENARIO ESPECIAL, ver el preset, abrir los ajustes y seguir la conexión y el BPM."
+      "pt": "Sair, trocar de tela, ver o preset, abrir as configurações e acompanhar a conexão e o BPM.",
+      "en": "Exit, switch screens, see the preset, open the settings and keep an eye on the connection and the BPM.",
+      "es": "Salir, cambiar de pantalla, ver el preset, abrir los ajustes y seguir la conexión y el BPM."
      },
      "shot": "stage-1-barra",
      "hot": [
@@ -5736,9 +6063,9 @@ const MN_CONTENT = {
        "sel": ".bf-stage-vseg",
        "at": "c",
        "label": {
-        "pt": "PALCO BFMIDI / ESPECIAL",
-        "en": "BFMIDI / SPECIAL STAGE",
-        "es": "ESCENARIO BFMIDI / ESPECIAL"
+        "pt": "trocar de tela",
+        "en": "switch screens",
+        "es": "cambiar de pantalla"
        }
       },
       {
@@ -5792,19 +6119,19 @@ const MN_CONTENT = {
       },
       {
        "name": {
-        "pt": "PALCO BFMIDI / PALCO ESPECIAL",
-        "en": "BFMIDI STAGE / SPECIAL STAGE",
-        "es": "ESCENARIO BFMIDI / ESCENARIO ESPECIAL"
+        "pt": "PALCO BFMIDI · PALCO ESPECIAL · SETLIST",
+        "en": "BFMIDI STAGE · SPECIAL STAGE · SETLIST",
+        "es": "ESCENARIO BFMIDI · ESCENARIO ESPECIAL · SETLIST"
        },
        "type": {
-        "pt": "botão",
-        "en": "button",
-        "es": "botón"
+        "pt": "seletor",
+        "en": "selector",
+        "es": "selector"
        },
        "desc": {
-        "pt": "<p>Um botão só, que alterna entre as duas telas; os dois pontinhos dizem em qual você está.</p>",
-        "en": "<p>A single button that toggles between the two screens; the two little dots tell you which one you're on.</p>",
-        "es": "<p>Un solo botón, que alterna entre las dos pantallas; los dos puntitos indican en cuál estás.</p>"
+        "pt": "<p>Três posições, e a tela atual fica acesa. O PALCO ESPECIAL só abre com um aparelho compatível no Modo Amigável; sem ele, tocar mostra o motivo. SETLIST vai para a tela do <a href=\"#setlist\">Modo Setlist</a>.</p>",
+        "en": "<p>Three positions, and the current screen is lit. The SPECIAL STAGE only opens with a compatible device in Friendly Mode; without one, tapping shows the reason. SETLIST goes to the <a href=\"#setlist\">Setlist Mode</a> screen.</p>",
+        "es": "<p>Tres posiciones, y la pantalla actual queda encendida. El ESCENARIO ESPECIAL solo abre con un aparato compatible en el Modo Amigable; sin él, tocar muestra el motivo. SETLIST va a la pantalla del <a href=\"#setlist\">Modo Setlist</a>.</p>"
        }
       },
       {
@@ -5839,6 +6166,23 @@ const MN_CONTENT = {
         "pt": "<p>Abre as configurações do palco, num painel lateral com sete abas. A engrenagem do canto direito do palco faz o mesmo sem abrir a barra, ao lado dos botões PALCO ↔ SETLIST e VOLTAR AO APLICATIVO. Veja os cards seguintes.</p>",
         "en": "<p>Opens the stage settings, in a side panel with seven tabs. The gear in the right corner of the stage does the same without opening the bar, next to the STAGE ↔ SETLIST and BACK TO THE APP buttons. See the following cards.</p>",
         "es": "<p>Abre la configuración del escenario, en un panel lateral con siete pestañas. El engranaje de la esquina derecha del escenario hace lo mismo sin abrir la barra, junto a los botones ESCENARIO ↔ SETLIST y VOLVER A LA APP. Mira las tarjetas siguientes.</p>"
+       }
+      },
+      {
+       "name": {
+        "pt": "Perfil e setlist",
+        "en": "Profile and setlist",
+        "es": "Perfil y setlist"
+       },
+       "type": {
+        "pt": "quando existem",
+        "en": "when they exist",
+        "es": "cuando existen"
+       },
+       "desc": {
+        "pt": "<p>Com dois perfis ou mais, uma pílula mostra o nome do perfil, e tocar passa para o próximo. Com um setlist carregado, outra pílula mostra a parte atual, e tocar volta para ele.</p>",
+        "en": "<p>With two or more profiles, a pill shows the profile name, and tapping moves to the next one. With a setlist loaded, another pill shows the current part, and tapping goes back to it.</p>",
+        "es": "<p>Con dos perfiles o más, una píldora muestra el nombre del perfil, y tocarla pasa al siguiente. Con un setlist cargado, otra píldora muestra la parte actual, y tocarla vuelve a él.</p>"
        }
       },
       {
@@ -5908,9 +6252,9 @@ const MN_CONTENT = {
         "es": "comportamiento"
        },
        "desc": {
-        "pt": "<p>No aplicativo de Android o palco esconde as barras do sistema e trava a tela deitada; deslizar da borda mostra as barras por um instante.</p>",
-        "en": "<p>In the Android app the stage hides the system bars and locks the screen in landscape; swiping in from the edge shows the bars for a moment.</p>",
-        "es": "<p>En la app de Android el escenario oculta las barras del sistema y bloquea la pantalla en horizontal; deslizar desde el borde muestra las barras por un instante.</p>"
+        "pt": "<p>Nos aplicativos de Android, iPhone e iPad o palco ocupa a tela inteira e fica deitado. No Android, deslizar da borda mostra as barras do sistema por um instante, e o gesto de voltar fecha só o que está por cima.</p>",
+        "en": "<p>In the Android, iPhone and iPad apps the stage fills the screen and stays in landscape. On Android, swiping in from the edge shows the system bars for a moment, and the back gesture closes only what is on top.</p>",
+        "es": "<p>En las aplicaciones de Android, iPhone y iPad el escenario ocupa toda la pantalla y queda en horizontal. En Android, deslizar desde el borde muestra las barras del sistema por un instante, y el gesto de volver cierra solo lo que está encima.</p>"
        }
       },
       {
@@ -5925,9 +6269,9 @@ const MN_CONTENT = {
         "es": "comportamiento"
        },
        "desc": {
-        "pt": "<p>Se o aparelho não deixa travar a orientação (iPhone, por exemplo) e você está segurando em pé, o palco é desenhado girado 90° — basta virar o aparelho. Os arrastos dos knobs acompanham.</p>",
-        "en": "<p>If the device doesn't allow locking the orientation (an iPhone, for example) and you're holding it upright, the stage is drawn rotated 90° — just turn the device sideways. Knob drags follow along.</p>",
-        "es": "<p>Si el aparato no permite bloquear la orientación (iPhone, por ejemplo) y lo sostienes en vertical, el escenario se dibuja girado 90° — solo gira el aparato. Los arrastres de los knobs se ajustan solos.</p>"
+        "pt": "<p>Se o aparelho não deixa travar a orientação (no navegador do iPhone, por exemplo) e você está segurando em pé, o palco é desenhado girado 90° — basta virar o aparelho. Os arrastos dos knobs acompanham.</p>",
+        "en": "<p>If the device doesn't allow locking the orientation (in the iPhone browser, for example) and you're holding it upright, the stage is drawn rotated 90° — just turn the device sideways. Knob drags follow along.</p>",
+        "es": "<p>Si el aparato no permite bloquear la orientación (en el navegador del iPhone, por ejemplo) y lo sostienes en vertical, el escenario se dibuja girado 90° — solo gira el aparato. Los arrastres de los knobs se ajustan solos.</p>"
        }
       },
       {
@@ -5942,7 +6286,7 @@ const MN_CONTENT = {
         "es": "comportamiento"
        },
        "desc": {
-        "pt": "<p>Com <strong>Manter a tela acesa</strong> ligado (padrão), o aparelho não apaga a tela no meio da música.</p>",
+        "pt": "<p>Com <strong>Manter a tela ligada</strong> ativado (padrão), o aparelho não apaga a tela no meio da música.</p>",
         "en": "<p>With <strong>Keep the screen on</strong> enabled (default), the device won't turn off the screen in the middle of a song.</p>",
         "es": "<p>Con <strong>Mantener la pantalla encendida</strong> activado (predeterminado), el aparato no apaga la pantalla en medio de la canción.</p>"
        }
@@ -6453,12 +6797,29 @@ const MN_CONTENT = {
       "es": "Configuración del escenario — APARIENCIA"
      },
      "purpose": {
-      "pt": "As configurações abrem num painel ao lado do palco, em sete abas: APARÊNCIA, BFMIDI, ESPECIAL, SETLIST, IMAGENS, AJUSTES e PERFIS. Cada opção é um cartão com o desenho do palco: a peça que ela muda fica acesa, com um contorno, e o resto fica apagado. A prévia ao lado mostra a mudança na hora, e tocar numa área da prévia abre as opções dela. DESFAZER volta a última mudança, o ⓘ mostra mais detalhes e MAIS OPÇÕES guarda as menos usadas. A APARÊNCIA é a cara do palco.",
-      "en": "The settings open in a panel beside the stage, in seven tabs: LOOK, BFMIDI, SPECIAL, SETLIST, IMAGES, SETTINGS and PROFILES. Each option is a card with a drawing of the stage: the piece it changes is lit, with an outline, and the rest is dimmed. The preview beside it shows the change right away, and tapping an area of the preview opens its options. UNDO reverts the last change, the ⓘ shows more details and MORE OPTIONS keeps the less used ones. LOOK is how the stage looks.",
-      "es": "La configuración abre en un panel al lado del escenario, en siete pestañas: APARIENCIA, BFMIDI, ESPECIAL, SETLIST, IMÁGENES, AJUSTES y PERFILES. Cada opción es una tarjeta con el dibujo del escenario: la pieza que cambia queda encendida, con un contorno, y el resto queda apagado. La vista previa al lado muestra el cambio al instante, y tocar un área de la vista previa abre sus opciones. DESHACER revierte el último cambio, el ⓘ muestra más detalles y MÁS OPCIONES guarda las menos usadas. APARIENCIA es la cara del escenario."
+      "pt": "As configurações abrem num painel ao lado do palco, em sete abas: APARÊNCIA, BFMIDI, ESPECIAL, SETLIST, IMAGENS, AJUSTES e PERFIS. Cada opção é um cartão com o desenho do palco: a peça que ela muda fica acesa, com um contorno, e o resto fica apagado. A prévia ao lado mostra a mudança na hora, e tocar numa área da prévia abre as opções dela. DESFAZER volta a última mudança, o ⓘ mostra mais detalhes e MAIS OPÇÕES guarda as menos usadas. A APARÊNCIA é a cara do palco. A aba SETLIST é da tela do Modo Setlist e está explicada lá.",
+      "en": "The settings open in a panel beside the stage, in seven tabs: LOOK, BFMIDI, SPECIAL, SETLIST, IMAGES, SETTINGS and PROFILES. Each option is a card with a drawing of the stage: the piece it changes is lit, with an outline, and the rest is dimmed. The preview beside it shows the change right away, and tapping an area of the preview opens its options. UNDO reverts the last change, the ⓘ shows more details and MORE OPTIONS keeps the less used ones. LOOK is how the stage looks. The SETLIST tab belongs to the Setlist Mode screen and is explained there.",
+      "es": "La configuración abre en un panel al lado del escenario, en siete pestañas: APARIENCIA, BFMIDI, ESPECIAL, SETLIST, IMÁGENES, AJUSTES y PERFILES. Cada opción es una tarjeta con el dibujo del escenario: la pieza que cambia queda encendida, con un contorno, y el resto queda apagado. La vista previa al lado muestra el cambio al instante, y tocar un área de la vista previa abre sus opciones. DESHACER revierte el último cambio, el ⓘ muestra más detalles y MÁS OPCIONES guarda las menos usadas. APARIENCIA es la cara del escenario. La pestaña SETLIST es de la pantalla del Modo Setlist y está explicada allí."
      },
      "shot": "stage-set-visual",
      "fields": [
+      {
+       "name": {
+        "pt": "Metal, couro e luz",
+        "en": "Metal, leather and light",
+        "es": "Metal, cuero y luz"
+       },
+       "type": {
+        "pt": "interruptor",
+        "en": "switch",
+        "es": "interruptor"
+       },
+       "desc": {
+        "pt": "<p>O palco nasce com chapa escovada, couro, tela de amplificador e LEDs acesos. Desligado, ele fica liso. Em celular mais fraco, o próprio aplicativo tira o desfoque e o movimento e mantém o visual.</p>",
+        "en": "<p>The stage comes with brushed metal, leather, grille cloth and glowing LEDs. Turned off, it looks flat. On a weaker phone the app itself drops the blur and the motion and keeps the look.</p>",
+        "es": "<p>El escenario nace con chapa cepillada, cuero, tela de amplificador y LEDs encendidos. Desactivado, queda liso. En un celular más débil, la propia aplicación quita el desenfoque y el movimiento y mantiene el visual.</p>"
+       }
+      },
       {
        "name": {
         "pt": "Visuais prontos",
@@ -6881,9 +7242,9 @@ const MN_CONTENT = {
         "es": "limitación"
        },
        "desc": {
-        "pt": "<p>A Tela Estendida não aparece no editor aberto pela própria controladora. Nos aplicativos e no site ele está completo, com a galeria e as suas fotos.</p>",
-        "en": "<p>Extended Screen does not appear in the editor opened from the controller itself. In the apps and on the website it is complete, with the gallery and your photos.</p>",
-        "es": "<p>La Pantalla Extendida no aparece en el editor abierto desde la propia controladora. En las apps y en el sitio está completo, con la galería y tus fotos.</p>"
+        "pt": "<p>O Modo Palco não aparece no editor aberto pela própria controladora. Nos aplicativos e no site ele está completo, com a galeria e as suas fotos.</p>",
+        "en": "<p>Stage Mode does not appear in the editor opened from the controller itself. In the apps and on the website it is complete, with the gallery and your photos.</p>",
+        "es": "<p>El Modo Escenario no aparece en el editor abierto desde la propia controladora. En las apps y en el sitio está completo, con la galería y tus fotos.</p>"
        }
       },
       {
@@ -7148,18 +7509,40 @@ const MN_CONTENT = {
       "en": "PROFILES tab",
       "es": "Pestaña PERFILES"
      }
-    },
+    }
+   ]
+  },
+  {
+   "id": "setlist",
+   "icon": "setlist",
+   "page": 4,
+   "title": {
+    "pt": "Modo Setlist",
+    "en": "Setlist Mode",
+    "es": "Modo Setlist"
+   },
+   "summary": {
+    "pt": "As músicas do show em ordem, com as partes, as cifras e o som de cada parte, na tela e no pé.",
+    "en": "The songs of the show in order, with their parts, chords and the sound of each part, on screen and under your foot.",
+    "es": "Las canciones del show en orden, con las partes, los acordes y el sonido de cada parte, en la pantalla y en el pie."
+   },
+   "intro": {
+    "pt": "<p>No <strong>MODO SETLIST</strong> você monta o show música por música: cola a cifra, separa as partes e diz qual preset cada parte chama. Na hora de tocar, a tela mostra a música em letra grande, e um toque ou uma pisada passa para a próxima parte, já com o som dela.</p><p>Ele existe nos <strong>aplicativos</strong> da BFMiDi (Android, iPhone/iPad, Mac e Windows) e no <strong>editor do site</strong>, inclusive instalado como ícone. O único lugar onde ele não aparece é o editor aberto pela própria controladora (<code>http://192.168.4.1</code> ou <code>http://bfmidi.local</code>). No site, a tela fala com o pedal pelo <strong>cabo USB</strong> (Chrome ou Edge no computador). Sem pedal, serve para montar, ler e ensaiar.</p><p>As músicas e os setlists ficam <strong>no aparelho onde você montou</strong>, não na controladora. Para levar a outro aparelho, ou só para não perder, use o <a href=\"#setlist/palco-setlist-backup\">backup do setlist</a>.</p><p>O preset e os footswitches em tela cheia, sem músicas, ficam no <a href=\"#palco\">Modo Palco</a>, que tem capítulo próprio.</p>",
+    "en": "<p>In <strong>SETLIST MODE</strong> you build the show song by song: paste the chords, split the parts and say which preset each part calls. When it's time to play, the screen shows the song in big letters, and one tap or one stomp moves to the next part, already with its sound.</p><p>It exists in the BFMiDi <strong>apps</strong> (Android, iPhone/iPad, Mac and Windows) and in the <strong>website editor</strong>, installed as an icon or not. The only place it does not appear is the editor opened from the controller itself (<code>http://192.168.4.1</code> or <code>http://bfmidi.local</code>). On the website, the screen talks to the pedal over the <strong>USB cable</strong> (Chrome or Edge on a computer). Without a pedal, it is for building, reading and rehearsing.</p><p>Songs and setlists stay <strong>on the device where you built them</strong>, not on the controller. To take them to another device, or just not to lose them, use the <a href=\"#setlist/palco-setlist-backup\">setlist backup</a>.</p><p>The preset and the footswitches in full screen, without songs, are in <a href=\"#palco\">Stage Mode</a>, which has its own chapter.</p>",
+    "es": "<p>En el <strong>MODO SETLIST</strong> armas el show canción por canción: pegas los acordes, separas las partes y dices qué preset llama cada parte. A la hora de tocar, la pantalla muestra la canción en letras grandes, y un toque o una pisada pasa a la parte siguiente, ya con su sonido.</p><p>Existe en las <strong>apps</strong> de la BFMiDi (Android, iPhone/iPad, Mac y Windows) y en el <strong>editor del sitio web</strong>, también instalado como icono. El único lugar donde no aparece es el editor abierto desde la propia controladora (<code>http://192.168.4.1</code> o <code>http://bfmidi.local</code>). En el sitio, la pantalla habla con el pedal por el <strong>cable USB</strong> (Chrome o Edge en la computadora). Sin pedal, sirve para armar, leer y ensayar.</p><p>Las canciones y los setlists quedan <strong>en el aparato donde los armaste</strong>, no en la controladora. Para llevarlos a otro aparato, o solo para no perderlos, usa el <a href=\"#setlist/palco-setlist-backup\">backup del setlist</a>.</p><p>El preset y los footswitches en pantalla completa, sin canciones, están en el <a href=\"#palco\">Modo Escenario</a>, que tiene su propio capítulo.</p>"
+   },
+   "cards": [
     {
      "id": "palco-setlist",
      "title": {
-      "pt": "SETLIST: a música, as partes e as cifras",
-      "en": "SETLIST: the song, its parts and chords",
-      "es": "SETLIST: la canción, las partes y los acordes"
+      "pt": "Abrir o setlist: a música, as partes e as cifras",
+      "en": "Opening the setlist: the song, its parts and chords",
+      "es": "Abrir el setlist: la canción, las partes y los acordes"
      },
      "purpose": {
-      "pt": "A terceira tela da Tela Estendida: a música atual em letra grande, as partes dela em ordem (INTRO, VERSO, REFRÃO…) com o preset que cada uma chama, e as cifras ou as anotações da parte que está tocando.",
-      "en": "The third Extended Screen: the current song in big letters, its parts in order (INTRO, VERSE, CHORUS…) with the preset each one calls, and the chords or notes of the part that is playing.",
-      "es": "La tercera pantalla de la Pantalla Extendida: la canción actual en letras grandes, sus partes en orden (INTRO, ESTROFA, ESTRIBILLO…) con el preset que llama cada una, y los acordes o las notas de la parte que está sonando."
+      "pt": "A música atual em letra grande, as partes dela em ordem (INTRO, VERSO, REFRÃO…) com o preset que cada uma chama, e as cifras ou as anotações da parte que está tocando.",
+      "en": "The current song in big letters, its parts in order (INTRO, VERSE, CHORUS…) with the preset each one calls, and the chords or notes of the part that is playing.",
+      "es": "La canción actual en letras grandes, sus partes en orden (INTRO, ESTROFA, ESTRIBILLO…) con el preset que llama cada una, y los acordes o las notas de la parte que está sonando."
      },
      "howto": [
       {
@@ -7329,15 +7712,704 @@ const MN_CONTENT = {
       }
      ],
      "group": {
-      "pt": "Setlist",
-      "en": "Setlist",
-      "es": "Setlist"
+      "pt": "A tela do show",
+      "en": "The show screen",
+      "es": "La pantalla del show"
      },
      "nav": {
       "pt": "A tela do setlist",
       "en": "The setlist screen",
       "es": "La pantalla del setlist"
+     },
+     "see": [
+      "palco-setlist-editor",
+      "palco-setlist-pe",
+      "cfg-editor"
+     ]
+    },
+    {
+     "id": "palco-setlist-pe",
+     "title": {
+      "pt": "Controlar o setlist com o pé",
+      "en": "Controlling the setlist with your foot",
+      "es": "Controlar el setlist con el pie"
+     },
+     "purpose": {
+      "pt": "Os footswitches nunca mudam sozinhos: você escolhe em qual gesto de qual footswitch põe cada comando de setlist — ou não põe nenhum.",
+      "en": "The footswitches never change on their own: you choose which gesture of which footswitch gets each setlist command — or none at all.",
+      "es": "Los footswitches nunca cambian solos: tú eliges en qué gesto de qué footswitch pones cada comando de setlist — o ninguno."
+     },
+     "howto": [
+      {
+       "pt": "Nos footswitches do BANK: <strong>CONFIGURAÇÕES › BANCOS › CHAMADA</strong>, ações <strong>SETLIST: …</strong> no CLICK ou no LONG CLICK.",
+       "en": "On the BANK footswitches: <strong>SETTINGS › BANKS › PRESET CALL</strong>, the <strong>SETLIST: …</strong> actions on CLICK or LONG CLICK.",
+       "es": "En los footswitches del BANK: <strong>CONFIGURACIÓN › BANCOS › LLAMADA</strong>, acciones <strong>SETLIST: …</strong> en el CLICK o en LONG CLICK."
+      },
+      {
+       "pt": "Num footswitch do LIVE, do FS GLOBAL ou num externo: nas listas de CC, depois dos comandos de navegação, vem o grupo <strong>── SETLIST ──</strong>.",
+       "en": "On a LIVE, GLOBAL FS or external footswitch: in the CC lists, after the navigation commands, comes the <strong>── SETLIST ──</strong> group.",
+       "es": "En un footswitch del LIVE, del FS GLOBAL o externo: en las listas de CC, después de los comandos de navegación, viene el grupo <strong>── SETLIST ──</strong>."
+      },
+      {
+       "pt": "No mesmo grupo, <strong>STAGE / SETLIST SCREEN</strong> troca a tela do app entre o PALCO e o SETLIST a cada toque — pra ir das letras e cifras aos knobs sem tirar a mão do instrumento.",
+       "en": "In the same group, <strong>STAGE / SETLIST SCREEN</strong> switches the app screen between the STAGE and the SETLIST with each tap — to go from lyrics and chords to the knobs without taking your hands off the instrument.",
+       "es": "En el mismo grupo, <strong>STAGE / SETLIST SCREEN</strong> cambia la pantalla de la app entre el ESCENARIO y el SETLIST con cada toque — para ir de las letras y acordes a los knobs sin soltar el instrumento."
+      }
+     ],
+     "shot": "stage-sl-pe",
+     "hot": [
+      {
+       "n": 1,
+       "sel": "[data-mn-mark=\"sl-call\"]",
+       "label": {
+        "pt": "chamar parte",
+        "en": "call part",
+        "es": "llamar parte"
+       }
+      },
+      {
+       "n": 2,
+       "sel": "[data-mn-mark=\"sl-next\"]",
+       "label": {
+        "pt": "próxima / anterior parte",
+        "en": "next / previous part",
+        "es": "próxima / anterior parte"
+       }
+      },
+      {
+       "n": 3,
+       "sel": "[data-mn-mark=\"sl-song\"]",
+       "label": {
+        "pt": "próxima / anterior música",
+        "en": "next / previous song",
+        "es": "próxima / anterior canción"
+       }
+      }
+     ],
+     "fields": [
+      {
+       "name": {
+        "pt": "CHAMAR PARTE",
+        "en": "CALL PART",
+        "es": "LLAMAR PARTE"
+       },
+       "type": {
+        "pt": "ação",
+        "en": "action",
+        "es": "acción"
+       },
+       "desc": {
+        "pt": "<p>Na CHAMADA DE PRESETS: o footswitch 3 chama a parte 3, e assim por diante. Sem setlist aberto ele age como CHAMAR PRESET — o pé nunca fica sem trocar de preset. Com o setlist aberto, o anel aceso é o do footswitch da parte atual.</p>",
+        "en": "<p>In PRESET CALL: footswitch 3 calls part 3, and so on. Without a setlist open it acts as CALL PRESET — your foot never loses the ability to change presets. With the setlist open, the lit ring is the one on the current part’s footswitch.</p>",
+        "es": "<p>En la LLAMADA DE PRESETS: el footswitch 3 llama la parte 3, y así sucesivamente. Sin setlist abierto actúa como LLAMAR PRESET — el pie nunca se queda sin cambiar de preset. Con el setlist abierto, el anillo encendido es el del footswitch de la parte actual.</p>"
+       }
+      },
+      {
+       "name": {
+        "pt": "PRÓXIMA / ANTERIOR",
+        "en": "NEXT / PREVIOUS",
+        "es": "PRÓXIMA / ANTERIOR"
+       },
+       "type": {
+        "pt": "partes e músicas",
+        "en": "parts and songs",
+        "es": "partes y canciones"
+       },
+       "desc": {
+        "pt": "<p>PRÓXIMA PARTE e PARTE ANTERIOR andam dentro da música e param nas pontas. PRÓXIMA MÚSICA e MÚSICA ANTERIOR trocam de música e chamam a 1ª parte dela, na hora, sem esperar o app. Comando disparado no LIVE fica no LIVE.</p><p>Uma <strong>nota</strong> do setlist conta como uma música: o pé para nela, e o próximo toque segue adiante.</p>",
+        "en": "<p>NEXT PART and PREVIOUS PART move within the song and stop at the ends. NEXT SONG and PREVIOUS SONG change the song and call its 1st part, right away, without waiting for the app. A command fired in LIVE stays in LIVE.</p><p>A setlist <strong>note</strong> counts as a song: your foot stops on it, and the next tap moves on.</p>",
+        "es": "<p>PRÓXIMA PARTE y PARTE ANTERIOR avanzan dentro de la canción y se detienen en los extremos. PRÓXIMA CANCIÓN y CANCIÓN ANTERIOR cambian de canción y llaman su 1ª parte, al instante, sin esperar la app. Un comando disparado en el LIVE se queda en el LIVE.</p><p>Una <strong>nota</strong> del setlist cuenta como una canción: el pie se detiene en ella, y el siguiente toque sigue adelante.</p>"
+       }
+      },
+      {
+       "name": {
+        "pt": "PARTE 1 a PARTE 8",
+        "en": "PART 1 to PART 8",
+        "es": "PARTE 1 a PARTE 8"
+       },
+       "type": {
+        "pt": "comandos",
+        "en": "commands",
+        "es": "comandos"
+       },
+       "desc": {
+        "pt": "<p>Chamam a parte com aquele número; numa música com menos partes, não fazem nada. Chamar a parte que já está tocando não reenvia o preset (só os disparos extras dela).</p>",
+        "en": "<p>Call the part with that number; in a song with fewer parts, they do nothing. Calling the part that is already playing doesn’t resend the preset (only its extra messages).</p>",
+        "es": "<p>Llaman la parte con ese número; en una canción con menos partes, no hacen nada. Llamar la parte que ya está sonando no reenvía el preset (solo sus disparos extra).</p>"
+       }
+      }
+     ],
+     "group": {
+      "pt": "A tela do show",
+      "en": "The show screen",
+      "es": "La pantalla del show"
+     },
+     "nav": {
+      "pt": "Controlar com o pé",
+      "en": "Foot control",
+      "es": "Controlar con el pie"
      }
+    },
+    {
+     "id": "setlist-barra",
+     "title": {
+      "pt": "A barra de controles e os botões do canto",
+      "en": "The control bar and the corner buttons",
+      "es": "La barra de controles y los botones de la esquina"
+     },
+     "nav": {
+      "pt": "Barra de controles",
+      "en": "Control bar",
+      "es": "Barra de controles"
+     },
+     "purpose": {
+      "pt": "Sair, trocar de tela, saber se a controladora recebeu a música, editar o setlist e abrir as configurações.",
+      "en": "Exit, switch screens, know whether the controller received the song, edit the setlist and open the settings.",
+      "es": "Salir, cambiar de pantalla, saber si la controladora recibió la canción, editar el setlist y abrir los ajustes."
+     },
+     "howto": [
+      {
+       "pt": "A barra fica escondida para sobrar tela para a cifra. Toque na alcinha do topo, ou numa área vazia, para mostrar; ela some sozinha depois de alguns segundos.",
+       "en": "The bar stays hidden to leave more room for the chords. Tap the handle at the top, or an empty area, to show it; it hides again on its own after a few seconds.",
+       "es": "La barra queda oculta para dejar más lugar a los acordes. Toca la lengüeta de arriba, o un área vacía, para mostrarla; se oculta sola después de unos segundos."
+      }
+     ],
+     "shot": "stage-sl-barra",
+     "fields": [
+      {
+       "name": {
+        "pt": "SAIR",
+        "en": "EXIT",
+        "es": "SALIR"
+       },
+       "type": {
+        "pt": "botão",
+        "en": "button",
+        "es": "botón"
+       },
+       "desc": {
+        "pt": "<p>Fecha o setlist e volta. A tecla ESC do teclado faz o mesmo. Fechar também faz a controladora esquecer a música; o setlist continua guardado no app.</p>",
+        "en": "<p>Closes the setlist and goes back. The ESC key on the keyboard does the same. Closing also makes the controller forget the song; the setlist stays saved in the app.</p>",
+        "es": "<p>Cierra el setlist y vuelve. La tecla ESC del teclado hace lo mismo. Cerrar también hace que la controladora olvide la canción; el setlist sigue guardado en la app.</p>"
+       }
+      },
+      {
+       "name": {
+        "pt": "PALCO BFMIDI · PALCO ESPECIAL · SETLIST",
+        "en": "BFMIDI STAGE · SPECIAL STAGE · SETLIST",
+        "es": "ESCENARIO BFMIDI · ESCENARIO ESPECIAL · SETLIST"
+       },
+       "type": {
+        "pt": "seletor",
+        "en": "selector",
+        "es": "selector"
+       },
+       "desc": {
+        "pt": "<p>Vai para as telas do Modo Palco sem desligar o setlist: os comandos do pé continuam valendo. Lá, uma pílula com o nome da parte traz você de volta.</p>",
+        "en": "<p>Goes to the Stage Mode screens without turning the setlist off: the foot commands keep working. There, a pill with the part name brings you back.</p>",
+        "es": "<p>Va a las pantallas del Modo Escenario sin apagar el setlist: los comandos del pie siguen valiendo. Allí, una píldora con el nombre de la parte te trae de vuelta.</p>"
+       }
+      },
+      {
+       "name": {
+        "pt": "PRESET A1",
+        "en": "PRESET A1",
+        "es": "PRESET A1"
+       },
+       "type": {
+        "pt": "informação",
+        "en": "info",
+        "es": "información"
+       },
+       "desc": {
+        "pt": "<p>O banco e o preset que estão tocando na controladora.</p>",
+        "en": "<p>The bank and preset currently playing on the controller.</p>",
+        "es": "<p>El banco y el preset que están sonando en la controladora.</p>"
+       }
+      },
+      {
+       "name": {
+        "pt": "CONFIGURAÇÕES",
+        "en": "SETTINGS",
+        "es": "AJUSTES"
+       },
+       "type": {
+        "pt": "botão",
+        "en": "button",
+        "es": "botón"
+       },
+       "desc": {
+        "pt": "<p>Abre as configurações num painel ao lado da tela; escolha a aba SETLIST no trilho da esquerda. Com dois perfis ou mais, aparece também uma pílula com o nome do perfil, e tocar passa para o próximo.</p>",
+        "en": "<p>Opens the settings in a panel beside the screen; choose the SETLIST tab on the left rail. With two or more profiles, a pill with the profile name also appears, and tapping moves to the next one.</p>",
+        "es": "<p>Abre los ajustes en un panel al lado de la pantalla; elige la pestaña SETLIST en el carril de la izquierda. Con dos perfiles o más, aparece también una píldora con el nombre del perfil, y tocarla pasa al siguiente.</p>"
+       }
+      },
+      {
+       "name": {
+        "pt": "NA CONTROLADORA / SÓ NO APP",
+        "en": "ON THE CONTROLLER / APP ONLY",
+        "es": "EN LA CONTROLADORA / SOLO EN LA APP"
+       },
+       "type": {
+        "pt": "selo",
+        "en": "badge",
+        "es": "sello"
+       },
+       "desc": {
+        "pt": "<p>Diz se a controladora recebeu a música, ou seja, se os comandos do pé funcionam. Toque nele para ver a explicação.</p>",
+        "en": "<p>Tells you whether the controller received the song, that is, whether the foot commands work. Tap it to see the explanation.</p>",
+        "es": "<p>Indica si la controladora recibió la canción, es decir, si los comandos del pie funcionan. Tócalo para ver la explicación.</p>"
+       }
+      },
+      {
+       "name": {
+        "pt": "EDITAR SETLIST",
+        "en": "EDIT SETLIST",
+        "es": "EDITAR SETLIST"
+       },
+       "type": {
+        "pt": "botão",
+        "en": "button",
+        "es": "botón"
+       },
+       "desc": {
+        "pt": "<p>Abre a lista do show por cima da tela, para trocar a ordem, acrescentar uma música ou uma nota.</p>",
+        "en": "<p>Opens the show list on top of the screen, to change the order or add a song or a note.</p>",
+        "es": "<p>Abre la lista del show encima de la pantalla, para cambiar el orden o agregar una canción o una nota.</p>"
+       }
+      },
+      {
+       "name": {
+        "pt": "Conexão, BPM e relógio",
+        "en": "Connection, BPM and clock",
+        "es": "Conexión, BPM y reloj"
+       },
+       "type": {
+        "pt": "status",
+        "en": "status",
+        "es": "estado"
+       },
+       "desc": {
+        "pt": "<p>Como você está conectado (STA, AP ou USB), o BPM do último TAP TEMPO batido na BFMiDi e, se você ligar, o relógio. Sem pedal, a conexão vira o botão <strong>OFFLINE</strong>, que abre a janela de conexão.</p>",
+        "en": "<p>How you're connected (STA, AP or USB), the BPM of the last TAP TEMPO tapped on the BFMiDi and, if you turn it on, the clock. With no pedal, the connection turns into the <strong>OFFLINE</strong> button, which opens the connection window.</p>",
+        "es": "<p>Cómo estás conectado (STA, AP o USB), el BPM del último TAP TEMPO marcado en la BFMiDi y, si lo activas, el reloj. Sin pedal, la conexión se convierte en el botón <strong>OFFLINE</strong>, que abre la ventana de conexión.</p>"
+       }
+      },
+      {
+       "name": {
+        "pt": "Os três botões do canto direito",
+        "en": "The three buttons in the right corner",
+        "es": "Los tres botones de la esquina derecha"
+       },
+       "type": {
+        "pt": "sempre à mão",
+        "en": "always at hand",
+        "es": "siempre a mano"
+       },
+       "desc": {
+        "pt": "<p>Não precisam da barra: <strong>PALCO ↔ SETLIST</strong> alterna entre as duas telas, a <strong>engrenagem</strong> abre as configurações e <strong>VOLTAR AO APLICATIVO</strong> fecha o setlist. Eles somem enquanto a barra está aberta e com a trava de toque fechada.</p>",
+        "en": "<p>They don't need the bar: <strong>STAGE ↔ SETLIST</strong> switches between the two screens, the <strong>gear</strong> opens the settings and <strong>BACK TO THE APP</strong> closes the setlist. They hide while the bar is open and while the touch lock is closed.</p>",
+        "es": "<p>No necesitan la barra: <strong>ESCENARIO ↔ SETLIST</strong> alterna entre las dos pantallas, el <strong>engranaje</strong> abre los ajustes y <strong>VOLVER A LA APP</strong> cierra el setlist. Se ocultan con la barra abierta y con el bloqueo táctil cerrado.</p>"
+       }
+      }
+     ],
+     "hot": [
+      {
+       "n": 1,
+       "sel": ".bf-stage-top .bf-stage-pill:first-child",
+       "at": "c",
+       "label": {
+        "pt": "SAIR",
+        "en": "EXIT",
+        "es": "SALIR"
+       }
+      },
+      {
+       "n": 2,
+       "sel": ".bf-stage-vseg",
+       "at": "c",
+       "label": {
+        "pt": "trocar de tela",
+        "en": "switch screens",
+        "es": "cambiar de pantalla"
+       }
+      },
+      {
+       "n": 3,
+       "sel": ".bf-stage-pill.is-tag",
+       "at": "c",
+       "label": {
+        "pt": "preset",
+        "en": "preset",
+        "es": "preset"
+       }
+      },
+      {
+       "n": 4,
+       "sel": ".bf-stage-top button[title='Configurações do palco']",
+       "at": "c",
+       "label": {
+        "pt": "configurações",
+        "en": "settings",
+        "es": "ajustes"
+       }
+      },
+      {
+       "n": 5,
+       "sel": ".bf-stage-slbadge",
+       "at": "c",
+       "label": {
+        "pt": "selo",
+        "en": "badge",
+        "es": "sello"
+       }
+      },
+      {
+       "n": 6,
+       "sel": ".bf-stage-slbadge + .bf-stage-pill",
+       "at": "c",
+       "label": {
+        "pt": "EDITAR SETLIST",
+        "en": "EDIT SETLIST",
+        "es": "EDITAR SETLIST"
+       }
+      },
+      {
+       "n": 7,
+       "sel": ".bf-stage-status",
+       "at": "c",
+       "label": {
+        "pt": "conexão e BPM",
+        "en": "connection and BPM",
+        "es": "conexión y BPM"
+       }
+      }
+     ],
+     "group": {
+      "pt": "A tela do show",
+      "en": "The show screen",
+      "es": "La pantalla del show"
+     }
+    },
+    {
+     "id": "setlist-celular",
+     "title": {
+      "pt": "O setlist no celular e no tablet",
+      "en": "The setlist on phones and tablets",
+      "es": "El setlist en el celular y la tablet"
+     },
+     "nav": {
+      "pt": "No celular e no tablet",
+      "en": "On phones and tablets",
+      "es": "En el celular y la tablet"
+     },
+     "purpose": {
+      "pt": "Você monta as músicas com o aparelho em pé e toca com ele deitado, em tela cheia.",
+      "en": "You build the songs holding the device upright and play with it in landscape, in full screen.",
+      "es": "Armas las canciones con el aparato en vertical y tocas con él en horizontal, en pantalla completa."
+     },
+     "shot": "stage-sl-land",
+     "fields": [
+      {
+       "name": {
+        "pt": "Montar em pé",
+        "en": "Build upright",
+        "es": "Armar en vertical"
+       },
+       "type": {
+        "pt": "comportamento",
+        "en": "behavior",
+        "es": "comportamiento"
+       },
+       "desc": {
+        "pt": "<p>O botão SETLIST abre a lista do show em pé, com o teclado à mão. Só o botão <strong>Palco</strong> vira a tela. No tablet e no computador, a lista e a música aparecem lado a lado.</p>",
+        "en": "<p>The SETLIST button opens the show list upright, with the keyboard at hand. Only the <strong>Stage</strong> button turns the screen. On a tablet or computer, the list and the song appear side by side.</p>",
+        "es": "<p>El botón SETLIST abre la lista del show en vertical, con el teclado a mano. Solo el botón <strong>Escenario</strong> gira la pantalla. En la tablet y en la computadora, la lista y la canción aparecen lado a lado.</p>"
+       }
+      },
+      {
+       "name": {
+        "pt": "Tela cheia e deitada",
+        "en": "Full screen, landscape",
+        "es": "Pantalla completa y horizontal"
+       },
+       "type": {
+        "pt": "comportamento",
+        "en": "behavior",
+        "es": "comportamiento"
+       },
+       "desc": {
+        "pt": "<p>Nos aplicativos de Android, iPhone e iPad o setlist ocupa a tela inteira, mesmo com a rotação automática desligada. No Android, o gesto de voltar fecha só o que está por cima. Onde o aparelho não deixa girar (no navegador do iPhone, por exemplo), a tela é desenhada virada: basta deitar o aparelho.</p>",
+        "en": "<p>In the Android, iPhone and iPad apps the setlist fills the whole screen, even with auto-rotate turned off. On Android, the back gesture closes only what is on top. Where the device doesn't allow rotating (in the iPhone browser, for example), the screen is drawn turned: just lay the device sideways.</p>",
+        "es": "<p>En las aplicaciones de Android, iPhone y iPad el setlist ocupa toda la pantalla, incluso con la rotación automática desactivada. En Android, el gesto de volver cierra solo lo que está encima. Donde el aparato no permite girar (en el navegador del iPhone, por ejemplo), la pantalla se dibuja girada: basta con poner el aparato de lado.</p>"
+       }
+      },
+      {
+       "name": {
+        "pt": "Letra maior sozinha",
+        "en": "Bigger lyrics on its own",
+        "es": "Letra más grande sola"
+       },
+       "type": {
+        "pt": "comportamento",
+        "en": "behavior",
+        "es": "comportamiento"
+       },
+       "desc": {
+        "pt": "<p>No celular deitado, com o layout <strong>COMPLETO</strong> escolhido, uma música com letra abre sozinha no <strong>LETRA E CIFRA</strong>: a folha fica com quase toda a tela. A sua escolha não muda.</p>",
+        "en": "<p>On a phone in landscape, with the <strong>FULL</strong> layout chosen, a song with lyrics opens in <strong>LYRICS + CHORDS</strong> on its own: the sheet takes almost the whole screen. Your choice does not change.</p>",
+        "es": "<p>En el celular en horizontal, con el diseño <strong>COMPLETO</strong> elegido, una canción con letra abre sola en <strong>LETRA Y CIFRA</strong>: la hoja ocupa casi toda la pantalla. Tu elección no cambia.</p>"
+       }
+      },
+      {
+       "name": {
+        "pt": "Tela sempre acesa",
+        "en": "Screen always on",
+        "es": "Pantalla siempre encendida"
+       },
+       "type": {
+        "pt": "comportamento",
+        "en": "behavior",
+        "es": "comportamiento"
+       },
+       "desc": {
+        "pt": "<p>Com o setlist aberto, a tela não apaga, para a música não sumir no meio do show.</p>",
+        "en": "<p>With the setlist open, the screen does not turn off, so the song doesn't vanish in the middle of the show.</p>",
+        "es": "<p>Con el setlist abierto, la pantalla no se apaga, para que la canción no desaparezca en medio del show.</p>"
+       }
+      }
+     ],
+     "group": {
+      "pt": "A tela do show",
+      "en": "The show screen",
+      "es": "La pantalla del show"
+     }
+    },
+    {
+     "id": "palco-setlist-editor",
+     "title": {
+      "pt": "A lista do show, setlists e minhas músicas",
+      "en": "The show list, setlists and my songs",
+      "es": "La lista del show, setlists y mis canciones"
+     },
+     "purpose": {
+      "pt": "O setlist é a lista do que acontece no show: as músicas e as notas, na ordem. É a primeira tela que abre, em pé e sem precisar da controladora.",
+      "en": "A setlist is the list of what happens in the show: the songs and the notes, in order. It is the first screen to open, upright and with no need for the controller.",
+      "es": "El setlist es la lista de lo que pasa en el show: las canciones y las notas, en orden. Es la primera pantalla que se abre, en vertical y sin necesitar la controladora."
+     },
+     "howto": [
+      {
+       "pt": "Na tela PRESET, toque em <strong>SETLIST</strong>. No palco, <strong>EDITAR SETLIST</strong> (na barra de cima) abre a mesma lista.",
+       "en": "On the PRESET screen, tap <strong>SETLIST</strong>. On the stage, <strong>EDIT SETLIST</strong> (in the top bar) opens the same list.",
+       "es": "En la pantalla PRESET, toca <strong>SETLIST</strong>. En el escenario, <strong>EDITAR SETLIST</strong> (en la barra de arriba) abre la misma lista."
+      },
+      {
+       "pt": "<strong>+ Música</strong> põe uma música nova; <strong>Nota</strong> põe um lembrete entre uma música e outra.",
+       "en": "<strong>+ Song</strong> adds a new song; <strong>Note</strong> adds a reminder between songs.",
+       "es": "<strong>+ Canción</strong> pone una canción nueva; <strong>Nota</strong> pone un recordatorio entre una canción y otra."
+      },
+      {
+       "pt": "Arraste pelos pontinhos à direita para mudar a ordem. Toque numa música para abrir a página dela.",
+       "en": "Drag by the dots on the right to change the order. Tap a song to open its page.",
+       "es": "Arrastra por los puntitos de la derecha para cambiar el orden. Toca una canción para abrir su página."
+      },
+      {
+       "pt": "Toque no <strong>nome do setlist</strong>, no alto, para trocar de setlist ou criar outro.",
+       "en": "Tap the <strong>setlist name</strong>, at the top, to switch setlists or create another.",
+       "es": "Toca el <strong>nombre del setlist</strong>, arriba, para cambiar de setlist o crear otro."
+      },
+      {
+       "pt": "Na hora do show, <strong>Palco</strong> abre a tela do setlist.",
+       "en": "At show time, <strong>Stage</strong> opens the setlist screen.",
+       "es": "A la hora del show, <strong>Escenario</strong> abre la pantalla del setlist."
+      }
+     ],
+     "shot": "stage-sl-lista",
+     "hot": [
+      {
+       "n": 1,
+       "sel": ".bf-sl-e-pick",
+       "label": {
+        "pt": "nome do setlist: trocar ou criar",
+        "en": "setlist name: switch or create",
+        "es": "nombre del setlist: cambiar o crear"
+       }
+      },
+      {
+       "n": 2,
+       "sel": ".bf-sl-pane.is-list .bf-sl-e-li:nth-child(1) .bf-sl-e-lib",
+       "label": {
+        "pt": "música, com as partes em cores",
+        "en": "song, with its parts in color",
+        "es": "canción, con las partes en colores"
+       }
+      },
+      {
+       "n": 3,
+       "sel": ".bf-sl-pane.is-list .bf-sl-e-li:nth-child(2) .bf-sl-e-lib",
+       "label": {
+        "pt": "nota",
+        "en": "note",
+        "es": "nota"
+       }
+      },
+      {
+       "n": 4,
+       "sel": ".bf-sl-pane.is-list .bf-sl-e-li:nth-child(1) .bf-sl-e-grip",
+       "label": {
+        "pt": "arrastar",
+        "en": "drag",
+        "es": "arrastrar"
+       }
+      },
+      {
+       "n": 5,
+       "sel": ".bf-sl-pane.is-list .bf-sl-e-foot",
+       "label": {
+        "pt": "nova música ou nota",
+        "en": "new song or note",
+        "es": "nueva canción o nota"
+       }
+      },
+      {
+       "n": 6,
+       "sel": ".bf-sl-pane.is-list .bf-sl-e-topr .bf-sl-e-ib",
+       "label": {
+        "pt": "opções do setlist",
+        "en": "setlist options",
+        "es": "opciones del setlist"
+       }
+      },
+      {
+       "n": 7,
+       "sel": ".bf-sl-pane.is-list .bf-sl-e-b.is-stage",
+       "label": {
+        "pt": "abrir o palco",
+        "en": "open the stage",
+        "es": "abrir el escenario"
+       }
+      }
+     ],
+     "fields": [
+      {
+       "name": {
+        "pt": "A nota",
+        "en": "The note",
+        "es": "La nota"
+       },
+       "type": {
+        "pt": "lembrete no show",
+        "en": "reminder in the show",
+        "es": "recordatorio en el show"
+       },
+       "desc": {
+        "pt": "<p>“Afinar em Ré”, “falar com o público”, “trocar de guitarra”: a nota ocupa um lugar na lista, como uma música. No palco ela aparece em letra grande, e a <strong>PRÓXIMA MÚSICA</strong> do pé para nela.</p>",
+        "en": "<p>“Tune to D”, “talk to the crowd”, “change guitars”: the note takes a place in the list, like a song. On stage it shows in large type, and your foot’s <strong>NEXT SONG</strong> stops on it.</p>",
+        "es": "<p>“Afinar en Re”, “hablar con el público”, “cambiar de guitarra”: la nota ocupa un lugar en la lista, como una canción. En el escenario aparece en letra grande, y la <strong>PRÓXIMA CANCIÓN</strong> del pie se detiene en ella.</p>"
+       }
+      },
+      {
+       "name": {
+        "pt": "Celular ou tela grande",
+        "en": "Phone or big screen",
+        "es": "Celular o pantalla grande"
+       },
+       "type": {
+        "pt": "arranjo",
+        "en": "layout",
+        "es": "disposición"
+       },
+       "desc": {
+        "pt": "<p>No celular, a lista e a música são telas separadas; a seta ‹ volta. No tablet deitado e no computador, a lista fica à esquerda e a música aberta à direita.</p>",
+        "en": "<p>On a phone, the list and the song are separate screens; the ‹ arrow goes back. On a tablet in landscape and on a computer, the list stays on the left and the open song on the right.</p>",
+        "es": "<p>En el celular, la lista y la canción son pantallas separadas; la flecha ‹ vuelve. En la tableta en horizontal y en la computadora, la lista queda a la izquierda y la canción abierta a la derecha.</p>"
+       }
+      },
+      {
+       "name": {
+        "pt": "O menu ⋯ do setlist",
+        "en": "The setlist’s ⋯ menu",
+        "es": "El menú ⋯ del setlist"
+       },
+       "type": {
+        "pt": "opções",
+        "en": "options",
+        "es": "opciones"
+       },
+       "desc": {
+        "pt": "<p><strong>Mudar o nome</strong>, <strong>Tirar músicas</strong> (elas continuam guardadas), <strong>Duplicar</strong>, <strong>Mandar a lista em texto</strong> (com o tom de cada música, para a banda) e <strong>Salvar em arquivo</strong>. Embaixo, <strong>Minhas músicas</strong>, <strong>Backup</strong>, <strong>Ajuda</strong> (as dicas do palco e os comandos do pé) e <strong>Apagar setlist</strong>, que apaga só a lista: as músicas ficam.</p>",
+        "en": "<p><strong>Rename</strong>, <strong>Remove songs</strong> (they stay saved), <strong>Duplicate</strong>, <strong>Share the list as text</strong> (with each song’s key, for the band) and <strong>Save to a file</strong>. Below, <strong>My songs</strong>, <strong>Backup</strong>, <strong>Help</strong> (the stage tips and the foot commands) and <strong>Delete setlist</strong>, which deletes only the list: the songs stay.</p>",
+        "es": "<p><strong>Cambiar el nombre</strong>, <strong>Quitar canciones</strong> (siguen guardadas), <strong>Duplicar</strong>, <strong>Enviar la lista en texto</strong> (con el tono de cada canción, para la banda) y <strong>Guardar en un archivo</strong>. Abajo, <strong>Mis canciones</strong>, <strong>Backup</strong>, <strong>Ayuda</strong> (los consejos del escenario y los comandos del pie) y <strong>Borrar setlist</strong>, que borra solo la lista: las canciones quedan.</p>"
+       }
+      },
+      {
+       "name": {
+        "pt": "Minhas músicas",
+        "en": "My songs",
+        "es": "Mis canciones"
+       },
+       "type": {
+        "pt": "no menu ⋯",
+        "en": "in the ⋯ menu",
+        "es": "en el menú ⋯"
+       },
+       "desc": {
+        "pt": "<p>Todas as músicas guardadas neste aparelho, em ordem alfabética, com busca por nome, artista, tom ou etiqueta e o filtro <strong>Fora dos setlists</strong>. Cada música é guardada uma vez só: a mesma pode estar em vários setlists, e o que muda nela muda em todos. O ⋯ de cada uma abre só ela no palco, duplica ou apaga.</p>",
+        "en": "<p>All the songs saved on this device, in alphabetical order, with a search by name, artist, key or tag and the <strong>Not in any setlist</strong> filter. Each song is stored only once: the same one can be in several setlists, and a change to it shows in all of them. The ⋯ of each one opens only that song on stage, duplicates it or deletes it.</p>",
+        "es": "<p>Todas las canciones guardadas en este dispositivo, en orden alfabético, con búsqueda por nombre, artista, tono o etiqueta y el filtro <strong>Fuera de los setlists</strong>. Cada canción se guarda una sola vez: la misma puede estar en varios setlists, y lo que cambia en ella cambia en todos. El ⋯ de cada una abre solo esa en el escenario, la duplica o la borra.</p>"
+       }
+      },
+      {
+       "name": {
+        "pt": "Abrir um arquivo",
+        "en": "Opening a file",
+        "es": "Abrir un archivo"
+       },
+       "type": {
+        "pt": "setlist ou música",
+        "en": "setlist or song",
+        "es": "setlist o canción"
+       },
+       "desc": {
+        "pt": "<p>Em <strong>Seus setlists</strong> (toque no nome do setlist) ou em <strong>Minhas músicas</strong>, <strong>Abrir arquivo</strong> recebe o que outra pessoa mandou ou o que você fez no computador. O app mostra um resumo antes de juntar.</p>",
+        "en": "<p>In <strong>Your setlists</strong> (tap the setlist name) or in <strong>My songs</strong>, <strong>Open a file</strong> takes what someone sent you or what you made on the computer. The app shows a summary before merging.</p>",
+        "es": "<p>En <strong>Sus setlists</strong> (toca el nombre del setlist) o en <strong>Mis canciones</strong>, <strong>Abrir un archivo</strong> recibe lo que otra persona te mandó o lo que hiciste en la computadora. La app muestra un resumen antes de juntar.</p>"
+       }
+      },
+      {
+       "name": {
+        "pt": "Montar não mexe no pé",
+        "en": "Building doesn’t change your feet",
+        "es": "Armar no cambia el pie"
+       },
+       "type": {
+        "pt": "regra",
+        "en": "rule",
+        "es": "regla"
+       },
+       "desc": {
+        "pt": "<p>Com a lista aberta, os footswitches da controladora continuam como sempre. Os comandos de setlist só passam a valer quando você entra no palco.</p>",
+        "en": "<p>With the list open, the controller’s footswitches work as always. The setlist commands only take effect once you enter the stage.</p>",
+        "es": "<p>Con la lista abierta, los footswitches de la controladora siguen como siempre. Los comandos de setlist solo empiezan a valer cuando entras al escenario.</p>"
+       }
+      }
+     ],
+     "group": {
+      "pt": "Montar o show",
+      "en": "Building the show",
+      "es": "Armar el show"
+     },
+     "nav": {
+      "pt": "A lista do show",
+      "en": "The show list",
+      "es": "La lista del show"
+     },
+     "see": [
+      "palco-setlist-assistente",
+      "palco-setlist-ficha",
+      "palco-setlist"
+     ],
+     "words": "nota lembrete ordem minhas músicas"
     },
     {
      "id": "palco-setlist-assistente",
@@ -7505,9 +8577,9 @@ const MN_CONTENT = {
       }
      ],
      "group": {
-      "pt": "Setlist",
-      "en": "Setlist",
-      "es": "Setlist"
+      "pt": "Montar o show",
+      "en": "Building the show",
+      "es": "Armar el show"
      },
      "nav": {
       "pt": "Criar uma música",
@@ -7520,6 +8592,234 @@ const MN_CONTENT = {
       "palco-setlist-pe"
      ],
      "words": "colar cifra club letra whatsapp importar paste chords pegar acordes"
+    },
+    {
+     "id": "palco-setlist-ficha",
+     "title": {
+      "pt": "A página da música: partes, acordes e sons",
+      "en": "The song page: parts, chords and sounds",
+      "es": "La página de la canción: partes, acordes y sonidos"
+     },
+     "purpose": {
+      "pt": "A música inteira numa página só, como num caderno. Você escreve direto nela e usa os botões de baixo para pôr uma parte, um acorde ou um som.",
+      "en": "The whole song on a single page, like a notebook. You write right on it and use the buttons at the bottom to add a part, a chord or a sound.",
+      "es": "La canción entera en una sola página, como en un cuaderno. Escribes directo en ella y usas los botones de abajo para poner una parte, un acorde o un sonido."
+     },
+     "howto": [
+      {
+       "pt": "Na lista do show, toque na música. No palco, <strong>EDITAR</strong> abre a página já na parte que está na tela.",
+       "en": "In the show list, tap the song. On the stage, <strong>EDIT</strong> opens the page right at the part shown on screen.",
+       "es": "En la lista del show, toca la canción. En el escenario, <strong>EDITAR</strong> abre la página ya en la parte que está en la pantalla."
+      },
+      {
+       "pt": "Toque na letra e escreva, como em qualquer texto.",
+       "en": "Tap the lyrics and type, as in any text.",
+       "es": "Toca la letra y escribe, como en cualquier texto."
+      },
+      {
+       "pt": "<strong>Acorde</strong>: toque na sílaba e depois no acorde. Os do tom da música vêm primeiro.",
+       "en": "<strong>Chord</strong>: tap the syllable and then the chord. The ones in the song’s key come first.",
+       "es": "<strong>Acorde</strong>: toca la sílaba y luego el acorde. Los del tono de la canción vienen primero."
+      },
+      {
+       "pt": "<strong>Parte</strong>: toque na linha onde a parte começa e escolha o tipo.",
+       "en": "<strong>Part</strong>: tap the line where the part starts and choose the type.",
+       "es": "<strong>Parte</strong>: toca la línea donde empieza la parte y elige el tipo."
+      },
+      {
+       "pt": "<strong>Som</strong>: escolha o preset da parte. Com a controladora ligada, é só <strong>pisar</strong> no preset.",
+       "en": "<strong>Sound</strong>: choose the part’s preset. With the controller connected, just <strong>step</strong> on the preset.",
+       "es": "<strong>Sonido</strong>: elige el preset de la parte. Con la controladora conectada, basta con <strong>pisar</strong> el preset."
+      }
+     ],
+     "shot": "stage-sl-editor",
+     "hot": [
+      {
+       "n": 1,
+       "sel": ".bf-sl-e-name",
+       "label": {
+        "pt": "nome da música",
+        "en": "song name",
+        "es": "nombre de la canción"
+       }
+      },
+      {
+       "n": 2,
+       "sel": ".bf-sl-e-facts .bf-sl-e-fact",
+       "label": {
+        "pt": "tom",
+        "en": "key",
+        "es": "tono"
+       }
+      },
+      {
+       "n": 3,
+       "sel": ".bf-sl-e-part:nth-child(2) .bf-sl-e-pn",
+       "label": {
+        "pt": "a parte (toque para mudar)",
+        "en": "the part (tap to change)",
+        "es": "la parte (toca para cambiar)"
+       }
+      },
+      {
+       "n": 4,
+       "sel": ".bf-sl-e-part:nth-child(2) .bf-sl-e-snd",
+       "label": {
+        "pt": "o som da parte",
+        "en": "the part’s sound",
+        "es": "el sonido de la parte"
+       }
+      },
+      {
+       "n": 5,
+       "sel": ".bf-sl-e-band .bf-sl-e-bandc",
+       "label": {
+        "pt": "os acordes do tom",
+        "en": "the chords of the key",
+        "es": "los acordes del tono"
+       }
+      },
+      {
+       "n": 6,
+       "sel": ".bf-sl-e-tools",
+       "label": {
+        "pt": "Parte, Acorde, Som e Desfazer",
+        "en": "Part, Chord, Sound and Undo",
+        "es": "Parte, Acorde, Sonido y Deshacer"
+       }
+      },
+      {
+       "n": 7,
+       "sel": ".bf-sl-pane.is-song .bf-sl-e-topr .bf-sl-e-ib",
+       "label": {
+        "pt": "opções da música",
+        "en": "song options",
+        "es": "opciones de la canción"
+       }
+      }
+     ],
+     "fields": [
+      {
+       "name": {
+        "pt": "O tom",
+        "en": "The key",
+        "es": "El tono"
+       },
+       "type": {
+        "pt": "no alto da página",
+        "en": "at the top of the page",
+        "es": "en lo alto de la página"
+       },
+       "desc": {
+        "pt": "<p>Toque em <strong>Tom</strong>: aparecem <strong>−</strong> e <strong>+</strong>, que sobem ou descem meio tom <strong>todos os acordes</strong> da música. Tocar de novo no nome do tom abre a lista, para corrigir só o nome quando o app achou o tom errado.</p><p>Para mudar só o que aparece no palco numa noite, sem mexer na música guardada, use o <strong>Tom no palco</strong> (nos detalhes da música, ou a cápsula <strong>TOM</strong> na tela do setlist).</p>",
+        "en": "<p>Tap <strong>Key</strong>: <strong>−</strong> and <strong>+</strong> appear, moving <strong>every chord</strong> of the song down or up half a step. Tapping the key name again opens the list, to correct only the name when the app found the wrong key.</p><p>To change only what shows on stage for one night, without touching the saved song, use <strong>Key on stage</strong> (in the song details, or the <strong>KEY</strong> capsule on the setlist screen).</p>",
+        "es": "<p>Toca <strong>Tono</strong>: aparecen <strong>−</strong> y <strong>+</strong>, que bajan o suben medio tono <strong>todos los acordes</strong> de la canción. Tocar otra vez el nombre del tono abre la lista, para corregir solo el nombre cuando la app encontró el tono equivocado.</p><p>Para cambiar solo lo que aparece en el escenario una noche, sin tocar la canción guardada, usa el <strong>Tono en el escenario</strong> (en los detalles de la canción, o la cápsula <strong>TONO</strong> en la pantalla del setlist).</p>"
+       }
+      },
+      {
+       "name": {
+        "pt": "O nome da parte",
+        "en": "The part name",
+        "es": "El nombre de la parte"
+       },
+       "type": {
+        "pt": "toque para mudar",
+        "en": "tap to change",
+        "es": "toca para cambiar"
+       },
+       "desc": {
+        "pt": "<p>Abre tudo o que se faz com uma parte: trocar o tipo (Intro, Verso, Pré-refrão, Refrão, Ponte, Solo, Interlúdio, Break, Final ou um nome seu), as <strong>Vezes seguidas</strong> (o ×2 que aparece no palco), <strong>Dividir em duas</strong>, <strong>Juntar com a de cima</strong>, <strong>Mover</strong>, <strong>Tocar de novo no fim</strong>, <strong>Apagar</strong> e <strong>Mais opções</strong>.</p><p>Numa parte que está tocando de novo aparece <strong>Deixar esta vez diferente</strong>: a partir daí, ela muda sozinha. São até 32 partes por música.</p>",
+        "en": "<p>Opens everything you can do with a part: change the type (Intro, Verse, Pre-chorus, Chorus, Bridge, Solo, Interlude, Break, Ending or a name of yours), the <strong>Times in a row</strong> (the ×2 shown on stage), <strong>Split in two</strong>, <strong>Join with the one above</strong>, <strong>Move</strong>, <strong>Play again at the end</strong>, <strong>Delete</strong> and <strong>More options</strong>.</p><p>On a part that is playing again you also get <strong>Make this time different</strong>: from then on it changes on its own. Up to 32 parts per song.</p>",
+        "es": "<p>Abre todo lo que se hace con una parte: cambiar el tipo (Intro, Verso, Pre-coro, Coro, Puente, Solo, Interludio, Break, Final o un nombre tuyo), las <strong>Veces seguidas</strong> (el ×2 que aparece en el escenario), <strong>Dividir en dos</strong>, <strong>Unir con la de arriba</strong>, <strong>Mover</strong>, <strong>Tocar otra vez al final</strong>, <strong>Borrar</strong> y <strong>Más opciones</strong>.</p><p>En una parte que suena otra vez aparece <strong>Hacer diferente esta vez</strong>: desde ahí, cambia sola. Hasta 32 partes por canción.</p>"
+       },
+       "shot": "stage-sl-menu"
+      },
+      {
+       "name": {
+        "pt": "Pise no som",
+        "en": "Step on the sound",
+        "es": "Pise el sonido"
+       },
+       "type": {
+        "pt": "escolher os sons",
+        "en": "choosing the sounds",
+        "es": "elegir los sonidos"
+       },
+       "desc": {
+        "pt": "<p>Uma parte por vez, com o nome em letra grande: pise na controladora no preset que toca ali, ou toque nele na tela, e o app passa para a próxima. Um refrão que volta é perguntado uma vez só. <strong>Manter o som de antes</strong> deixa a parte sem troca de preset.</p><p>Enquanto essa escolha está aberta os footswitches chamam os presets normalmente. Sem controladora ligada (e no editor do site), escolha só na tela.</p>",
+        "en": "<p>One part at a time, with its name in big type: step on the preset that plays there, or tap it on screen, and the app moves to the next one. A chorus that comes back is asked only once. <strong>Keep the previous sound</strong> leaves the part without a preset change.</p><p>While this is open the footswitches call presets as usual. With no controller connected (and in the website editor), choose on screen only.</p>",
+        "es": "<p>Una parte a la vez, con el nombre en letra grande: pisa en la controladora el preset que suena ahí, o tócalo en la pantalla, y la app pasa a la siguiente. Un coro que vuelve se pregunta una sola vez. <strong>Mantener el sonido anterior</strong> deja la parte sin cambio de preset.</p><p>Mientras esta elección está abierta los footswitches llaman los presets normalmente. Sin controladora conectada (y en el editor del sitio), elige solo en la pantalla.</p>"
+       },
+       "shot": "stage-sl-sons"
+      },
+      {
+       "name": {
+        "pt": "Mais acordes",
+        "en": "More chords",
+        "es": "Más acordes"
+       },
+       "type": {
+        "pt": "botão Outro",
+        "en": "Other button",
+        "es": "botón Otro"
+       },
+       "desc": {
+        "pt": "<p><strong>Outro</strong> monta qualquer acorde: nota, tipo e baixo, ou digite direto (<code>F#m7(b5)</code>, <code>D/F#</code>). <strong>Tirar</strong> remove o acorde da sílaba escolhida.</p>",
+        "en": "<p><strong>Other</strong> builds any chord: root, type and bass, or type it in (<code>F#m7(b5)</code>, <code>D/F#</code>). <strong>Clear</strong> removes the chord from the chosen syllable.</p>",
+        "es": "<p><strong>Otro</strong> arma cualquier acorde: nota, tipo y bajo, o escríbelo directo (<code>F#m7(b5)</code>, <code>D/F#</code>). <strong>Quitar</strong> elimina el acorde de la sílaba elegida.</p>"
+       }
+      },
+      {
+       "name": {
+        "pt": "O menu ⋯ da música",
+        "en": "The song’s ⋯ menu",
+        "es": "El menú ⋯ de la canción"
+       },
+       "type": {
+        "pt": "opções",
+        "en": "options",
+        "es": "opciones"
+       },
+       "desc": {
+        "pt": "<p><strong>Detalhes da música</strong> (artista, BPM, etiquetas, tom no palco e anotações), <strong>Escolher os sons</strong>, <strong>Duplicar</strong>, <strong>Salvar em arquivo</strong>, <strong>Tirar deste setlist</strong> (ela continua em Minhas músicas) e <strong>Apagar música</strong>, que diz em quais setlists ela está e pede um segundo toque.</p>",
+        "en": "<p><strong>Song details</strong> (artist, BPM, tags, key on stage and notes), <strong>Choose the sounds</strong>, <strong>Duplicate</strong>, <strong>Save to a file</strong>, <strong>Remove from this setlist</strong> (it stays in My songs) and <strong>Delete song</strong>, which says which setlists it is in and asks for a second tap.</p>",
+        "es": "<p><strong>Detalles de la canción</strong> (artista, BPM, etiquetas, tono en el escenario y notas), <strong>Elegir los sonidos</strong>, <strong>Duplicar</strong>, <strong>Guardar en un archivo</strong>, <strong>Quitar de este setlist</strong> (sigue en Mis canciones) y <strong>Borrar canción</strong>, que dice en qué setlists está y pide un segundo toque.</p>"
+       }
+      },
+      {
+       "name": {
+        "pt": "Tudo grava sozinho",
+        "en": "Everything saves by itself",
+        "es": "Todo se guarda solo"
+       },
+       "type": {
+        "pt": "regra",
+        "en": "rule",
+        "es": "regla"
+       },
+       "desc": {
+        "pt": "<p>Não existe botão de salvar. O <strong>Desfazer</strong>, na barra de baixo, volta as últimas mudanças da música.</p>",
+        "en": "<p>There is no save button. <strong>Undo</strong>, in the bottom bar, takes back the latest changes to the song.</p>",
+        "es": "<p>No existe un botón de guardar. <strong>Deshacer</strong>, en la barra de abajo, revierte los últimos cambios de la canción.</p>"
+       }
+      }
+     ],
+     "group": {
+      "pt": "Montar o show",
+      "en": "Building the show",
+      "es": "Armar el show"
+     },
+     "see": [
+      "palco-setlist-assistente",
+      "palco-setlist-parte",
+      "palco-setlist-pe"
+     ],
+     "nav": {
+      "pt": "A página da música",
+      "en": "The song page",
+      "es": "La página de la canción"
+     },
+     "words": "dividir juntar refrão tom transpor pisar"
     },
     {
      "id": "palco-setlist-parte",
@@ -7751,9 +9051,9 @@ const MN_CONTENT = {
       }
      ],
      "group": {
-      "pt": "Setlist",
-      "en": "Setlist",
-      "es": "Setlist"
+      "pt": "Montar o show",
+      "en": "Building the show",
+      "es": "Armar el show"
      },
      "nav": {
       "pt": "Mais opções da parte",
@@ -7767,583 +9067,6 @@ const MN_CONTENT = {
      "words": "folha estudio cifra letra acordes parte bloco transpor vs playback"
     },
     {
-     "id": "palco-setlist-ficha",
-     "title": {
-      "pt": "A página da música: partes, acordes e sons",
-      "en": "The song page: parts, chords and sounds",
-      "es": "La página de la canción: partes, acordes y sonidos"
-     },
-     "purpose": {
-      "pt": "A música inteira numa página só, como num caderno. Você escreve direto nela e usa os botões de baixo para pôr uma parte, um acorde ou um som.",
-      "en": "The whole song on a single page, like a notebook. You write right on it and use the buttons at the bottom to add a part, a chord or a sound.",
-      "es": "La canción entera en una sola página, como en un cuaderno. Escribes directo en ella y usas los botones de abajo para poner una parte, un acorde o un sonido."
-     },
-     "howto": [
-      {
-       "pt": "Na lista do show, toque na música. No palco, <strong>EDITAR</strong> abre a página já na parte que está na tela.",
-       "en": "In the show list, tap the song. On the stage, <strong>EDIT</strong> opens the page right at the part shown on screen.",
-       "es": "En la lista del show, toca la canción. En el escenario, <strong>EDITAR</strong> abre la página ya en la parte que está en la pantalla."
-      },
-      {
-       "pt": "Toque na letra e escreva, como em qualquer texto.",
-       "en": "Tap the lyrics and type, as in any text.",
-       "es": "Toca la letra y escribe, como en cualquier texto."
-      },
-      {
-       "pt": "<strong>Acorde</strong>: toque na sílaba e depois no acorde. Os do tom da música vêm primeiro.",
-       "en": "<strong>Chord</strong>: tap the syllable and then the chord. The ones in the song’s key come first.",
-       "es": "<strong>Acorde</strong>: toca la sílaba y luego el acorde. Los del tono de la canción vienen primero."
-      },
-      {
-       "pt": "<strong>Parte</strong>: toque na linha onde a parte começa e escolha o tipo.",
-       "en": "<strong>Part</strong>: tap the line where the part starts and choose the type.",
-       "es": "<strong>Parte</strong>: toca la línea donde empieza la parte y elige el tipo."
-      },
-      {
-       "pt": "<strong>Som</strong>: escolha o preset da parte. Com a controladora ligada, é só <strong>pisar</strong> no preset.",
-       "en": "<strong>Sound</strong>: choose the part’s preset. With the controller connected, just <strong>step</strong> on the preset.",
-       "es": "<strong>Sonido</strong>: elige el preset de la parte. Con la controladora conectada, basta con <strong>pisar</strong> el preset."
-      }
-     ],
-     "shot": "stage-sl-editor",
-     "hot": [
-      {
-       "n": 1,
-       "sel": ".bf-sl-e-name",
-       "label": {
-        "pt": "nome da música",
-        "en": "song name",
-        "es": "nombre de la canción"
-       }
-      },
-      {
-       "n": 2,
-       "sel": ".bf-sl-e-facts .bf-sl-e-fact",
-       "label": {
-        "pt": "tom",
-        "en": "key",
-        "es": "tono"
-       }
-      },
-      {
-       "n": 3,
-       "sel": ".bf-sl-e-part:nth-child(2) .bf-sl-e-pn",
-       "label": {
-        "pt": "a parte (toque para mudar)",
-        "en": "the part (tap to change)",
-        "es": "la parte (toca para cambiar)"
-       }
-      },
-      {
-       "n": 4,
-       "sel": ".bf-sl-e-part:nth-child(2) .bf-sl-e-snd",
-       "label": {
-        "pt": "o som da parte",
-        "en": "the part’s sound",
-        "es": "el sonido de la parte"
-       }
-      },
-      {
-       "n": 5,
-       "sel": ".bf-sl-e-band .bf-sl-e-bandc",
-       "label": {
-        "pt": "os acordes do tom",
-        "en": "the chords of the key",
-        "es": "los acordes del tono"
-       }
-      },
-      {
-       "n": 6,
-       "sel": ".bf-sl-e-tools",
-       "label": {
-        "pt": "Parte, Acorde, Som e Desfazer",
-        "en": "Part, Chord, Sound and Undo",
-        "es": "Parte, Acorde, Sonido y Deshacer"
-       }
-      },
-      {
-       "n": 7,
-       "sel": ".bf-sl-pane.is-song .bf-sl-e-topr .bf-sl-e-ib",
-       "label": {
-        "pt": "opções da música",
-        "en": "song options",
-        "es": "opciones de la canción"
-       }
-      }
-     ],
-     "fields": [
-      {
-       "name": {
-        "pt": "O tom",
-        "en": "The key",
-        "es": "El tono"
-       },
-       "type": {
-        "pt": "no alto da página",
-        "en": "at the top of the page",
-        "es": "en lo alto de la página"
-       },
-       "desc": {
-        "pt": "<p>Toque em <strong>Tom</strong>: aparecem <strong>−</strong> e <strong>+</strong>, que sobem ou descem meio tom <strong>todos os acordes</strong> da música. Tocar de novo no nome do tom abre a lista, para corrigir só o nome quando o app achou o tom errado.</p><p>Para mudar só o que aparece no palco numa noite, sem mexer na música guardada, use o <strong>Tom no palco</strong> (nos detalhes da música, ou a cápsula <strong>TOM</strong> na tela do setlist).</p>",
-        "en": "<p>Tap <strong>Key</strong>: <strong>−</strong> and <strong>+</strong> appear, moving <strong>every chord</strong> of the song down or up half a step. Tapping the key name again opens the list, to correct only the name when the app found the wrong key.</p><p>To change only what shows on stage for one night, without touching the saved song, use <strong>Key on stage</strong> (in the song details, or the <strong>KEY</strong> capsule on the setlist screen).</p>",
-        "es": "<p>Toca <strong>Tono</strong>: aparecen <strong>−</strong> y <strong>+</strong>, que bajan o suben medio tono <strong>todos los acordes</strong> de la canción. Tocar otra vez el nombre del tono abre la lista, para corregir solo el nombre cuando la app encontró el tono equivocado.</p><p>Para cambiar solo lo que aparece en el escenario una noche, sin tocar la canción guardada, usa el <strong>Tono en el escenario</strong> (en los detalles de la canción, o la cápsula <strong>TONO</strong> en la pantalla del setlist).</p>"
-       }
-      },
-      {
-       "name": {
-        "pt": "O nome da parte",
-        "en": "The part name",
-        "es": "El nombre de la parte"
-       },
-       "type": {
-        "pt": "toque para mudar",
-        "en": "tap to change",
-        "es": "toca para cambiar"
-       },
-       "desc": {
-        "pt": "<p>Abre tudo o que se faz com uma parte: trocar o tipo (Intro, Verso, Pré-refrão, Refrão, Ponte, Solo, Interlúdio, Break, Final ou um nome seu), as <strong>Vezes seguidas</strong> (o ×2 que aparece no palco), <strong>Dividir em duas</strong>, <strong>Juntar com a de cima</strong>, <strong>Mover</strong>, <strong>Tocar de novo no fim</strong>, <strong>Apagar</strong> e <strong>Mais opções</strong>.</p><p>Numa parte que está tocando de novo aparece <strong>Deixar esta vez diferente</strong>: a partir daí, ela muda sozinha. São até 32 partes por música.</p>",
-        "en": "<p>Opens everything you can do with a part: change the type (Intro, Verse, Pre-chorus, Chorus, Bridge, Solo, Interlude, Break, Ending or a name of yours), the <strong>Times in a row</strong> (the ×2 shown on stage), <strong>Split in two</strong>, <strong>Join with the one above</strong>, <strong>Move</strong>, <strong>Play again at the end</strong>, <strong>Delete</strong> and <strong>More options</strong>.</p><p>On a part that is playing again you also get <strong>Make this time different</strong>: from then on it changes on its own. Up to 32 parts per song.</p>",
-        "es": "<p>Abre todo lo que se hace con una parte: cambiar el tipo (Intro, Verso, Pre-coro, Coro, Puente, Solo, Interludio, Break, Final o un nombre tuyo), las <strong>Veces seguidas</strong> (el ×2 que aparece en el escenario), <strong>Dividir en dos</strong>, <strong>Unir con la de arriba</strong>, <strong>Mover</strong>, <strong>Tocar otra vez al final</strong>, <strong>Borrar</strong> y <strong>Más opciones</strong>.</p><p>En una parte que suena otra vez aparece <strong>Hacer diferente esta vez</strong>: desde ahí, cambia sola. Hasta 32 partes por canción.</p>"
-       },
-       "shot": "stage-sl-menu"
-      },
-      {
-       "name": {
-        "pt": "Pise no som",
-        "en": "Step on the sound",
-        "es": "Pise el sonido"
-       },
-       "type": {
-        "pt": "escolher os sons",
-        "en": "choosing the sounds",
-        "es": "elegir los sonidos"
-       },
-       "desc": {
-        "pt": "<p>Uma parte por vez, com o nome em letra grande: pise na controladora no preset que toca ali, ou toque nele na tela, e o app passa para a próxima. Um refrão que volta é perguntado uma vez só. <strong>Manter o som de antes</strong> deixa a parte sem troca de preset.</p><p>Enquanto essa escolha está aberta os footswitches chamam os presets normalmente. Sem controladora ligada (e no editor do site), escolha só na tela.</p>",
-        "en": "<p>One part at a time, with its name in big type: step on the preset that plays there, or tap it on screen, and the app moves to the next one. A chorus that comes back is asked only once. <strong>Keep the previous sound</strong> leaves the part without a preset change.</p><p>While this is open the footswitches call presets as usual. With no controller connected (and in the website editor), choose on screen only.</p>",
-        "es": "<p>Una parte a la vez, con el nombre en letra grande: pisa en la controladora el preset que suena ahí, o tócalo en la pantalla, y la app pasa a la siguiente. Un coro que vuelve se pregunta una sola vez. <strong>Mantener el sonido anterior</strong> deja la parte sin cambio de preset.</p><p>Mientras esta elección está abierta los footswitches llaman los presets normalmente. Sin controladora conectada (y en el editor del sitio), elige solo en la pantalla.</p>"
-       },
-       "shot": "stage-sl-sons"
-      },
-      {
-       "name": {
-        "pt": "Mais acordes",
-        "en": "More chords",
-        "es": "Más acordes"
-       },
-       "type": {
-        "pt": "botão Outro",
-        "en": "Other button",
-        "es": "botón Otro"
-       },
-       "desc": {
-        "pt": "<p><strong>Outro</strong> monta qualquer acorde: nota, tipo e baixo, ou digite direto (<code>F#m7(b5)</code>, <code>D/F#</code>). <strong>Tirar</strong> remove o acorde da sílaba escolhida.</p>",
-        "en": "<p><strong>Other</strong> builds any chord: root, type and bass, or type it in (<code>F#m7(b5)</code>, <code>D/F#</code>). <strong>Clear</strong> removes the chord from the chosen syllable.</p>",
-        "es": "<p><strong>Otro</strong> arma cualquier acorde: nota, tipo y bajo, o escríbelo directo (<code>F#m7(b5)</code>, <code>D/F#</code>). <strong>Quitar</strong> elimina el acorde de la sílaba elegida.</p>"
-       }
-      },
-      {
-       "name": {
-        "pt": "O menu ⋯ da música",
-        "en": "The song’s ⋯ menu",
-        "es": "El menú ⋯ de la canción"
-       },
-       "type": {
-        "pt": "opções",
-        "en": "options",
-        "es": "opciones"
-       },
-       "desc": {
-        "pt": "<p><strong>Detalhes da música</strong> (artista, BPM, etiquetas, tom no palco e anotações), <strong>Escolher os sons</strong>, <strong>Duplicar</strong>, <strong>Salvar em arquivo</strong>, <strong>Tirar deste setlist</strong> (ela continua em Minhas músicas) e <strong>Apagar música</strong>, que diz em quais setlists ela está e pede um segundo toque.</p>",
-        "en": "<p><strong>Song details</strong> (artist, BPM, tags, key on stage and notes), <strong>Choose the sounds</strong>, <strong>Duplicate</strong>, <strong>Save to a file</strong>, <strong>Remove from this setlist</strong> (it stays in My songs) and <strong>Delete song</strong>, which says which setlists it is in and asks for a second tap.</p>",
-        "es": "<p><strong>Detalles de la canción</strong> (artista, BPM, etiquetas, tono en el escenario y notas), <strong>Elegir los sonidos</strong>, <strong>Duplicar</strong>, <strong>Guardar en un archivo</strong>, <strong>Quitar de este setlist</strong> (sigue en Mis canciones) y <strong>Borrar canción</strong>, que dice en qué setlists está y pide un segundo toque.</p>"
-       }
-      },
-      {
-       "name": {
-        "pt": "Tudo grava sozinho",
-        "en": "Everything saves by itself",
-        "es": "Todo se guarda solo"
-       },
-       "type": {
-        "pt": "regra",
-        "en": "rule",
-        "es": "regla"
-       },
-       "desc": {
-        "pt": "<p>Não existe botão de salvar. O <strong>Desfazer</strong>, na barra de baixo, volta as últimas mudanças da música.</p>",
-        "en": "<p>There is no save button. <strong>Undo</strong>, in the bottom bar, takes back the latest changes to the song.</p>",
-        "es": "<p>No existe un botón de guardar. <strong>Deshacer</strong>, en la barra de abajo, revierte los últimos cambios de la canción.</p>"
-       }
-      }
-     ],
-     "group": {
-      "pt": "Setlist",
-      "en": "Setlist",
-      "es": "Setlist"
-     },
-     "see": [
-      "palco-setlist-assistente",
-      "palco-setlist-parte",
-      "palco-setlist-pe"
-     ],
-     "nav": {
-      "pt": "A página da música",
-      "en": "The song page",
-      "es": "La página de la canción"
-     },
-     "words": "dividir juntar refrão tom transpor pisar"
-    },
-    {
-     "id": "palco-setlist-editor",
-     "title": {
-      "pt": "A lista do show, setlists e minhas músicas",
-      "en": "The show list, setlists and my songs",
-      "es": "La lista del show, setlists y mis canciones"
-     },
-     "purpose": {
-      "pt": "O setlist é a lista do que acontece no show: as músicas e as notas, na ordem. É a primeira tela que abre, em pé e sem precisar da controladora.",
-      "en": "A setlist is the list of what happens in the show: the songs and the notes, in order. It is the first screen to open, upright and with no need for the controller.",
-      "es": "El setlist es la lista de lo que pasa en el show: las canciones y las notas, en orden. Es la primera pantalla que se abre, en vertical y sin necesitar la controladora."
-     },
-     "howto": [
-      {
-       "pt": "Na tela PRESET, toque em <strong>SETLIST</strong>. No palco, <strong>EDITAR SETLIST</strong> (na barra de cima) abre a mesma lista.",
-       "en": "On the PRESET screen, tap <strong>SETLIST</strong>. On the stage, <strong>EDIT SETLIST</strong> (in the top bar) opens the same list.",
-       "es": "En la pantalla PRESET, toca <strong>SETLIST</strong>. En el escenario, <strong>EDITAR SETLIST</strong> (en la barra de arriba) abre la misma lista."
-      },
-      {
-       "pt": "<strong>+ Música</strong> põe uma música nova; <strong>Nota</strong> põe um lembrete entre uma música e outra.",
-       "en": "<strong>+ Song</strong> adds a new song; <strong>Note</strong> adds a reminder between songs.",
-       "es": "<strong>+ Canción</strong> pone una canción nueva; <strong>Nota</strong> pone un recordatorio entre una canción y otra."
-      },
-      {
-       "pt": "Arraste pelos pontinhos à direita para mudar a ordem. Toque numa música para abrir a página dela.",
-       "en": "Drag by the dots on the right to change the order. Tap a song to open its page.",
-       "es": "Arrastra por los puntitos de la derecha para cambiar el orden. Toca una canción para abrir su página."
-      },
-      {
-       "pt": "Toque no <strong>nome do setlist</strong>, no alto, para trocar de setlist ou criar outro.",
-       "en": "Tap the <strong>setlist name</strong>, at the top, to switch setlists or create another.",
-       "es": "Toca el <strong>nombre del setlist</strong>, arriba, para cambiar de setlist o crear otro."
-      },
-      {
-       "pt": "Na hora do show, <strong>Palco</strong> abre a tela do setlist.",
-       "en": "At show time, <strong>Stage</strong> opens the setlist screen.",
-       "es": "A la hora del show, <strong>Escenario</strong> abre la pantalla del setlist."
-      }
-     ],
-     "shot": "stage-sl-lista",
-     "hot": [
-      {
-       "n": 1,
-       "sel": ".bf-sl-e-pick",
-       "label": {
-        "pt": "nome do setlist: trocar ou criar",
-        "en": "setlist name: switch or create",
-        "es": "nombre del setlist: cambiar o crear"
-       }
-      },
-      {
-       "n": 2,
-       "sel": ".bf-sl-pane.is-list .bf-sl-e-li:nth-child(1) .bf-sl-e-lib",
-       "label": {
-        "pt": "música, com as partes em cores",
-        "en": "song, with its parts in color",
-        "es": "canción, con las partes en colores"
-       }
-      },
-      {
-       "n": 3,
-       "sel": ".bf-sl-pane.is-list .bf-sl-e-li:nth-child(2) .bf-sl-e-lib",
-       "label": {
-        "pt": "nota",
-        "en": "note",
-        "es": "nota"
-       }
-      },
-      {
-       "n": 4,
-       "sel": ".bf-sl-pane.is-list .bf-sl-e-li:nth-child(1) .bf-sl-e-grip",
-       "label": {
-        "pt": "arrastar",
-        "en": "drag",
-        "es": "arrastrar"
-       }
-      },
-      {
-       "n": 5,
-       "sel": ".bf-sl-pane.is-list .bf-sl-e-foot",
-       "label": {
-        "pt": "nova música ou nota",
-        "en": "new song or note",
-        "es": "nueva canción o nota"
-       }
-      },
-      {
-       "n": 6,
-       "sel": ".bf-sl-pane.is-list .bf-sl-e-topr .bf-sl-e-ib",
-       "label": {
-        "pt": "opções do setlist",
-        "en": "setlist options",
-        "es": "opciones del setlist"
-       }
-      },
-      {
-       "n": 7,
-       "sel": ".bf-sl-pane.is-list .bf-sl-e-b.is-stage",
-       "label": {
-        "pt": "abrir o palco",
-        "en": "open the stage",
-        "es": "abrir el escenario"
-       }
-      }
-     ],
-     "fields": [
-      {
-       "name": {
-        "pt": "A nota",
-        "en": "The note",
-        "es": "La nota"
-       },
-       "type": {
-        "pt": "lembrete no show",
-        "en": "reminder in the show",
-        "es": "recordatorio en el show"
-       },
-       "desc": {
-        "pt": "<p>“Afinar em Ré”, “falar com o público”, “trocar de guitarra”: a nota ocupa um lugar na lista, como uma música. No palco ela aparece em letra grande, e a <strong>PRÓXIMA MÚSICA</strong> do pé para nela.</p>",
-        "en": "<p>“Tune to D”, “talk to the crowd”, “change guitars”: the note takes a place in the list, like a song. On stage it shows in large type, and your foot’s <strong>NEXT SONG</strong> stops on it.</p>",
-        "es": "<p>“Afinar en Re”, “hablar con el público”, “cambiar de guitarra”: la nota ocupa un lugar en la lista, como una canción. En el escenario aparece en letra grande, y la <strong>PRÓXIMA CANCIÓN</strong> del pie se detiene en ella.</p>"
-       }
-      },
-      {
-       "name": {
-        "pt": "Celular ou tela grande",
-        "en": "Phone or big screen",
-        "es": "Celular o pantalla grande"
-       },
-       "type": {
-        "pt": "arranjo",
-        "en": "layout",
-        "es": "disposición"
-       },
-       "desc": {
-        "pt": "<p>No celular, a lista e a música são telas separadas; a seta ‹ volta. No tablet deitado e no computador, a lista fica à esquerda e a música aberta à direita.</p>",
-        "en": "<p>On a phone, the list and the song are separate screens; the ‹ arrow goes back. On a tablet in landscape and on a computer, the list stays on the left and the open song on the right.</p>",
-        "es": "<p>En el celular, la lista y la canción son pantallas separadas; la flecha ‹ vuelve. En la tableta en horizontal y en la computadora, la lista queda a la izquierda y la canción abierta a la derecha.</p>"
-       }
-      },
-      {
-       "name": {
-        "pt": "O menu ⋯ do setlist",
-        "en": "The setlist’s ⋯ menu",
-        "es": "El menú ⋯ del setlist"
-       },
-       "type": {
-        "pt": "opções",
-        "en": "options",
-        "es": "opciones"
-       },
-       "desc": {
-        "pt": "<p><strong>Mudar o nome</strong>, <strong>Tirar músicas</strong> (elas continuam guardadas), <strong>Duplicar</strong>, <strong>Mandar a lista em texto</strong> (com o tom de cada música, para a banda) e <strong>Salvar em arquivo</strong>. Embaixo, <strong>Minhas músicas</strong>, <strong>Backup</strong>, <strong>Ajuda</strong> (as dicas do palco e os comandos do pé) e <strong>Apagar setlist</strong>, que apaga só a lista: as músicas ficam.</p>",
-        "en": "<p><strong>Rename</strong>, <strong>Remove songs</strong> (they stay saved), <strong>Duplicate</strong>, <strong>Share the list as text</strong> (with each song’s key, for the band) and <strong>Save to a file</strong>. Below, <strong>My songs</strong>, <strong>Backup</strong>, <strong>Help</strong> (the stage tips and the foot commands) and <strong>Delete setlist</strong>, which deletes only the list: the songs stay.</p>",
-        "es": "<p><strong>Cambiar el nombre</strong>, <strong>Quitar canciones</strong> (siguen guardadas), <strong>Duplicar</strong>, <strong>Enviar la lista en texto</strong> (con el tono de cada canción, para la banda) y <strong>Guardar en un archivo</strong>. Abajo, <strong>Mis canciones</strong>, <strong>Backup</strong>, <strong>Ayuda</strong> (los consejos del escenario y los comandos del pie) y <strong>Borrar setlist</strong>, que borra solo la lista: las canciones quedan.</p>"
-       }
-      },
-      {
-       "name": {
-        "pt": "Minhas músicas",
-        "en": "My songs",
-        "es": "Mis canciones"
-       },
-       "type": {
-        "pt": "no menu ⋯",
-        "en": "in the ⋯ menu",
-        "es": "en el menú ⋯"
-       },
-       "desc": {
-        "pt": "<p>Todas as músicas guardadas neste aparelho, em ordem alfabética, com busca por nome, artista, tom ou etiqueta e o filtro <strong>Fora dos setlists</strong>. Cada música é guardada uma vez só: a mesma pode estar em vários setlists, e o que muda nela muda em todos. O ⋯ de cada uma abre só ela no palco, duplica ou apaga.</p>",
-        "en": "<p>All the songs saved on this device, in alphabetical order, with a search by name, artist, key or tag and the <strong>Not in any setlist</strong> filter. Each song is stored only once: the same one can be in several setlists, and a change to it shows in all of them. The ⋯ of each one opens only that song on stage, duplicates it or deletes it.</p>",
-        "es": "<p>Todas las canciones guardadas en este dispositivo, en orden alfabético, con búsqueda por nombre, artista, tono o etiqueta y el filtro <strong>Fuera de los setlists</strong>. Cada canción se guarda una sola vez: la misma puede estar en varios setlists, y lo que cambia en ella cambia en todos. El ⋯ de cada una abre solo esa en el escenario, la duplica o la borra.</p>"
-       }
-      },
-      {
-       "name": {
-        "pt": "Abrir um arquivo",
-        "en": "Opening a file",
-        "es": "Abrir un archivo"
-       },
-       "type": {
-        "pt": "setlist ou música",
-        "en": "setlist or song",
-        "es": "setlist o canción"
-       },
-       "desc": {
-        "pt": "<p>Em <strong>Seus setlists</strong> (toque no nome do setlist) ou em <strong>Minhas músicas</strong>, <strong>Abrir arquivo</strong> recebe o que outra pessoa mandou ou o que você fez no computador. O app mostra um resumo antes de juntar.</p>",
-        "en": "<p>In <strong>Your setlists</strong> (tap the setlist name) or in <strong>My songs</strong>, <strong>Open a file</strong> takes what someone sent you or what you made on the computer. The app shows a summary before merging.</p>",
-        "es": "<p>En <strong>Sus setlists</strong> (toca el nombre del setlist) o en <strong>Mis canciones</strong>, <strong>Abrir un archivo</strong> recibe lo que otra persona te mandó o lo que hiciste en la computadora. La app muestra un resumen antes de juntar.</p>"
-       }
-      },
-      {
-       "name": {
-        "pt": "Montar não mexe no pé",
-        "en": "Building doesn’t change your feet",
-        "es": "Armar no cambia el pie"
-       },
-       "type": {
-        "pt": "regra",
-        "en": "rule",
-        "es": "regla"
-       },
-       "desc": {
-        "pt": "<p>Com a lista aberta, os footswitches da controladora continuam como sempre. Os comandos de setlist só passam a valer quando você entra no palco.</p>",
-        "en": "<p>With the list open, the controller’s footswitches work as always. The setlist commands only take effect once you enter the stage.</p>",
-        "es": "<p>Con la lista abierta, los footswitches de la controladora siguen como siempre. Los comandos de setlist solo empiezan a valer cuando entras al escenario.</p>"
-       }
-      }
-     ],
-     "group": {
-      "pt": "Setlist",
-      "en": "Setlist",
-      "es": "Setlist"
-     },
-     "nav": {
-      "pt": "A lista do show",
-      "en": "The show list",
-      "es": "La lista del show"
-     },
-     "see": [
-      "palco-setlist-assistente",
-      "palco-setlist-ficha",
-      "palco-setlist"
-     ],
-     "words": "nota lembrete ordem minhas músicas"
-    },
-    {
-     "id": "palco-setlist-pe",
-     "title": {
-      "pt": "Controlar o setlist com o pé",
-      "en": "Controlling the setlist with your foot",
-      "es": "Controlar el setlist con el pie"
-     },
-     "purpose": {
-      "pt": "Os footswitches nunca mudam sozinhos: você escolhe em qual gesto de qual footswitch põe cada comando de setlist — ou não põe nenhum.",
-      "en": "The footswitches never change on their own: you choose which gesture of which footswitch gets each setlist command — or none at all.",
-      "es": "Los footswitches nunca cambian solos: tú eliges en qué gesto de qué footswitch pones cada comando de setlist — o ninguno."
-     },
-     "howto": [
-      {
-       "pt": "Nos footswitches do BANK: <strong>CONFIGURAÇÕES › BANCOS › CHAMADA</strong>, ações <strong>SETLIST: …</strong> no CLICK ou no LONG CLICK.",
-       "en": "On the BANK footswitches: <strong>SETTINGS › BANKS › PRESET CALL</strong>, the <strong>SETLIST: …</strong> actions on CLICK or LONG CLICK.",
-       "es": "En los footswitches del BANK: <strong>CONFIGURACIÓN › BANCOS › LLAMADA</strong>, acciones <strong>SETLIST: …</strong> en el CLICK o en LONG CLICK."
-      },
-      {
-       "pt": "Num footswitch do LIVE, do FS GLOBAL ou num externo: nas listas de CC, depois dos comandos de navegação, vem o grupo <strong>── SETLIST ──</strong>.",
-       "en": "On a LIVE, GLOBAL FS or external footswitch: in the CC lists, after the navigation commands, comes the <strong>── SETLIST ──</strong> group.",
-       "es": "En un footswitch del LIVE, del FS GLOBAL o externo: en las listas de CC, después de los comandos de navegación, viene el grupo <strong>── SETLIST ──</strong>."
-      },
-      {
-       "pt": "No mesmo grupo, <strong>STAGE / SETLIST SCREEN</strong> troca a tela da Tela Estendida entre o PALCO e o SETLIST a cada toque — pra ir das letras e cifras aos knobs sem tirar a mão do instrumento.",
-       "en": "In the same group, <strong>STAGE / SETLIST SCREEN</strong> switches the Extended Screen between the STAGE and the SETLIST with each tap — to go from lyrics and chords to the knobs without taking your hands off the instrument.",
-       "es": "En el mismo grupo, <strong>STAGE / SETLIST SCREEN</strong> cambia la pantalla de la Pantalla Extendida entre el ESCENARIO y el SETLIST con cada toque — para ir de las letras y acordes a los knobs sin soltar el instrumento."
-      }
-     ],
-     "shot": "stage-sl-pe",
-     "hot": [
-      {
-       "n": 1,
-       "sel": "[data-mn-mark=\"sl-call\"]",
-       "label": {
-        "pt": "chamar parte",
-        "en": "call part",
-        "es": "llamar parte"
-       }
-      },
-      {
-       "n": 2,
-       "sel": "[data-mn-mark=\"sl-next\"]",
-       "label": {
-        "pt": "próxima / anterior parte",
-        "en": "next / previous part",
-        "es": "próxima / anterior parte"
-       }
-      },
-      {
-       "n": 3,
-       "sel": "[data-mn-mark=\"sl-song\"]",
-       "label": {
-        "pt": "próxima / anterior música",
-        "en": "next / previous song",
-        "es": "próxima / anterior canción"
-       }
-      }
-     ],
-     "fields": [
-      {
-       "name": {
-        "pt": "CHAMAR PARTE",
-        "en": "CALL PART",
-        "es": "LLAMAR PARTE"
-       },
-       "type": {
-        "pt": "ação",
-        "en": "action",
-        "es": "acción"
-       },
-       "desc": {
-        "pt": "<p>Na CHAMADA DE PRESETS: o footswitch 3 chama a parte 3, e assim por diante. Sem setlist aberto ele age como CHAMAR PRESET — o pé nunca fica sem trocar de preset. Com o setlist aberto, o anel aceso é o do footswitch da parte atual.</p>",
-        "en": "<p>In PRESET CALL: footswitch 3 calls part 3, and so on. Without a setlist open it acts as CALL PRESET — your foot never loses the ability to change presets. With the setlist open, the lit ring is the one on the current part’s footswitch.</p>",
-        "es": "<p>En la LLAMADA DE PRESETS: el footswitch 3 llama la parte 3, y así sucesivamente. Sin setlist abierto actúa como LLAMAR PRESET — el pie nunca se queda sin cambiar de preset. Con el setlist abierto, el anillo encendido es el del footswitch de la parte actual.</p>"
-       }
-      },
-      {
-       "name": {
-        "pt": "PRÓXIMA / ANTERIOR",
-        "en": "NEXT / PREVIOUS",
-        "es": "PRÓXIMA / ANTERIOR"
-       },
-       "type": {
-        "pt": "partes e músicas",
-        "en": "parts and songs",
-        "es": "partes y canciones"
-       },
-       "desc": {
-        "pt": "<p>PRÓXIMA PARTE e PARTE ANTERIOR andam dentro da música e param nas pontas. PRÓXIMA MÚSICA e MÚSICA ANTERIOR trocam de música e chamam a 1ª parte dela, na hora, sem esperar o app. Comando disparado no LIVE fica no LIVE.</p><p>Uma <strong>nota</strong> do setlist conta como uma música: o pé para nela, e o próximo toque segue adiante.</p>",
-        "en": "<p>NEXT PART and PREVIOUS PART move within the song and stop at the ends. NEXT SONG and PREVIOUS SONG change the song and call its 1st part, right away, without waiting for the app. A command fired in LIVE stays in LIVE.</p><p>A setlist <strong>note</strong> counts as a song: your foot stops on it, and the next tap moves on.</p>",
-        "es": "<p>PRÓXIMA PARTE y PARTE ANTERIOR avanzan dentro de la canción y se detienen en los extremos. PRÓXIMA CANCIÓN y CANCIÓN ANTERIOR cambian de canción y llaman su 1ª parte, al instante, sin esperar la app. Un comando disparado en el LIVE se queda en el LIVE.</p><p>Una <strong>nota</strong> del setlist cuenta como una canción: el pie se detiene en ella, y el siguiente toque sigue adelante.</p>"
-       }
-      },
-      {
-       "name": {
-        "pt": "PARTE 1 a PARTE 8",
-        "en": "PART 1 to PART 8",
-        "es": "PARTE 1 a PARTE 8"
-       },
-       "type": {
-        "pt": "comandos",
-        "en": "commands",
-        "es": "comandos"
-       },
-       "desc": {
-        "pt": "<p>Chamam a parte com aquele número; numa música com menos partes, não fazem nada. Chamar a parte que já está tocando não reenvia o preset (só os disparos extras dela).</p>",
-        "en": "<p>Call the part with that number; in a song with fewer parts, they do nothing. Calling the part that is already playing doesn’t resend the preset (only its extra messages).</p>",
-        "es": "<p>Llaman la parte con ese número; en una canción con menos partes, no hacen nada. Llamar la parte que ya está sonando no reenvía el preset (solo sus disparos extra).</p>"
-       }
-      }
-     ],
-     "group": {
-      "pt": "Setlist",
-      "en": "Setlist",
-      "es": "Setlist"
-     },
-     "nav": {
-      "pt": "Controlar com o pé",
-      "en": "Foot control",
-      "es": "Controlar con el pie"
-     }
-    },
-    {
      "id": "palco-setlist-tela",
      "title": {
       "pt": "Ajustar a tela do setlist",
@@ -8351,9 +9074,9 @@ const MN_CONTENT = {
       "es": "Ajustar la pantalla del setlist"
      },
      "purpose": {
-      "pt": "Nas configurações do palco, a categoria SETLIST muda o arranjo e o tamanho das peças da tela do setlist, com a prévia ao lado.",
-      "en": "In the stage settings, the SETLIST category changes the arrangement and the size of the setlist screen pieces, with the preview beside it.",
-      "es": "En la configuración del escenario, la categoría SETLIST cambia la disposición y el tamaño de las piezas de la pantalla del setlist, con la vista previa al lado."
+      "pt": "Nas configurações, a aba SETLIST muda o arranjo e o tamanho das peças da tela, com a prévia ao lado.",
+      "en": "In the settings, the SETLIST tab changes the arrangement and the size of the screen pieces, with the preview beside it.",
+      "es": "En los ajustes, la pestaña SETLIST cambia la disposición y el tamaño de las piezas de la pantalla, con la vista previa al lado."
      },
      "howto": [
       {
@@ -8453,9 +9176,9 @@ const MN_CONTENT = {
         "es": "tamaño de la letra y de los acordes"
        },
        "desc": {
-        "pt": "<p>Na categoria SETLIST das configurações do palco. <strong>Tamanho da letra</strong> e <strong>Tamanho da cifra</strong> vão de PP a GG e valem para as folhas com as cifras LIVRES. A letra já cresce até encher a tela; uma linha muito comprida para de crescer quando chega na largura.</p>",
-        "en": "<p>In the SETLIST category of the stage settings. <strong>Lyrics size</strong> and <strong>Chord size</strong> go from XS to XL and apply to sheets with FREE chords. The type already grows to fill the screen; a very long line stops growing when it reaches the width.</p>",
-        "es": "<p>En la categoría SETLIST de los ajustes del escenario. <strong>Tamaño de la letra</strong> y <strong>Tamaño de la cifra</strong> van de PP a GG y valen para las hojas con los acordes LIBRES. La letra ya crece hasta llenar la pantalla; una línea muy larga deja de crecer cuando llega al ancho.</p>"
+        "pt": "<p>Na categoria SETLIST das configurações do palco. <strong>Tamanho da letra</strong> e <strong>Tamanho da cifra</strong> vão de PP a GG e valem para as folhas com as cifras LIVRES. O app escolhe sozinho a maior letra que cabe: divide a parte em até três colunas e quebra a linha comprida em duas, sem cortar nada.</p>",
+        "en": "<p>In the SETLIST category of the stage settings. <strong>Lyrics size</strong> and <strong>Chord size</strong> go from XS to XL and apply to sheets with FREE chords. The app picks the largest type that fits by itself: it splits the part into up to three columns and breaks a long line in two, without cutting anything.</p>",
+        "es": "<p>En la categoría SETLIST de los ajustes del escenario. <strong>Tamaño de la letra</strong> y <strong>Tamaño de la cifra</strong> van de PP a GG y valen para las hojas con los acordes LIBRES. La aplicación elige sola la letra más grande que cabe: divide la parte en hasta tres columnas y parte la línea larga en dos, sin cortar nada.</p>"
        }
       },
       {
@@ -8470,9 +9193,9 @@ const MN_CONTENT = {
         "es": "5 opciones"
        },
        "desc": {
-        "pt": "<p><strong>COMPLETO</strong> (música, faixa de partes, anotações e rodapé), <strong>PARTES AO LADO</strong> (as partes numa coluna, as anotações à direita — precisa de tela larga), <strong>ANOTAÇÕES GRANDES</strong> (a música numa linha só e as anotações com a maior parte da tela) , <strong>SÓ AS PARTES</strong> (os cartões das partes ocupam a tela, sem anotações) e <strong>LETRA E CIFRA</strong> (a música numa linha, a folha com a maior parte da tela e as partes numa barra baixa embaixo — feito para a FOLHA).</p>",
-        "en": "<p><strong>FULL</strong> (song, parts strip, notes and footer), <strong>PARTS ON THE SIDE</strong> (the parts in a column, the notes on the right — needs a wide screen), <strong>BIG NOTES</strong> (the song on a single line and the notes taking most of the screen) <strong>PARTS ONLY</strong> (the part cards fill the screen, no notes) and <strong>LYRICS + CHORDS</strong> (the song on one line, the sheet taking most of the screen and the parts in a low bar below — made for the SHEET).</p>",
-        "es": "<p><strong>COMPLETO</strong> (canción, franja de partes, notas y pie), <strong>PARTES AL LADO</strong> (las partes en una columna, las notas a la derecha — necesita pantalla ancha), <strong>NOTAS GRANDES</strong> (la canción en una sola línea y las notas ocupando la mayor parte de la pantalla) , <strong>SOLO LAS PARTES</strong> (las tarjetas de las partes ocupan la pantalla, sin notas) y <strong>LETRA Y CIFRA</strong> (la canción en una línea, la hoja ocupando la mayor parte de la pantalla y las partes en una barra baja abajo — hecho para la HOJA).</p>"
+        "pt": "<p><strong>COMPLETO</strong> (música, faixa de partes, anotações e rodapé), <strong>PARTES AO LADO</strong> (as partes numa coluna, as anotações à direita — precisa de tela larga), <strong>ANOTAÇÕES GRANDES</strong> (a música numa linha só e as anotações com a maior parte da tela) , <strong>SÓ AS PARTES</strong> (os cartões das partes ocupam a tela, sem anotações) e <strong>LETRA E CIFRA</strong> (a música numa linha, a folha com a maior parte da tela e as partes numa barra baixa embaixo — feito para a FOLHA). No celular deitado, uma música com letra já abre assim.</p>",
+        "en": "<p><strong>FULL</strong> (song, parts strip, notes and footer), <strong>PARTS ON THE SIDE</strong> (the parts in a column, the notes on the right — needs a wide screen), <strong>BIG NOTES</strong> (the song on a single line and the notes taking most of the screen) <strong>PARTS ONLY</strong> (the part cards fill the screen, no notes) and <strong>LYRICS + CHORDS</strong> (the song on one line, the sheet taking most of the screen and the parts in a low bar below — made for the SHEET). On a phone held sideways, a song with lyrics already opens this way.</p>",
+        "es": "<p><strong>COMPLETO</strong> (canción, franja de partes, notas y pie), <strong>PARTES AL LADO</strong> (las partes en una columna, las notas a la derecha — necesita pantalla ancha), <strong>NOTAS GRANDES</strong> (la canción en una sola línea y las notas ocupando la mayor parte de la pantalla) , <strong>SOLO LAS PARTES</strong> (las tarjetas de las partes ocupan la pantalla, sin notas) y <strong>LETRA Y CIFRA</strong> (la canción en una línea, la hoja ocupando la mayor parte de la pantalla y las partes en una barra baja abajo — hecho para la HOJA). En el celular en horizontal, una canción con letra ya se abre así.</p>"
        }
       },
       {
@@ -8511,9 +9234,492 @@ const MN_CONTENT = {
       }
      ],
      "group": {
-      "pt": "Setlist",
-      "en": "Setlist",
-      "es": "Setlist"
+      "pt": "Deixar do seu jeito",
+      "en": "Make it yours",
+      "es": "A tu manera"
+     },
+     "nav": {
+      "pt": "Aba SETLIST",
+      "en": "SETLIST tab",
+      "es": "Pestaña SETLIST"
+     }
+    },
+    {
+     "id": "setlist-visual",
+     "title": {
+      "pt": "A aparência do setlist — aba APARÊNCIA",
+      "en": "The look of the setlist — LOOK tab",
+      "es": "El aspecto del setlist — pestaña APARIENCIA"
+     },
+     "purpose": {
+      "pt": "Fundo, cores e letra da tela do setlist. São as mesmas escolhas do Modo Palco: mudou aqui, muda lá. A prévia desta aba mostra o PALCO BFMIDI; ao fechar as configurações, você volta ao setlist com o visual novo.",
+      "en": "Background, colors and font of the setlist screen. They are the same choices as in Stage Mode: change them here and they change there. The preview in this tab shows the BFMIDI STAGE; when you close the settings, you go back to the setlist with the new look.",
+      "es": "Fondo, colores y letra de la pantalla del setlist. Son las mismas opciones del Modo Escenario: si cambias aquí, cambia allí. La vista previa de esta pestaña muestra el ESCENARIO BFMIDI; al cerrar los ajustes, vuelves al setlist con el aspecto nuevo."
+     },
+     "shot": "stage-set-visual",
+     "fields": [
+      {
+       "name": {
+        "pt": "Metal, couro e luz",
+        "en": "Metal, leather and light",
+        "es": "Metal, cuero y luz"
+       },
+       "type": {
+        "pt": "interruptor",
+        "en": "switch",
+        "es": "interruptor"
+       },
+       "desc": {
+        "pt": "<p>O palco nasce com chapa escovada, couro, tela de amplificador e LEDs acesos. Desligado, ele fica liso. Em celular mais fraco, o próprio aplicativo tira o desfoque e o movimento e mantém o visual.</p>",
+        "en": "<p>The stage comes with brushed metal, leather, grille cloth and glowing LEDs. Turned off, it looks flat. On a weaker phone the app itself drops the blur and the motion and keeps the look.</p>",
+        "es": "<p>El escenario nace con chapa cepillada, cuero, tela de amplificador y LEDs encendidos. Desactivado, queda liso. En un celular más débil, la propia aplicación quita el desenfoque y el movimiento y mantiene el visual.</p>"
+       }
+      },
+      {
+       "name": {
+        "pt": "Visuais prontos",
+        "en": "Ready-made looks",
+        "es": "Visuales listos"
+       },
+       "type": {
+        "pt": "cartões",
+        "en": "cards",
+        "es": "tarjetas"
+       },
+       "desc": {
+        "pt": "<p><strong>PADRÃO</strong>, <strong>ALTO CONTRASTE</strong>, <strong>OLED PRETO</strong>, <strong>ÂMBAR</strong>, <strong>NEON</strong>, <strong>AÇO</strong>, <strong>COR DO PRESET</strong> e <strong>LIMPO</strong>. Um toque troca fundo, destaque, fonte, cantos e painéis de uma vez; layouts e imagens não mudam, e o DESFAZER volta.</p>",
+        "en": "<p><strong>DEFAULT</strong>, <strong>HIGH CONTRAST</strong>, <strong>OLED BLACK</strong>, <strong>AMBER</strong>, <strong>NEON</strong>, <strong>STEEL</strong>, <strong>PRESET COLOR</strong> and <strong>CLEAN</strong>. One tap changes background, accent, font, corners and panels at once; layouts and images do not change, and UNDO brings it back.</p>",
+        "es": "<p><strong>PREDETERMINADO</strong>, <strong>ALTO CONTRASTE</strong>, <strong>OLED NEGRO</strong>, <strong>ÁMBAR</strong>, <strong>NEÓN</strong>, <strong>ACERO</strong>, <strong>COLOR DEL PRESET</strong> y <strong>LIMPIO</strong>. Un toque cambia fondo, acento, fuente, esquinas y paneles de una vez; los layouts y las imágenes no cambian, y DESHACER lo revierte.</p>"
+       }
+      },
+      {
+       "name": {
+        "pt": "Fundo e escurecer a imagem",
+        "en": "Background and dimming the image",
+        "es": "Fondo y oscurecer la imagen"
+       },
+       "type": {
+        "pt": "cores",
+        "en": "colors",
+        "es": "colores"
+       },
+       "desc": {
+        "pt": "<p>Oito fundos prontos, <strong>LIVRE</strong> (duas cores à escolha) e <strong>IMAGEM</strong> (uma imagem na tela inteira, atrás da cifra). Com imagem, <strong>Escurecer a imagem</strong> ajuda a ler: NÃO, POUCO, MÉDIO ou MUITO.</p>",
+        "en": "<p>Eight ready-made backgrounds, <strong>FREE</strong> (two colors of your choice) and <strong>IMAGE</strong> (an image on the whole screen, behind the chords). With an image, <strong>Dim the image</strong> helps you read: NO, A LITTLE, MEDIUM or A LOT.</p>",
+        "es": "<p>Ocho fondos listos, <strong>LIBRE</strong> (dos colores a elección) e <strong>IMAGEN</strong> (una imagen en toda la pantalla, detrás de los acordes). Con imagen, <strong>Oscurecer la imagen</strong> ayuda a leer: NO, UN POCO, MEDIO o MUCHO.</p>"
+       }
+      },
+      {
+       "name": {
+        "pt": "Cor de destaque e cores do LED",
+        "en": "Accent color and LED colors",
+        "es": "Color de acento y colores del LED"
+       },
+       "type": {
+        "pt": "cores",
+        "en": "colors",
+        "es": "colores"
+       },
+       "desc": {
+        "pt": "<p>Nove cores e a livre (matiz, saturação e brilho). <strong>Cores seguem o LED do preset</strong>: <strong>NÃO</strong>, <strong>SÓ O DESTAQUE</strong> ou <strong>FUNDO E DESTAQUE</strong> — a tela muda de cor junto com o anel a cada troca de preset.</p>",
+        "en": "<p>Nine colors and a free one (hue, saturation and brightness). <strong>Colors follow the preset LED</strong>: <strong>NO</strong>, <strong>ACCENT ONLY</strong> or <strong>BACKGROUND AND ACCENT</strong> — the screen changes color with the ring at each preset change.</p>",
+        "es": "<p>Nueve colores y el libre (tono, saturación y brillo). <strong>Los colores siguen el LED del preset</strong>: <strong>NO</strong>, <strong>SOLO EL ACENTO</strong> o <strong>FONDO Y ACENTO</strong> — la pantalla cambia de color junto con el anillo en cada cambio de preset.</p>"
+       }
+      },
+      {
+       "name": {
+        "pt": "Letra e tamanho",
+        "en": "Font and size",
+        "es": "Letra y tamaño"
+       },
+       "type": {
+        "pt": "texto",
+        "en": "text",
+        "es": "texto"
+       },
+       "desc": {
+        "pt": "<p>Letras do próprio sistema (Padrão, Arredondada, Estreita, Mono, Serifada) e duas que vêm dentro dos aplicativos: <strong>BIG SHOULDERS</strong> (condensada) e <strong>LED (DSEG14)</strong>, que vale só para os nomes grandes. Nada é baixado: funciona sem internet. O tamanho da letra e da cifra da folha fica na aba <strong>SETLIST</strong>.</p>",
+        "en": "<p>System fonts (Default, Rounded, Narrow, Mono, Serif) and two that come inside the apps: <strong>BIG SHOULDERS</strong> (condensed) and <strong>LED (DSEG14)</strong>, which applies only to the big names. Nothing is downloaded: it works without internet. The size of the sheet's lyrics and chords is in the <strong>SETLIST</strong> tab.</p>",
+        "es": "<p>Fuentes del propio sistema (Predeterminada, Redondeada, Estrecha, Mono, Serif) y dos que vienen dentro de las apps: <strong>BIG SHOULDERS</strong> (condensada) y <strong>LED (DSEG14)</strong>, que vale solo para los nombres grandes. No se descarga nada: funciona sin internet. El tamaño de la letra y de los acordes de la hoja está en la pestaña <strong>SETLIST</strong>.</p>"
+       }
+      },
+      {
+       "name": {
+        "pt": "Alto contraste e mais opções",
+        "en": "High contrast and more options",
+        "es": "Alto contraste y más opciones"
+       },
+       "type": {
+        "pt": "estilo",
+        "en": "style",
+        "es": "estilo"
+       },
+       "desc": {
+        "pt": "<p><strong>Alto contraste</strong> deixa tudo em preto e branco fortes, para palco aberto e sol. Em <strong>MAIS OPÇÕES</strong>: painéis (SÓLIDOS, de VIDRO ou SEM PAINEL), cantos e o brilho dos itens ativos.</p>",
+        "en": "<p><strong>High contrast</strong> makes everything strong black and white, for open-air stages and sunlight. Under <strong>MORE OPTIONS</strong>: panels (SOLID, GLASS or NO PANEL), corners and the glow of active items.</p>",
+        "es": "<p><strong>Alto contraste</strong> deja todo en blanco y negro fuertes, para escenario abierto y sol. En <strong>MÁS OPCIONES</strong>: paneles (SÓLIDOS, de VIDRIO o SIN PANEL), esquinas y el brillo de los elementos activos.</p>"
+       }
+      }
+     ],
+     "group": {
+      "pt": "Deixar do seu jeito",
+      "en": "Make it yours",
+      "es": "A tu manera"
+     },
+     "nav": {
+      "pt": "Aba APARÊNCIA",
+      "en": "LOOK tab",
+      "es": "Pestaña APARIENCIA"
+     },
+     "howto": [
+      {
+       "pt": "Toque na <strong>engrenagem</strong>, no canto direito, e escolha <strong>APARÊNCIA</strong> no trilho da esquerda.",
+       "en": "Tap the <strong>gear</strong> in the right corner and choose <strong>LOOK</strong> on the left rail.",
+       "es": "Toca el <strong>engranaje</strong>, en la esquina derecha, y elige <strong>APARIENCIA</strong> en el carril de la izquierda."
+      },
+      {
+       "pt": "Cada opção é um cartão com o desenho da peça que ela muda. <strong>DESFAZER</strong> volta a última mudança e <strong>MAIS OPÇÕES</strong> guarda as menos usadas.",
+       "en": "Each option is a card with a drawing of the piece it changes. <strong>UNDO</strong> reverts the last change and <strong>MORE OPTIONS</strong> keeps the less used ones.",
+       "es": "Cada opción es una tarjeta con el dibujo de la pieza que cambia. <strong>DESHACER</strong> revierte el último cambio y <strong>MÁS OPCIONES</strong> guarda las menos usadas."
+      }
+     ]
+    },
+    {
+     "id": "setlist-imagens",
+     "title": {
+      "pt": "Uma imagem atrás do setlist",
+      "en": "An image behind the setlist",
+      "es": "Una imagen detrás del setlist"
+     },
+     "purpose": {
+      "pt": "A tela do setlist pode ter uma imagem no fundo: a do preset na controladora, uma da galeria do app ou uma foto sua. É a mesma imagem do Modo Palco.",
+      "en": "The setlist screen can have an image in the background: the preset image from the controller, one from the app gallery or a photo of yours. It is the same image as in Stage Mode.",
+      "es": "La pantalla del setlist puede tener una imagen de fondo: la del preset en la controladora, una de la galería de la app o una foto tuya. Es la misma imagen del Modo Escenario."
+     },
+     "howto": [
+      {
+       "pt": "Nas configurações, aba <strong>APARÊNCIA</strong>, escolha <strong>Fundo: IMAGEM</strong>. Sem isso, a imagem não aparece no setlist.",
+       "en": "In the settings, <strong>LOOK</strong> tab, choose <strong>Background: IMAGE</strong>. Without it, the image does not appear on the setlist.",
+       "es": "En los ajustes, pestaña <strong>APARIENCIA</strong>, elige <strong>Fondo: IMAGEN</strong>. Sin eso, la imagen no aparece en el setlist."
+      },
+      {
+       "pt": "Abra a aba <strong>IMAGENS</strong>.",
+       "en": "Open the <strong>IMAGES</strong> tab.",
+       "es": "Abre la pestaña <strong>IMÁGENES</strong>."
+      },
+      {
+       "pt": "Escolha se vale para <strong>TODOS OS PRESETS</strong> ou <strong>SÓ O A1</strong> (o preset atual).",
+       "en": "Choose whether it applies to <strong>ALL PRESETS</strong> or <strong>ONLY A1</strong> (the current preset).",
+       "es": "Elige si vale para <strong>TODOS LOS PRESETS</strong> o <strong>SOLO A1</strong> (el preset actual)."
+      },
+      {
+       "pt": "Toque em <strong>Do display</strong>, numa imagem da galeria ou em <strong>ENVIAR FOTO</strong>.",
+       "en": "Tap <strong>From display</strong>, an image from the gallery or <strong>UPLOAD PHOTO</strong>.",
+       "es": "Toca <strong>Del display</strong>, una imagen de la galería o <strong>SUBIR FOTO</strong>."
+      },
+      {
+       "pt": "Em <strong>RECORTE DA IMAGEM</strong>, arraste para escolher a parte que aparece e ajuste o <strong>ZOOM</strong>.",
+       "en": "In <strong>IMAGE CROP</strong>, drag to choose which part shows and adjust the <strong>ZOOM</strong>.",
+       "es": "En <strong>RECORTE DE LA IMAGEN</strong>, arrastra para elegir la parte que aparece y ajusta el <strong>ZOOM</strong>."
+      }
+     ],
+     "shot": "stage-sl-foto",
+     "fields": [
+      {
+       "name": {
+        "pt": "Fotos suas",
+        "en": "Your photos",
+        "es": "Tus fotos"
+       },
+       "type": {
+        "pt": "apps",
+        "en": "apps",
+        "es": "apps"
+       },
+       "desc": {
+        "pt": "<p>As fotos enviadas são reduzidas e guardadas só no aplicativo, neste aparelho — <strong>nunca vão para a controladora</strong> e não ocupam a memória de imagens dela. O X no canto apaga a foto.</p>",
+        "en": "<p>Uploaded photos are scaled down and stored only in the app, on this device — <strong>they never go to the controller</strong> and don't use up its image memory. The X in the corner deletes the photo.</p>",
+        "es": "<p>Las fotos subidas se reducen y se guardan solo en la app, en este aparato — <strong>nunca van a la controladora</strong> y no ocupan su memoria de imágenes. La X de la esquina borra la foto.</p>"
+       }
+      },
+      {
+       "name": {
+        "pt": "Galeria do app",
+        "en": "App gallery",
+        "es": "Galería de la app"
+       },
+       "type": {
+        "pt": "apps",
+        "en": "apps",
+        "es": "apps"
+       },
+       "desc": {
+        "pt": "<p>Fundos prontos (aço, luzes, fumaça, galáxia, holofotes, neon, pôr do sol, tablado) que vêm com o editor, nos aplicativos e no site.</p>",
+        "en": "<p>Ready-made backgrounds (steel, lights, smoke, galaxy, spotlights, neon, sunset, stage floor) that come with the editor, in the apps and on the website.</p>",
+        "es": "<p>Fondos listos (acero, luces, humo, galaxia, reflectores, neón, atardecer, tarima) que vienen con el editor, en las apps y en el sitio.</p>"
+       }
+      },
+      {
+       "name": {
+        "pt": "Recorte",
+        "en": "Crop",
+        "es": "Recorte"
+       },
+       "type": {
+        "pt": "ajuste",
+        "en": "adjustment",
+        "es": "ajuste"
+       },
+       "desc": {
+        "pt": "<p>Cada imagem guarda o seu enquadramento: arraste para escolher o ponto, use o zoom (100 a 300%) e <strong>CENTRALIZAR</strong> para voltar ao meio.</p>",
+        "en": "<p>Each image keeps its own framing: drag to choose the focus point, use the zoom (100 to 300%) and <strong>CENTER</strong> to go back to the middle.</p>",
+        "es": "<p>Cada imagen guarda su propio encuadre: arrastra para elegir el punto, usa el zoom (100 a 300%) y <strong>CENTRAR</strong> para volver al centro.</p>"
+       }
+      },
+      {
+       "name": {
+        "pt": "Sempre a imagem da tela PRESET",
+        "en": "Always the PRESET screen image",
+        "es": "Siempre la imagen de la pantalla PRESET"
+       },
+       "type": {
+        "pt": "interruptor",
+        "en": "switch",
+        "es": "interruptor"
+       },
+       "desc": {
+        "pt": "<p>Ligada (padrão), a imagem do palco é o fundo da tela PRESET mesmo com o pedal em LIVE. Desligada, em LIVE aparece o fundo da tela LIVE. Só vale quando a imagem vem do display da controladora.</p>",
+        "en": "<p>On (default), the stage image is the PRESET screen background even with the pedal in LIVE. Off, in LIVE the LIVE screen background shows. Only applies when the image comes from the controller display.</p>",
+        "es": "<p>Activada (predeterminado), la imagen del escenario es el fondo de la pantalla PRESET aun con el pedal en LIVE. Desactivada, en LIVE aparece el fondo de la pantalla LIVE. Solo vale cuando la imagen viene del display de la controladora.</p>"
+       }
+      },
+      {
+       "name": {
+        "pt": "Uma imagem por preset",
+        "en": "One image per preset",
+        "es": "Una imagen por preset"
+       },
+       "type": {
+        "pt": "dica",
+        "en": "tip",
+        "es": "consejo"
+       },
+       "desc": {
+        "pt": "<p>Escolhendo a imagem em <strong>SÓ O A1</strong>, ela vale só naquele preset. Como cada parte da música chama um preset, o fundo muda junto com a parte.</p>",
+        "en": "<p>If you choose the image under <strong>ONLY A1</strong>, it applies only to that preset. Since each part of the song calls a preset, the background changes along with the part.</p>",
+        "es": "<p>Si eliges la imagen en <strong>SOLO A1</strong>, vale solo en ese preset. Como cada parte de la canción llama un preset, el fondo cambia junto con la parte.</p>"
+       }
+      }
+     ],
+     "group": {
+      "pt": "Deixar do seu jeito",
+      "en": "Make it yours",
+      "es": "A tu manera"
+     },
+     "nav": {
+      "pt": "Imagem de fundo",
+      "en": "Background image",
+      "es": "Imagen de fondo"
+     }
+    },
+    {
+     "id": "setlist-geral",
+     "title": {
+      "pt": "Como a tela se comporta — aba AJUSTES",
+      "en": "How the screen behaves — SETTINGS tab",
+      "es": "Cómo se comporta la pantalla — pestaña AJUSTES"
+     },
+     "purpose": {
+      "pt": "Trava de toque, barra de cima e desempenho. Valem no setlist e no Modo Palco.",
+      "en": "Touch lock, top bar and performance. They apply to the setlist and to Stage Mode.",
+      "es": "Bloqueo táctil, barra superior y rendimiento. Valen en el setlist y en el Modo Escenario."
+     },
+     "shot": "stage-set-geral",
+     "fields": [
+      {
+       "name": {
+        "pt": "Trava de toque",
+        "en": "Touch lock",
+        "es": "Bloqueo táctil"
+       },
+       "type": {
+        "pt": "segurança",
+        "en": "safety",
+        "es": "seguridad"
+       },
+       "desc": {
+        "pt": "<p>Em <strong>SEGURAR PARA DESTRAVAR</strong> a tela abre travada: encostar numa parte, numa seta ou num botão não faz nada. Segure o cadeado para destravar; 8 segundos depois do último toque ela trava de novo (uma linha embaixo mostra o tempo). O pé continua funcionando com a tela travada.</p>",
+        "en": "<p>With <strong>HOLD TO UNLOCK</strong> the screen opens locked: touching a part, an arrow or a button does nothing. Hold the padlock to unlock; 8 seconds after the last touch it locks again (a line at the bottom shows the time left). Your foot keeps working with the screen locked.</p>",
+        "es": "<p>En <strong>MANTENER PARA DESBLOQUEAR</strong> la pantalla abre bloqueada: rozar una parte, una flecha o un botón no hace nada. Mantén el candado para desbloquear; 8 segundos después del último toque se bloquea de nuevo (una línea abajo muestra el tiempo). El pie sigue funcionando con la pantalla bloqueada.</p>"
+       }
+      },
+      {
+       "name": {
+        "pt": "Barra de cima",
+        "en": "Top bar",
+        "es": "Barra superior"
+       },
+       "type": {
+        "pt": "chips e tempo",
+        "en": "chips and time",
+        "es": "chips y tiempo"
+       },
+       "desc": {
+        "pt": "<p>O que a barra de cima mostra: conexão, BPM e relógio (o relógio vem desligado). E quanto tempo ela fica à mostra: 2, 4 ou 8 segundos, ou FIXA (sempre visível, com o palco começando embaixo dela).</p>",
+        "en": "<p>What the top bar shows: connection, BPM and clock (the clock is off by default). And how long it stays visible: 2, 4 or 8 seconds, or FIXED (always visible, with the stage starting below it).</p>",
+        "es": "<p>Lo que muestra la barra superior: conexión, BPM y reloj (el reloj viene apagado). Y cuánto tiempo queda a la vista: 2, 4 u 8 segundos, o FIJA (siempre visible, con el escenario empezando debajo de ella).</p>"
+       }
+      },
+      {
+       "name": {
+        "pt": "Desempenho",
+        "en": "Performance",
+        "es": "Rendimiento"
+       },
+       "type": {
+        "pt": "cartões",
+        "en": "cards",
+        "es": "tarjetas"
+       },
+       "desc": {
+        "pt": "<p><strong>AUTOMÁTICO</strong> (padrão) escolhe pelo aparelho; <strong>LEVE</strong> tira desfoque, brilhos e animações, para celular mais fraco ou para poupar bateria; <strong>COMPLETO</strong> mantém tudo.</p>",
+        "en": "<p><strong>AUTO</strong> (default) decides by device; <strong>LIGHT</strong> removes blur, glows and animations, for slower phones or to save battery; <strong>FULL</strong> keeps everything.</p>",
+        "es": "<p><strong>AUTOMÁTICO</strong> (predeterminado) elige según el aparato; <strong>LIGERO</strong> quita desenfoque, brillos y animaciones, para celulares más lentos o para ahorrar batería; <strong>COMPLETO</strong> mantiene todo.</p>"
+       }
+      },
+      {
+       "name": {
+        "pt": "Só no Modo Palco",
+        "en": "Only in Stage Mode",
+        "es": "Solo en el Modo Escenario"
+       },
+       "type": {
+        "pt": "limitação",
+        "en": "limitation",
+        "es": "limitación"
+       },
+       "desc": {
+        "pt": "<p><strong>Barra de presets</strong> e <strong>Acionar com</strong>, na mesma aba, não mudam o setlist: nele, um toque na parte sempre chama a parte. Para não tocar sem querer, use a trava.</p>",
+        "en": "<p><strong>Preset bar</strong> and <strong>Trigger by</strong>, in the same tab, do not change the setlist: there, one tap on a part always calls it. To avoid accidental touches, use the lock.</p>",
+        "es": "<p><strong>Barra de presets</strong> y <strong>Activar con</strong>, en la misma pestaña, no cambian el setlist: en él, un toque en la parte siempre llama la parte. Para no tocar sin querer, usa el bloqueo.</p>"
+       }
+      }
+     ],
+     "notes": [
+      {
+       "pt": "Tudo nas configurações do palco fica salvo só neste aplicativo, neste aparelho. <strong>RESTAURAR PADRÃO</strong> volta os ajustes de fábrica sem apagar as imagens escolhidas.",
+       "en": "Everything in the stage settings is saved only in this app, on this device. <strong>RESTORE DEFAULTS</strong> brings back the factory settings without erasing the images you chose.",
+       "es": "Todo en la configuración del escenario se guarda solo en esta app, en este aparato. <strong>RESTAURAR PREDETERMINADO</strong> vuelve a los ajustes de fábrica sin borrar las imágenes elegidas."
+      }
+     ],
+     "group": {
+      "pt": "Deixar do seu jeito",
+      "en": "Make it yours",
+      "es": "A tu manera"
+     },
+     "nav": {
+      "pt": "Aba AJUSTES",
+      "en": "SETTINGS tab",
+      "es": "Pestaña AJUSTES"
+     }
+    },
+    {
+     "id": "setlist-perfis",
+     "title": {
+      "pt": "Perfis: um visual para cada show",
+      "en": "Profiles: one look for each show",
+      "es": "Perfiles: un aspecto para cada show"
+     },
+     "purpose": {
+      "pt": "Guarde até seis jeitos de deixar a tela (Ensaio, Show, Estúdio) e passe de um para o outro com um toque. O perfil guarda a aparência do setlist e a do Modo Palco juntas; as músicas não fazem parte dele.",
+      "en": "Save up to six ways of setting the screen (Rehearsal, Show, Studio) and switch between them with one tap. A profile keeps the look of the setlist and of Stage Mode together; the songs are not part of it.",
+      "es": "Guarda hasta seis formas de dejar la pantalla (Ensayo, Show, Estudio) y pasa de una a otra con un toque. El perfil guarda juntos el aspecto del setlist y el del Modo Escenario; las canciones no forman parte de él."
+     },
+     "howto": [
+      {
+       "pt": "Em <strong>CONFIGURAÇÕES</strong>, abra a categoria <strong>PERFIS</strong>.",
+       "en": "In <strong>SETTINGS</strong>, open the <strong>PROFILES</strong> category.",
+       "es": "En <strong>AJUSTES</strong>, abre la categoría <strong>PERFILES</strong>."
+      },
+      {
+       "pt": "Toque em <strong>NOVO</strong> (começa do padrão) ou em <strong>DUPLICAR</strong> (cópia do perfil marcado) e depois em <strong>RENOMEAR</strong> para dar um nome.",
+       "en": "Tap <strong>NEW</strong> (starts from the default) or <strong>DUPLICATE</strong> (a copy of the selected profile), then <strong>RENAME</strong> to give it a name.",
+       "es": "Toca <strong>NUEVO</strong> (empieza del predeterminado) o <strong>DUPLICAR</strong> (copia del perfil marcado) y luego <strong>RENOMBRAR</strong> para darle un nombre."
+      },
+      {
+       "pt": "Ajuste o palco como quiser: tudo o que você mudar fica guardado no perfil marcado.",
+       "en": "Set the stage up the way you want: everything you change is kept in the selected profile.",
+       "es": "Ajusta el escenario como quieras: todo lo que cambies queda guardado en el perfil marcado."
+      },
+      {
+       "pt": "Para trocar, toque no perfil na lista — ou, com as configurações fechadas, na pílula com o nome do perfil na barra de cima (ela aparece quando há dois perfis ou mais).",
+       "en": "To switch, tap the profile in the list — or, with the settings closed, the pill with the profile name on the top bar (it shows up when there are two or more profiles).",
+       "es": "Para cambiar, toca el perfil en la lista — o, con los ajustes cerrados, la píldora con el nombre del perfil en la barra de arriba (aparece cuando hay dos perfiles o más)."
+      }
+     ],
+     "shot": "stage-set-perfis",
+     "fields": [
+      {
+       "name": {
+        "pt": "Seus perfis",
+        "en": "Your profiles",
+        "es": "Tus perfiles"
+       },
+       "type": {
+        "pt": "lista",
+        "en": "list",
+        "es": "lista"
+       },
+       "desc": {
+        "pt": "<p>Até <strong>seis</strong>. Cada perfil guarda todas as opções do palco: layouts, cores, tamanhos, o que mostrar e o jeito de tocar. As fotos enviadas, os recortes e a escolha de em qual palco abrir valem para todos.</p>",
+        "en": "<p>Up to <strong>six</strong>. Each profile keeps all the stage options: layouts, colors, sizes, what to show and how touch works. Uploaded photos, crops and the choice of which stage to open apply to all of them.</p>",
+        "es": "<p>Hasta <strong>seis</strong>. Cada perfil guarda todas las opciones del escenario: diseños, colores, tamaños, qué mostrar y la forma de tocar. Las fotos subidas, los recortes y la elección de en qué escenario abrir valen para todos.</p>"
+       }
+      },
+      {
+       "name": {
+        "pt": "Exportar e importar",
+        "en": "Export and import",
+        "es": "Exportar e importar"
+       },
+       "type": {
+        "pt": "arquivo",
+        "en": "file",
+        "es": "archivo"
+       },
+       "desc": {
+        "pt": "<p><strong>EXPORTAR</strong> salva o perfil marcado num arquivo; <strong>IMPORTAR</strong> lê esse arquivo em outro aparelho — do celular para o tablet, por exemplo. As fotos não vão no arquivo: no outro aparelho, escolha a imagem de novo.</p>",
+        "en": "<p><strong>EXPORT</strong> saves the selected profile to a file; <strong>IMPORT</strong> reads that file on another device — from the phone to the tablet, for example. Photos are not included in the file: choose the image again on the other device.</p>",
+        "es": "<p><strong>EXPORTAR</strong> guarda el perfil marcado en un archivo; <strong>IMPORTAR</strong> lee ese archivo en otro aparato — del celular a la tablet, por ejemplo. Las fotos no van en el archivo: en el otro aparato, elige la imagen de nuevo.</p>"
+       }
+      },
+      {
+       "name": {
+        "pt": "Apagar",
+        "en": "Delete",
+        "es": "Borrar"
+       },
+       "type": {
+        "pt": "botão",
+        "en": "button",
+        "es": "botón"
+       },
+       "desc": {
+        "pt": "<p>Pede um segundo toque (<strong>APAGAR MESMO?</strong>) e apaga o perfil marcado. O último perfil não pode ser apagado.</p>",
+        "en": "<p>Asks for a second tap (<strong>REALLY DELETE?</strong>) and deletes the selected profile. The last profile cannot be deleted.</p>",
+        "es": "<p>Pide un segundo toque (<strong>¿BORRAR DE VERDAD?</strong>) y borra el perfil marcado. El último perfil no se puede borrar.</p>"
+       }
+      }
+     ],
+     "group": {
+      "pt": "Deixar do seu jeito",
+      "en": "Make it yours",
+      "es": "A tu manera"
+     },
+     "nav": {
+      "pt": "Aba PERFIS",
+      "en": "PROFILES tab",
+      "es": "Pestaña PERFILES"
      }
     },
     {
@@ -8629,9 +9835,9 @@ const MN_CONTENT = {
       }
      ],
      "group": {
-      "pt": "Setlist",
-      "en": "Setlist",
-      "es": "Setlist"
+      "pt": "Guardar e levar",
+      "en": "Save and carry",
+      "es": "Guardar y llevar"
      }
     },
     {
@@ -8756,9 +9962,9 @@ const MN_CONTENT = {
       }
      ],
      "group": {
-      "pt": "Setlist",
-      "en": "Setlist",
-      "es": "Setlist"
+      "pt": "Guardar e levar",
+      "en": "Save and carry",
+      "es": "Guardar y llevar"
      },
      "nav": {
       "pt": "Editar no computador",
@@ -8808,14 +10014,14 @@ const MN_CONTENT = {
        "es": "Conecta el aparato y espera unos segundos."
       },
       {
-       "pt": "Na tela PRESET, toque no botão do aparelho no card PRINCIPAL (<strong>GP-5</strong> ou <strong>GP-50</strong>, <strong>TONEX ONE</strong>, <strong>NANO CORTEX</strong>, <strong>AMPERO</strong>, <strong>GT-1000</strong> ou <strong>KEMPER</strong>).",
-       "en": "On the PRESET screen, tap the device's button on the MAIN card (<strong>GP-5</strong> or <strong>GP-50</strong>, <strong>TONEX ONE</strong>, <strong>NANO CORTEX</strong>, <strong>AMPERO</strong>, <strong>GT-1000</strong> or <strong>KEMPER</strong>).",
-       "es": "En la pantalla PRESET, toca el botón del aparato en la tarjeta PRINCIPAL (<strong>GP-5</strong> o <strong>GP-50</strong>, <strong>TONEX ONE</strong>, <strong>NANO CORTEX</strong>, <strong>AMPERO</strong>, <strong>GT-1000</strong> o <strong>KEMPER</strong>)."
+       "pt": "Na tela PRESET, toque no botão do aparelho no card PRINCIPAL (<strong>GP-5</strong> ou <strong>GP-50</strong>, <strong>TONEX ONE</strong>, <strong>NANO CORTEX</strong>, <strong>AMPERO</strong>, <strong>GT-1000</strong>, <strong>TANK-G</strong> ou <strong>KEMPER</strong>).",
+       "en": "On the PRESET screen, tap the device's button on the MAIN card (<strong>GP-5</strong> or <strong>GP-50</strong>, <strong>TONEX ONE</strong>, <strong>NANO CORTEX</strong>, <strong>AMPERO</strong>, <strong>GT-1000</strong>, <strong>TANK-G</strong> or <strong>KEMPER</strong>).",
+       "es": "En la pantalla PRESET, toca el botón del aparato en la tarjeta PRINCIPAL (<strong>GP-5</strong> o <strong>GP-50</strong>, <strong>TONEX ONE</strong>, <strong>NANO CORTEX</strong>, <strong>AMPERO</strong>, <strong>GT-1000</strong>, <strong>TANK-G</strong> o <strong>KEMPER</strong>)."
       },
       {
-       "pt": "Ou: <strong>CONFIGURAÇÕES › HOST › APARELHOS</strong> → card do aparelho → <strong>EDITAR PRESET</strong>. Na Tela Estendida, o botão <strong>EDITOR</strong> do PALCO ESPECIAL.",
-       "en": "Or: <strong>SETTINGS › HOST › DEVICES</strong> → the device's card → <strong>EDIT PRESET</strong>. In Extended Screen, the <strong>EDITOR</strong> button on the SPECIAL STAGE.",
-       "es": "O: <strong>CONFIGURACIÓN › HOST › APARATOS</strong> → tarjeta del aparato → <strong>EDITAR PRESET</strong>. En la Pantalla Extendida, el botón <strong>EDITOR</strong> del ESCENARIO ESPECIAL."
+       "pt": "Ou: <strong>CONFIGURAÇÕES › HOST › APARELHOS</strong> → card do aparelho → <strong>EDITAR PRESET</strong>. No Modo Palco, o botão <strong>EDITOR</strong> do PALCO ESPECIAL.",
+       "en": "Or: <strong>SETTINGS › HOST › DEVICES</strong> → the device's card → <strong>EDIT PRESET</strong>. In Stage Mode, the <strong>EDITOR</strong> button on the SPECIAL STAGE.",
+       "es": "O: <strong>CONFIGURACIÓN › HOST › APARATOS</strong> → tarjeta del aparato → <strong>EDITAR PRESET</strong>. En el Modo Escenario, el botón <strong>EDITOR</strong> del ESCENARIO ESPECIAL."
       }
      ],
      "shot": "preset-atalhos",
@@ -8919,9 +10125,9 @@ const MN_CONTENT = {
        "es": "Enciende o apaga el bloque con el interruptor a la derecha del nombre; toca el nombre del modelo para cambiarlo."
       },
       {
-       "pt": "Ajuste os parâmetros pelo slider ou digitando o valor.",
-       "en": "Adjust the parameters with the slider or by typing the value.",
-       "es": "Ajusta los parámetros con el slider o escribiendo el valor."
+       "pt": "Arraste o knob para cima ou para baixo, ou toque no valor para digitar.",
+       "en": "Drag the knob up or down, or tap the value to type it.",
+       "es": "Arrastra el knob hacia arriba o hacia abajo, o toca el valor para escribirlo."
       },
       {
        "pt": "Quando o som estiver bom, toque em <strong>SALVAR NO PEDAL</strong>. Para voltar ao que estava gravado, <strong>DESCARTAR</strong>.",
@@ -9007,9 +10213,9 @@ const MN_CONTENT = {
         "es": "cadena"
        },
        "desc": {
-        "pt": "<p>Cada bloco tem a cor da categoria, o modelo em destaque e os parâmetros agrupados por função (GAIN, TONE, OUTPUT, TIME, FEEDBACK…). O knob é só indicador: quem mexe é o slider embaixo dele ou a caixa de valor.</p>",
-        "en": "<p>Each block has its category color, the model highlighted and the parameters grouped by function (GAIN, TONE, OUTPUT, TIME, FEEDBACK…). The knob is just an indicator: you change the value with the slider below it or the value box.</p>",
-        "es": "<p>Cada bloque tiene el color de la categoría, el modelo destacado y los parámetros agrupados por función (GAIN, TONE, OUTPUT, TIME, FEEDBACK…). El knob es solo un indicador: el valor se cambia con el slider que está debajo o con la casilla de valor.</p>"
+        "pt": "<p>Cada bloco tem a cor da categoria, o modelo em destaque e os parâmetros agrupados por função (GAIN, TONE, OUTPUT, TIME, FEEDBACK…). No celular, pouse o dedo no knob por um instante antes de arrastar: assim, passar o dedo pela lista não muda o som.</p>",
+        "en": "<p>Each block has its category color, the model highlighted and the parameters grouped by function (GAIN, TONE, OUTPUT, TIME, FEEDBACK…). On the phone, rest your finger on the knob for a moment before dragging: that way, scrolling the list doesn’t change the sound.</p>",
+        "es": "<p>Cada bloque tiene el color de la categoría, el modelo destacado y los parámetros agrupados por función (GAIN, TONE, OUTPUT, TIME, FEEDBACK…). En el celular, apoya el dedo en el knob un instante antes de arrastrar: así, pasar el dedo por la lista no cambia el sonido.</p>"
        }
       },
       {
@@ -9510,6 +10716,106 @@ const MN_CONTENT = {
       "en": "BOSS GT-1000",
       "es": "BOSS GT-1000"
      }
+    },
+    {
+     "id": "ed-tankg",
+     "title": {
+      "pt": "M-VAVE Tank-G",
+      "en": "M-VAVE Tank-G",
+      "es": "M-VAVE Tank-G"
+     },
+     "purpose": {
+      "pt": "O preset que está tocando na Tank-G: amplificador, caixa, noise gate, MOD, delay e reverb, com cada ajuste soando na hora.",
+      "en": "The preset playing on the Tank-G: amp, cabinet, noise gate, MOD, delay and reverb, with every change heard right away.",
+      "es": "El preset que está sonando en la Tank-G: amplificador, caja, noise gate, MOD, delay y reverb, con cada ajuste sonando al instante."
+     },
+     "howto": [
+      {
+       "pt": "Feche o aplicativo da M-VAVE e ligue a Tank-G na porta <strong>USB HOST</strong>, com um cabo USB que passe dados.",
+       "en": "Close the M-VAVE app and connect the Tank-G to the <strong>USB HOST</strong> port with a USB cable that carries data.",
+       "es": "Cierra la aplicación de M-VAVE y conecta la Tank-G al puerto <strong>USB HOST</strong> con un cable USB que transmita datos."
+      },
+      {
+       "pt": "Na tela PRESET, toque no botão <strong>TANK-G</strong> do card PRINCIPAL.",
+       "en": "On the PRESET screen, tap the <strong>TANK-G</strong> button on the MAIN card.",
+       "es": "En la pantalla PRESET, toca el botón <strong>TANK-G</strong> de la tarjeta PRINCIPAL."
+      },
+      {
+       "pt": "Mexa nos controles e toque em <strong>SALVAR NO PEDAL</strong> para guardar, ou em <strong>DESCARTAR</strong> para voltar ao que estava gravado.",
+       "en": "Change the controls and tap <strong>SAVE TO PEDAL</strong> to keep them, or <strong>DISCARD</strong> to go back to what was stored.",
+       "es": "Ajusta los controles y toca <strong>GUARDAR EN EL PEDAL</strong> para conservarlos, o <strong>DESCARTAR</strong> para volver a lo que estaba grabado."
+      }
+     ],
+     "fields": [
+      {
+       "name": {
+        "pt": "Amplificadores e caixas por número",
+        "en": "Amps and cabinets by number",
+        "es": "Amplificadores y cajas por número"
+       },
+       "type": {
+        "pt": "AMP 1 a 9 · CAB 1 a 8",
+        "en": "AMP 1 to 9 · CAB 1 to 8",
+        "es": "AMP 1 a 9 · CAB 1 a 8"
+       },
+       "desc": {
+        "pt": "<p>Os nomes mudam de um firmware para o outro, e você pode carregar os seus. Por isso a tela mostra o número, na mesma ordem do pedal.</p>",
+        "en": "<p>The names change from one firmware to another, and you can load your own. So the screen shows the number, in the same order as the pedal.</p>",
+        "es": "<p>Los nombres cambian de un firmware a otro, y puedes cargar los tuyos. Por eso la pantalla muestra el número, en el mismo orden del pedal.</p>"
+       }
+      },
+      {
+       "name": {
+        "pt": "Firmware conferido",
+        "en": "Checked firmware",
+        "es": "Firmware verificado"
+       },
+       "type": {
+        "pt": "segurança",
+        "en": "safety",
+        "es": "seguridad"
+       },
+       "desc": {
+        "pt": "<p>A edição foi preparada para o firmware <strong>96</strong>. Com outro número, a tela mostra os ajustes sem mexer no pedal, e o botão <strong>LIBERAR EDIÇÃO PARA TESTE</strong> liga a edição até você desplugar a Tank-G.</p>",
+        "en": "<p>Editing was prepared for firmware <strong>96</strong>. With another number, the screen shows the settings without touching the pedal, and <strong>ENABLE TEST EDITING</strong> turns editing on until you unplug the Tank-G.</p>",
+        "es": "<p>La edición fue preparada para el firmware <strong>96</strong>. Con otro número, la pantalla muestra los ajustes sin tocar el pedal, y <strong>HABILITAR EDICIÓN DE PRUEBA</strong> activa la edición hasta que desconectes la Tank-G.</p>"
+       }
+      },
+      {
+       "name": {
+        "pt": "No Modo Amigável",
+        "en": "In Friendly Mode",
+        "es": "En el Modo Amigable"
+       },
+       "type": {
+        "pt": "presets 1A a 9D",
+        "en": "presets 1A to 9D",
+        "es": "presets 1A a 9D"
+       },
+       "desc": {
+        "pt": "<p>Escolha <strong>M-VAVE Tank-G</strong> no canal dela para chamar os presets pelo nome do visor. Se a sua Tank-G usa o firmware alternativo UltraRig, escolha <strong>Tank-G (UltraRig)</strong>: ele troca presets e aceita os comandos dele, mas não tem este editor.</p>",
+        "en": "<p>Choose <strong>M-VAVE Tank-G</strong> on its channel to call presets by the name on the display. If your Tank-G runs the alternative UltraRig firmware, choose <strong>Tank-G (UltraRig)</strong>: it changes presets and takes its own commands, but it does not have this editor.</p>",
+        "es": "<p>Elige <strong>M-VAVE Tank-G</strong> en su canal para llamar los presets por el nombre de la pantalla. Si tu Tank-G usa el firmware alternativo UltraRig, elige <strong>Tank-G (UltraRig)</strong>: cambia presets y acepta sus propios comandos, pero no tiene este editor.</p>"
+       }
+      }
+     ],
+     "notes": [
+      {
+       "pt": "Editor em teste. Precisa do USB Host 4.16 ou mais novo.",
+       "en": "This editor is being tested. It needs USB Host 4.16 or newer.",
+       "es": "Editor en prueba. Necesita el USB Host 4.16 o más nuevo."
+      }
+     ],
+     "see": [
+      "cfg-amigavel"
+     ],
+     "words": "mvave m-vave tank g tankg ultrarig",
+     "nav": {
+      "pt": "M-VAVE Tank-G",
+      "en": "M-VAVE Tank-G",
+      "es": "M-VAVE Tank-G"
+     },
+     "shot": "deved-tankg"
     },
     {
      "id": "ed-kemper",
@@ -11038,9 +12344,9 @@ const MN_CONTENT = {
         "es": "lista"
        },
        "desc": {
-        "pt": "<p><strong>CHAMAR PRESET</strong> (pisar de novo no preset que já toca sobe de banco), <strong>CHAMAR PRESET (BANCO ATUAL)</strong> (pisar de novo não faz nada), <strong>CHAMAR PRESET (BANCO ATUAL) RELOAD</strong> (pisar de novo recarrega o mesmo preset), <strong>PRÉVIA (STANDBY)</strong> (mostra o destino na tela sem trocar o som, e você confirma depois), <strong>SUBIR/DESCER BANCO</strong> (também <strong>EM PRÉVIA</strong>), <strong>SUBIR/DESCER PRESET</strong>, <strong>ENTRAR EM MODO LIVE</strong> (só no footswitch do preset ativo) e <strong>NENHUM</strong>. As ações <strong>SETLIST: …</strong> (PRÓXIMA/ANTERIOR PARTE, PRÓXIMA/ANTERIOR TELA, PRÓXIMA/ANTERIOR MÚSICA e CHAMAR PARTE) controlam o setlist da Tela Estendida — CHAMAR PARTE conta como trocar de preset. Em LONG CLICK existe ainda o <strong>FAVORITO</strong>: ir direto para um banco e preset fixos, chegando em PRESET ou LIVE.</p><p>Pelo menos um gesto precisa trocar de preset (CHAMAR PRESET ou SUBIR/DESCER BANCO EM PRÉVIA) — senão não sobraria como trocar de preset com o pé. Por isso, quando só um gesto faz isso, a lista mostra as outras ações bloqueadas, com o motivo: ponha CHAMAR PRESET em outro gesto antes.</p>",
-        "en": "<p><strong>CALL PRESET</strong> (pressing again on the preset already playing goes up a bank), <strong>CALL PRESET (CURRENT BANK)</strong> (pressing again does nothing), <strong>CALL PRESET (CURRENT BANK) RELOAD</strong> (pressing again reloads the same preset), <strong>PREVIEW (STANDBY)</strong> (shows the destination on screen without changing the sound, and you confirm afterward), <strong>BANK UP/DOWN</strong> (also <strong>IN PREVIEW</strong>), <strong>PRESET UP/DOWN</strong>, <strong>ENTER LIVE MODE</strong> (only on the active preset’s footswitch) and <strong>NONE</strong>. The <strong>SETLIST: …</strong> actions (NEXT/PREVIOUS PART, NEXT/PREVIOUS PAGE, NEXT/PREVIOUS SONG and CALL PART) control the Extended Screen setlist — CALL PART counts as changing presets. On LONG CLICK there’s also <strong>FAVORITE</strong>: go straight to a fixed bank and preset, arriving in PRESET or LIVE.</p><p>At least one gesture must change presets (CALL PRESET or BANK UP/DOWN IN PREVIEW) — otherwise there’d be no way left to change presets with your foot. That’s why, when only one gesture does it, the list shows the other actions locked, with the reason: put CALL PRESET on another gesture first.</p>",
-        "es": "<p><strong>LLAMAR PRESET</strong> (pisar de nuevo en el preset que ya suena sube de banco), <strong>LLAMAR PRESET (BANCO ACTUAL)</strong> (pisar de nuevo no hace nada), <strong>LLAMAR PRESET (BANCO ACTUAL) RELOAD</strong> (pisar de nuevo recarga el mismo preset), <strong>VISTA PREVIA (STANDBY)</strong> (muestra el destino en pantalla sin cambiar el sonido, y confirmas después), <strong>SUBIR/BAJAR BANCO</strong> (también <strong>EN VISTA PREVIA</strong>), <strong>SUBIR/BAJAR PRESET</strong>, <strong>ENTRAR EN MODO LIVE</strong> (solo en el footswitch del preset activo) y <strong>NINGUNO</strong>. Las acciones <strong>SETLIST: …</strong> (PRÓXIMA/ANTERIOR PARTE, PRÓXIMA/ANTERIOR PANTALLA, PRÓXIMA/ANTERIOR CANCIÓN y LLAMAR PARTE) controlan el setlist de la Pantalla Extendida — LLAMAR PARTE cuenta como cambiar de preset. En LONG CLICK existe además el <strong>FAVORITO</strong>: ir directo a un banco y preset fijos, llegando en PRESET o en LIVE.</p><p>Al menos un gesto tiene que cambiar de preset (LLAMAR PRESET o SUBIR/BAJAR BANCO EN VISTA PREVIA) — si no, no quedaría forma de cambiar de preset con el pie. Por eso, cuando solo un gesto lo hace, la lista muestra las otras acciones bloqueadas, con el motivo: pon LLAMAR PRESET en otro gesto antes.</p>"
+        "pt": "<p><strong>CHAMAR PRESET</strong> (pisar de novo no preset que já toca sobe de banco), <strong>CHAMAR PRESET (BANCO ATUAL)</strong> (pisar de novo não faz nada), <strong>CHAMAR PRESET (BANCO ATUAL) RELOAD</strong> (pisar de novo recarrega o mesmo preset), <strong>PRÉVIA (STANDBY)</strong> (mostra o destino na tela sem trocar o som, e você confirma depois), <strong>SUBIR/DESCER BANCO</strong> (também <strong>EM PRÉVIA</strong>), <strong>SUBIR/DESCER PRESET</strong>, <strong>ENTRAR EM MODO LIVE</strong> (só no footswitch do preset ativo) e <strong>NENHUM</strong>. As ações <strong>SETLIST: …</strong> (PRÓXIMA/ANTERIOR PARTE, PRÓXIMA/ANTERIOR TELA, PRÓXIMA/ANTERIOR MÚSICA e CHAMAR PARTE) controlam o setlist aberto no app — CHAMAR PARTE conta como trocar de preset. Em LONG CLICK existe ainda o <strong>FAVORITO</strong>: ir direto para um banco e preset fixos, chegando em PRESET ou LIVE.</p><p>Pelo menos um gesto precisa trocar de preset (CHAMAR PRESET ou SUBIR/DESCER BANCO EM PRÉVIA) — senão não sobraria como trocar de preset com o pé. Por isso, quando só um gesto faz isso, a lista mostra as outras ações bloqueadas, com o motivo: ponha CHAMAR PRESET em outro gesto antes.</p>",
+        "en": "<p><strong>CALL PRESET</strong> (pressing again on the preset already playing goes up a bank), <strong>CALL PRESET (CURRENT BANK)</strong> (pressing again does nothing), <strong>CALL PRESET (CURRENT BANK) RELOAD</strong> (pressing again reloads the same preset), <strong>PREVIEW (STANDBY)</strong> (shows the destination on screen without changing the sound, and you confirm afterward), <strong>BANK UP/DOWN</strong> (also <strong>IN PREVIEW</strong>), <strong>PRESET UP/DOWN</strong>, <strong>ENTER LIVE MODE</strong> (only on the active preset’s footswitch) and <strong>NONE</strong>. The <strong>SETLIST: …</strong> actions (NEXT/PREVIOUS PART, NEXT/PREVIOUS PAGE, NEXT/PREVIOUS SONG and CALL PART) control the setlist open in the app — CALL PART counts as changing presets. On LONG CLICK there’s also <strong>FAVORITE</strong>: go straight to a fixed bank and preset, arriving in PRESET or LIVE.</p><p>At least one gesture must change presets (CALL PRESET or BANK UP/DOWN IN PREVIEW) — otherwise there’d be no way left to change presets with your foot. That’s why, when only one gesture does it, the list shows the other actions locked, with the reason: put CALL PRESET on another gesture first.</p>",
+        "es": "<p><strong>LLAMAR PRESET</strong> (pisar de nuevo en el preset que ya suena sube de banco), <strong>LLAMAR PRESET (BANCO ACTUAL)</strong> (pisar de nuevo no hace nada), <strong>LLAMAR PRESET (BANCO ACTUAL) RELOAD</strong> (pisar de nuevo recarga el mismo preset), <strong>VISTA PREVIA (STANDBY)</strong> (muestra el destino en pantalla sin cambiar el sonido, y confirmas después), <strong>SUBIR/BAJAR BANCO</strong> (también <strong>EN VISTA PREVIA</strong>), <strong>SUBIR/BAJAR PRESET</strong>, <strong>ENTRAR EN MODO LIVE</strong> (solo en el footswitch del preset activo) y <strong>NINGUNO</strong>. Las acciones <strong>SETLIST: …</strong> (PRÓXIMA/ANTERIOR PARTE, PRÓXIMA/ANTERIOR PANTALLA, PRÓXIMA/ANTERIOR CANCIÓN y LLAMAR PARTE) controlan el setlist abierto en la app — LLAMAR PARTE cuenta como cambiar de preset. En LONG CLICK existe además el <strong>FAVORITO</strong>: ir directo a un banco y preset fijos, llegando en PRESET o en LIVE.</p><p>Al menos un gesto tiene que cambiar de preset (LLAMAR PRESET o SUBIR/BAJAR BANCO EN VISTA PREVIA) — si no, no quedaría forma de cambiar de preset con el pie. Por eso, cuando solo un gesto lo hace, la lista muestra las otras acciones bloqueadas, con el motivo: pon LLAMAR PRESET en otro gesto antes.</p>"
        }
       },
       {
@@ -11153,11 +12459,29 @@ const MN_CONTENT = {
         "es": "PANTALLA"
        },
        "desc": {
-        "pt": "<p>Troca o visual da tela do pedal por blocos lisos: cada footswitch mostra o desenho do modo, o nome e o que ele está fazendo. As opções ficam em três abas — <strong>CORES</strong> (tema, cor de destaque, inclusive a <strong>COR DO LED</strong> de cada footswitch, e cor da barra), <strong>BLOCOS</strong> (bloco aceso, barra, ícone, legenda, cantos, tamanho do ícone e do texto) e <strong>TELA</strong> (cabeçalho e tela PRESET) —, cada uma com um exemplo do resultado. O mesmo grupo aparece no <strong>CONFIGURAR DISPLAY</strong>, em VISUAL DA TELA: <strong>PADRÃO</strong>, <strong>MINIMALISTA</strong> ou <strong>HÍBRIDO</strong> (o minimalista com o ícone que você escolheu para cada footswitch).</p>",
-        "en": "<p>Switches the pedal screen to flat blocks: each footswitch shows its mode drawing, its name and what it is doing. The options are in three tabs — <strong>COLORS</strong> (theme, accent color, including each footswitch's <strong>LED COLOR</strong>, and bar color), <strong>BLOCKS</strong> (lit block, bar, icon, caption, corners, icon and text size) and <strong>SCREEN</strong> (header and PRESET screen) —, each with a preview of the result. The same group is in <strong>CONFIGURE DISPLAY</strong>, under SCREEN LOOK: <strong>DEFAULT</strong>, <strong>MINIMALIST</strong> or <strong>HYBRID</strong> (minimalist with the icon you chose for each footswitch).</p>",
-        "es": "<p>Cambia la pantalla del pedal por bloques lisos: cada footswitch muestra el dibujo del modo, el nombre y lo que está haciendo. Las opciones están en tres pestañas — <strong>COLORES</strong> (tema, color de acento, incluso el <strong>COLOR DEL LED</strong> de cada footswitch, y color de la barra), <strong>BLOQUES</strong> (bloque encendido, barra, ícono, leyenda, esquinas, tamaño del ícono y del texto) y <strong>PANTALLA</strong> (encabezado y pantalla PRESET) —, cada una con un ejemplo del resultado. El mismo grupo aparece en <strong>CONFIGURAR PANTALLA</strong>, en VISUAL DE LA PANTALLA: <strong>ESTÁNDAR</strong>, <strong>MINIMALISTA</strong> o <strong>HÍBRIDO</strong> (el minimalista con el ícono que elegiste para cada footswitch).</p>"
+        "pt": "<p>Troca o visual da tela do pedal por blocos lisos: cada footswitch mostra o desenho do modo, o nome e o que ele está fazendo. As opções ficam em quatro abas — <strong>CORES</strong> (tema, cor de destaque, inclusive a <strong>COR DO LED</strong> de cada footswitch, e cor da barra), <strong>BLOCOS</strong> (bloco aceso, barra, ícone, legenda, cantos, tamanho do ícone e do texto), <strong>TEXTOS</strong> (cabeçalho e tela PRESET) e <strong>EXTRAS</strong> —, cada uma com um exemplo do resultado. O mesmo grupo aparece no <strong>CONFIGURAR DISPLAY</strong>, em VISUAL DA TELA: <strong>PADRÃO</strong>, <strong>MINIMALISTA</strong> ou <strong>HÍBRIDO</strong> (o minimalista com o ícone que você escolheu para cada footswitch).</p>",
+        "en": "<p>Switches the pedal screen to flat blocks: each footswitch shows its mode drawing, its name and what it is doing. The options are in four tabs — <strong>COLORS</strong> (theme, accent color, including each footswitch's <strong>LED COLOR</strong>, and bar color), <strong>BLOCKS</strong> (lit block, bar, icon, caption, corners, icon and text size), <strong>TEXTS</strong> (header and PRESET screen) and <strong>EXTRAS</strong> —, each with a preview of the result. The same group is in <strong>CONFIGURE DISPLAY</strong>, under SCREEN LOOK: <strong>DEFAULT</strong>, <strong>MINIMALIST</strong> or <strong>HYBRID</strong> (minimalist with the icon you chose for each footswitch).</p>",
+        "es": "<p>Cambia la pantalla del pedal por bloques lisos: cada footswitch muestra el dibujo del modo, el nombre y lo que está haciendo. Las opciones están en cuatro pestañas — <strong>COLORES</strong> (tema, color de acento, incluso el <strong>COLOR DEL LED</strong> de cada footswitch, y color de la barra), <strong>BLOQUES</strong> (bloque encendido, barra, ícono, leyenda, esquinas, tamaño del ícono y del texto), <strong>TEXTOS</strong> (encabezado y pantalla PRESET) y <strong>EXTRAS</strong> —, cada una con un ejemplo del resultado. El mismo grupo aparece en <strong>CONFIGURAR PANTALLA</strong>, en VISUAL DE LA PANTALLA: <strong>ESTÁNDAR</strong>, <strong>MINIMALISTA</strong> o <strong>HÍBRIDO</strong> (el minimalista con el ícono que elegiste para cada footswitch).</p>"
        },
        "shot": "cfg-tela-mini"
+      },
+      {
+       "name": {
+        "pt": "EXTRAS do minimalista",
+        "en": "Minimalist EXTRAS",
+        "es": "EXTRAS del minimalista"
+       },
+       "type": {
+        "pt": "aba EXTRAS",
+        "en": "EXTRAS tab",
+        "es": "pestaña EXTRAS"
+       },
+       "desc": {
+        "pt": "<p>Seis ajudas para o palco, todas desligadas de fábrica: <strong>Aviso grande ao pisar</strong> (no LIVE, por menos de um segundo, a tela inteira diz o que você ligou ou desligou), <strong>Bolinhas dos gestos</strong> (o que está ligado no toque, no segurar e no pisar de novo), <strong>Valor desenhado</strong> (a barra mostra a posição do SPIN, o quanto do RAMP e o passo do STEPS), <strong>Fileira vazia cede o lugar</strong> (os blocos que têm função ocupam a tela toda), <strong>Faixa de informações</strong> (o BPM batido e, com o setlist aberto, a próxima parte da música) e <strong>Nome grande no PRESET</strong>.</p>",
+        "en": "<p>Six helpers for the stage, all off from the factory: <strong>Big notice on press</strong> (in LIVE, for less than a second, the whole screen says what you turned on or off), <strong>Gesture dots</strong> (what is on for tap, hold and press again), <strong>Drawn value</strong> (the bar shows the SPIN position, the RAMP amount and the STEPS step), <strong>Empty row gives way</strong> (the blocks that have a function fill the screen), <strong>Info strip</strong> (the tapped BPM and, with the setlist open, the next part of the song) and <strong>Big name in PRESET</strong>.</p>",
+        "es": "<p>Seis ayudas para el escenario, todas apagadas de fábrica: <strong>Aviso grande al pisar</strong> (en LIVE, por menos de un segundo, toda la pantalla dice lo que encendiste o apagaste), <strong>Puntos de los gestos</strong> (lo que está encendido en el toque, al mantener y al pisar de nuevo), <strong>Valor dibujado</strong> (la barra muestra la posición del SPIN, cuánto va el RAMP y el paso del STEPS), <strong>La fila vacía cede el lugar</strong> (los bloques que tienen función ocupan toda la pantalla), <strong>Franja de información</strong> (el BPM marcado y, con el setlist abierto, la próxima parte de la canción) y <strong>Nombre grande en PRESET</strong>.</p>"
+       },
+       "shot": "cfg-tela-extras"
       },
       {
        "name": {
@@ -11779,6 +13103,41 @@ const MN_CONTENT = {
       },
       {
        "name": {
+        "pt": "Redes salvas",
+        "en": "Saved networks",
+        "es": "Redes guardadas"
+       },
+       "type": {
+        "pt": "aba REDES",
+        "en": "NETWORKS tab",
+        "es": "pestaña REDES"
+       },
+       "desc": {
+        "pt": "<p>A controladora guarda até <span class=\"range\">4 redes</span> e entra sozinha na que encontrar: a de casa, a do estúdio, a do ensaio. Tocar numa salva conecta sem digitar a senha de novo. <strong>ESQUECER</strong> tira a rede da lista.</p>",
+        "en": "<p>The controller keeps up to <span class=\"range\">4 networks</span> and joins by itself the one it finds: home, studio, rehearsal room. Tapping a saved one connects without typing the password again. <strong>FORGET</strong> removes the network from the list.</p>",
+        "es": "<p>La controladora guarda hasta <span class=\"range\">4 redes</span> y entra sola en la que encuentre: la de casa, la del estudio, la del ensayo. Tocar una guardada conecta sin escribir la contraseña de nuevo. <strong>OLVIDAR</strong> quita la red de la lista.</p>"
+       },
+       "shot": "cfg-wifi-redes"
+      },
+      {
+       "name": {
+        "pt": "Desligar o Wi-Fi sozinho",
+        "en": "Turn Wi-Fi off by itself",
+        "es": "Apagar el Wi-Fi solo"
+       },
+       "type": {
+        "pt": "aba CONECTAR",
+        "en": "CONNECT tab",
+        "es": "pestaña CONECTAR"
+       },
+       "desc": {
+        "pt": "<p>Quanto tempo o Wi-Fi espera alguém conectar antes de desligar: <strong>90 S</strong> (o padrão), <strong>5 MIN</strong> ou <strong>NUNCA</strong>. Enquanto procura uma rede salva, ele espera um pouco mais. Para ligar de novo, use o combo de Wi-Fi nos footswitches ou desligue e ligue a BFMiDi.</p>",
+        "en": "<p>How long the Wi-Fi waits for someone to connect before turning off: <strong>90 S</strong> (the default), <strong>5 MIN</strong> or <strong>NEVER</strong>. While looking for a saved network it waits a little longer. To turn it back on, use the Wi-Fi footswitch combo or power the BFMiDi off and on.</p>",
+        "es": "<p>Cuánto tiempo espera el Wi-Fi a que alguien se conecte antes de apagarse: <strong>90 S</strong> (el predeterminado), <strong>5 MIN</strong> o <strong>NUNCA</strong>. Mientras busca una red guardada espera un poco más. Para encenderlo de nuevo, usa el combo de Wi-Fi en los footswitches o apaga y enciende la BFMiDi.</p>"
+       }
+      },
+      {
+       "name": {
         "pt": "Por que usar a sua rede",
         "en": "Why use your own network",
         "es": "Por qué usar tu red"
@@ -11828,7 +13187,11 @@ const MN_CONTENT = {
       "pt": "WIFI",
       "en": "WIFI",
       "es": "WIFI"
-     }
+     },
+     "see": [
+      "acesso-wifi",
+      "acesso-caiu"
+     ]
     },
     {
      "id": "cfg-host",
@@ -12251,10 +13614,11 @@ const MN_CONTENT = {
         "es": "pestaña APARIENCIA"
        },
        "desc": {
-        "pt": "<p><strong>CLARO</strong> ou <strong>ESCURO</strong>.</p>",
-        "en": "<p><strong>LIGHT</strong> or <strong>DARK</strong>.</p>",
-        "es": "<p><strong>CLARO</strong> u <strong>OSCURO</strong>.</p>"
-       }
+        "pt": "<p><strong>CLARO</strong> ou <strong>ESCURO</strong>, com o mesmo acabamento de aço e vidro. O aplicativo pergunta qual você prefere ao abrir; marque <strong>Não mostrar novamente</strong> para ele parar de perguntar.</p>",
+        "en": "<p><strong>LIGHT</strong> or <strong>DARK</strong>, with the same steel and glass finish. The app asks which one you prefer when it opens; tick <strong>Don’t show this again</strong> to stop it from asking.</p>",
+        "es": "<p><strong>CLARO</strong> u <strong>OSCURO</strong>, con el mismo acabado de acero y vidrio. La aplicación pregunta cuál prefieres al abrir; marca <strong>No volver a mostrar</strong> para que deje de preguntar.</p>"
+       },
+       "shot": "tema-popup"
       },
       {
        "name": {
@@ -12601,9 +13965,9 @@ const MN_CONTENT = {
         "es": "pantalla de inicio"
        },
        "desc": {
-        "pt": "<p>Ao ligar, a controladora mostra o modelo da placa e a versão do firmware. É o jeito mais rápido de conferir.</p>",
-        "en": "<p>When it turns on, the controller shows the board model and the firmware version. It's the quickest way to check.</p>",
-        "es": "<p>Al encender, la controladora muestra el modelo de la placa y la versión del firmware. Es la forma más rápida de verificar.</p>"
+        "pt": "<p>Ao ligar, a controladora mostra o modelo e, no centro da tela, a versão do firmware: a 17.0 aparece como 17. É o jeito mais rápido de conferir.</p>",
+        "en": "<p>When it turns on, the controller shows the model and, in the center of the screen, the firmware version: 17.0 appears as 17. It's the quickest way to check.</p>",
+        "es": "<p>Al encender, la controladora muestra el modelo y, en el centro de la pantalla, la versión del firmware: la 17.0 aparece como 17. Es la forma más rápida de verificar.</p>"
        }
       }
      ],
@@ -12701,9 +14065,9 @@ const MN_CONTENT = {
         "es": "pestaña SETLIST"
        },
        "desc": {
-        "pt": "<p>Nos aplicativos e no site: a cópia das suas músicas e setlists, que moram no aparelho e não na controladora. Veja <a href=\"#palco/palco-setlist-backup\">Backup do setlist</a>.</p>",
-        "en": "<p>In the apps and on the website: the copy of your songs and setlists, which live on your device and not on the controller. See <a href=\"#palco/palco-setlist-backup\">Setlist backup</a>.</p>",
-        "es": "<p>En las aplicaciones y en el sitio: la copia de tus canciones y setlists, que viven en el dispositivo y no en la controladora. Mira <a href=\"#palco/palco-setlist-backup\">Backup del setlist</a>.</p>"
+        "pt": "<p>Nos aplicativos e no site: a cópia das suas músicas e setlists, que moram no aparelho e não na controladora. Veja <a href=\"#setlist/palco-setlist-backup\">Backup do setlist</a>.</p>",
+        "en": "<p>In the apps and on the website: the copy of your songs and setlists, which live on your device and not on the controller. See <a href=\"#setlist/palco-setlist-backup\">Setlist backup</a>.</p>",
+        "es": "<p>En las aplicaciones y en el sitio: la copia de tus canciones y setlists, que viven en el dispositivo y no en la controladora. Mira <a href=\"#setlist/palco-setlist-backup\">Backup del setlist</a>.</p>"
        }
       }
      ],
@@ -13164,9 +14528,9 @@ const MN_CONTENT = {
         "es": "comando"
        },
        "desc": {
-        "pt": "<p>No fim da lista, sob <strong>── SETLIST ──</strong>: andam pelas partes e músicas do setlist aberto na Tela Estendida do app. Sem setlist aberto, não fazem nada. Não precisam de canal. Veja <strong>Controlar o setlist com o pé</strong> no capítulo Tela Estendida.</p>",
-        "en": "<p>At the end of the list, under <strong>── SETLIST ──</strong>: move through the parts and songs of the setlist open in the app’s Extended Screen. With no setlist open, they do nothing. They don’t need a channel. See <strong>Controlling the setlist with your foot</strong> in the Extended Screen chapter.</p>",
-        "es": "<p>Al final de la lista, bajo <strong>── SETLIST ──</strong>: avanzan por las partes y canciones del setlist abierto en la Pantalla Extendida de la app. Sin setlist abierto, no hacen nada. No necesitan canal. Mira <strong>Controlar el setlist con el pie</strong> en el capítulo Pantalla Extendida.</p>"
+        "pt": "<p>No fim da lista, sob <strong>── SETLIST ──</strong>: andam pelas partes e músicas do setlist aberto no app. Sem setlist aberto, não fazem nada. Não precisam de canal. Veja <strong>Controlar o setlist com o pé</strong> no capítulo Modo Setlist.</p>",
+        "en": "<p>At the end of the list, under <strong>── SETLIST ──</strong>: move through the parts and songs of the setlist open in the app. With no setlist open, they do nothing. They don’t need a channel. See <strong>Controlling the setlist with your foot</strong> in the Setlist Mode chapter.</p>",
+        "es": "<p>Al final de la lista, bajo <strong>── SETLIST ──</strong>: avanzan por las partes y canciones del setlist abierto en la app. Sin setlist abierto, no hacen nada. No necesitan canal. Mira <strong>Controlar el setlist con el pie</strong> en el capítulo Modo Setlist.</p>"
        }
       },
       {
@@ -13181,9 +14545,9 @@ const MN_CONTENT = {
         "es": "comando"
        },
        "desc": {
-        "pt": "<p>Chamam o bloco seguinte ou o anterior da música aberta no setlist do app; num bloco de NOTAS com texto comprido, rolam o texto antes. A controladora só avisa o app: sem a Tela Estendida aberta no setlist, não fazem nada. Não precisam de canal.</p>",
-        "en": "<p>They call the next or the previous block of the song open in the app’s setlist; in a NOTES block with long text, they scroll the text first. The controller only tells the app: without the Extended Screen open on the setlist, they do nothing. They don’t need a channel.</p>",
-        "es": "<p>Llaman al bloque siguiente o al anterior de la canción abierta en el setlist de la app; en un bloque de NOTAS con texto largo, primero desplazan el texto. La controladora solo avisa a la app: sin la Pantalla Extendida abierta en el setlist, no hacen nada. No necesitan canal.</p>"
+        "pt": "<p>Chamam o bloco seguinte ou o anterior da música aberta no setlist do app; num bloco de NOTAS com texto comprido, rolam o texto antes. A controladora só avisa o app: sem o Modo Setlist aberto, não fazem nada. Não precisam de canal.</p>",
+        "en": "<p>They call the next or the previous block of the song open in the app’s setlist; in a NOTES block with long text, they scroll the text first. The controller only tells the app: without Setlist Mode open, they do nothing. They don’t need a channel.</p>",
+        "es": "<p>Llaman al bloque siguiente o al anterior de la canción abierta en el setlist de la app; en un bloque de NOTAS con texto largo, primero desplazan el texto. La controladora solo avisa a la app: sin el Modo Setlist abierto, no hacen nada. No necesitan canal.</p>"
        }
       },
       {
@@ -13198,9 +14562,9 @@ const MN_CONTENT = {
         "es": "comando"
        },
        "desc": {
-        "pt": "<p>Também sob <strong>── SETLIST ──</strong>: troca a tela da Tela Estendida entre o <strong>PALCO</strong> e o <strong>SETLIST</strong> — cada toque alterna. Com a Tela Estendida fechada, não faz nada. Não precisa de canal.</p>",
-        "en": "<p>Also under <strong>── SETLIST ──</strong>: switches the Extended Screen between the <strong>STAGE</strong> and the <strong>SETLIST</strong> — each tap toggles. With Extended Screen closed, it does nothing. It doesn’t need a channel.</p>",
-        "es": "<p>También bajo <strong>── SETLIST ──</strong>: cambia la pantalla de la Pantalla Extendida entre el <strong>ESCENARIO</strong> y el <strong>SETLIST</strong> — cada toque alterna. Con la Pantalla Extendida cerrada, no hace nada. No necesita canal.</p>"
+        "pt": "<p>Também sob <strong>── SETLIST ──</strong>: troca a tela do app entre o <strong>PALCO</strong> e o <strong>SETLIST</strong> — cada toque alterna. Com o palco fechado, não faz nada. Não precisa de canal.</p>",
+        "en": "<p>Also under <strong>── SETLIST ──</strong>: switches the app screen between the <strong>STAGE</strong> and the <strong>SETLIST</strong> — each tap toggles. With the stage closed, it does nothing. It doesn’t need a channel.</p>",
+        "es": "<p>También bajo <strong>── SETLIST ──</strong>: cambia la pantalla de la app entre el <strong>ESCENARIO</strong> y el <strong>SETLIST</strong> — cada toque alterna. Con el escenario cerrado, no hace nada. No necesita canal.</p>"
        }
       },
       {
@@ -13310,9 +14674,9 @@ const MN_CONTENT = {
         "es": "integración"
        },
        "desc": {
-        "pt": "<p>Plugada sozinha no USB Host: o <strong>afinador</strong> na tela da controladora (um footswitch mandando CC 43 no canal da Nano) e na Tela Estendida, o <strong>nome do preset</strong> da Nano na tela (GET NAMES, ligado no card do Modo Amigável) e o <strong>editor de preset</strong>. Os <strong>knobs</strong> da Nano (amp, volume da captura, gate e os parâmetros dos FX) também aparecem por nome na lista de comandos de qualquer modo, em ESPECIAIS — o footswitch mexe no knob ao vivo, sem gravar na Nano. Com o Cortex Cloud conectado por Bluetooth, a Nano recusa a conversa pelo USB.</p>",
-        "en": "<p>Plugged into the USB Host on its own: the <strong>tuner</strong> on the controller's screen (a footswitch sending CC 43 on the Nano's channel) and in Extended Screen, the Nano's <strong>preset name</strong> on the screen (GET NAMES, turned on in the Friendly Mode card) and the <strong>preset editor</strong>. The Nano's <strong>knobs</strong> (amp, capture volume, gate and FX parameters) also appear by name in the command list of any mode, under SPECIAL — the footswitch moves the knob live, without saving on the Nano. With Cortex Cloud connected over Bluetooth, the Nano refuses to talk over USB.</p>",
-        "es": "<p>Conectada sola al USB Host: el <strong>afinador</strong> en la pantalla de la controladora (un footswitch enviando CC 43 en el canal de la Nano) y en la Pantalla Extendida, el <strong>nombre del preset</strong> de la Nano en la pantalla (GET NAMES, activado en la tarjeta del Modo Amigable) y el <strong>editor de preset</strong>. Los <strong>knobs</strong> de la Nano (amp, volumen de la captura, gate y parámetros de los FX) también aparecen por nombre en la lista de comandos de cualquier modo, en ESPECIALES — el footswitch mueve el knob en vivo, sin grabar en la Nano. Con el Cortex Cloud conectado por Bluetooth, la Nano rechaza la comunicación por USB.</p>"
+        "pt": "<p>Plugada sozinha no USB Host: o <strong>afinador</strong> na tela da controladora (um footswitch mandando CC 43 no canal da Nano) e no Modo Palco, o <strong>nome do preset</strong> da Nano na tela (GET NAMES, ligado no card do Modo Amigável) e o <strong>editor de preset</strong>. Os <strong>knobs</strong> da Nano (amp, volume da captura, gate e os parâmetros dos FX) também aparecem por nome na lista de comandos de qualquer modo, em ESPECIAIS — o footswitch mexe no knob ao vivo, sem gravar na Nano. Com o Cortex Cloud conectado por Bluetooth, a Nano recusa a conversa pelo USB.</p>",
+        "en": "<p>Plugged into the USB Host on its own: the <strong>tuner</strong> on the controller's screen (a footswitch sending CC 43 on the Nano's channel) and in Stage Mode, the Nano's <strong>preset name</strong> on the screen (GET NAMES, turned on in the Friendly Mode card) and the <strong>preset editor</strong>. The Nano's <strong>knobs</strong> (amp, capture volume, gate and FX parameters) also appear by name in the command list of any mode, under SPECIAL — the footswitch moves the knob live, without saving on the Nano. With Cortex Cloud connected over Bluetooth, the Nano refuses to talk over USB.</p>",
+        "es": "<p>Conectada sola al USB Host: el <strong>afinador</strong> en la pantalla de la controladora (un footswitch enviando CC 43 en el canal de la Nano) y en el Modo Escenario, el <strong>nombre del preset</strong> de la Nano en la pantalla (GET NAMES, activado en la tarjeta del Modo Amigable) y el <strong>editor de preset</strong>. Los <strong>knobs</strong> de la Nano (amp, volumen de la captura, gate y parámetros de los FX) también aparecen por nombre en la lista de comandos de cualquier modo, en ESPECIALES — el footswitch mueve el knob en vivo, sin grabar en la Nano. Con el Cortex Cloud conectado por Bluetooth, la Nano rechaza la comunicación por USB.</p>"
        }
       },
       {
@@ -13327,9 +14691,9 @@ const MN_CONTENT = {
         "es": "integración"
        },
        "desc": {
-        "pt": "<p>Plugada no USB Host: o <strong>editor de preset</strong> (trocar efeito, ligar e desligar blocos, mexer nos knobs, salvar) e o <strong>palco especial</strong> da Ampero na Tela Estendida. Os <strong>parâmetros de cada efeito</strong> aparecem na lista de comandos de qualquer modo, agrupados pelo tipo de efeito (DRIVE, DELAY, REVERB…) e com o nome de cada knob; o footswitch age no primeiro efeito daquele tipo que estiver na cadeia do preset. Em <strong>CONFIGURAÇÕES › MODO AMIGÁVEL › AVANÇADO</strong>, o <strong>GET NAMES · AMPERO</strong> mostra o nome do preset da Ampero na tela, e o <strong>SEGUIR A AMPERO</strong> leva a controladora ao preset cujo PC chama o preset trocado no pé da Ampero.</p>",
-        "en": "<p>Plugged into the USB Host: the <strong>preset editor</strong> (change effects, turn blocks on and off, move the knobs, save) and the Ampero's <strong>special stage</strong> in Extended Screen. Each effect's <strong>parameters</strong> appear in the command list of any mode, grouped by effect type (DRIVE, DELAY, REVERB…) and with each knob's name; the footswitch acts on the first effect of that type in the preset's chain. In <strong>SETTINGS › FRIENDLY MODE › ADVANCED</strong>, <strong>GET NAMES · AMPERO</strong> shows the Ampero preset name on the screen, and <strong>FOLLOW THE AMPERO</strong> takes the controller to the preset whose PC calls the preset changed on the Ampero's footswitches.</p>",
-        "es": "<p>Conectada al USB Host: el <strong>editor de preset</strong> (cambiar efectos, encender y apagar bloques, mover los knobs, guardar) y el <strong>escenario especial</strong> de la Ampero en la Pantalla Extendida. Los <strong>parámetros de cada efecto</strong> aparecen en la lista de comandos de cualquier modo, agrupados por tipo de efecto (DRIVE, DELAY, REVERB…) y con el nombre de cada knob; el footswitch actúa sobre el primer efecto de ese tipo en la cadena del preset. En <strong>CONFIGURACIÓN › MODO AMIGABLE › AVANZADO</strong>, <strong>GET NAMES · AMPERO</strong> muestra el nombre del preset de la Ampero en la pantalla, y <strong>SEGUIR LA AMPERO</strong> lleva la controladora al preset cuyo PC llama al preset cambiado en el pie de la Ampero.</p>"
+        "pt": "<p>Plugada no USB Host: o <strong>editor de preset</strong> (trocar efeito, ligar e desligar blocos, mexer nos knobs, salvar) e o <strong>palco especial</strong> da Ampero no Modo Palco. Os <strong>parâmetros de cada efeito</strong> aparecem na lista de comandos de qualquer modo, agrupados pelo tipo de efeito (DRIVE, DELAY, REVERB…) e com o nome de cada knob; o footswitch age no primeiro efeito daquele tipo que estiver na cadeia do preset. Em <strong>CONFIGURAÇÕES › MODO AMIGÁVEL › AVANÇADO</strong>, o <strong>GET NAMES · AMPERO</strong> mostra o nome do preset da Ampero na tela, e o <strong>SEGUIR A AMPERO</strong> leva a controladora ao preset cujo PC chama o preset trocado no pé da Ampero.</p>",
+        "en": "<p>Plugged into the USB Host: the <strong>preset editor</strong> (change effects, turn blocks on and off, move the knobs, save) and the Ampero's <strong>special stage</strong> in Stage Mode. Each effect's <strong>parameters</strong> appear in the command list of any mode, grouped by effect type (DRIVE, DELAY, REVERB…) and with each knob's name; the footswitch acts on the first effect of that type in the preset's chain. In <strong>SETTINGS › FRIENDLY MODE › ADVANCED</strong>, <strong>GET NAMES · AMPERO</strong> shows the Ampero preset name on the screen, and <strong>FOLLOW THE AMPERO</strong> takes the controller to the preset whose PC calls the preset changed on the Ampero's footswitches.</p>",
+        "es": "<p>Conectada al USB Host: el <strong>editor de preset</strong> (cambiar efectos, encender y apagar bloques, mover los knobs, guardar) y el <strong>escenario especial</strong> de la Ampero en el Modo Escenario. Los <strong>parámetros de cada efecto</strong> aparecen en la lista de comandos de cualquier modo, agrupados por tipo de efecto (DRIVE, DELAY, REVERB…) y con el nombre de cada knob; el footswitch actúa sobre el primer efecto de ese tipo en la cadena del preset. En <strong>CONFIGURACIÓN › MODO AMIGABLE › AVANZADO</strong>, <strong>GET NAMES · AMPERO</strong> muestra el nombre del preset de la Ampero en la pantalla, y <strong>SEGUIR LA AMPERO</strong> lleva la controladora al preset cuyo PC llama al preset cambiado en el pie de la Ampero.</p>"
        }
       },
       {
@@ -13646,9 +15010,26 @@ const MN_CONTENT = {
         "es": "guía"
        },
        "desc": {
-        "pt": "<p>1. O Wi-Fi do pedal desliga sozinho 90 segundos depois de ligar se ninguém conectar: desligue e ligue a controladora.<br>2. A rede é <strong>BFMIDI_WIFI</strong>, senha <code>bfmidi@editor</code>.<br>3. Digite o endereço <strong>com</strong> <code>http://</code> (<code>http://192.168.4.1</code> ou <code>http://bfmidi.local</code>) — sem ele o navegador pesquisa no Google.<br>4. No Mac (macOS 15+), dê ao navegador a permissão de <strong>Rede local</strong>.<br>5. Último recurso: cabo USB + Chrome/Edge, ou os aplicativos de Mac e Windows.</p>",
-        "en": "<p>1. The pedal's Wi-Fi turns itself off 90 seconds after power-up if nobody connects: turn the controller off and on again.<br>2. The network is <strong>BFMIDI_WIFI</strong>, password <code>bfmidi@editor</code>.<br>3. Type the address <strong>with</strong> <code>http://</code> (<code>http://192.168.4.1</code> or <code>http://bfmidi.local</code>) — without it, the browser searches Google.<br>4. On a Mac (macOS 15+), give the browser <strong>Local Network</strong> permission.<br>5. Last resort: USB cable + Chrome/Edge, or the Mac and Windows apps.</p>",
-        "es": "<p>1. El Wi-Fi del pedal se apaga solo 90 segundos después de encenderlo si nadie se conecta: apaga y enciende la controladora.<br>2. La red es <strong>BFMIDI_WIFI</strong>, contraseña <code>bfmidi@editor</code>.<br>3. Escribe la dirección <strong>con</strong> <code>http://</code> (<code>http://192.168.4.1</code> o <code>http://bfmidi.local</code>) — sin eso, el navegador busca en Google.<br>4. En la Mac (macOS 15+), dale al navegador el permiso de <strong>Red local</strong>.<br>5. Último recurso: cable USB + Chrome/Edge, o las aplicaciones de Mac y Windows.</p>"
+        "pt": "<p>1. O Wi-Fi do pedal desliga sozinho 90 segundos depois de ligar se ninguém conectar (o tempo se muda em CONFIGURAÇÕES › WIFI): desligue e ligue a controladora.<br>2. A rede é <strong>BFMIDI_WIFI</strong>, senha <code>bfmidi@editor</code>.<br>3. Digite o endereço <strong>com</strong> <code>http://</code> (<code>http://192.168.4.1</code> ou <code>http://bfmidi.local</code>) — sem ele o navegador pesquisa no Google.<br>4. No Mac (macOS 15+), dê ao navegador a permissão de <strong>Rede local</strong>.<br>5. Último recurso: cabo USB + Chrome/Edge, ou os aplicativos de Mac e Windows.</p>",
+        "en": "<p>1. The pedal's Wi-Fi turns itself off 90 seconds after power-on if nobody connects (change the time in SETTINGS › WIFI): turn the controller off and on again.<br>2. The network is <strong>BFMIDI_WIFI</strong>, password <code>bfmidi@editor</code>.<br>3. Type the address <strong>with</strong> <code>http://</code> (<code>http://192.168.4.1</code> or <code>http://bfmidi.local</code>) — without it, the browser searches Google.<br>4. On a Mac (macOS 15+), give the browser <strong>Local Network</strong> permission.<br>5. Last resort: USB cable + Chrome/Edge, or the Mac and Windows apps.</p>",
+        "es": "<p>1. El Wi-Fi del pedal se apaga solo 90 segundos después de encender si nadie se conecta (el tiempo se cambia en CONFIGURACIÓN › WIFI): apaga y enciende la controladora.<br>2. La red es <strong>BFMIDI_WIFI</strong>, contraseña <code>bfmidi@editor</code>.<br>3. Escribe la dirección <strong>con</strong> <code>http://</code> (<code>http://192.168.4.1</code> o <code>http://bfmidi.local</code>) — sin eso, el navegador busca en Google.<br>4. En la Mac (macOS 15+), dale al navegador el permiso de <strong>Red local</strong>.<br>5. Último recurso: cable USB + Chrome/Edge, o las aplicaciones de Mac y Windows.</p>"
+       }
+      },
+      {
+       "name": {
+        "pt": "Vou falar com o suporte: o que mando?",
+        "en": "I’m contacting support: what do I send?",
+        "es": "Voy a hablar con el soporte: ¿qué mando?"
+       },
+       "type": {
+        "pt": "roteiro",
+        "en": "checklist",
+        "es": "guía"
+       },
+       "desc": {
+        "pt": "<p>Problema de conexão: abra a janela <strong>Conectar ao pedal</strong>, toque em <strong>COPIAR DIAGNÓSTICO</strong> e cole na conversa. Qualquer outro problema: mande o arquivo do <strong>FAZER CÓPIA</strong> (CONFIGURAÇÕES › BACKUP), que leva também a saúde da controladora e o histórico da conexão.</p>",
+        "en": "<p>Connection problem: open the <strong>Conectar ao pedal</strong> (Connect to the pedal) window, tap <strong>COPIAR DIAGNÓSTICO</strong> (copy diagnostics) and paste it in the chat. Any other problem: send the <strong>BACK UP</strong> file (SETTINGS › BACKUP), which also carries the controller’s health and the connection history.</p>",
+        "es": "<p>Problema de conexión: abre la ventana <strong>Conectar ao pedal</strong> (Conectar al pedal), toca <strong>COPIAR DIAGNÓSTICO</strong> y pégalo en el chat. Cualquier otro problema: manda el archivo de <strong>HACER COPIA</strong> (CONFIGURACIÓN › BACKUP), que lleva también la salud de la controladora y el historial de la conexión.</p>"
        }
       },
       {
@@ -13786,6 +15167,23 @@ const MN_CONTENT = {
         "en": "<p>Make a <strong>full backup</strong> without turning off the controller (it carries the diagnostics) and send it to support. Or use <a href=\"#configuracoes/cfg-suporte\">SUPPORT</a>, for someone to look at it with you.</p>",
         "es": "<p>Haz un <strong>backup completo</strong> sin apagar la controladora (lleva el diagnóstico) y mándalo al soporte. O usa el <a href=\"#configuracoes/cfg-suporte\">SOPORTE</a>, para que alguien lo vea contigo.</p>"
        }
+      },
+      {
+       "name": {
+        "pt": "O aplicativo diz que outro programa está usando a porta",
+        "en": "The app says another program is using the port",
+        "es": "La aplicación dice que otro programa está usando el puerto"
+       },
+       "type": {
+        "pt": "computador",
+        "en": "computer",
+        "es": "computadora"
+       },
+       "desc": {
+        "pt": "<p>Escolha <strong>Tentar de novo</strong> depois de fechar o outro programa ou a outra janela do BFMiDi Editor. Abrindo mesmo assim, os seus setlists não aparecem naquela vez, mas nada se perde: na próxima abertura normal, se você criou algo ali, o app oferece <strong>TRAZER</strong>.</p>",
+        "en": "<p>Choose <strong>Tentar de novo</strong> (try again) after closing the other program or the other BFMiDi Editor window. If you open it anyway, your setlists don’t show up that time, but nothing is lost: next time it opens normally, if you created something there, the app offers to <strong>BRING THEM</strong>.</p>",
+        "es": "<p>Elige <strong>Tentar de novo</strong> (intentar de nuevo) después de cerrar el otro programa o la otra ventana del BFMiDi Editor. Si lo abres de todos modos, tus setlists no aparecen esa vez, pero no se pierde nada: en la próxima apertura normal, si creaste algo ahí, la aplicación ofrece <strong>TRAER</strong>.</p>"
+       }
       }
      ],
      "notes": [
@@ -13796,6 +15194,7 @@ const MN_CONTENT = {
       }
      ],
      "see": [
+      "acesso-caiu",
       "cfg-status",
       "cfg-suporte",
       "cfg-host-avancado",
