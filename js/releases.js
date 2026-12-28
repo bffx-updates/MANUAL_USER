@@ -2,6 +2,25 @@
 "use strict";
 const MN_RELEASES = [
  {
+  "v": "17.1",
+  "d": "2026-12-28",
+  "t": {
+   "pt": "Um aparelho USB tocando o outro",
+   "en": "One USB device playing another",
+   "es": "Un equipo USB tocando otro"
+  },
+  "i": [
+   {
+    "pt": "TECLADO E SINTETIZADOR: um teclado USB já pode tocar um sintetizador USB, os dois na porta HOST. Ligue \"Enviar aos outros aparelhos\" no card do teclado, em HOST, APARELHOS. Precisa do USB HOST 4.17.",
+    "en": "KEYBOARD AND SYNTH: a USB keyboard can now play a USB synth, both on the HOST port. Turn on \"Send to the other devices\" in the keyboard's card, in HOST, DEVICES. Requires USB HOST 4.17.",
+    "es": "TECLADO Y SINTETIZADOR: un teclado USB ya puede tocar un sintetizador USB, los dos en el puerto HOST. Activa \"Enviar a los otros aparatos\" en la tarjeta del teclado, en HOST, APARATOS. Requiere USB HOST 4.17."
+   }
+  ],
+  "l": [
+   "cfg-host"
+  ]
+ },
+ {
   "v": "17.0",
   "d": "2026-12-25",
   "t": {

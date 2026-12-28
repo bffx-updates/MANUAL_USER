@@ -1,4 +1,12 @@
 {
+ "Um aparelho USB tocando o outro": {
+  "en": "One USB device playing another",
+  "es": "Un equipo USB tocando otro"
+ },
+ "TECLADO E SINTETIZADOR: um teclado USB já pode tocar um sintetizador USB, os dois na porta HOST. Ligue \"Enviar aos outros aparelhos\" no card do teclado, em HOST, APARELHOS. Precisa do USB HOST 4.17.": {
+  "en": "KEYBOARD AND SYNTH: a USB keyboard can now play a USB synth, both on the HOST port. Turn on \"Send to the other devices\" in the keyboard's card, in HOST, DEVICES. Requires USB HOST 4.17.",
+  "es": "TECLADO Y SINTETIZADOR: un teclado USB ya puede tocar un sintetizador USB, los dos en el puerto HOST. Activa \"Enviar a los otros aparatos\" en la tarjeta del teclado, en HOST, APARATOS. Requiere USB HOST 4.17."
+ },
  "Visual novo, setlist mais fácil e conexão mais firme": {
   "en": "New look, easier setlist and a steadier connection",
   "es": "Aspecto nuevo, setlist más fácil y conexión más firme"

@@ -13278,6 +13278,23 @@ const MN_CONTENT = {
       },
       {
        "name": {
+        "pt": "Enviar aos outros aparelhos",
+        "en": "Send to the other devices",
+        "es": "Enviar a los otros aparatos"
+       },
+       "type": {
+        "pt": "teclado tocando sintetizador",
+        "en": "a keyboard playing a synth",
+        "es": "un teclado tocando un sintetizador"
+       },
+       "desc": {
+        "pt": "<p>Faz um aparelho USB tocar outro, os dois na porta USB HOST. Serve, por exemplo, para um teclado MIDI USB tocar um sintetizador USB, sem computador:</p><ol><li>Ligue os dois na porta USB HOST, por um hub USB.</li><li>Em <strong>HOST › APARELHOS</strong>, abra o card <strong>de quem toca</strong> (o teclado) e ligue <strong>Enviar aos outros aparelhos</strong>.</li><li>Deixe os dois no mesmo canal MIDI e toque.</li></ol><p>Passam notas, sustain, pitch bend, aftertouch, CC, PC e clock. SysEx não passa. O que o teclado manda vai a <strong>todos</strong> os outros aparelhos da porta HOST, cada um com o filtro de canal dele, e nunca volta para o próprio teclado.</p><p>A opção vem desligada e fica guardada no USB Host pelo modelo do aparelho. Deixe ligada só em quem toca: com ela ligada em dois aparelhos, um pode devolver ao outro o que recebeu, e as notas se repetem sem parar. O card avisa quando isso pode acontecer. O card da TONEX ONE não tem a opção, porque ela só recebe.</p><p>Precisa da controladora e do app 17.1 e do USB Host 4.17. Sem eles, o interruptor fica apagado ou não aparece.</p>",
+        "en": "<p>Lets one USB device play another, both on the USB HOST port. For example, a USB MIDI keyboard can play a USB synth, with no computer:</p><ol><li>Connect both to the USB HOST port through a USB hub.</li><li>In <strong>HOST › DEVICES</strong>, open the card of <strong>the one you play</strong> (the keyboard) and turn on <strong>Send to the other devices</strong>.</li><li>Set both to the same MIDI channel and play.</li></ol><p>Notes, sustain, pitch bend, aftertouch, CC, PC and clock go through. SysEx does not. What the keyboard sends goes to <strong>all</strong> the other devices on the HOST port, each with its own channel filter, and never back to the keyboard itself.</p><p>The option is off by default and is stored in the USB Host by device model. Leave it on only for the one you play: with it on for two devices, one may send back to the other what it received, and notes repeat endlessly. The card warns you when that can happen. The TONEX ONE card doesn't have the option, because it only receives.</p><p>It needs controller and app 17.1 and USB Host 4.17. Without them, the switch is greyed out or doesn't show up.</p>",
+        "es": "<p>Hace que un equipo USB toque otro, los dos en el puerto USB HOST. Sirve, por ejemplo, para que un teclado MIDI USB toque un sintetizador USB, sin computadora:</p><ol><li>Conecta los dos al puerto USB HOST con un hub USB.</li><li>En <strong>HOST › APARATOS</strong>, abre la tarjeta <strong>del que tocas</strong> (el teclado) y activa <strong>Enviar a los otros aparatos</strong>.</li><li>Deja los dos en el mismo canal MIDI y toca.</li></ol><p>Pasan notas, sustain, pitch bend, aftertouch, CC, PC y clock. SysEx no pasa. Lo que envía el teclado va a <strong>todos</strong> los otros equipos del puerto HOST, cada uno con su filtro de canal, y nunca vuelve al propio teclado.</p><p>La opción viene desactivada y se guarda en el USB Host por modelo del equipo. Déjala activada solo en el que tocas: con ella activada en dos equipos, uno puede devolverle al otro lo que recibió, y las notas se repiten sin parar. La tarjeta avisa cuando eso puede pasar. La tarjeta de la TONEX ONE no tiene la opción, porque solo recibe.</p><p>Necesita la controladora y la app 17.1 y el USB Host 4.17. Sin ellos, el interruptor queda apagado o no aparece.</p>"
+       }
+      },
+      {
+       "name": {
         "pt": "MIDI BFMIDI (host → controladora)",
         "en": "BFMiDi MIDI (host → controller)",
         "es": "MIDI BFMiDi (host → controladora)"

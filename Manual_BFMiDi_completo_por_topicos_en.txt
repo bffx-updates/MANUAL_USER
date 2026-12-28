@@ -3309,6 +3309,20 @@ Fields and items:
              If the filter only lets one channel through and the device is on another one in
              Friendly Mode (or your commands go out on another one), the card warns that nothing
              reaches it and offers SET THE FILTER TO CHANNEL n.
+- Send to the other devices (a keyboard playing a synth)
+  Description: Lets one USB device play another, both on the USB HOST port. For example, a USB MIDI
+             keyboard can play a USB synth, with no computer:Connect both to the USB HOST port
+             through a USB hub.In HOST › DEVICES, open the card of the one you play (the keyboard)
+             and turn on Send to the other devices.Set both to the same MIDI channel and play.Notes,
+             sustain, pitch bend, aftertouch, CC, PC and clock go through. SysEx does not. What the
+             keyboard sends goes to all the other devices on the HOST port, each with its own
+             channel filter, and never back to the keyboard itself.
+             The option is off by default and is stored in the USB Host by device model. Leave it on
+             only for the one you play: with it on for two devices, one may send back to the other
+             what it received, and notes repeat endlessly. The card warns you when that can happen.
+             The TONEX ONE card doesn't have the option, because it only receives.
+             It needs controller and app 17.1 and USB Host 4.17. Without them, the switch is greyed
+             out or doesn't show up.
 - BFMiDi MIDI (host → controller) (MIDI tab)
   Description: Enable reverse MIDI repeats the MIDI coming from the plugged-in devices on the
              controller’s outputs (USB DEVICE and DIN5), like a thru/merge. BFMIDI MIDI Control Host

@@ -1,4 +1,4 @@
-/* BFMiDi · Manual — PRINTS do editor (v17.0).
+/* BFMiDi · Manual — PRINTS do editor (v17.1).
    Gerado por tools/capture_shots.mjs. NAO editar a mao: quando a tela
    do editor mudar, rode a captura de novo.
    { img, light?, w, h, kind?, hot: { seletor: [x, y, w, h] em fracao } } */
@@ -1295,7 +1295,7 @@ const MN_SHOTS = {
  "cfg-host-aparelhos": {
   "img": "img/shots/cfg-host-aparelhos.webp",
   "w": 696,
-  "h": 1941,
+  "h": 2017,
   "hot": {},
   "light": "img/shots/cfg-host-aparelhos.light.webp"
  },

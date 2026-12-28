@@ -610,12 +610,13 @@ function buildStatus(state) {
     tonex_count: 2, tonex_reported: true, tonex,
     devices_reported: true,
     device_filters: true,
+    ...(process.env.BFMIDI_MOCK_OLDFW === '1' ? {} : { device_thru: true }),
     devices: devs.map((d) => ({ kind: d.kind, index: d.index, port: d.port, vid: d.vid, pid: d.pid,
       ready: d.ready, vendor: d.vendor, editor: d.editor,
       ...(d.kind === 'tonex' ? {} : (() => {
         const own = state.devFilters.get(`${d.vid}:${d.pid}`);
         return { filter_channel: own ?? h.midi_filter_channel, filter_own: own !== undefined,
-                 pending_filter: -1 };
+                 pending_filter: -1, thru: !!(state.devThru && state.devThru.has(`${d.vid}:${d.pid}`)) };
       })()),
       cab_known: d.kind === 'tonex', cab_bypass: d.kind === 'tonex' && !state.tonexCab[d.index],
       manufacturer: d.manufacturer,
@@ -935,6 +936,15 @@ export function handleMock(state, method, pathname, query, body) {
     state.devFilters.set(key, ch);
     while (state.devFilters.size > 8) state.devFilters.delete(state.devFilters.keys().next().value);
     return { sent: true, request_id: reqId(), vid, pid, channel: ch };
+  }
+  if (p === '/usb_host/device_thru') {
+    const vid = String(a.vid || '').toUpperCase(), pid = String(a.pid || '').toUpperCase();
+    if (!/^[0-9A-F]{1,4}$/.test(vid) || !/^[0-9A-F]{1,4}$/.test(pid) || !['0', '1'].includes(String(a.on))) {
+      return withStatus(400, { error: 'invalid vid/pid/on' });
+    }
+    state.devThru = state.devThru || new Set();
+    state.devThru[String(a.on) === '1' ? 'add' : 'delete'](`${vid}:${pid}`);
+    return { sent: true };
   }
   if (p === '/usb_host/tonex_cab') {
     if (!has(a, 'slot') || !has(a, 'cab')) return withStatus(400, { error: 'SLOT/CAB REQUIRED' });

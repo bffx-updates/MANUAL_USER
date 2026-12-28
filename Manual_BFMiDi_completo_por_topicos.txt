@@ -3244,6 +3244,20 @@ Campos e itens:
              Se o filtro deixa passar só um canal e o aparelho está em outro no Modo Amigável (ou os
              seus comandos saem em outro), o card avisa que nada chega a ele e oferece AJUSTAR O
              FILTRO PARA O CANAL n.
+- Enviar aos outros aparelhos (teclado tocando sintetizador)
+  Descrição: Faz um aparelho USB tocar outro, os dois na porta USB HOST. Serve, por exemplo, para um
+             teclado MIDI USB tocar um sintetizador USB, sem computador:Ligue os dois na porta USB
+             HOST, por um hub USB.Em HOST › APARELHOS, abra o card de quem toca (o teclado) e ligue
+             Enviar aos outros aparelhos.Deixe os dois no mesmo canal MIDI e toque.Passam notas,
+             sustain, pitch bend, aftertouch, CC, PC e clock. SysEx não passa. O que o teclado manda
+             vai a todos os outros aparelhos da porta HOST, cada um com o filtro de canal dele, e
+             nunca volta para o próprio teclado.
+             A opção vem desligada e fica guardada no USB Host pelo modelo do aparelho. Deixe ligada
+             só em quem toca: com ela ligada em dois aparelhos, um pode devolver ao outro o que
+             recebeu, e as notas se repetem sem parar. O card avisa quando isso pode acontecer. O
+             card da TONEX ONE não tem a opção, porque ela só recebe.
+             Precisa da controladora e do app 17.1 e do USB Host 4.17. Sem eles, o interruptor fica
+             apagado ou não aparece.
 - MIDI BFMIDI (host → controladora) (aba MIDI)
   Descrição: Habilitar MIDI reverso repete o MIDI que chega dos aparelhos plugados nas saídas da
              controladora (USB DEVICE e DIN5), como um thru/merge. MIDI Control Host BFMIDI deixa um
