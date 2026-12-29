@@ -1221,6 +1221,17 @@ const STEPS = [
       await c.H(`click('.bf-bank-keys button:nth-child(2)')`); await c.sleep(900);
       await c.shoot('sw-sysex', '.bf-bank-slot-center', { fit: '.bf-bank-slot-center' });
     } },
+  // As mensagens SysEx prontas de um pedal Livtra (índice 80 = AETHER) na lista de comandos.
+  { name: 'SYSEX PRONTO · LIVTRA', ids: ['sw-sysex-pronto'],
+    async run(c) {
+      await fetch(c.pedal.base + '/config/global', { method: 'POST', body: 'match_channel_0=80', headers: { 'content-type': 'application/x-www-form-urlencoded' } });
+      await c.setSw('A1', 2, { num: 152, ch: 1, sx: 'F07D504401000101F7', sxo: 'F07D504401000100F7' });
+      await c.open('desk'); await goLive(c);
+      await c.H(`click('.bf-bank-keys button:nth-child(2)')`); await c.sleep(900);
+      if (await c.H(`click('button.bf-sw-cmd-field')`) && await c.H(`wait('.bf-studio-picker-modal', 5000)`)) {
+        await c.sleep(1200); await c.shoot('sw-sysex-pronto', '.bf-studio-picker-modal');
+      } else console.log('  ! roda do comando nao abriu');
+    } },
   { name: 'EDITORES · GT-1000, AMPERO E TANK-G', ids: ['deved-gt1000', 'deved-ampero', 'deved-tankg'],
     async run(c) {
       for (const sc of ['gt1000', 'ampero', 'tankg']) {

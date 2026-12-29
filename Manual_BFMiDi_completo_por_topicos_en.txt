@@ -1027,6 +1027,14 @@ Fields and items:
 - In SINGLE (one per command)
   Description: Each command of each gesture can be a SysEx. It also works on the GLOBAL FS and on
              the external footswitches.
+- Ready-made messages (Livtra) (list)
+  Description: With an AETHER, CORVEN, ZENITH or VELRIX on the command's channel, the list shows a
+             group with the pedal's name and its messages ready to use: on and off, types, slots,
+             tap tempo. Choose one by name and the app fills in the SysEx.
+             On these pedals CC 20 only toggles, so the footswitch can get out of step with the
+             pedal. With SysEx, on and off are sent separately.
+             They respond on every channel: two connected at the same time obey the same command. It
+             needs controller and app 17.2.
 - Where it goes out (outputs)
   Description: Through MIDI OUT and USB DEVICE. With USB Host 4.13 or newer, it also reaches the USB
              MIDI pedals on the HOST port, except the Nano Cortex and the TONEX ONE, which don't
@@ -3723,9 +3731,10 @@ Fields and items:
   Description: BOSS GT-1000 / CORE, MS-3 · Darkglass Anagram · Fractal VP4, VP4+ · HeadRush MX5,
              Flex Prime · Hotone Ampero II Stomp, Ampero II Stage, Ampero Mini, Ampero MP350 · IK
              Multimedia TONEX ONE, ONE+, Pedal, Board · Kemper Player, Stage MK1, Stage MK2 · Line 6
-             HX Stomp, HX One, M5, M9 · Neural DSP Nano Cortex, Quad Cortex · Sonicake Pocket Master
-             · Soran Dual Stomp, Dual Stomp Lite, Tiny Stomp · Synergy · TC Electronic Plethora
-             X5/X3 · Valeton GP-5, GP-50, GP-150, GP-180, GP-200LT · Zoom MS-50G, MS-60B, MS-70CDR
+             HX Stomp, HX One, M5, M9 · Livtra NANOCORE, NANOCORE PRO, MOSAIC, AETHER, CORVEN,
+             ZENITH, VELRIX · Neural DSP Nano Cortex, Quad Cortex · Sonicake Pocket Master · Soran
+             Dual Stomp, Dual Stomp Lite, Tiny Stomp · Synergy · TC Electronic Plethora X5/X3 ·
+             Valeton GP-5, GP-50, GP-150, GP-180, GP-200LT · Zoom MS-50G, MS-60B, MS-70CDR
 - Delays, reverbs and effects (list)
   Description: Alexander Wavelength · BOSS SL-2 · Eventide H90 · Hotone Freqlux · Sepia Delay and
              Cosmos Reverb · Selah Scarlett Love OD · Strymon BigSky, BlueSky, TimeLine, El

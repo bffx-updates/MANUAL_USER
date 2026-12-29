@@ -4031,6 +4031,24 @@ const MN_CONTENT = {
       },
       {
        "name": {
+        "pt": "Mensagens prontas (Livtra)",
+        "en": "Ready-made messages (Livtra)",
+        "es": "Mensajes listos (Livtra)"
+       },
+       "shot": "sw-sysex-pronto",
+       "type": {
+        "pt": "lista",
+        "en": "list",
+        "es": "lista"
+       },
+       "desc": {
+        "pt": "<p>Com um AETHER, CORVEN, ZENITH ou VELRIX no canal do comando, a lista mostra um grupo com o nome do pedal e as mensagens dele já prontas: ligar e desligar, tipos, slots, tap tempo. Escolha pelo nome e o app preenche o SysEx.</p><p>Nesses pedais o CC 20 só alterna, e o footswitch pode ficar trocado com o pedal. Pelo SysEx, ligar e desligar vão separados.</p><p>Eles obedecem em todos os canais: dois ligados ao mesmo tempo respondem ao mesmo comando. Precisa da controladora e do app 17.2.</p>",
+        "en": "<p>With an AETHER, CORVEN, ZENITH or VELRIX on the command's channel, the list shows a group with the pedal's name and its messages ready to use: on and off, types, slots, tap tempo. Choose one by name and the app fills in the SysEx.</p><p>On these pedals CC 20 only toggles, so the footswitch can get out of step with the pedal. With SysEx, on and off are sent separately.</p><p>They respond on every channel: two connected at the same time obey the same command. It needs controller and app 17.2.</p>",
+        "es": "<p>Con un AETHER, CORVEN, ZENITH o VELRIX en el canal del comando, la lista muestra un grupo con el nombre del pedal y sus mensajes ya listos: encender y apagar, tipos, slots, tap tempo. Elige por el nombre y la app completa el SysEx.</p><p>En estos pedales el CC 20 solo alterna, y el footswitch puede quedar al revés del pedal. Por SysEx, encender y apagar van separados.</p><p>Responden en todos los canales: dos conectados a la vez obedecen al mismo comando. Necesita la controladora y la app 17.2.</p>"
+       }
+      },
+      {
+       "name": {
         "pt": "Por onde sai",
         "en": "Where it goes out",
         "es": "Por dónde sale"
@@ -14833,9 +14851,9 @@ const MN_CONTENT = {
         "es": "lista"
        },
        "desc": {
-        "pt": "<p><strong>BOSS</strong> GT-1000 / CORE, MS-3 · <strong>Darkglass</strong> Anagram · <strong>Fractal</strong> VP4, VP4+ · <strong>HeadRush</strong> MX5, Flex Prime · <strong>Hotone</strong> Ampero II Stomp, Ampero II Stage, Ampero Mini, Ampero MP350 · <strong>IK Multimedia</strong> TONEX ONE, ONE+, Pedal, Board · <strong>Kemper</strong> Player, Stage MK1, Stage MK2 · <strong>Line 6</strong> HX Stomp, HX One, M5, M9 · <strong>Neural DSP</strong> Nano Cortex, Quad Cortex · <strong>Sonicake</strong> Pocket Master · <strong>Soran</strong> Dual Stomp, Dual Stomp Lite, Tiny Stomp · <strong>Synergy</strong> · <strong>TC Electronic</strong> Plethora X5/X3 · <strong>Valeton</strong> GP-5, GP-50, GP-150, GP-180, GP-200LT · <strong>Zoom</strong> MS-50G, MS-60B, MS-70CDR</p>",
-        "en": "<p><strong>BOSS</strong> GT-1000 / CORE, MS-3 · <strong>Darkglass</strong> Anagram · <strong>Fractal</strong> VP4, VP4+ · <strong>HeadRush</strong> MX5, Flex Prime · <strong>Hotone</strong> Ampero II Stomp, Ampero II Stage, Ampero Mini, Ampero MP350 · <strong>IK Multimedia</strong> TONEX ONE, ONE+, Pedal, Board · <strong>Kemper</strong> Player, Stage MK1, Stage MK2 · <strong>Line 6</strong> HX Stomp, HX One, M5, M9 · <strong>Neural DSP</strong> Nano Cortex, Quad Cortex · <strong>Sonicake</strong> Pocket Master · <strong>Soran</strong> Dual Stomp, Dual Stomp Lite, Tiny Stomp · <strong>Synergy</strong> · <strong>TC Electronic</strong> Plethora X5/X3 · <strong>Valeton</strong> GP-5, GP-50, GP-150, GP-180, GP-200LT · <strong>Zoom</strong> MS-50G, MS-60B, MS-70CDR</p>",
-        "es": "<p><strong>BOSS</strong> GT-1000 / CORE, MS-3 · <strong>Darkglass</strong> Anagram · <strong>Fractal</strong> VP4, VP4+ · <strong>HeadRush</strong> MX5, Flex Prime · <strong>Hotone</strong> Ampero II Stomp, Ampero II Stage, Ampero Mini, Ampero MP350 · <strong>IK Multimedia</strong> TONEX ONE, ONE+, Pedal, Board · <strong>Kemper</strong> Player, Stage MK1, Stage MK2 · <strong>Line 6</strong> HX Stomp, HX One, M5, M9 · <strong>Neural DSP</strong> Nano Cortex, Quad Cortex · <strong>Sonicake</strong> Pocket Master · <strong>Soran</strong> Dual Stomp, Dual Stomp Lite, Tiny Stomp · <strong>Synergy</strong> · <strong>TC Electronic</strong> Plethora X5/X3 · <strong>Valeton</strong> GP-5, GP-50, GP-150, GP-180, GP-200LT · <strong>Zoom</strong> MS-50G, MS-60B, MS-70CDR</p>"
+        "pt": "<p><strong>BOSS</strong> GT-1000 / CORE, MS-3 · <strong>Darkglass</strong> Anagram · <strong>Fractal</strong> VP4, VP4+ · <strong>HeadRush</strong> MX5, Flex Prime · <strong>Hotone</strong> Ampero II Stomp, Ampero II Stage, Ampero Mini, Ampero MP350 · <strong>IK Multimedia</strong> TONEX ONE, ONE+, Pedal, Board · <strong>Kemper</strong> Player, Stage MK1, Stage MK2 · <strong>Line 6</strong> HX Stomp, HX One, M5, M9 · <strong>Livtra</strong> NANOCORE, NANOCORE PRO, MOSAIC, AETHER, CORVEN, ZENITH, VELRIX · <strong>Neural DSP</strong> Nano Cortex, Quad Cortex · <strong>Sonicake</strong> Pocket Master · <strong>Soran</strong> Dual Stomp, Dual Stomp Lite, Tiny Stomp · <strong>Synergy</strong> · <strong>TC Electronic</strong> Plethora X5/X3 · <strong>Valeton</strong> GP-5, GP-50, GP-150, GP-180, GP-200LT · <strong>Zoom</strong> MS-50G, MS-60B, MS-70CDR</p>",
+        "en": "<p><strong>BOSS</strong> GT-1000 / CORE, MS-3 · <strong>Darkglass</strong> Anagram · <strong>Fractal</strong> VP4, VP4+ · <strong>HeadRush</strong> MX5, Flex Prime · <strong>Hotone</strong> Ampero II Stomp, Ampero II Stage, Ampero Mini, Ampero MP350 · <strong>IK Multimedia</strong> TONEX ONE, ONE+, Pedal, Board · <strong>Kemper</strong> Player, Stage MK1, Stage MK2 · <strong>Line 6</strong> HX Stomp, HX One, M5, M9 · <strong>Livtra</strong> NANOCORE, NANOCORE PRO, MOSAIC, AETHER, CORVEN, ZENITH, VELRIX · <strong>Neural DSP</strong> Nano Cortex, Quad Cortex · <strong>Sonicake</strong> Pocket Master · <strong>Soran</strong> Dual Stomp, Dual Stomp Lite, Tiny Stomp · <strong>Synergy</strong> · <strong>TC Electronic</strong> Plethora X5/X3 · <strong>Valeton</strong> GP-5, GP-50, GP-150, GP-180, GP-200LT · <strong>Zoom</strong> MS-50G, MS-60B, MS-70CDR</p>",
+        "es": "<p><strong>BOSS</strong> GT-1000 / CORE, MS-3 · <strong>Darkglass</strong> Anagram · <strong>Fractal</strong> VP4, VP4+ · <strong>HeadRush</strong> MX5, Flex Prime · <strong>Hotone</strong> Ampero II Stomp, Ampero II Stage, Ampero Mini, Ampero MP350 · <strong>IK Multimedia</strong> TONEX ONE, ONE+, Pedal, Board · <strong>Kemper</strong> Player, Stage MK1, Stage MK2 · <strong>Line 6</strong> HX Stomp, HX One, M5, M9 · <strong>Livtra</strong> NANOCORE, NANOCORE PRO, MOSAIC, AETHER, CORVEN, ZENITH, VELRIX · <strong>Neural DSP</strong> Nano Cortex, Quad Cortex · <strong>Sonicake</strong> Pocket Master · <strong>Soran</strong> Dual Stomp, Dual Stomp Lite, Tiny Stomp · <strong>Synergy</strong> · <strong>TC Electronic</strong> Plethora X5/X3 · <strong>Valeton</strong> GP-5, GP-50, GP-150, GP-180, GP-200LT · <strong>Zoom</strong> MS-50G, MS-60B, MS-70CDR</p>"
        }
       },
       {

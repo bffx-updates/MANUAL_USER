@@ -2,6 +2,37 @@
 "use strict";
 const MN_RELEASES = [
  {
+  "v": "17.2",
+  "d": "2026-12-29",
+  "t": {
+   "pt": "Pedais Livtra e USB Host mais firme",
+   "en": "Livtra pedals and a steadier USB Host",
+   "es": "Pedales Livtra y un USB Host más estable"
+  },
+  "i": [
+   {
+    "pt": "LIVTRA: NANOCORE, NANOCORE PRO, MOSAIC, AETHER, CORVEN, ZENITH e VELRIX entraram no Modo Amigável, com os nomes dos presets e dos comandos.",
+    "en": "LIVTRA: NANOCORE, NANOCORE PRO, MOSAIC, AETHER, CORVEN, ZENITH and VELRIX are now in Friendly Mode, with preset and command names.",
+    "es": "LIVTRA: NANOCORE, NANOCORE PRO, MOSAIC, AETHER, CORVEN, ZENITH y VELRIX entraron en el Modo Amigable, con los nombres de los presets y de los comandos."
+   },
+   {
+    "pt": "SYSEX PRONTO: no AETHER, CORVEN, ZENITH e VELRIX, escolha a mensagem pelo nome e o app a preenche. Ligar e desligar vão separados.",
+    "en": "READY-MADE SYSEX: on the AETHER, CORVEN, ZENITH and VELRIX, choose the message by name and the app fills it in. On and off are sent separately.",
+    "es": "SYSEX LISTO: en el AETHER, CORVEN, ZENITH y VELRIX, elige el mensaje por el nombre y la app lo completa. Encender y apagar van separados."
+   },
+   {
+    "pt": "USB HOST 4.18: conexão com hub, reconexão, Bluetooth e o SALVAR dos editores corrigidos. Atualize também o USB Host.",
+    "en": "USB HOST 4.18: fixes for hubs, reconnection, Bluetooth and SAVE in the editors. Update the USB Host too.",
+    "es": "USB HOST 4.18: corregidos la conexión con hub, la reconexión, el Bluetooth y el GUARDAR de los editores. Actualiza también el USB Host."
+   }
+  ],
+  "l": [
+   "cfg-amigavel",
+   "sw-sysex",
+   "cfg-host"
+  ]
+ },
+ {
   "v": "17.1",
   "d": "2026-12-28",
   "t": {

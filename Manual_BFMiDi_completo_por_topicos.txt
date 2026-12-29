@@ -1009,6 +1009,14 @@ Campos e itens:
 - No SINGLE (uma por comando)
   Descrição: Cada comando de cada gesto pode ser um SysEx. Vale também no FS GLOBAL e nos
              footswitches externos.
+- Mensagens prontas (Livtra) (lista)
+  Descrição: Com um AETHER, CORVEN, ZENITH ou VELRIX no canal do comando, a lista mostra um grupo
+             com o nome do pedal e as mensagens dele já prontas: ligar e desligar, tipos, slots, tap
+             tempo. Escolha pelo nome e o app preenche o SysEx.
+             Nesses pedais o CC 20 só alterna, e o footswitch pode ficar trocado com o pedal. Pelo
+             SysEx, ligar e desligar vão separados.
+             Eles obedecem em todos os canais: dois ligados ao mesmo tempo respondem ao mesmo
+             comando. Precisa da controladora e do app 17.2.
 - Por onde sai (saídas)
   Descrição: Pelo MIDI OUT e pela USB DEVICE. Com o USB Host 4.13 ou mais novo, chega também aos
              pedais USB MIDI da porta HOST, menos a Nano Cortex e a TONEX ONE, que não recebem SysEx
@@ -3638,9 +3646,10 @@ Campos e itens:
   Descrição: BOSS GT-1000 / CORE, MS-3 · Darkglass Anagram · Fractal VP4, VP4+ · HeadRush MX5, Flex
              Prime · Hotone Ampero II Stomp, Ampero II Stage, Ampero Mini, Ampero MP350 · IK
              Multimedia TONEX ONE, ONE+, Pedal, Board · Kemper Player, Stage MK1, Stage MK2 · Line 6
-             HX Stomp, HX One, M5, M9 · Neural DSP Nano Cortex, Quad Cortex · Sonicake Pocket Master
-             · Soran Dual Stomp, Dual Stomp Lite, Tiny Stomp · Synergy · TC Electronic Plethora
-             X5/X3 · Valeton GP-5, GP-50, GP-150, GP-180, GP-200LT · Zoom MS-50G, MS-60B, MS-70CDR
+             HX Stomp, HX One, M5, M9 · Livtra NANOCORE, NANOCORE PRO, MOSAIC, AETHER, CORVEN,
+             ZENITH, VELRIX · Neural DSP Nano Cortex, Quad Cortex · Sonicake Pocket Master · Soran
+             Dual Stomp, Dual Stomp Lite, Tiny Stomp · Synergy · TC Electronic Plethora X5/X3 ·
+             Valeton GP-5, GP-50, GP-150, GP-180, GP-200LT · Zoom MS-50G, MS-60B, MS-70CDR
 - Delays, reverbs e efeitos (lista)
   Descrição: Alexander Wavelength · BOSS SL-2 · Eventide H90 · Hotone Freqlux · Sepia Delay e Cosmos
              Reverb · Selah Scarlett Love OD · Strymon BigSky, BlueSky, TimeLine, El Capistan,

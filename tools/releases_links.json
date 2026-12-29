@@ -1,7 +1,15 @@
 {
- "17.1": ["cfg-host"],
+ "17.2": [
+  "cfg-amigavel",
+  "sw-sysex",
+  "cfg-host"
+ ],
+ "17.1": [
+  "cfg-host"
+ ],
  "17.0": [
-  "primeiros-checklist", "tela-geral",
+  "primeiros-checklist",
+  "tela-geral",
   "palco-visual",
   "palco-setlist",
   "acesso-caiu",

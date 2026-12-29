@@ -1,4 +1,4 @@
-/* BFMiDi · Manual — PRINTS do editor (v17.1).
+/* BFMiDi · Manual — PRINTS do editor (v17.2).
    Gerado por tools/capture_shots.mjs. NAO editar a mao: quando a tela
    do editor mudar, rode a captura de novo.
    { img, light?, w, h, kind?, hot: { seletor: [x, y, w, h] em fracao } } */
@@ -1578,5 +1578,12 @@ const MN_SHOTS = {
   "img": "img/shots/boot-abertura.webp",
   "w": 480,
   "h": 320
+ },
+ "sw-sysex-pronto": {
+  "img": "img/shots/sw-sysex-pronto.webp",
+  "w": 590,
+  "h": 533,
+  "hot": {},
+  "light": "img/shots/sw-sysex-pronto.light.webp"
  }
 };
