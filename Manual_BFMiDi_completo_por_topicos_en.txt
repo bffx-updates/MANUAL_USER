@@ -398,8 +398,9 @@ Fields and items:
   Description: While the presets load, the circle around the version closes. When SELECT PRESET
              appears, the controller is ready: step on a footswitch and the preset comes in. With
              AUTO START on, it goes straight to the preset you chose.
-             Around it are the model, how many presets are in use, the device connected to the HOST
-             port and the Wi-Fi network.
+             In the center are the version and, in small letters, the revision: 17.3 shows as 17 and
+             Rev3. Around it are the model, how many presets are in use, the device connected to the
+             HOST port and the Wi-Fi network.
 - Why the model matters (attention)
   Description: The model tells the controller which pins exist: display, LEDs and footswitches. The
              wrong model leaves the display dark or footswitches unresponsive.

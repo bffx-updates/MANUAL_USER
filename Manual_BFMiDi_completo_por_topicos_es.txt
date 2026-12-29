@@ -402,8 +402,9 @@ Campos e ítems:
   Descripción: Mientras se cargan los presets, el círculo alrededor de la versión se cierra. Cuando
              aparece SELECT PRESET, la controladora está lista: pisa un footswitch y entra el
              preset. Con el INICIO AUTOMÁTICO encendido, va directo al preset elegido.
-             Alrededor están el modelo, cuántos presets están en uso, el aparato conectado al puerto
-             HOST y la red Wi-Fi.
+             En el centro están la versión y, en letra pequeña, la revisión: la 17.3 aparece como 17
+             y Rev3. Alrededor están el modelo, cuántos presets están en uso, el aparato conectado
+             al puerto HOST y la red Wi-Fi.
 - Por qué importa el modelo (atención)
   Descripción: El modelo le dice a la controladora qué pines existen: pantalla, LEDs y footswitches.
              Un modelo equivocado deja la pantalla apagada o footswitches sin respuesta.

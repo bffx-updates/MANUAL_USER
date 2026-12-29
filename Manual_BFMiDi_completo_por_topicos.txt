@@ -396,6 +396,7 @@ Campos e itens:
   Descrição: Enquanto os presets carregam, o círculo em volta da versão se fecha. Quando aparece
              SELECT PRESET, a controladora está pronta: pise num footswitch e o preset entra. Com o
              INÍCIO AUTOMÁTICO ligado, ela vai direto para o preset escolhido.
+             No centro ficam a versão e, em letra pequena, a revisão: a 17.3 aparece como 17 e Rev3.
              Em volta ficam o modelo, quantos presets estão em uso, o aparelho ligado na porta HOST
              e a rede Wi-Fi.
 - Por que o modelo importa (atenção)

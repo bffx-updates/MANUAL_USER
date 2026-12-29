@@ -2,6 +2,30 @@
 "use strict";
 const MN_RELEASES = [
  {
+  "v": "17.3",
+  "d": "2026-12-29",
+  "t": {
+   "pt": "Ícone novo e tela inicial mais limpa",
+   "en": "New icon and a cleaner startup screen",
+   "es": "Icono nuevo y pantalla de inicio más limpia"
+  },
+  "i": [
+   {
+    "pt": "ÍCONE NOVO: o BFMiDi Editor tem um ícone azul novo no celular, no computador e no navegador.",
+    "en": "NEW ICON: BFMiDi Editor has a new blue icon on phones, computers and in the browser.",
+    "es": "ICONO NUEVO: BFMiDi Editor tiene un icono azul nuevo en el celular, la computadora y el navegador."
+   },
+   {
+    "pt": "TELA INICIAL: ao ligar, a controladora mostra o 17 inteiro no centro e a revisão, em letra pequena, logo embaixo.",
+    "en": "STARTUP SCREEN: at power-on, the controller shows the full 17 in the center and the revision, in small letters, right below it.",
+    "es": "PANTALLA DE INICIO: al encender, la controladora muestra el 17 entero en el centro y la revisión, en letra pequeña, justo debajo."
+   }
+  ],
+  "l": [
+   "primeiros-checklist"
+  ]
+ },
+ {
   "v": "17.2",
   "d": "2026-12-29",
   "t": {
