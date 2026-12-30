@@ -2876,6 +2876,13 @@ Campos e ítems:
              Strymon, Universal Audio, Soran, ZOOM…), con búsqueda por marca o modelo. Los equipos
              que registraste tú mismo (USER 1 a 3) quedan justo debajo de GLOBAL. La lista completa
              está en Equipos del Modo Amigable.
+- BFX MiniLoop: loops listos (16 combinaciones)
+  Descripción: Elige BFX MiniLoop en su canal, y la lista de PC muestra las 16 combinaciones de los
+             cuatro loops por nombre: Loop 1, Loops 1 + 3, todos los loops encendidos, todos los
+             loops apagados. El preset de la BFMiDi activa los loops directamente, sin crear ni
+             cambiar presets en el MiniLoop.
+             Para encender y apagar un solo loop en LIVE, usa los comandos Loop 1 On/Off a Loop 4
+             On/Off. Las combinaciones necesitan el MiniLoop con firmware 1.5.0 o más nuevo.
 - CC en LIVE (engranaje)
   Descripción: El engranaje al final de cada fila envía un CC en ese canal AL ENTRAR y AL SALIR del
              modo LIVE (valores ajustables). Sirve para que los equipos con “modo escena” y “modo
@@ -3404,6 +3411,15 @@ Campos e ítems:
              puede pasar. La tarjeta de la TONEX ONE no tiene la opción, porque solo recibe.
              Necesita la controladora y la app 17.1 y el USB Host 4.17. Sin ellos, el interruptor
              queda apagado o no aparece.
+- BFX MiniLoop (pestaña APARATOS)
+  Descripción: Muestra los MiniLoops conectados, hasta tres por Bluetooth al mismo tiempo, sin
+             cable:Enciende el MiniLoop cerca de la controladora.En la tarjeta BFX MiniLoop, toca
+             ENCENDER EL BLUETOOTH. Si el Bluetooth está en otra función, el botón es USAR CON EL
+             MINILOOP: pasa a PEDAL, y la otra función se detiene.En unos segundos el nombre aparece
+             en la tarjeta.Todos los MiniLoops reciben los mismos comandos. Para controlar cada uno
+             por separado, elige un canal MIDI diferente en la página de cada MiniLoop. Para usar
+             más de uno, el USB Host debe ser el 4.19 o más nuevo; con uno anterior, se conecta uno
+             a la vez.
 - MIDI BFMiDi (host → controladora) (pestaña MIDI)
   Descripción: Habilitar MIDI reverso repite el MIDI que llega de los equipos conectados en las
              salidas de la controladora (USB DEVICE y DIN5), como un thru/merge. MIDI Control Host
@@ -3458,7 +3474,8 @@ Campos e ítems:
              quien busca es el otro equipo (celular, tablet, computadora).
 - PEDAL (pestaña FUNCIÓN)
   Descripción: La controladora busca un pedal Bluetooth MIDI que se esté anunciando y se conecta a
-             él, para sumar footswitches inalámbricos.
+             él, para sumar footswitches inalámbricos. También es la función que conecta los
+             MiniLoops, hasta tres al mismo tiempo.
 - Filtro MIDI del Bluetooth (pestaña FILTRO)
   Descripción: El Bluetooth tiene su propio filtro de canal (OMNI deja pasar todos), separado del
              filtro de los equipos USB.
@@ -3813,13 +3830,13 @@ Objetivo: Los equipos que ya vienen con los nombres listos. Al elegir uno de ell
           números por nombres. ¿El tuyo no está aquí? Crea un aparato personalizado.
 Campos e ítems:
 - Pedaleras y modeladores (lista)
-  Descripción: BOSS GT-1000 / CORE, MS-3 · Darkglass Anagram · Fractal VP4, VP4+ · HeadRush MX5,
-             Flex Prime · Hotone Ampero II Stomp, Ampero II Stage, Ampero Mini, Ampero MP350 · IK
-             Multimedia TONEX ONE, ONE+, Pedal, Board · Kemper Player, Stage MK1, Stage MK2 · Line 6
-             HX Stomp, HX One, M5, M9 · Livtra NANOCORE, NANOCORE PRO, MOSAIC, AETHER, CORVEN,
-             ZENITH, VELRIX · Neural DSP Nano Cortex, Quad Cortex · Sonicake Pocket Master · Soran
-             Dual Stomp, Dual Stomp Lite, Tiny Stomp · Synergy · TC Electronic Plethora X5/X3 ·
-             Valeton GP-5, GP-50, GP-150, GP-180, GP-200LT · Zoom MS-50G, MS-60B, MS-70CDR
+  Descripción: BFX MiniLoop · BOSS GT-1000 / CORE, MS-3 · Darkglass Anagram · Fractal VP4, VP4+ ·
+             HeadRush MX5, Flex Prime · Hotone Ampero II Stomp, Ampero II Stage, Ampero Mini, Ampero
+             MP350 · IK Multimedia TONEX ONE, ONE+, Pedal, Board · Kemper Player, Stage MK1, Stage
+             MK2 · Line 6 HX Stomp, HX One, M5, M9 · Livtra NANOCORE, NANOCORE PRO, MOSAIC, AETHER,
+             CORVEN, ZENITH, VELRIX · Neural DSP Nano Cortex, Quad Cortex · Sonicake Pocket Master ·
+             Soran Dual Stomp, Dual Stomp Lite, Tiny Stomp · Synergy · TC Electronic Plethora X5/X3
+             · Valeton GP-5, GP-50, GP-150, GP-180, GP-200LT · Zoom MS-50G, MS-60B, MS-70CDR
 - Delays, reverbs y efectos (lista)
   Descripción: Alexander Wavelength · BOSS SL-2 · Eventide H90 · Hotone Freqlux · Sepia Delay y
              Cosmos Reverb · Selah Scarlett Love OD · Strymon BigSky, BlueSky, TimeLine, El

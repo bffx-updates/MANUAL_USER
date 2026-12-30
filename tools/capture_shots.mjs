@@ -1338,6 +1338,23 @@ const STEPS = [
         } else console.log('  ! ' + id + ' sem EDITAR');
       }
     } },
+  { name: 'MINILOOP', ids: ['cfg-host-miniloop', 'miniloop-lista'],
+    async run(c) {
+      await c.scenario('miniloop'); await c.mockGlobal('match_channel_0=84');
+      await c.open('desk');
+      if (await settingsOpen(c, 'HOST') && await settingsTab(c, 'APARELHOS')) {
+        const card = await c.H(`markCard('BFX MINILOOP', 'ml')`);
+        if (card) await c.shoot('cfg-host-miniloop', card, { tall: true }); else console.log('  ! card BFX MiniLoop ausente');
+      }
+      // a lista de PC do preset, parada nas combinacoes
+      await c.open('desk'); await goPreset(c);
+      if (await c.H(`click('.bf-studio-np-pill-l.is-pc')`) && await c.H(`wait('.bf-studio-picker-modal', 5000)`)) {
+        await c.sleep(900);
+        await c.ev(`(function(){ var it=[].slice.call(document.querySelectorAll('.bf-studio-picker-modal .bf-studio-picker-item')).find(function(e){ return /todos os loops desligados/i.test(e.innerText||''); }); if(it) it.scrollIntoView({block:'start'}); return !!it; })()`);
+        await c.sleep(500); await c.shoot('miniloop-lista', '.bf-studio-picker-modal'); await c.key('Escape');
+      } else console.log('  ! lista de PC nao abriu');
+      await c.mockGlobal('match_channel_0=6'); await c.scenario('default');
+    } },
 ];
 
 (THEMES.length > 1 ? runBoth() : main()).catch((e) => { console.error(e); process.exit(1); });

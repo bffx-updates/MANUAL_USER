@@ -1,4 +1,9 @@
 {
+ "17.4": [
+  "cfg-host",
+  "cfg-amigavel",
+  "cfg-bluetooth"
+ ],
  "17.3": [
   "primeiros-checklist"
  ],

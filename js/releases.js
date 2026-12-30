@@ -2,6 +2,37 @@
 "use strict";
 const MN_RELEASES = [
  {
+  "v": "17.4",
+  "d": "2026-12-30",
+  "t": {
+   "pt": "BFX MiniLoop sem fio e USB Host mais protegido",
+   "en": "Wireless BFX MiniLoop and a better protected USB Host",
+   "es": "BFX MiniLoop inalámbrico y USB Host más protegido"
+  },
+  "i": [
+   {
+    "pt": "BFX MINILOOP: entrou no Modo Amigável, com 16 combinações de loops prontas, escolhidas pelo nome. Precisa do MiniLoop 1.5.0.",
+    "en": "BFX MINILOOP: now in Friendly Mode, with 16 ready-made loop combinations, chosen by name. Requires MiniLoop 1.5.0.",
+    "es": "BFX MINILOOP: entró en el Modo Amigable, con 16 combinaciones de loops listas, que se eligen por el nombre. Necesita el MiniLoop 1.5.0."
+   },
+   {
+    "pt": "ATÉ 3 MINILOOPS: a controladora liga até três por Bluetooth, sem cabo. Veja quais estão conectados em HOST, APARELHOS.",
+    "en": "UP TO 3 MINILOOPS: the controller connects up to three over Bluetooth, with no cable. See which ones are connected in HOST, DEVICES.",
+    "es": "HASTA 3 MINILOOPS: la controladora conecta hasta tres por Bluetooth, sin cable. Mira cuáles están conectados en HOST, APARATOS."
+   },
+   {
+    "pt": "USB HOST 4.19: ao gravar ou reiniciar a controladora S3, os pedais ligados a ela não recebem mais comandos falsos. Atualize também o USB Host.",
+    "en": "USB HOST 4.19: when the S3 controller is flashed or restarted, the pedals connected to it no longer receive false commands. Update the USB Host too.",
+    "es": "USB HOST 4.19: al grabar o reiniciar la controladora S3, los pedales conectados a ella ya no reciben comandos falsos. Actualiza también el USB Host."
+   }
+  ],
+  "l": [
+   "cfg-host",
+   "cfg-amigavel",
+   "cfg-bluetooth"
+  ]
+ },
+ {
   "v": "17.3",
   "d": "2026-12-29",
   "t": {

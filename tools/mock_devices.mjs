@@ -499,6 +499,8 @@ const SCENARIOS = {
   tankglive: { devices: [DEV_TANKG], kemper: false },
   tankgtuner: { devices: [DEV_TANKG], kemper: false },
   tankg97: { devices: [{ ...DEV_TANKG, product: 'TANK-Gv2 fw 97' }], kemper: false },
+  // Tres MiniLoops por Bluetooth (host 4.19+; ver webApp/miniloop.js).
+  miniloop: { devices: [], kemper: false, miniloops: '3 MiniLoop - 3D58, 7A10, Palco' },
   kemper: { devices: [], kemper: true },
   none: { devices: [], kemper: false },
 };
@@ -576,6 +578,8 @@ function statusText(state) {
     }
   }
   let s = parts.length ? parts.join('; ') : 'Aguardando dispositivo; nenhum USB visto';
+  const ml = SCENARIOS[state.scenario].miniloops;
+  if (ml) return s + ' | BT pedal: ' + ml;
   if (state.host.ble_enabled && state.host.ble_mode === 2) s += ' | BT pedal: aguardando';
   return s;
 }
@@ -597,9 +601,10 @@ function buildStatus(state) {
     gp5_tap_diag: midiDev && midiDev.vid === '84EF' ? 'Aguardando CC119' : '',
     midi_filter_channel: h.midi_filter_channel,
     ble_enabled: h.ble_enabled, ble_connected: h.ble_connected, ble_mode: h.ble_mode,
+    ...(SCENARIOS[state.scenario].miniloops ? { ble_enabled: true, ble_connected: true, ble_mode: 2 } : {}),
     ble_filter_channel: h.ble_filter_channel, ble_filter_reported: h.ble_filter_reported,
     ms3_translate: h.ms3_translate, tx_only: h.tx_only,
-    host_version: h.host_version, status_seen: h.status_seen, bridge_flash: true, device_diag: true, device_test: true, device_reopen: true, device_quirk: true,
+    host_version: SCENARIOS[state.scenario].miniloops ? '4.19' : h.host_version, status_seen: h.status_seen, bridge_flash: true, device_diag: true, device_test: true, device_reopen: true, device_quirk: true,
     bridge_runs: 0, bridge_up: 0, bridge_down: 0, bridge_ms: 0, bridge_why: '',
     manufacturer: midiDev ? midiDev.manufacturer : tonexDev ? 'IK Multimedia' : 'USB MIDI',
     product: midiDev ? midiDev.product : tonexDev ? 'TONEX ONE' : 'Aguardando dispositivo',

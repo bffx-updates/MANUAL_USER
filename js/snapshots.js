@@ -1,4 +1,4 @@
-/* BFMiDi · Manual — PRINTS do editor (v17.2).
+/* BFMiDi · Manual — PRINTS do editor (v17.4).
    Gerado por tools/capture_shots.mjs. NAO editar a mao: quando a tela
    do editor mudar, rode a captura de novo.
    { img, light?, w, h, kind?, hot: { seletor: [x, y, w, h] em fracao } } */
@@ -1295,7 +1295,7 @@ const MN_SHOTS = {
  "cfg-host-aparelhos": {
   "img": "img/shots/cfg-host-aparelhos.webp",
   "w": 696,
-  "h": 2017,
+  "h": 2359,
   "hot": {},
   "light": "img/shots/cfg-host-aparelhos.light.webp"
  },
@@ -1585,5 +1585,19 @@ const MN_SHOTS = {
   "h": 533,
   "hot": {},
   "light": "img/shots/sw-sysex-pronto.light.webp"
+ },
+ "cfg-host-miniloop": {
+  "img": "img/shots/cfg-host-miniloop.webp",
+  "w": 668,
+  "h": 467,
+  "hot": {},
+  "light": "img/shots/cfg-host-miniloop.light.webp"
+ },
+ "miniloop-lista": {
+  "img": "img/shots/miniloop-lista.webp",
+  "w": 590,
+  "h": 533,
+  "hot": {},
+  "light": "img/shots/miniloop-lista.light.webp"
  }
 };

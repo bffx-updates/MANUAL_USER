@@ -11394,6 +11394,24 @@ const MN_CONTENT = {
       },
       {
        "name": {
+        "pt": "BFX MiniLoop: loops prontos",
+        "en": "BFX MiniLoop: ready-made loops",
+        "es": "BFX MiniLoop: loops listos"
+       },
+       "type": {
+        "pt": "16 combinações",
+        "en": "16 combinations",
+        "es": "16 combinaciones"
+       },
+       "desc": {
+        "pt": "<p>Escolha <strong>BFX MiniLoop</strong> no canal dele, e a lista de PC traz as <strong>16 combinações</strong> dos quatro loops pelo nome: <em>Loop 1</em>, <em>Loops 1 + 3</em>, <em>Todos os loops ligados</em>, <em>Todos os loops desligados</em>. O preset da BFMiDi aciona os loops direto, sem criar nem mudar preset no MiniLoop.</p><p>Para ligar e desligar um loop só, no LIVE, use os comandos <em>Loop 1 On/Off</em> a <em>Loop 4 On/Off</em>. As combinações precisam do MiniLoop com firmware <strong>1.5.0</strong> ou mais novo.</p>",
+        "en": "<p>Choose <strong>BFX MiniLoop</strong> on its channel, and the PC list shows the <strong>16 combinations</strong> of the four loops by name: <em>Loop 1</em>, <em>Loops 1 + 3</em>, all loops on, all loops off. The BFMiDi preset switches the loops directly, without creating or changing presets on the MiniLoop.</p><p>To turn a single loop on and off in LIVE, use the commands <em>Loop 1 On/Off</em> to <em>Loop 4 On/Off</em>. The combinations need a MiniLoop with firmware <strong>1.5.0</strong> or newer.</p>",
+        "es": "<p>Elige <strong>BFX MiniLoop</strong> en su canal, y la lista de PC muestra las <strong>16 combinaciones</strong> de los cuatro loops por nombre: <em>Loop 1</em>, <em>Loops 1 + 3</em>, todos los loops encendidos, todos los loops apagados. El preset de la BFMiDi activa los loops directamente, sin crear ni cambiar presets en el MiniLoop.</p><p>Para encender y apagar un solo loop en LIVE, usa los comandos <em>Loop 1 On/Off</em> a <em>Loop 4 On/Off</em>. Las combinaciones necesitan el MiniLoop con firmware <strong>1.5.0</strong> o más nuevo.</p>"
+       },
+       "shot": "miniloop-lista"
+      },
+      {
+       "name": {
         "pt": "CC no LIVE",
         "en": "LIVE CC",
         "es": "CC en LIVE"
@@ -13313,6 +13331,24 @@ const MN_CONTENT = {
       },
       {
        "name": {
+        "pt": "BFX MiniLoop",
+        "en": "BFX MiniLoop",
+        "es": "BFX MiniLoop"
+       },
+       "type": {
+        "pt": "aba APARELHOS",
+        "en": "DEVICES tab",
+        "es": "pestaña APARATOS"
+       },
+       "desc": {
+        "pt": "<p>Mostra os <strong>MiniLoops</strong> conectados, até <strong>três por Bluetooth</strong> ao mesmo tempo, sem cabo:</p><ol><li>Ligue o MiniLoop na energia, perto da controladora.</li><li>No card BFX MiniLoop, toque em <strong>LIGAR O BLUETOOTH</strong>. Se o Bluetooth estiver em outra função, o botão é <strong>USAR COM O MINILOOP</strong>: ele passa para PEDAL, e a outra função para.</li><li>Em alguns segundos o nome aparece no card.</li></ol><p>Todos os MiniLoops recebem os mesmos comandos. Para comandar cada um separado, escolha um canal MIDI diferente na página de cada MiniLoop. Para usar mais de um, o USB Host precisa ser o <strong>4.19</strong> ou mais novo; com um anterior, conecta um por vez.</p>",
+        "en": "<p>Shows the connected <strong>MiniLoops</strong>, up to <strong>three over Bluetooth</strong> at the same time, with no cable:</p><ol><li>Power the MiniLoop on near the controller.</li><li>In the BFX MiniLoop card, tap <strong>TURN BLUETOOTH ON</strong>. If Bluetooth is set to another function, the button is <strong>USE WITH THE MINILOOP</strong>: it switches to PEDAL, and the other function stops.</li><li>In a few seconds the name shows up in the card.</li></ol><p>All MiniLoops receive the same commands. To control each one separately, set a different MIDI channel on each MiniLoop's page. To use more than one, the USB Host must be <strong>4.19</strong> or newer; an older one connects one at a time.</p>",
+        "es": "<p>Muestra los <strong>MiniLoops</strong> conectados, hasta <strong>tres por Bluetooth</strong> al mismo tiempo, sin cable:</p><ol><li>Enciende el MiniLoop cerca de la controladora.</li><li>En la tarjeta BFX MiniLoop, toca <strong>ENCENDER EL BLUETOOTH</strong>. Si el Bluetooth está en otra función, el botón es <strong>USAR CON EL MINILOOP</strong>: pasa a PEDAL, y la otra función se detiene.</li><li>En unos segundos el nombre aparece en la tarjeta.</li></ol><p>Todos los MiniLoops reciben los mismos comandos. Para controlar cada uno por separado, elige un canal MIDI diferente en la página de cada MiniLoop. Para usar más de uno, el USB Host debe ser el <strong>4.19</strong> o más nuevo; con uno anterior, se conecta uno a la vez.</p>"
+       },
+       "shot": "cfg-host-miniloop"
+      },
+      {
+       "name": {
         "pt": "MIDI BFMIDI (host → controladora)",
         "en": "BFMiDi MIDI (host → controller)",
         "es": "MIDI BFMiDi (host → controladora)"
@@ -13555,9 +13591,9 @@ const MN_CONTENT = {
         "es": "pestaña FUNCIÓN"
        },
        "desc": {
-        "pt": "<p>A controladora procura um pedal Bluetooth MIDI que esteja anunciando e conecta nele, para ganhar footswitches sem fio.</p>",
-        "en": "<p>The controller looks for a Bluetooth MIDI pedal that's advertising and connects to it, so you get wireless footswitches.</p>",
-        "es": "<p>La controladora busca un pedal Bluetooth MIDI que se esté anunciando y se conecta a él, para sumar footswitches inalámbricos.</p>"
+        "pt": "<p>A controladora procura um pedal Bluetooth MIDI que esteja anunciando e conecta nele, para ganhar footswitches sem fio. Também é a função que conecta os <strong>MiniLoops</strong>, até três ao mesmo tempo.</p>",
+        "en": "<p>The controller looks for a Bluetooth MIDI pedal that's advertising and connects to it, so you get wireless footswitches. It is also the function that connects the <strong>MiniLoops</strong>, up to three at the same time.</p>",
+        "es": "<p>La controladora busca un pedal Bluetooth MIDI que se esté anunciando y se conecta a él, para sumar footswitches inalámbricos. También es la función que conecta los <strong>MiniLoops</strong>, hasta tres al mismo tiempo.</p>"
        }
       },
       {
@@ -14851,9 +14887,9 @@ const MN_CONTENT = {
         "es": "lista"
        },
        "desc": {
-        "pt": "<p><strong>BOSS</strong> GT-1000 / CORE, MS-3 · <strong>Darkglass</strong> Anagram · <strong>Fractal</strong> VP4, VP4+ · <strong>HeadRush</strong> MX5, Flex Prime · <strong>Hotone</strong> Ampero II Stomp, Ampero II Stage, Ampero Mini, Ampero MP350 · <strong>IK Multimedia</strong> TONEX ONE, ONE+, Pedal, Board · <strong>Kemper</strong> Player, Stage MK1, Stage MK2 · <strong>Line 6</strong> HX Stomp, HX One, M5, M9 · <strong>Livtra</strong> NANOCORE, NANOCORE PRO, MOSAIC, AETHER, CORVEN, ZENITH, VELRIX · <strong>Neural DSP</strong> Nano Cortex, Quad Cortex · <strong>Sonicake</strong> Pocket Master · <strong>Soran</strong> Dual Stomp, Dual Stomp Lite, Tiny Stomp · <strong>Synergy</strong> · <strong>TC Electronic</strong> Plethora X5/X3 · <strong>Valeton</strong> GP-5, GP-50, GP-150, GP-180, GP-200LT · <strong>Zoom</strong> MS-50G, MS-60B, MS-70CDR</p>",
-        "en": "<p><strong>BOSS</strong> GT-1000 / CORE, MS-3 · <strong>Darkglass</strong> Anagram · <strong>Fractal</strong> VP4, VP4+ · <strong>HeadRush</strong> MX5, Flex Prime · <strong>Hotone</strong> Ampero II Stomp, Ampero II Stage, Ampero Mini, Ampero MP350 · <strong>IK Multimedia</strong> TONEX ONE, ONE+, Pedal, Board · <strong>Kemper</strong> Player, Stage MK1, Stage MK2 · <strong>Line 6</strong> HX Stomp, HX One, M5, M9 · <strong>Livtra</strong> NANOCORE, NANOCORE PRO, MOSAIC, AETHER, CORVEN, ZENITH, VELRIX · <strong>Neural DSP</strong> Nano Cortex, Quad Cortex · <strong>Sonicake</strong> Pocket Master · <strong>Soran</strong> Dual Stomp, Dual Stomp Lite, Tiny Stomp · <strong>Synergy</strong> · <strong>TC Electronic</strong> Plethora X5/X3 · <strong>Valeton</strong> GP-5, GP-50, GP-150, GP-180, GP-200LT · <strong>Zoom</strong> MS-50G, MS-60B, MS-70CDR</p>",
-        "es": "<p><strong>BOSS</strong> GT-1000 / CORE, MS-3 · <strong>Darkglass</strong> Anagram · <strong>Fractal</strong> VP4, VP4+ · <strong>HeadRush</strong> MX5, Flex Prime · <strong>Hotone</strong> Ampero II Stomp, Ampero II Stage, Ampero Mini, Ampero MP350 · <strong>IK Multimedia</strong> TONEX ONE, ONE+, Pedal, Board · <strong>Kemper</strong> Player, Stage MK1, Stage MK2 · <strong>Line 6</strong> HX Stomp, HX One, M5, M9 · <strong>Livtra</strong> NANOCORE, NANOCORE PRO, MOSAIC, AETHER, CORVEN, ZENITH, VELRIX · <strong>Neural DSP</strong> Nano Cortex, Quad Cortex · <strong>Sonicake</strong> Pocket Master · <strong>Soran</strong> Dual Stomp, Dual Stomp Lite, Tiny Stomp · <strong>Synergy</strong> · <strong>TC Electronic</strong> Plethora X5/X3 · <strong>Valeton</strong> GP-5, GP-50, GP-150, GP-180, GP-200LT · <strong>Zoom</strong> MS-50G, MS-60B, MS-70CDR</p>"
+        "pt": "<p><strong>BFX</strong> MiniLoop · <strong>BOSS</strong> GT-1000 / CORE, MS-3 · <strong>Darkglass</strong> Anagram · <strong>Fractal</strong> VP4, VP4+ · <strong>HeadRush</strong> MX5, Flex Prime · <strong>Hotone</strong> Ampero II Stomp, Ampero II Stage, Ampero Mini, Ampero MP350 · <strong>IK Multimedia</strong> TONEX ONE, ONE+, Pedal, Board · <strong>Kemper</strong> Player, Stage MK1, Stage MK2 · <strong>Line 6</strong> HX Stomp, HX One, M5, M9 · <strong>Livtra</strong> NANOCORE, NANOCORE PRO, MOSAIC, AETHER, CORVEN, ZENITH, VELRIX · <strong>Neural DSP</strong> Nano Cortex, Quad Cortex · <strong>Sonicake</strong> Pocket Master · <strong>Soran</strong> Dual Stomp, Dual Stomp Lite, Tiny Stomp · <strong>Synergy</strong> · <strong>TC Electronic</strong> Plethora X5/X3 · <strong>Valeton</strong> GP-5, GP-50, GP-150, GP-180, GP-200LT · <strong>Zoom</strong> MS-50G, MS-60B, MS-70CDR</p>",
+        "en": "<p><strong>BFX</strong> MiniLoop · <strong>BOSS</strong> GT-1000 / CORE, MS-3 · <strong>Darkglass</strong> Anagram · <strong>Fractal</strong> VP4, VP4+ · <strong>HeadRush</strong> MX5, Flex Prime · <strong>Hotone</strong> Ampero II Stomp, Ampero II Stage, Ampero Mini, Ampero MP350 · <strong>IK Multimedia</strong> TONEX ONE, ONE+, Pedal, Board · <strong>Kemper</strong> Player, Stage MK1, Stage MK2 · <strong>Line 6</strong> HX Stomp, HX One, M5, M9 · <strong>Livtra</strong> NANOCORE, NANOCORE PRO, MOSAIC, AETHER, CORVEN, ZENITH, VELRIX · <strong>Neural DSP</strong> Nano Cortex, Quad Cortex · <strong>Sonicake</strong> Pocket Master · <strong>Soran</strong> Dual Stomp, Dual Stomp Lite, Tiny Stomp · <strong>Synergy</strong> · <strong>TC Electronic</strong> Plethora X5/X3 · <strong>Valeton</strong> GP-5, GP-50, GP-150, GP-180, GP-200LT · <strong>Zoom</strong> MS-50G, MS-60B, MS-70CDR</p>",
+        "es": "<p><strong>BFX</strong> MiniLoop · <strong>BOSS</strong> GT-1000 / CORE, MS-3 · <strong>Darkglass</strong> Anagram · <strong>Fractal</strong> VP4, VP4+ · <strong>HeadRush</strong> MX5, Flex Prime · <strong>Hotone</strong> Ampero II Stomp, Ampero II Stage, Ampero Mini, Ampero MP350 · <strong>IK Multimedia</strong> TONEX ONE, ONE+, Pedal, Board · <strong>Kemper</strong> Player, Stage MK1, Stage MK2 · <strong>Line 6</strong> HX Stomp, HX One, M5, M9 · <strong>Livtra</strong> NANOCORE, NANOCORE PRO, MOSAIC, AETHER, CORVEN, ZENITH, VELRIX · <strong>Neural DSP</strong> Nano Cortex, Quad Cortex · <strong>Sonicake</strong> Pocket Master · <strong>Soran</strong> Dual Stomp, Dual Stomp Lite, Tiny Stomp · <strong>Synergy</strong> · <strong>TC Electronic</strong> Plethora X5/X3 · <strong>Valeton</strong> GP-5, GP-50, GP-150, GP-180, GP-200LT · <strong>Zoom</strong> MS-50G, MS-60B, MS-70CDR</p>"
        }
       },
       {
