@@ -32,6 +32,7 @@ const MN_ICONS = {
   modos: '<svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="14" r="7"/><circle cx="12" cy="14" r="2.5"/><path d="M9 3h6M12 3v4"/></svg>',
   global: '<svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c2.8 2.6 4 5.6 4 9s-1.2 6.4-4 9c-2.8-2.6-4-5.6-4-9s1.2-6.4 4-9z"/></svg>',
   system: '<svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="3"/><path d="M19.4 15a1.7 1.7 0 0 0 .34 1.87l.06.06a2 2 0 1 1-2.83 2.83l-.06-.06a1.7 1.7 0 0 0-1.87-.34 1.7 1.7 0 0 0-1 1.55V21a2 2 0 1 1-4 0v-.09a1.7 1.7 0 0 0-1-1.55 1.7 1.7 0 0 0-1.87.34l-.06.06a2 2 0 1 1-2.83-2.83l.06-.06a1.7 1.7 0 0 0 .34-1.87 1.7 1.7 0 0 0-1.55-1H3a2 2 0 1 1 0-4h.09a1.7 1.7 0 0 0 1.55-1 1.7 1.7 0 0 0-.34-1.87l-.06-.06a2 2 0 1 1 2.83-2.83l.06.06a1.7 1.7 0 0 0 1.87.34h.01a1.7 1.7 0 0 0 1-1.55V3a2 2 0 1 1 4 0v.09a1.7 1.7 0 0 0 1 1.55h.01a1.7 1.7 0 0 0 1.87-.34l.06-.06a2 2 0 1 1 2.83 2.83l-.06.06a1.7 1.7 0 0 0-.34 1.87v.01a1.7 1.7 0 0 0 1.55 1H21a2 2 0 1 1 0 4h-.09a1.7 1.7 0 0 0-1.55 1z"/></svg>',
+  midiin: '<svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M13 4h5a2 2 0 0 1 2 2v12a2 2 0 0 1-2 2h-5"/><path d="M3 12h11M10 8l4 4-4 4"/></svg>',
   avancado: '<svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M13 2L4.5 13.5H11L9.5 22 19 10h-6.5L13 2z"/></svg>',
   primeiro: '<svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M10 8.5l5 3.5-5 3.5z" fill="currentColor" stroke="none"/></svg>',
   plug: '<svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 7V3M15 7V3"/><path d="M6 7h12v4a6 6 0 0 1-6 6 6 6 0 0 1-6-6z"/><path d="M12 17v4"/></svg>',
@@ -81,6 +82,7 @@ const MN_GROUPS = [
   "sections": [
    "editores",
    "configuracoes",
+   "midi-in",
    "avancado"
   ]
  }
@@ -263,7 +265,7 @@ const MN_HOME = {
     "en": "change presets from the computer",
     "es": "cambiar los presets desde la computadora"
    },
-   "to": "cfg-tempos"
+   "to": "midi-in-device"
   },
   {
    "t": {
@@ -12942,9 +12944,9 @@ const MN_CONTENT = {
         "es": "pestaña TIEMPOS"
        },
        "desc": {
-        "pt": "<p>O DAW (Reaper, Ableton…) chama os presets da controladora pela porta USB. Ligue <strong>O computador troca o preset</strong> e escolha o canal que ela ouve; de fábrica é o <strong>16</strong>. Vem desligado.</p><p><strong>PC 0</strong> = A1, PC 1 = A2 … PC 5 = A6, <strong>PC 6</strong> = B1 … PC 59 = J6. <strong>CC 81 e 82</strong> sobem e descem o banco, <strong>CC 83 e 84</strong> o preset (com valor 127), e o <strong>CC 85</strong> entra (127) e sai (0) do LIVE.</p><p>Deixe um canal só para o DAW: a controladora manda o MIDI dos presets pela mesma porta.</p>",
-        "en": "<p>The DAW (Reaper, Ableton…) calls the controller's presets through the USB port. Turn on <strong>The computer changes the preset</strong> and choose the channel it listens to; the factory setting is <strong>16</strong>. It is off by default.</p><p><strong>PC 0</strong> = A1, PC 1 = A2 … PC 5 = A6, <strong>PC 6</strong> = B1 … PC 59 = J6. <strong>CC 81 and 82</strong> go up and down banks, <strong>CC 83 and 84</strong> presets (with value 127), and <strong>CC 85</strong> enters (127) and exits (0) LIVE.</p><p>Keep one channel just for the DAW: the controller sends the presets' MIDI through the same port.</p>",
-        "es": "<p>El DAW (Reaper, Ableton…) llama los presets de la controladora por el puerto USB. Activa <strong>El ordenador cambia el preset</strong> y elige el canal que ella escucha; de fábrica es el <strong>16</strong>. Viene desactivado.</p><p><strong>PC 0</strong> = A1, PC 1 = A2 … PC 5 = A6, <strong>PC 6</strong> = B1 … PC 59 = J6. <strong>CC 81 y 82</strong> suben y bajan el banco, <strong>CC 83 y 84</strong> el preset (con valor 127), y el <strong>CC 85</strong> entra (127) y sale (0) del LIVE.</p><p>Deja un canal solo para el DAW: la controladora envía el MIDI de los presets por el mismo puerto.</p>"
+        "pt": "<p>O DAW (Reaper, Ableton…) chama os presets da controladora pela porta USB. Ligue <strong>O computador comanda a BFMiDi</strong> e escolha o canal que ela ouve; de fábrica é o <strong>16</strong>. Vem desligado.</p><p><strong>PC 0</strong> = A1, PC 1 = A2 … PC 5 = A6, <strong>PC 6</strong> = B1 … PC 59 = J6. <strong>CC 81 e 82</strong> sobem e descem o banco, <strong>CC 83 e 84</strong> o preset (com valor 127), e o <strong>CC 85</strong> entra (127) e sai (0) do LIVE.</p><p>Os footswitches do LIVE também: <strong>CC 102 a 107</strong> são o pé no FS1 a FS6 (127 pisa, 0 solta; segurar e pisar de novo valem), e <strong>CC 108 a 113</strong> deixam o FS1 a FS6 ligado (127) ou desligado (0). Repetir o mesmo valor não muda nada, então os CCs 108 a 113 são os melhores para gravar no projeto. Na tela PRESET eles só agem nos modos que ligam e desligam (STOMP, MACROS, CONTROL…); para os outros, entre antes no LIVE com o CC 85.</p><p>Deixe um canal só para o DAW: a controladora manda o MIDI dos presets pela mesma porta.</p>",
+        "en": "<p>The DAW (Reaper, Ableton…) calls the controller's presets through the USB port. Turn on <strong>The computer controls the BFMiDi</strong> and choose the channel it listens to; the factory setting is <strong>16</strong>. It is off by default.</p><p><strong>PC 0</strong> = A1, PC 1 = A2 … PC 5 = A6, <strong>PC 6</strong> = B1 … PC 59 = J6. <strong>CC 81 and 82</strong> go up and down banks, <strong>CC 83 and 84</strong> presets (with value 127), and <strong>CC 85</strong> enters (127) and exits (0) LIVE.</p><p>The LIVE footswitches too: <strong>CC 102 to 107</strong> are the foot on FS1 to FS6 (127 presses, 0 releases; hold and press again work), and <strong>CC 108 to 113</strong> leave FS1 to FS6 on (127) or off (0). Repeating the same value changes nothing, so CC 108 to 113 are the best ones to write in the project. On the PRESET screen they only act on modes that turn on and off (STOMP, MACROS, CONTROL…); for the others, enter LIVE first with CC 85.</p><p>Keep one channel just for the DAW: the controller sends the presets' MIDI through the same port.</p>",
+        "es": "<p>El DAW (Reaper, Ableton…) llama los presets de la controladora por el puerto USB. Activa <strong>El ordenador controla la BFMiDi</strong> y elige el canal que ella escucha; de fábrica es el <strong>16</strong>. Viene desactivado.</p><p><strong>PC 0</strong> = A1, PC 1 = A2 … PC 5 = A6, <strong>PC 6</strong> = B1 … PC 59 = J6. <strong>CC 81 y 82</strong> suben y bajan el banco, <strong>CC 83 y 84</strong> el preset (con valor 127), y el <strong>CC 85</strong> entra (127) y sale (0) del LIVE.</p><p>Los footswitches del LIVE también: <strong>CC 102 a 107</strong> son el pie en el FS1 a FS6 (127 pisa, 0 suelta; mantener y pisar de nuevo valen), y <strong>CC 108 a 113</strong> dejan el FS1 a FS6 encendido (127) o apagado (0). Repetir el mismo valor no cambia nada, así que los CC 108 a 113 son los mejores para grabar en el proyecto. En la pantalla PRESET solo actúan en los modos que encienden y apagan (STOMP, MACROS, CONTROL…); para los demás, entra antes en el LIVE con el CC 85.</p><p>Deja un canal solo para el DAW: la controladora envía el MIDI de los presets por el mismo puerto.</p>"
        }
       }
      ],
@@ -12956,6 +12958,8 @@ const MN_CONTENT = {
       }
      ],
      "see": [
+      "midi-in-device",
+      "midi-in-mensagens",
       "tela-extras",
       "cfg-hardware"
      ],
@@ -13359,9 +13363,9 @@ const MN_CONTENT = {
         "es": "pestaña MIDI"
        },
        "desc": {
-        "pt": "<p><strong>Habilitar MIDI reverso</strong> repete o MIDI que chega dos aparelhos plugados nas saídas da controladora (USB DEVICE e DIN5), como um thru/merge. <strong>MIDI Control Host BFMIDI</strong> deixa um aparelho plugado comandar a BFMiDi (chamar presets e bancos, entrar no LIVE).</p>",
-        "en": "<p><strong>Enable reverse MIDI</strong> repeats the MIDI coming from the plugged-in devices on the controller’s outputs (USB DEVICE and DIN5), like a thru/merge. <strong>BFMIDI MIDI Control Host</strong> lets a plugged-in device control the BFMiDi (call presets and banks, enter LIVE).</p>",
-        "es": "<p><strong>Habilitar MIDI reverso</strong> repite el MIDI que llega de los equipos conectados en las salidas de la controladora (USB DEVICE y DIN5), como un thru/merge. <strong>MIDI Control Host BFMIDI</strong> deja que un equipo conectado controle la BFMiDi (llamar presets y bancos, entrar en LIVE).</p>"
+        "pt": "<p><strong>Habilitar MIDI reverso</strong> repete o MIDI que chega dos aparelhos plugados nas saídas da controladora (USB DEVICE e DIN5), como um thru/merge. <strong>MIDI Control Host BFMIDI</strong> deixa um aparelho plugado comandar a BFMiDi (chamar presets e bancos, entrar no LIVE, acionar os footswitches), com os mesmos números do CONTROLE PELO COMPUTADOR. Os dois estão explicados no capítulo <a href=\"#midi-in\">MIDI IN</a>.</p>",
+        "en": "<p><strong>Enable reverse MIDI</strong> repeats the MIDI coming from the plugged-in devices on the controller’s outputs (USB DEVICE and DIN5), like a thru/merge. <strong>BFMIDI MIDI Control Host</strong> lets a plugged-in device control the BFMiDi (call presets and banks, enter LIVE, work the footswitches), with the same numbers as CONTROL FROM THE COMPUTER. Both are explained in the <a href=\"#midi-in\">MIDI IN</a> chapter.</p>",
+        "es": "<p><strong>Habilitar MIDI inverso</strong> repite el MIDI que llega de los equipos conectados en las salidas de la controladora (USB DEVICE y DIN5), como un thru/merge. <strong>MIDI Control Host BFMIDI</strong> deja que un equipo conectado controle la BFMiDi (llamar presets y bancos, entrar en LIVE, accionar los footswitches), con los mismos números del CONTROL DESDE EL ORDENADOR. Los dos están explicados en el capítulo <a href=\"#midi-in\">MIDI IN</a>.</p>"
        }
       }
      ],
@@ -14475,6 +14479,718 @@ const MN_CONTENT = {
       "pt": "RESTAURAR",
       "en": "RESTORE",
       "es": "RESTAURAR"
+     }
+    }
+   ]
+  },
+  {
+   "id": "midi-in",
+   "icon": "midiin",
+   "page": 5,
+   "title": {
+    "pt": "MIDI IN",
+    "en": "MIDI IN",
+    "es": "MIDI IN"
+   },
+   "summary": {
+    "pt": "O MIDI que entra na controladora: o computador ou outro aparelho comandando a BFMiDi, e o MIDI que passa por ela.",
+    "en": "MIDI coming into the controller: the computer or another device controlling the BFMiDi, and the MIDI that passes through it.",
+    "es": "El MIDI que entra en la controladora: el ordenador u otro equipo controlando la BFMiDi, y el MIDI que pasa por ella."
+   },
+   "intro": {
+    "pt": "<p>A BFMiDi também recebe MIDI. Um DAW pode trocar os presets e acionar os footswitches na hora certa, um teclado na porta USB HOST pode fazer o mesmo, e o MIDI pode só passar por ela até o computador ou os pedais.</p>",
+    "en": "<p>The BFMiDi also receives MIDI. A DAW can change presets and work the footswitches at the right moment, a keyboard on the USB HOST port can do the same, and MIDI can simply pass through to the computer or the pedals.</p>",
+    "es": "<p>La BFMiDi también recibe MIDI. Un DAW puede cambiar los presets y accionar los footswitches en el momento justo, un teclado en el puerto USB HOST puede hacer lo mismo, y el MIDI puede solo pasar por ella hasta el ordenador o los pedales.</p>"
+   },
+   "cards": [
+    {
+     "id": "midi-in-visao",
+     "title": {
+      "pt": "MIDI IN: por onde o MIDI entra e o que ele faz",
+      "en": "MIDI IN: where MIDI comes in and what it does",
+      "es": "MIDI IN: por dónde entra el MIDI y qué hace"
+     },
+     "purpose": {
+      "pt": "O MIDI que chega pode comandar a BFMiDi ou só passar por ela até os seus pedais. Escolha primeiro qual dos dois você quer.",
+      "en": "Incoming MIDI can control the BFMiDi or just pass through it to your pedals. First decide which of the two you want.",
+      "es": "El MIDI que llega puede controlar la BFMiDi o solo pasar por ella hasta tus pedales. Primero elige cuál de los dos quieres."
+     },
+     "howto": [],
+     "fields": [
+      {
+       "name": {
+        "pt": "As três entradas",
+        "en": "The three inputs",
+        "es": "Las tres entradas"
+       },
+       "desc": {
+        "pt": "<table><thead><tr><th>Entrada</th><th>Quem liga nela</th><th>Canal que ela ouve</th></tr></thead><tbody><tr><th>USB DEVICE</th><td>Computador, tablet ou outro aparelho que receba USB MIDI</td><td>O que você escolher. De fábrica, 16</td></tr><tr><th>USB HOST</th><td>Teclado, pedaleira ou controlador USB MIDI</td><td>Todos</td></tr><tr><th>Bluetooth</th><td>Celular, tablet ou pedal com MIDI por Bluetooth</td><td>O do filtro do Bluetooth</td></tr></tbody></table><p>USB HOST e Bluetooth só existem nos modelos BFMIDI-3 e BFMIDI-S3 com USB Host. O conector <strong>MIDI OUT</strong> (DIN5/TRS) é só saída: nenhum MIDI entra por ele.</p>",
+        "en": "<table><thead><tr><th>Input</th><th>What connects to it</th><th>Channel it listens to</th></tr></thead><tbody><tr><th>USB DEVICE</th><td>Computer, tablet or another device that takes USB MIDI</td><td>The one you choose. Factory setting: 16</td></tr><tr><th>USB HOST</th><td>USB MIDI keyboard, pedalboard or controller</td><td>All</td></tr><tr><th>Bluetooth</th><td>Phone, tablet or pedal with Bluetooth MIDI</td><td>The one in the Bluetooth filter</td></tr></tbody></table><p>USB HOST and Bluetooth only exist on BFMIDI-3 and BFMIDI-S3 models with USB Host. The <strong>MIDI OUT</strong> connector (DIN5/TRS) is output only: no MIDI comes in through it.</p>",
+        "es": "<table><thead><tr><th>Entrada</th><th>Qué se conecta</th><th>Canal que escucha</th></tr></thead><tbody><tr><th>USB DEVICE</th><td>Ordenador, tablet u otro equipo que reciba USB MIDI</td><td>El que elijas. De fábrica, 16</td></tr><tr><th>USB HOST</th><td>Teclado, pedalera o controlador USB MIDI</td><td>Todos</td></tr><tr><th>Bluetooth</th><td>Celular, tablet o pedal con MIDI por Bluetooth</td><td>El del filtro del Bluetooth</td></tr></tbody></table><p>USB HOST y Bluetooth solo existen en los modelos BFMIDI-3 y BFMIDI-S3 con USB Host. El conector <strong>MIDI OUT</strong> (DIN5/TRS) es solo salida: por él no entra MIDI.</p>"
+       }
+      },
+      {
+       "name": {
+        "pt": "Comandar ou repassar?",
+        "en": "Control or pass through?",
+        "es": "¿Controlar o reenviar?"
+       },
+       "desc": {
+        "pt": "<table><thead><tr><th>Eu quero…</th><th>Pela USB DEVICE</th><th>Pela USB HOST ou Bluetooth</th></tr></thead><tbody><tr><th>Comandar a BFMiDi</th><td>Controle pelo computador</td><td>MIDI Control Host BFMiDi</td></tr><tr><th>Repassar o MIDI</th><td>USB para MIDI OUT</td><td>MIDI reverso</td></tr></tbody></table><p>As quatro opções vêm desligadas, e cada uma tem a sua página neste capítulo. Você pode ligar as duas coisas juntas: o que a BFMiDi usa fica com ela, e o resto segue.</p>",
+        "en": "<table><thead><tr><th>I want to…</th><th>Through USB DEVICE</th><th>Through USB HOST or Bluetooth</th></tr></thead><tbody><tr><th>Control the BFMiDi</th><td>Control from the computer</td><td>BFMiDi MIDI Control Host</td></tr><tr><th>Pass the MIDI along</th><td>USB to MIDI OUT</td><td>Reverse MIDI</td></tr></tbody></table><p>All four options are off by default, and each has its own page in this chapter. You can turn both kinds on together: what the BFMiDi uses stays with it, and the rest goes on.</p>",
+        "es": "<table><thead><tr><th>Quiero…</th><th>Por USB DEVICE</th><th>Por USB HOST o Bluetooth</th></tr></thead><tbody><tr><th>Controlar la BFMiDi</th><td>Control desde el ordenador</td><td>MIDI Control Host BFMiDi</td></tr><tr><th>Reenviar el MIDI</th><td>USB a MIDI OUT</td><td>MIDI inverso</td></tr></tbody></table><p>Las cuatro opciones vienen desactivadas, y cada una tiene su página en este capítulo. Puedes activar las dos cosas a la vez: lo que usa la BFMiDi se queda en ella, y el resto sigue.</p>"
+       }
+      }
+     ],
+     "see": [
+      "midi-in-mensagens",
+      "conexoes-fisicas"
+     ],
+     "words": "midi in input entrada midi receber daw reaper ableton control host reverso inverso reverse thru",
+     "nav": {
+      "pt": "Visão geral",
+      "en": "Overview",
+      "es": "Visión general"
+     }
+    },
+    {
+     "id": "midi-in-device",
+     "title": {
+      "pt": "USB DEVICE: o computador comandando a BFMiDi",
+      "en": "USB DEVICE: the computer controlling the BFMiDi",
+      "es": "USB DEVICE: el ordenador controlando la BFMiDi"
+     },
+     "purpose": {
+      "pt": "O DAW chama os presets, entra no LIVE e aciona os footswitches na hora certa da música, pelo cabo USB.",
+      "en": "The DAW calls presets, enters LIVE and works the footswitches at the right moment of the song, over the USB cable.",
+      "es": "El DAW llama los presets, entra en LIVE y acciona los footswitches en el momento justo de la canción, por el cable USB."
+     },
+     "howto": [
+      {
+       "pt": "Ligue o cabo USB entre a porta <strong>DEVICE</strong> da controladora e o computador.",
+       "en": "Connect the USB cable between the controller’s <strong>DEVICE</strong> port and the computer.",
+       "es": "Conecta el cable USB entre el puerto <strong>DEVICE</strong> de la controladora y el ordenador."
+      },
+      {
+       "pt": "Em <strong>CONFIGURAÇÕES › HARDWARE › TEMPOS</strong>, no card <strong>Controle pelo computador</strong>, ligue <strong>O computador comanda a BFMiDi</strong>.",
+       "en": "In <strong>SETTINGS › HARDWARE › TIMING</strong>, on the <strong>Control from the computer</strong> card, turn on <strong>The computer controls the BFMiDi</strong>.",
+       "es": "En <strong>CONFIGURACIÓN › HARDWARE › TIEMPOS</strong>, en la tarjeta <strong>Control desde el ordenador</strong>, activa <strong>El ordenador controla la BFMiDi</strong>."
+      },
+      {
+       "pt": "Escolha o <strong>Canal que a controladora ouve</strong>. De fábrica é o 16.",
+       "en": "Choose the <strong>Channel the controller listens to</strong>. The factory setting is 16.",
+       "es": "Elige el <strong>Canal que escucha la controladora</strong>. De fábrica es el 16."
+      },
+      {
+       "pt": "No DAW, crie uma trilha MIDI com a saída <strong>BFMiDi</strong> nesse mesmo canal.",
+       "en": "In the DAW, create a MIDI track with <strong>BFMiDi</strong> as the output, on that same channel.",
+       "es": "En el DAW, crea una pista MIDI con la salida <strong>BFMiDi</strong> en ese mismo canal."
+      },
+      {
+       "pt": "Para testar, mande <strong>PC 1</strong>: a controladora vai para o A2.",
+       "en": "To test it, send <strong>PC 1</strong>: the controller goes to A2.",
+       "es": "Para probar, envía <strong>PC 1</strong>: la controladora va al A2."
+      }
+     ],
+     "shot": "cfg-tempos",
+     "fields": [
+      {
+       "name": {
+        "pt": "O que dá para mandar",
+        "en": "What you can send",
+        "es": "Qué puedes enviar"
+       },
+       "desc": {
+        "pt": "<p><strong>PC 0 a 59</strong> chama o preset A1 a J6. <strong>CC 81 a 85</strong> trocam o banco e o preset e entram e saem do LIVE. <strong>CC 102 a 113</strong> acionam o FS1 a FS6. A lista completa está em <a href=\"#midi-in/midi-in-mensagens\">Tabela de mensagens</a>.</p>",
+        "en": "<p><strong>PC 0 to 59</strong> calls preset A1 to J6. <strong>CC 81 to 85</strong> change bank and preset and enter and exit LIVE. <strong>CC 102 to 113</strong> work FS1 to FS6. The full list is in <a href=\"#midi-in/midi-in-mensagens\">Message table</a>.</p>",
+        "es": "<p><strong>PC 0 a 59</strong> llama el preset A1 a J6. <strong>CC 81 a 85</strong> cambian el banco y el preset y entran y salen del LIVE. <strong>CC 102 a 113</strong> accionan el FS1 a FS6. La lista completa está en <a href=\"#midi-in/midi-in-mensagens\">Tabla de mensajes</a>.</p>"
+       }
+      },
+      {
+       "name": {
+        "pt": "Um canal só para o DAW",
+        "en": "One channel just for the DAW",
+        "es": "Un canal solo para el DAW"
+       },
+       "desc": {
+        "pt": "<p>A controladora manda o MIDI dos presets pela mesma porta USB. Com um canal só para o DAW, as mensagens dela nunca se misturam com as que o DAW manda. <strong>OMNI</strong> ouve todos os canais: use só se nada mais estiver passando por essa porta.</p>",
+        "en": "<p>The controller sends the presets’ MIDI through the same USB port. With a channel just for the DAW, its messages never mix with the ones the DAW sends. <strong>OMNI</strong> listens to every channel: use it only if nothing else goes through that port.</p>",
+        "es": "<p>La controladora envía el MIDI de los presets por el mismo puerto USB. Con un canal solo para el DAW, sus mensajes nunca se mezclan con los que envía el DAW. <strong>OMNI</strong> escucha todos los canales: úsalo solo si nada más pasa por ese puerto.</p>"
+       }
+      },
+      {
+       "name": {
+        "pt": "O preset que já está tocando",
+        "en": "The preset already playing",
+        "es": "El preset que ya está sonando"
+       },
+       "desc": {
+        "pt": "<p>Pela USB DEVICE, o PC do preset que já está tocando não faz nada. Assim o DAW pode repetir o PC no começo de cada trecho sem recarregar o preset.</p>",
+        "en": "<p>Over USB DEVICE, the PC of the preset already playing does nothing. So the DAW can repeat the PC at the start of each part without reloading the preset.</p>",
+        "es": "<p>Por USB DEVICE, el PC del preset que ya está sonando no hace nada. Así el DAW puede repetir el PC al comienzo de cada parte sin recargar el preset.</p>"
+       }
+      }
+     ],
+     "examples": [
+      {
+       "pt": "<strong>Música no Reaper, canal 16:</strong> no início, PC 6 (preset B1) e CC 85 = 127 (entra no LIVE). No refrão, CC 108 = 127 liga o FS1. No fim do refrão, CC 108 = 0 desliga.",
+       "en": "<strong>A song in Reaper, channel 16:</strong> at the start, PC 6 (preset B1) and CC 85 = 127 (enters LIVE). In the chorus, CC 108 = 127 turns FS1 on. At the end of the chorus, CC 108 = 0 turns it off.",
+       "es": "<strong>Una canción en Reaper, canal 16:</strong> al inicio, PC 6 (preset B1) y CC 85 = 127 (entra en LIVE). En el estribillo, CC 108 = 127 enciende el FS1. Al final del estribillo, CC 108 = 0 lo apaga."
+      }
+     ],
+     "notes": [
+      {
+       "pt": "Com um Kemper no Modo Amigável, este recurso fica parado: a porta USB é dele.",
+       "en": "With a Kemper in Friendly Mode, this feature is paused: the USB port belongs to it.",
+       "es": "Con un Kemper en el Modo Amigable, esta función queda parada: el puerto USB es de él."
+      }
+     ],
+     "see": [
+      "midi-in-mensagens",
+      "midi-in-usb-out",
+      "cfg-tempos"
+     ],
+     "words": "daw reaper ableton logic cubase pro tools computador automatizar automação presets",
+     "group": {
+      "pt": "Comandar a BFMiDi",
+      "en": "Control the BFMiDi",
+      "es": "Controlar la BFMiDi"
+     },
+     "nav": {
+      "pt": "USB DEVICE",
+      "en": "USB DEVICE",
+      "es": "USB DEVICE"
+     },
+     "sub": {
+      "pt": "computador",
+      "en": "computer",
+      "es": "ordenador"
+     }
+    },
+    {
+     "id": "midi-in-host",
+     "title": {
+      "pt": "USB HOST e Bluetooth: outro aparelho comandando a BFMiDi",
+      "en": "USB HOST and Bluetooth: another device controlling the BFMiDi",
+      "es": "USB HOST y Bluetooth: otro equipo controlando la BFMiDi"
+     },
+     "purpose": {
+      "pt": "Um teclado, uma pedaleira ou um controlador MIDI chama os presets e aciona os footswitches, sem computador.",
+      "en": "A keyboard, a pedalboard or a MIDI controller calls presets and works the footswitches, with no computer.",
+      "es": "Un teclado, una pedalera o un controlador MIDI llama los presets y acciona los footswitches, sin ordenador."
+     },
+     "howto": [
+      {
+       "pt": "Ligue o aparelho USB MIDI na porta <strong>HOST</strong>, ou conecte pelo Bluetooth na função MIDI ou PEDAL.",
+       "en": "Connect the USB MIDI device to the <strong>HOST</strong> port, or connect over Bluetooth in the MIDI or PEDAL function.",
+       "es": "Conecta el equipo USB MIDI al puerto <strong>HOST</strong>, o conéctalo por Bluetooth en la función MIDI o PEDAL."
+      },
+      {
+       "pt": "Em <strong>CONFIGURAÇÕES › HOST</strong>, abra a aba <strong>MIDI</strong>.",
+       "en": "In <strong>SETTINGS › HOST</strong>, open the <strong>MIDI</strong> tab.",
+       "es": "En <strong>CONFIGURACIÓN › HOST</strong>, abre la pestaña <strong>MIDI</strong>."
+      },
+      {
+       "pt": "Ligue <strong>MIDI Control Host BFMiDi</strong>.",
+       "en": "Turn on <strong>BFMiDi MIDI Control Host</strong>.",
+       "es": "Activa <strong>MIDI Control Host BFMiDi</strong>."
+      },
+      {
+       "pt": "No aparelho, mande <strong>PC 1</strong> para testar: a controladora vai para o A2.",
+       "en": "On the device, send <strong>PC 1</strong> to test it: the controller goes to A2.",
+       "es": "En el equipo, envía <strong>PC 1</strong> para probar: la controladora va al A2."
+      }
+     ],
+     "shot": "cfg-host-midi",
+     "fields": [
+      {
+       "name": {
+        "pt": "Os mesmos números",
+        "en": "The same numbers",
+        "es": "Los mismos números"
+       },
+       "desc": {
+        "pt": "<p>Os comandos são os mesmos da USB DEVICE. Veja a <a href=\"#midi-in/midi-in-mensagens\">Tabela de mensagens</a>.</p>",
+        "en": "<p>The commands are the same as for USB DEVICE. See the <a href=\"#midi-in/midi-in-mensagens\">Message table</a>.</p>",
+        "es": "<p>Los comandos son los mismos que por USB DEVICE. Mira la <a href=\"#midi-in/midi-in-mensagens\">Tabla de mensajes</a>.</p>"
+       }
+      },
+      {
+       "name": {
+        "pt": "Canal",
+        "en": "Channel",
+        "es": "Canal"
+       },
+       "desc": {
+        "pt": "<p>Não há canal para escolher aqui: a controladora obedece aos aparelhos da porta HOST em <strong>qualquer canal</strong>.</p><p>Pelo Bluetooth, só passa o canal escolhido em <strong>BLUETOOTH › FILTRO</strong>.</p>",
+        "en": "<p>There’s no channel to choose here: the controller obeys the devices on the HOST port on <strong>any channel</strong>.</p><p>Over Bluetooth, only the channel chosen in <strong>BLUETOOTH › FILTER</strong> gets through.</p>",
+        "es": "<p>Aquí no hay canal que elegir: la controladora obedece a los equipos del puerto HOST en <strong>cualquier canal</strong>.</p><p>Por Bluetooth, solo pasa el canal elegido en <strong>BLUETOOTH › FILTRO</strong>.</p>"
+       }
+      },
+      {
+       "name": {
+        "pt": "O preset que já está tocando",
+        "en": "The preset already playing",
+        "es": "El preset que ya está sonando"
+       },
+       "desc": {
+        "pt": "<p>Por aqui, o PC do preset que já está tocando chama o preset de novo, com todo o MIDI dele. Na USB DEVICE, ele é ignorado.</p>",
+        "en": "<p>Here, the PC of the preset already playing calls the preset again, with all its MIDI. Over USB DEVICE, it’s ignored.</p>",
+        "es": "<p>Por aquí, el PC del preset que ya está sonando vuelve a llamar el preset, con todo su MIDI. Por USB DEVICE, se ignora.</p>"
+       }
+      }
+     ],
+     "notes": [
+      {
+       "pt": "Com esta opção ligada, um pedal que avise a própria troca de preset por PC também troca o preset da BFMiDi. Se isso acontecer sem você querer, desligue o envio de PC nesse pedal.",
+       "en": "With this option on, a pedal that reports its own preset change with a PC also changes the BFMiDi preset. If that happens when you don’t want it, turn off PC sending on that pedal.",
+       "es": "Con esta opción activada, un pedal que avise su propio cambio de preset con un PC también cambia el preset de la BFMiDi. Si pasa sin que lo quieras, desactiva el envío de PC en ese pedal."
+      }
+     ],
+     "see": [
+      "midi-in-mensagens",
+      "midi-in-reverso",
+      "cfg-host",
+      "cfg-bluetooth"
+     ],
+     "words": "midi control host teclado pedaleira controlador externo usb host bluetooth ble",
+     "group": {
+      "pt": "Comandar a BFMiDi",
+      "en": "Control the BFMiDi",
+      "es": "Controlar la BFMiDi"
+     },
+     "nav": {
+      "pt": "USB HOST e Bluetooth",
+      "en": "USB HOST and Bluetooth",
+      "es": "USB HOST y Bluetooth"
+     },
+     "sub": {
+      "pt": "outro aparelho",
+      "en": "another device",
+      "es": "otro equipo"
+     }
+    },
+    {
+     "id": "midi-in-reverso",
+     "title": {
+      "pt": "MIDI reverso: do USB HOST para o computador e o MIDI OUT",
+      "en": "Reverse MIDI: from USB HOST to the computer and MIDI OUT",
+      "es": "MIDI inverso: del USB HOST al ordenador y al MIDI OUT"
+     },
+     "purpose": {
+      "pt": "O MIDI que os aparelhos da porta HOST mandam sai pelas saídas da controladora. Serve para gravar um teclado no DAW ou para um aparelho USB comandar um pedal com MIDI IN.",
+      "en": "The MIDI sent by devices on the HOST port goes out through the controller’s outputs. Use it to record a keyboard in the DAW or to let a USB device control a pedal with MIDI IN.",
+      "es": "El MIDI que envían los equipos del puerto HOST sale por las salidas de la controladora. Sirve para grabar un teclado en el DAW o para que un equipo USB controle un pedal con MIDI IN."
+     },
+     "howto": [
+      {
+       "pt": "Ligue o aparelho que manda MIDI na porta <strong>HOST</strong> (ou pelo Bluetooth).",
+       "en": "Connect the device that sends MIDI to the <strong>HOST</strong> port (or over Bluetooth).",
+       "es": "Conecta el equipo que envía MIDI al puerto <strong>HOST</strong> (o por Bluetooth)."
+      },
+      {
+       "pt": "Em <strong>CONFIGURAÇÕES › HOST › MIDI</strong>, ligue <strong>Habilitar MIDI reverso</strong>.",
+       "en": "In <strong>SETTINGS › HOST › MIDI</strong>, turn on <strong>Enable reverse MIDI</strong>.",
+       "es": "En <strong>CONFIGURACIÓN › HOST › MIDI</strong>, activa <strong>Habilitar MIDI inverso</strong>."
+      },
+      {
+       "pt": "No computador, escolha a entrada MIDI <strong>BFMiDi</strong>. No outro caso, ligue o pedal no <strong>MIDI OUT</strong>.",
+       "en": "On the computer, choose the <strong>BFMiDi</strong> MIDI input. Otherwise, connect the pedal to <strong>MIDI OUT</strong>.",
+       "es": "En el ordenador, elige la entrada MIDI <strong>BFMiDi</strong>. En el otro caso, conecta el pedal al <strong>MIDI OUT</strong>."
+      }
+     ],
+     "shot": "cfg-host-midi",
+     "fields": [
+      {
+       "name": {
+        "pt": "Por onde sai",
+        "en": "Where it goes out",
+        "es": "Por dónde sale"
+       },
+       "desc": {
+        "pt": "<p>Pela <strong>USB DEVICE</strong> e pelo <strong>MIDI OUT</strong> (DIN5/TRS), ao mesmo tempo.</p><p>Não volta para os outros aparelhos da porta HOST. Para um teclado USB tocar um sintetizador USB, use <strong>Enviar aos outros aparelhos</strong>, em <a href=\"#configuracoes/cfg-host\">HOST › APARELHOS</a>.</p>",
+        "en": "<p>Through <strong>USB DEVICE</strong> and <strong>MIDI OUT</strong> (DIN5/TRS), at the same time.</p><p>It doesn’t go back to the other devices on the HOST port. For a USB keyboard to play a USB synth, use <strong>Send to the other devices</strong>, in <a href=\"#configuracoes/cfg-host\">HOST › DEVICES</a>.</p>",
+        "es": "<p>Por <strong>USB DEVICE</strong> y por <strong>MIDI OUT</strong> (DIN5/TRS), al mismo tiempo.</p><p>No vuelve a los otros equipos del puerto HOST. Para que un teclado USB toque un sintetizador USB, usa <strong>Enviar a los otros aparatos</strong>, en <a href=\"#configuracoes/cfg-host\">HOST › APARATOS</a>.</p>"
+       }
+      },
+      {
+       "name": {
+        "pt": "O que passa",
+        "en": "What gets through",
+        "es": "Qué pasa"
+       },
+       "desc": {
+        "pt": "<p>Passam notas, CC, PC, pitch bend, aftertouch e clock. <strong>SysEx não passa.</strong></p><p>Muito MIDI de uma vez pode encher a ligação. Nesse caso a controladora abre mão primeiro de pitch bend, aftertouch e knobs, para as notas chegarem.</p>",
+        "en": "<p>Notes, CC, PC, pitch bend, aftertouch and clock get through. <strong>SysEx doesn’t.</strong></p><p>A lot of MIDI at once can fill the link. When that happens the controller drops pitch bend, aftertouch and knobs first, so the notes get there.</p>",
+        "es": "<p>Pasan notas, CC, PC, pitch bend, aftertouch y clock. <strong>SysEx no pasa.</strong></p><p>Mucho MIDI de golpe puede llenar la conexión. En ese caso la controladora descarta primero pitch bend, aftertouch y perillas, para que lleguen las notas.</p>"
+       }
+      },
+      {
+       "name": {
+        "pt": "Canal",
+        "en": "Channel",
+        "es": "Canal"
+       },
+       "desc": {
+        "pt": "<p>Com o filtro do aparelho <strong>desligado</strong> ou em <strong>OMNI</strong>, o MIDI sai no canal em que veio. Com o filtro num canal, sai sempre <strong>nesse canal</strong>. O filtro fica no card do aparelho, em <strong>HOST › APARELHOS</strong>.</p><p>Pelo Bluetooth é diferente: o filtro deixa passar só o canal escolhido.</p>",
+        "en": "<p>With the device’s filter <strong>off</strong> or on <strong>OMNI</strong>, the MIDI goes out on the channel it came in on. With the filter set to a channel, it always goes out on <strong>that channel</strong>. The filter is on the device’s card, in <strong>HOST › DEVICES</strong>.</p><p>Bluetooth is different: the filter only lets the chosen channel through.</p>",
+        "es": "<p>Con el filtro del equipo <strong>desactivado</strong> o en <strong>OMNI</strong>, el MIDI sale en el canal en que llegó. Con el filtro en un canal, sale siempre <strong>en ese canal</strong>. El filtro está en la tarjeta del equipo, en <strong>HOST › APARATOS</strong>.</p><p>Por Bluetooth es diferente: el filtro deja pasar solo el canal elegido.</p>"
+       }
+      },
+      {
+       "name": {
+        "pt": "Junto com o MIDI Control Host",
+        "en": "Together with MIDI Control Host",
+        "es": "Junto con el MIDI Control Host"
+       },
+       "desc": {
+        "pt": "<p>Os dois podem ficar ligados. O que comanda a BFMiDi (PC 0 a 59 e os CCs da tabela) fica com ela e não é repassado. Todo o resto passa.</p>",
+        "en": "<p>Both can be on. What controls the BFMiDi (PC 0 to 59 and the CCs in the table) stays with it and isn’t passed along. Everything else goes through.</p>",
+        "es": "<p>Los dos pueden estar activados. Lo que controla la BFMiDi (PC 0 a 59 y los CC de la tabla) se queda en ella y no se reenvía. Todo lo demás pasa.</p>"
+       }
+      }
+     ],
+     "notes": [
+      {
+       "pt": "Se o DAW devolver pela saída BFMiDi o que recebe dela, e o <strong>USB para MIDI OUT</strong> também estiver ligado, as mensagens saem em dobro. Na trilha de gravação, deixe a saída MIDI desligada.",
+       "en": "If the DAW sends back to the BFMiDi output what it receives from it, and <strong>USB to MIDI OUT</strong> is also on, messages go out twice. On the recording track, leave the MIDI output off.",
+       "es": "Si el DAW devuelve por la salida BFMiDi lo que recibe de ella, y <strong>USB a MIDI OUT</strong> también está activado, los mensajes salen duplicados. En la pista de grabación, deja la salida MIDI desactivada."
+      }
+     ],
+     "see": [
+      "midi-in-host",
+      "midi-in-usb-out",
+      "cfg-host"
+     ],
+     "words": "midi reverso inverso reverse merge thru teclado gravar daw clock",
+     "group": {
+      "pt": "Repassar o MIDI",
+      "en": "Pass the MIDI along",
+      "es": "Reenviar el MIDI"
+     },
+     "nav": {
+      "pt": "MIDI reverso",
+      "en": "Reverse MIDI",
+      "es": "MIDI inverso"
+     },
+     "sub": {
+      "pt": "HOST para as saídas",
+      "en": "HOST to the outputs",
+      "es": "HOST a las salidas"
+     }
+    },
+    {
+     "id": "midi-in-usb-out",
+     "title": {
+      "pt": "USB para MIDI OUT: do computador para os pedais",
+      "en": "USB to MIDI OUT: from the computer to the pedals",
+      "es": "USB a MIDI OUT: del ordenador a los pedales"
+     },
+     "purpose": {
+      "pt": "O caminho contrário do MIDI reverso: o que o DAW manda pela USB DEVICE chega aos seus pedais, e a controladora vira a interface MIDI do computador.",
+      "en": "The opposite of reverse MIDI: what the DAW sends over USB DEVICE reaches your pedals, and the controller becomes the computer’s MIDI interface.",
+      "es": "El camino contrario al MIDI inverso: lo que el DAW envía por USB DEVICE llega a tus pedales, y la controladora se vuelve la interfaz MIDI del ordenador."
+     },
+     "howto": [
+      {
+       "pt": "Em <strong>CONFIGURAÇÕES › HARDWARE › TEMPOS</strong>, no card <strong>USB para MIDI OUT</strong>, ligue <strong>Repassar o MIDI do computador</strong>.",
+       "en": "In <strong>SETTINGS › HARDWARE › TIMING</strong>, on the <strong>USB to MIDI OUT</strong> card, turn on <strong>Pass computer MIDI through</strong>.",
+       "es": "En <strong>CONFIGURACIÓN › HARDWARE › TIEMPOS</strong>, en la tarjeta <strong>USB a MIDI OUT</strong>, activa <strong>Reenviar el MIDI del ordenador</strong>."
+      },
+      {
+       "pt": "No DAW, mande para a saída <strong>BFMiDi</strong> no canal do pedal.",
+       "en": "In the DAW, send to the <strong>BFMiDi</strong> output on the pedal’s channel.",
+       "es": "En el DAW, envía a la salida <strong>BFMiDi</strong> en el canal del pedal."
+      }
+     ],
+     "fields": [
+      {
+       "name": {
+        "pt": "Por onde sai",
+        "en": "Where it goes out",
+        "es": "Por dónde sale"
+       },
+       "desc": {
+        "pt": "<p>Pelo <strong>MIDI OUT</strong> (DIN5/TRS) e para os aparelhos da porta <strong>HOST</strong>, com o filtro de canal de cada um.</p>",
+        "en": "<p>Through <strong>MIDI OUT</strong> (DIN5/TRS) and to the devices on the <strong>HOST</strong> port, with each one’s channel filter.</p>",
+        "es": "<p>Por <strong>MIDI OUT</strong> (DIN5/TRS) y a los equipos del puerto <strong>HOST</strong>, con el filtro de canal de cada uno.</p>"
+       }
+      },
+      {
+       "name": {
+        "pt": "O que passa",
+        "en": "What gets through",
+        "es": "Qué pasa"
+       },
+       "desc": {
+        "pt": "<p>Passam notas, CC, PC e clock. <strong>SysEx não passa.</strong> Com o <strong>Controle pelo computador</strong> ligado, o que comanda a BFMiDi no canal dela também não é repassado.</p>",
+        "en": "<p>Notes, CC, PC and clock get through. <strong>SysEx doesn’t.</strong> With <strong>Control from the computer</strong> on, what controls the BFMiDi on its channel isn’t passed along either.</p>",
+        "es": "<p>Pasan notas, CC, PC y clock. <strong>SysEx no pasa.</strong> Con el <strong>Control desde el ordenador</strong> activado, lo que controla la BFMiDi en su canal tampoco se reenvía.</p>"
+       }
+      }
+     ],
+     "notes": [
+      {
+       "pt": "Com um Kemper no Modo Amigável, este recurso fica parado: a porta USB é dele.",
+       "en": "With a Kemper in Friendly Mode, this feature is paused: the USB port belongs to it.",
+       "es": "Con un Kemper en el Modo Amigable, esta función queda parada: el puerto USB es de él."
+      }
+     ],
+     "see": [
+      "midi-in-device",
+      "midi-in-reverso",
+      "cfg-tempos"
+     ],
+     "words": "usb para midi out interface midi daw thru repassar",
+     "group": {
+      "pt": "Repassar o MIDI",
+      "en": "Pass the MIDI along",
+      "es": "Reenviar el MIDI"
+     },
+     "nav": {
+      "pt": "USB para MIDI OUT",
+      "en": "USB to MIDI OUT",
+      "es": "USB a MIDI OUT"
+     },
+     "sub": {
+      "pt": "computador para os pedais",
+      "en": "computer to the pedals",
+      "es": "ordenador a los pedales"
+     }
+    },
+    {
+     "id": "midi-in-mensagens",
+     "title": {
+      "pt": "Tabela de mensagens: PC e CC que a BFMiDi entende",
+      "en": "Message table: the PCs and CCs the BFMiDi understands",
+      "es": "Tabla de mensajes: los PC y CC que entiende la BFMiDi"
+     },
+     "purpose": {
+      "pt": "Os mesmos números valem para o Controle pelo computador (USB DEVICE) e para o MIDI Control Host (USB HOST e Bluetooth).",
+      "en": "The same numbers apply to Control from the computer (USB DEVICE) and to MIDI Control Host (USB HOST and Bluetooth).",
+      "es": "Los mismos números valen para el Control desde el ordenador (USB DEVICE) y para el MIDI Control Host (USB HOST y Bluetooth)."
+     },
+     "howto": [],
+     "fields": [
+      {
+       "name": {
+        "pt": "Chamar um preset",
+        "en": "Call a preset",
+        "es": "Llamar un preset"
+       },
+       "type": {
+        "pt": "PC 0 a 59",
+        "en": "PC 0 to 59",
+        "es": "PC 0 a 59"
+       },
+       "desc": {
+        "pt": "<table class=\"is-num\"><thead><tr><th>Banco</th><th>1</th><th>2</th><th>3</th><th>4</th><th>5</th><th>6</th></tr></thead><tbody><tr><th>A</th><td>0</td><td>1</td><td>2</td><td>3</td><td>4</td><td>5</td></tr><tr><th>B</th><td>6</td><td>7</td><td>8</td><td>9</td><td>10</td><td>11</td></tr><tr><th>C</th><td>12</td><td>13</td><td>14</td><td>15</td><td>16</td><td>17</td></tr><tr><th>D</th><td>18</td><td>19</td><td>20</td><td>21</td><td>22</td><td>23</td></tr><tr><th>E</th><td>24</td><td>25</td><td>26</td><td>27</td><td>28</td><td>29</td></tr><tr><th>F</th><td>30</td><td>31</td><td>32</td><td>33</td><td>34</td><td>35</td></tr><tr><th>G</th><td>36</td><td>37</td><td>38</td><td>39</td><td>40</td><td>41</td></tr><tr><th>H</th><td>42</td><td>43</td><td>44</td><td>45</td><td>46</td><td>47</td></tr><tr><th>I</th><td>48</td><td>49</td><td>50</td><td>51</td><td>52</td><td>53</td></tr><tr><th>J</th><td>54</td><td>55</td><td>56</td><td>57</td><td>58</td><td>59</td></tr></tbody></table><p>Alguns DAWs contam os programas de 1 a 128. Neles, some 1: o A1 é o programa 1, e o B1 é o 7. PC 60 a 127 não chamam preset.</p>",
+        "en": "<table class=\"is-num\"><thead><tr><th>Bank</th><th>1</th><th>2</th><th>3</th><th>4</th><th>5</th><th>6</th></tr></thead><tbody><tr><th>A</th><td>0</td><td>1</td><td>2</td><td>3</td><td>4</td><td>5</td></tr><tr><th>B</th><td>6</td><td>7</td><td>8</td><td>9</td><td>10</td><td>11</td></tr><tr><th>C</th><td>12</td><td>13</td><td>14</td><td>15</td><td>16</td><td>17</td></tr><tr><th>D</th><td>18</td><td>19</td><td>20</td><td>21</td><td>22</td><td>23</td></tr><tr><th>E</th><td>24</td><td>25</td><td>26</td><td>27</td><td>28</td><td>29</td></tr><tr><th>F</th><td>30</td><td>31</td><td>32</td><td>33</td><td>34</td><td>35</td></tr><tr><th>G</th><td>36</td><td>37</td><td>38</td><td>39</td><td>40</td><td>41</td></tr><tr><th>H</th><td>42</td><td>43</td><td>44</td><td>45</td><td>46</td><td>47</td></tr><tr><th>I</th><td>48</td><td>49</td><td>50</td><td>51</td><td>52</td><td>53</td></tr><tr><th>J</th><td>54</td><td>55</td><td>56</td><td>57</td><td>58</td><td>59</td></tr></tbody></table><p>Some DAWs count programs from 1 to 128. In those, add 1: A1 is program 1, and B1 is 7. PC 60 to 127 don’t call a preset.</p>",
+        "es": "<table class=\"is-num\"><thead><tr><th>Banco</th><th>1</th><th>2</th><th>3</th><th>4</th><th>5</th><th>6</th></tr></thead><tbody><tr><th>A</th><td>0</td><td>1</td><td>2</td><td>3</td><td>4</td><td>5</td></tr><tr><th>B</th><td>6</td><td>7</td><td>8</td><td>9</td><td>10</td><td>11</td></tr><tr><th>C</th><td>12</td><td>13</td><td>14</td><td>15</td><td>16</td><td>17</td></tr><tr><th>D</th><td>18</td><td>19</td><td>20</td><td>21</td><td>22</td><td>23</td></tr><tr><th>E</th><td>24</td><td>25</td><td>26</td><td>27</td><td>28</td><td>29</td></tr><tr><th>F</th><td>30</td><td>31</td><td>32</td><td>33</td><td>34</td><td>35</td></tr><tr><th>G</th><td>36</td><td>37</td><td>38</td><td>39</td><td>40</td><td>41</td></tr><tr><th>H</th><td>42</td><td>43</td><td>44</td><td>45</td><td>46</td><td>47</td></tr><tr><th>I</th><td>48</td><td>49</td><td>50</td><td>51</td><td>52</td><td>53</td></tr><tr><th>J</th><td>54</td><td>55</td><td>56</td><td>57</td><td>58</td><td>59</td></tr></tbody></table><p>Algunos DAW cuentan los programas de 1 a 128. En ellos, suma 1: el A1 es el programa 1, y el B1 es el 7. PC 60 a 127 no llaman presets.</p>"
+       }
+      },
+      {
+       "name": {
+        "pt": "Andar pelos bancos, presets e LIVE",
+        "en": "Move through banks, presets and LIVE",
+        "es": "Moverte por bancos, presets y LIVE"
+       },
+       "type": {
+        "pt": "CC 81 a 85",
+        "en": "CC 81 to 85",
+        "es": "CC 81 a 85"
+       },
+       "desc": {
+        "pt": "<table><thead><tr><th>CC</th><th>Valor</th><th>O que faz</th></tr></thead><tbody><tr><th>81</th><td>127</td><td>Sobe o banco</td></tr><tr><th>82</th><td>127</td><td>Desce o banco</td></tr><tr><th>83</th><td>127</td><td>Sobe o preset</td></tr><tr><th>84</th><td>127</td><td>Desce o preset</td></tr><tr><th>85</th><td>127</td><td>Entra no LIVE</td></tr><tr><th>85</th><td>0</td><td>Sai do LIVE</td></tr></tbody></table><p>Aqui o valor precisa ser exatamente esse.</p>",
+        "en": "<table><thead><tr><th>CC</th><th>Value</th><th>What it does</th></tr></thead><tbody><tr><th>81</th><td>127</td><td>Bank up</td></tr><tr><th>82</th><td>127</td><td>Bank down</td></tr><tr><th>83</th><td>127</td><td>Preset up</td></tr><tr><th>84</th><td>127</td><td>Preset down</td></tr><tr><th>85</th><td>127</td><td>Enters LIVE</td></tr><tr><th>85</th><td>0</td><td>Exits LIVE</td></tr></tbody></table><p>Here the value must be exactly that one.</p>",
+        "es": "<table><thead><tr><th>CC</th><th>Valor</th><th>Qué hace</th></tr></thead><tbody><tr><th>81</th><td>127</td><td>Sube el banco</td></tr><tr><th>82</th><td>127</td><td>Baja el banco</td></tr><tr><th>83</th><td>127</td><td>Sube el preset</td></tr><tr><th>84</th><td>127</td><td>Baja el preset</td></tr><tr><th>85</th><td>127</td><td>Entra en LIVE</td></tr><tr><th>85</th><td>0</td><td>Sale del LIVE</td></tr></tbody></table><p>Aquí el valor debe ser exactamente ese.</p>"
+       }
+      },
+      {
+       "name": {
+        "pt": "Pisar num footswitch do LIVE",
+        "en": "Press a LIVE footswitch",
+        "es": "Pisar un footswitch del LIVE"
+       },
+       "type": {
+        "pt": "CC 102 a 107",
+        "en": "CC 102 to 107",
+        "es": "CC 102 a 107"
+       },
+       "desc": {
+        "pt": "<table class=\"is-num\"><thead><tr><th>FS1</th><th>FS2</th><th>FS3</th><th>FS4</th><th>FS5</th><th>FS6</th></tr></thead><tbody><tr><th>102</th><td>103</td><td>104</td><td>105</td><td>106</td><td>107</td></tr></tbody></table><p><strong>127 pisa e 0 solta</strong>, como o seu pé. O tempo entre os dois decide o gesto: curto é o toque, longo é o segurar, e dois toques seguidos são o pisar de novo. Vale em todos os modos do LIVE.</p><p>Mande sempre o 0 no fim, senão o footswitch fica pisado.</p>",
+        "en": "<table class=\"is-num\"><thead><tr><th>FS1</th><th>FS2</th><th>FS3</th><th>FS4</th><th>FS5</th><th>FS6</th></tr></thead><tbody><tr><th>102</th><td>103</td><td>104</td><td>105</td><td>106</td><td>107</td></tr></tbody></table><p><strong>127 presses and 0 releases</strong>, like your foot. The time between them decides the gesture: short is the tap, long is the hold, and two quick taps are press again. It works in every LIVE mode.</p><p>Always send the 0 at the end, or the footswitch stays pressed.</p>",
+        "es": "<table class=\"is-num\"><thead><tr><th>FS1</th><th>FS2</th><th>FS3</th><th>FS4</th><th>FS5</th><th>FS6</th></tr></thead><tbody><tr><th>102</th><td>103</td><td>104</td><td>105</td><td>106</td><td>107</td></tr></tbody></table><p><strong>127 pisa y 0 suelta</strong>, como tu pie. El tiempo entre los dos decide el gesto: corto es el toque, largo es mantener, y dos toques seguidos son pisar de nuevo. Vale en todos los modos del LIVE.</p><p>Envía siempre el 0 al final, si no el footswitch queda pisado.</p>"
+       }
+      },
+      {
+       "name": {
+        "pt": "Deixar um footswitch ligado ou desligado",
+        "en": "Set a footswitch on or off",
+        "es": "Dejar un footswitch encendido o apagado"
+       },
+       "type": {
+        "pt": "CC 108 a 113",
+        "en": "CC 108 to 113",
+        "es": "CC 108 a 113"
+       },
+       "desc": {
+        "pt": "<table class=\"is-num\"><thead><tr><th>FS1</th><th>FS2</th><th>FS3</th><th>FS4</th><th>FS5</th><th>FS6</th></tr></thead><tbody><tr><th>108</th><td>109</td><td>110</td><td>111</td><td>112</td><td>113</td></tr></tbody></table><p><strong>127 liga e 0 desliga</strong>. Repetir o mesmo valor não muda nada, então a música fica certa mesmo começando pelo meio. É a melhor escolha para gravar no projeto do DAW.</p><p>Vale para o toque de STOMP, MACROS, CONTROL (127 é o FX 2, 0 é o FX 1), STEPS e ONDA. Não vale com o FAVORITO no toque.</p>",
+        "en": "<table class=\"is-num\"><thead><tr><th>FS1</th><th>FS2</th><th>FS3</th><th>FS4</th><th>FS5</th><th>FS6</th></tr></thead><tbody><tr><th>108</th><td>109</td><td>110</td><td>111</td><td>112</td><td>113</td></tr></tbody></table><p><strong>127 turns on and 0 turns off</strong>. Repeating the same value changes nothing, so the song comes out right even if you start in the middle. It’s the best choice for a DAW project.</p><p>It works for the tap of STOMP, MACROS, CONTROL (127 is FX 2, 0 is FX 1), STEPS and WAVE. It doesn’t work with FAVORITE on the tap.</p>",
+        "es": "<table class=\"is-num\"><thead><tr><th>FS1</th><th>FS2</th><th>FS3</th><th>FS4</th><th>FS5</th><th>FS6</th></tr></thead><tbody><tr><th>108</th><td>109</td><td>110</td><td>111</td><td>112</td><td>113</td></tr></tbody></table><p><strong>127 enciende y 0 apaga</strong>. Repetir el mismo valor no cambia nada, así que la canción queda bien aunque empieces por la mitad. Es la mejor opción para grabar en el proyecto del DAW.</p><p>Vale para el toque de STOMP, MACROS, CONTROL (127 es el FX 2, 0 es el FX 1), STEPS y ONDA. No vale con el FAVORITO en el toque.</p>"
+       }
+      },
+      {
+       "name": {
+        "pt": "Regras dos footswitches",
+        "en": "Footswitch rules",
+        "es": "Reglas de los footswitches"
+       },
+       "type": {
+        "pt": "CC 102 a 113",
+        "en": "CC 102 to 113",
+        "es": "CC 102 a 113"
+       },
+       "desc": {
+        "pt": "<ul><li>De 64 a 127 conta como 127. De 0 a 63 conta como 0.</li><li>Na tela PRESET, eles só agem nos modos que ligam e desligam. Para os outros, mande antes CC 85 = 127.</li><li>Trocar de preset, de layer ou de modo solta o footswitch que ficou pisado. O All Notes Off (CC 123) também.</li><li>Nas controladoras de 4 footswitches, valem só os números do FS1 ao FS4.</li><li>O FS GLOBAL e os footswitches externos não têm número.</li><li>Se o card <strong>Controle pelo computador</strong> pedir para atualizar o firmware, a sua controladora ainda não conhece os CCs 102 a 113. Abra o atualizador online e, se ela já aparecer em dia, use Reinstalar.</li></ul>",
+        "en": "<ul><li>64 to 127 counts as 127. 0 to 63 counts as 0.</li><li>On the PRESET screen, they only act on modes that turn on and off. For the others, send CC 85 = 127 first.</li><li>Changing preset, layer or mode releases a footswitch left pressed. So does All Notes Off (CC 123).</li><li>On 4-footswitch controllers, only the numbers for FS1 to FS4 work.</li><li>FS GLOBAL and the external footswitches have no number.</li><li>If the <strong>Control from the computer</strong> card asks you to update the firmware, your controller doesn’t know CC 102 to 113 yet. Open the online updater and, if it already shows as up to date, use Reinstalar (Reinstall).</li></ul>",
+        "es": "<ul><li>De 64 a 127 cuenta como 127. De 0 a 63 cuenta como 0.</li><li>En la pantalla PRESET, solo actúan en los modos que encienden y apagan. Para los demás, envía antes CC 85 = 127.</li><li>Cambiar de preset, de layer o de modo suelta el footswitch que quedó pisado. El All Notes Off (CC 123) también.</li><li>En las controladoras de 4 footswitches, valen solo los números del FS1 al FS4.</li><li>El FS GLOBAL y los footswitches externos no tienen número.</li><li>Si la tarjeta <strong>Control desde el ordenador</strong> pide actualizar el firmware, tu controladora aún no conoce los CC 102 a 113. Abre el actualizador online y, si ya aparece al día, usa Reinstalar.</li></ul>"
+       }
+      }
+     ],
+     "see": [
+      "midi-in-device",
+      "midi-in-host",
+      "midi-in-problemas"
+     ],
+     "words": "tabela pc cc program change control change implementação midi chart footswitch 102 108 113 81 85",
+     "group": {
+      "pt": "Consulta",
+      "en": "Reference",
+      "es": "Consulta"
+     },
+     "nav": {
+      "pt": "Tabela de mensagens",
+      "en": "Message table",
+      "es": "Tabla de mensajes"
+     },
+     "sub": {
+      "pt": "PC e CC",
+      "en": "PC and CC",
+      "es": "PC y CC"
+     }
+    },
+    {
+     "id": "midi-in-problemas",
+     "title": {
+      "pt": "Mandei MIDI e a BFMiDi não respondeu",
+      "en": "I sent MIDI and the BFMiDi didn’t respond",
+      "es": "Envié MIDI y la BFMiDi no respondió"
+     },
+     "purpose": {
+      "pt": "Confira nesta ordem: quase sempre é o canal ou a opção desligada.",
+      "en": "Check in this order: it’s almost always the channel or the option being off.",
+      "es": "Revisa en este orden: casi siempre es el canal o la opción desactivada."
+     },
+     "howto": [
+      {
+       "pt": "A opção está ligada? USB DEVICE: <strong>Controle pelo computador</strong>. USB HOST e Bluetooth: <strong>MIDI Control Host BFMiDi</strong>.",
+       "en": "Is the option on? USB DEVICE: <strong>Control from the computer</strong>. USB HOST and Bluetooth: <strong>BFMiDi MIDI Control Host</strong>.",
+       "es": "¿La opción está activada? USB DEVICE: <strong>Control desde el ordenador</strong>. USB HOST y Bluetooth: <strong>MIDI Control Host BFMiDi</strong>."
+      },
+      {
+       "pt": "O canal é o mesmo nos dois lados? Na USB DEVICE, a controladora ouve o canal 16 de fábrica.",
+       "en": "Is the channel the same on both sides? Over USB DEVICE, the controller listens to channel 16 by default.",
+       "es": "¿El canal es el mismo en los dos lados? Por USB DEVICE, la controladora escucha el canal 16 de fábrica."
+      },
+      {
+       "pt": "No DAW, a trilha está com a saída <strong>BFMiDi</strong>? Muitos DAWs pedem para habilitar essa saída nas preferências de MIDI.",
+       "en": "In the DAW, is the track’s output set to <strong>BFMiDi</strong>? Many DAWs need that output enabled in the MIDI preferences.",
+       "es": "En el DAW, ¿la pista tiene la salida <strong>BFMiDi</strong>? Muchos DAW piden habilitar esa salida en las preferencias de MIDI."
+      },
+      {
+       "pt": "Há um Kemper no Modo Amigável? Ele fica com a porta USB DEVICE, e o controle pelo computador para.",
+       "en": "Is there a Kemper in Friendly Mode? It takes the USB DEVICE port, and control from the computer stops.",
+       "es": "¿Hay un Kemper en el Modo Amigable? Se queda con el puerto USB DEVICE, y el control desde el ordenador se detiene."
+      }
+     ],
+     "fields": [
+      {
+       "name": {
+        "pt": "Veio o preset vizinho",
+        "en": "I got the preset next door",
+        "es": "Salió el preset de al lado"
+       },
+       "desc": {
+        "pt": "<p>O seu DAW conta os programas de 1 a 128. Some 1 ao número da tabela: para chamar o A1, mande o programa 1.</p>",
+        "en": "<p>Your DAW counts programs from 1 to 128. Add 1 to the number in the table: to call A1, send program 1.</p>",
+        "es": "<p>Tu DAW cuenta los programas de 1 a 128. Suma 1 al número de la tabla: para llamar el A1, envía el programa 1.</p>"
+       }
+      },
+      {
+       "name": {
+        "pt": "Os presets mudam, mas os footswitches não",
+        "en": "Presets change, but the footswitches don’t",
+        "es": "Los presets cambian, pero los footswitches no"
+       },
+       "desc": {
+        "pt": "<p>Veja se o card <strong>Controle pelo computador</strong> pede para atualizar o firmware. Depois, mande <strong>CC 85 = 127</strong> antes, para a controladora estar no LIVE, e confira se aquele footswitch tem função no preset.</p>",
+        "en": "<p>See whether the <strong>Control from the computer</strong> card asks you to update the firmware. Then send <strong>CC 85 = 127</strong> first, so the controller is in LIVE, and check that the footswitch has a function in that preset.</p>",
+        "es": "<p>Mira si la tarjeta <strong>Control desde el ordenador</strong> pide actualizar el firmware. Después, envía antes <strong>CC 85 = 127</strong>, para que la controladora esté en LIVE, y revisa que ese footswitch tenga función en el preset.</p>"
+       }
+      },
+      {
+       "name": {
+        "pt": "O footswitch ficou pisado",
+        "en": "The footswitch stayed pressed",
+        "es": "El footswitch quedó pisado"
+       },
+       "desc": {
+        "pt": "<p>Faltou o valor 0 depois do 127 nos CCs 102 a 107. Trocar de preset também solta. Se você só quer ligar e desligar, use os CCs 108 a 113.</p>",
+        "en": "<p>The value 0 is missing after the 127 on CC 102 to 107. Changing the preset also releases it. If you only want to turn on and off, use CC 108 to 113.</p>",
+        "es": "<p>Faltó el valor 0 después del 127 en los CC 102 a 107. Cambiar de preset también lo suelta. Si solo quieres encender y apagar, usa los CC 108 a 113.</p>"
+       }
+      },
+      {
+       "name": {
+        "pt": "As mensagens saem em dobro",
+        "en": "Messages go out twice",
+        "es": "Los mensajes salen duplicados"
+       },
+       "desc": {
+        "pt": "<p>O DAW está devolvendo para a BFMiDi o que recebe dela. Desligue a saída MIDI na trilha que grava, ou desligue o <strong>USB para MIDI OUT</strong>.</p>",
+        "en": "<p>The DAW is sending back to the BFMiDi what it receives from it. Turn off the MIDI output on the track that records, or turn off <strong>USB to MIDI OUT</strong>.</p>",
+        "es": "<p>El DAW está devolviendo a la BFMiDi lo que recibe de ella. Desactiva la salida MIDI en la pista que graba, o desactiva <strong>USB a MIDI OUT</strong>.</p>"
+       }
+      },
+      {
+       "name": {
+        "pt": "O teclado na porta HOST não chega ao DAW",
+        "en": "The keyboard on the HOST port doesn’t reach the DAW",
+        "es": "El teclado del puerto HOST no llega al DAW"
+       },
+       "desc": {
+        "pt": "<p>Ligue o <strong>MIDI reverso</strong> em <strong>HOST › MIDI</strong> e escolha a entrada <strong>BFMiDi</strong> no DAW. Com o <strong>MIDI Control Host</strong> ligado, PC 0 a 59 e os CCs da tabela ficam com a controladora.</p>",
+        "en": "<p>Turn on <strong>reverse MIDI</strong> in <strong>HOST › MIDI</strong> and choose the <strong>BFMiDi</strong> input in the DAW. With <strong>MIDI Control Host</strong> on, PC 0 to 59 and the CCs in the table stay with the controller.</p>",
+        "es": "<p>Activa el <strong>MIDI inverso</strong> en <strong>HOST › MIDI</strong> y elige la entrada <strong>BFMiDi</strong> en el DAW. Con el <strong>MIDI Control Host</strong> activado, PC 0 a 59 y los CC de la tabla se quedan en la controladora.</p>"
+       }
+      }
+     ],
+     "see": [
+      "midi-in-mensagens",
+      "midi-in-reverso",
+      "adv-socorro"
+     ],
+     "words": "não funciona não responde dobrado duplicado preset errado offset",
+     "group": {
+      "pt": "Consulta",
+      "en": "Reference",
+      "es": "Consulta"
+     },
+     "nav": {
+      "pt": "Não respondeu",
+      "en": "Didn’t respond",
+      "es": "No respondió"
      }
     }
    ]

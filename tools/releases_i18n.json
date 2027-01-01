@@ -1,4 +1,12 @@
 {
+ "BFX MiniLoop sem fio e footswitches pelo MIDI": {
+  "en": "Wireless BFX MiniLoop and footswitches over MIDI",
+  "es": "BFX MiniLoop sin cable y footswitches por MIDI"
+ },
+ "FOOTSWITCHES PELO MIDI: o computador, ou um aparelho na porta USB HOST, agora aciona os footswitches do LIVE. CC 102 a 107 pisam, CC 108 a 113 ligam e desligam.": {
+  "en": "FOOTSWITCHES OVER MIDI: the computer, or a device on the USB HOST port, can now operate the LIVE footswitches. CC 102 to 107 press them, CC 108 to 113 turn them on and off.",
+  "es": "FOOTSWITCHES POR MIDI: el ordenador, o un aparato en el puerto USB HOST, ahora acciona los footswitches del LIVE. CC 102 a 107 los pisan, CC 108 a 113 los encienden y apagan."
+ },
  "BFX MiniLoop sem fio e USB Host mais protegido": {
   "en": "Wireless BFX MiniLoop and a better protected USB Host",
   "es": "BFX MiniLoop inalámbrico y USB Host más protegido"

@@ -34,6 +34,11 @@ const L = (v) => {
 
 // HTML -> texto puro, preservando a quebra dos paragrafos.
 const strip = (html) => L(html)
+  // Tabela: uma linha de texto por linha, células separadas por barra.
+  .replace(/<\/t[hd]>\s*<t[hd][^>]*>/gi, ' | ')
+  .replace(/<table[^>]*>|<\/tr>/gi, '\n')
+  .replace(/<\/li>\s*<li>/gi, '\n- ')
+  .replace(/<li>/gi, '\n- ')
   .replace(/<\/p>\s*<p>/gi, '\n')
   .replace(/<br\s*\/?>/gi, '\n')
   .replace(/<[^>]+>/g, '')

@@ -1,5 +1,7 @@
 {
  "17.4": [
+  "midi-in-mensagens",
+  "midi-in-visao",
   "cfg-host",
   "cfg-amigavel",
   "cfg-bluetooth"

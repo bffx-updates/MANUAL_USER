@@ -5,11 +5,16 @@ const MN_RELEASES = [
   "v": "17.4",
   "d": "2026-12-30",
   "t": {
-   "pt": "BFX MiniLoop sem fio e USB Host mais protegido",
-   "en": "Wireless BFX MiniLoop and a better protected USB Host",
-   "es": "BFX MiniLoop inalámbrico y USB Host más protegido"
+   "pt": "BFX MiniLoop sem fio e footswitches pelo MIDI",
+   "en": "Wireless BFX MiniLoop and footswitches over MIDI",
+   "es": "BFX MiniLoop sin cable y footswitches por MIDI"
   },
   "i": [
+   {
+    "pt": "FOOTSWITCHES PELO MIDI: o computador, ou um aparelho na porta USB HOST, agora aciona os footswitches do LIVE. CC 102 a 107 pisam, CC 108 a 113 ligam e desligam.",
+    "en": "FOOTSWITCHES OVER MIDI: the computer, or a device on the USB HOST port, can now operate the LIVE footswitches. CC 102 to 107 press them, CC 108 to 113 turn them on and off.",
+    "es": "FOOTSWITCHES POR MIDI: el ordenador, o un aparato en el puerto USB HOST, ahora acciona los footswitches del LIVE. CC 102 a 107 los pisan, CC 108 a 113 los encienden y apagan."
+   },
    {
     "pt": "BFX MINILOOP: entrou no Modo Amigável, com 16 combinações de loops prontas, escolhidas pelo nome. Precisa do MiniLoop 1.5.0.",
     "en": "BFX MINILOOP: now in Friendly Mode, with 16 ready-made loop combinations, chosen by name. Requires MiniLoop 1.5.0.",
@@ -27,6 +32,8 @@ const MN_RELEASES = [
    }
   ],
   "l": [
+   "midi-in-mensagens",
+   "midi-in-visao",
    "cfg-host",
    "cfg-amigavel",
    "cfg-bluetooth"

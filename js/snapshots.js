@@ -1246,7 +1246,7 @@ const MN_SHOTS = {
  "cfg-tempos": {
   "img": "img/shots/cfg-tempos.webp",
   "w": 696,
-  "h": 1130,
+  "h": 1401,
   "hot": {},
   "light": "img/shots/cfg-tempos.light.webp"
  },
@@ -1599,5 +1599,12 @@ const MN_SHOTS = {
   "h": 533,
   "hot": {},
   "light": "img/shots/miniloop-lista.light.webp"
+ },
+ "cfg-host-midi": {
+  "img": "img/shots/cfg-host-midi.webp",
+  "w": 696,
+  "h": 528,
+  "hot": {},
+  "light": "img/shots/cfg-host-midi.light.webp"
  }
 };

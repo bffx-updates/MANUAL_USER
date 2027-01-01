@@ -122,12 +122,20 @@ SUMARIO
    10.27. PRUEBAS — diagnóstico y monitor MIDI
    10.28. SOPORTE — alguien ajusta la controladora contigo
    10.29. RESTAURAR — borrar y volver a los valores de fábrica
-11. Avanzado y solución de problemas
-   11.1. Comandos de navegación (la controladora hablando consigo misma)
-   11.2. Integraciones con equipos
-   11.3. Equipos del Modo Amigable
-   11.4. Backup View — leer un backup en el navegador
-   11.5. Cuando algo no responde
+11. MIDI IN
+   11.1. MIDI IN: por dónde entra el MIDI y qué hace
+   11.2. USB DEVICE: el ordenador controlando la BFMiDi
+   11.3. USB HOST y Bluetooth: otro equipo controlando la BFMiDi
+   11.4. MIDI inverso: del USB HOST al ordenador y al MIDI OUT
+   11.5. USB a MIDI OUT: del ordenador a los pedales
+   11.6. Tabla de mensajes: los PC y CC que entiende la BFMiDi
+   11.7. Envié MIDI y la BFMiDi no respondió
+12. Avanzado y solución de problemas
+   12.1. Comandos de navegación (la controladora hablando consigo misma)
+   12.2. Integraciones con equipos
+   12.3. Equipos del Modo Amigable
+   12.4. Backup View — leer un backup en el navegador
+   12.5. Cuando algo no responde
 
 ========================================================================================
 
@@ -3297,11 +3305,17 @@ Campos e ítems:
              reenvío queda parado, porque el puerto USB es del Kemper.
 - CONTROL DESDE EL ORDENADOR (pestaña TIEMPOS)
   Descripción: El DAW (Reaper, Ableton…) llama los presets de la controladora por el puerto USB.
-             Activa El ordenador cambia el preset y elige el canal que ella escucha; de fábrica es
+             Activa El ordenador controla la BFMiDi y elige el canal que ella escucha; de fábrica es
              el 16. Viene desactivado.
              PC 0 = A1, PC 1 = A2 … PC 5 = A6, PC 6 = B1 … PC 59 = J6. CC 81 y 82 suben y bajan el
              banco, CC 83 y 84 el preset (con valor 127), y el CC 85 entra (127) y sale (0) del
              LIVE.
+             Los footswitches del LIVE también: CC 102 a 107 son el pie en el FS1 a FS6 (127 pisa, 0
+             suelta; mantener y pisar de nuevo valen), y CC 108 a 113 dejan el FS1 a FS6 encendido
+             (127) o apagado (0). Repetir el mismo valor no cambia nada, así que los CC 108 a 113
+             son los mejores para grabar en el proyecto. En la pantalla PRESET solo actúan en los
+             modos que encienden y apagan (STOMP, MACROS, CONTROL…); para los demás, entra antes en
+             el LIVE con el CC 85.
              Deja un canal solo para el DAW: la controladora envía el MIDI de los presets por el
              mismo puerto.
 Observaciones:
@@ -3399,12 +3413,14 @@ Campos e ítems:
              FILTRO AL CANAL n.
 - Enviar a los otros aparatos (un teclado tocando un sintetizador)
   Descripción: Hace que un equipo USB toque otro, los dos en el puerto USB HOST. Sirve, por ejemplo,
-             para que un teclado MIDI USB toque un sintetizador USB, sin computadora:Conecta los dos
-             al puerto USB HOST con un hub USB.En HOST › APARATOS, abre la tarjeta del que tocas (el
-             teclado) y activa Enviar a los otros aparatos.Deja los dos en el mismo canal MIDI y
-             toca.Pasan notas, sustain, pitch bend, aftertouch, CC, PC y clock. SysEx no pasa. Lo
-             que envía el teclado va a todos los otros equipos del puerto HOST, cada uno con su
-             filtro de canal, y nunca vuelve al propio teclado.
+             para que un teclado MIDI USB toque un sintetizador USB, sin computadora:
+             - Conecta los dos al puerto USB HOST con un hub USB.
+             - En HOST › APARATOS, abre la tarjeta del que tocas (el teclado) y activa Enviar a los
+             otros aparatos.
+             - Deja los dos en el mismo canal MIDI y toca.Pasan notas, sustain, pitch bend,
+             aftertouch, CC, PC y clock. SysEx no pasa. Lo que envía el teclado va a todos los otros
+             equipos del puerto HOST, cada uno con su filtro de canal, y nunca vuelve al propio
+             teclado.
              La opción viene desactivada y se guarda en el USB Host por modelo del equipo. Déjala
              activada solo en el que tocas: con ella activada en dos equipos, uno puede devolverle
              al otro lo que recibió, y las notas se repiten sin parar. La tarjeta avisa cuando eso
@@ -3413,18 +3429,20 @@ Campos e ítems:
              queda apagado o no aparece.
 - BFX MiniLoop (pestaña APARATOS)
   Descripción: Muestra los MiniLoops conectados, hasta tres por Bluetooth al mismo tiempo, sin
-             cable:Enciende el MiniLoop cerca de la controladora.En la tarjeta BFX MiniLoop, toca
-             ENCENDER EL BLUETOOTH. Si el Bluetooth está en otra función, el botón es USAR CON EL
-             MINILOOP: pasa a PEDAL, y la otra función se detiene.En unos segundos el nombre aparece
-             en la tarjeta.Todos los MiniLoops reciben los mismos comandos. Para controlar cada uno
-             por separado, elige un canal MIDI diferente en la página de cada MiniLoop. Para usar
-             más de uno, el USB Host debe ser el 4.19 o más nuevo; con uno anterior, se conecta uno
-             a la vez.
+             cable:
+             - Enciende el MiniLoop cerca de la controladora.
+             - En la tarjeta BFX MiniLoop, toca ENCENDER EL BLUETOOTH. Si el Bluetooth está en otra
+             función, el botón es USAR CON EL MINILOOP: pasa a PEDAL, y la otra función se detiene.
+             - En unos segundos el nombre aparece en la tarjeta.Todos los MiniLoops reciben los
+             mismos comandos. Para controlar cada uno por separado, elige un canal MIDI diferente en
+             la página de cada MiniLoop. Para usar más de uno, el USB Host debe ser el 4.19 o más
+             nuevo; con uno anterior, se conecta uno a la vez.
 - MIDI BFMiDi (host → controladora) (pestaña MIDI)
-  Descripción: Habilitar MIDI reverso repite el MIDI que llega de los equipos conectados en las
+  Descripción: Habilitar MIDI inverso repite el MIDI que llega de los equipos conectados en las
              salidas de la controladora (USB DEVICE y DIN5), como un thru/merge. MIDI Control Host
              BFMIDI deja que un equipo conectado controle la BFMiDi (llamar presets y bancos, entrar
-             en LIVE).
+             en LIVE, accionar los footswitches), con los mismos números del CONTROL DESDE EL
+             ORDENADOR. Los dos están explicados en el capítulo MIDI IN.
 Observaciones:
 - La pantalla HOST solo funciona en los modelos con USB Host: BFMIDI-3 y BFMIDI-S3.
 - La Nano Cortex funciona sola en el USB Host: no cabe en un hub junto con otro equipo.
@@ -3706,7 +3724,227 @@ Observaciones:
 
 ========================================================================================
 
-TEMA 11 - AVANZADO Y SOLUCIÓN DE PROBLEMAS
+TEMA 11 - MIDI IN
+----------------------------------------------------------------------------------------
+Página: 5
+Resumen: El MIDI que entra en la controladora: el ordenador u otro equipo controlando la BFMiDi, y
+        el MIDI que pasa por ella.
+Introducción: La BFMiDi también recibe MIDI. Un DAW puede cambiar los presets y accionar los
+        footswitches en el momento justo, un teclado en el puerto USB HOST puede hacer lo mismo, y
+        el MIDI puede solo pasar por ella hasta el ordenador o los pedales.
+
+11.1. MIDI IN: por dónde entra el MIDI y qué hace
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+Objetivo: El MIDI que llega puede controlar la BFMiDi o solo pasar por ella hasta tus pedales.
+          Primero elige cuál de los dos quieres.
+Campos e ítems:
+- Las tres entradas
+  Descripción: Entrada | Qué se conecta | Canal que escucha
+             USB DEVICE | Ordenador, tablet u otro equipo que reciba USB MIDI | El que elijas. De
+             fábrica, 16
+             USB HOST | Teclado, pedalera o controlador USB MIDI | Todos
+             Bluetooth | Celular, tablet o pedal con MIDI por Bluetooth | El del filtro del
+             Bluetooth
+             USB HOST y Bluetooth solo existen en los modelos BFMIDI-3 y BFMIDI-S3 con USB Host. El
+             conector MIDI OUT (DIN5/TRS) es solo salida: por él no entra MIDI.
+- ¿Controlar o reenviar?
+  Descripción: Quiero… | Por USB DEVICE | Por USB HOST o Bluetooth
+             Controlar la BFMiDi | Control desde el ordenador | MIDI Control Host BFMiDi
+             Reenviar el MIDI | USB a MIDI OUT | MIDI inverso
+             Las cuatro opciones vienen desactivadas, y cada una tiene su página en este capítulo.
+             Puedes activar las dos cosas a la vez: lo que usa la BFMiDi se queda en ella, y el
+             resto sigue.
+
+11.2. USB DEVICE: el ordenador controlando la BFMiDi
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+Objetivo: El DAW llama los presets, entra en LIVE y acciona los footswitches en el momento justo de
+          la canción, por el cable USB.
+Cómo hacerlo:
+1. Conecta el cable USB entre el puerto DEVICE de la controladora y el ordenador.
+2. En CONFIGURACIÓN › HARDWARE › TIEMPOS, en la tarjeta Control desde el ordenador, activa El
+   ordenador controla la BFMiDi.
+3. Elige el Canal que escucha la controladora. De fábrica es el 16.
+4. En el DAW, crea una pista MIDI con la salida BFMiDi en ese mismo canal.
+5. Para probar, envía PC 1: la controladora va al A2.
+Campos e ítems:
+- Qué puedes enviar
+  Descripción: PC 0 a 59 llama el preset A1 a J6. CC 81 a 85 cambian el banco y el preset y entran y
+             salen del LIVE. CC 102 a 113 accionan el FS1 a FS6. La lista completa está en Tabla de
+             mensajes.
+- Un canal solo para el DAW
+  Descripción: La controladora envía el MIDI de los presets por el mismo puerto USB. Con un canal
+             solo para el DAW, sus mensajes nunca se mezclan con los que envía el DAW. OMNI escucha
+             todos los canales: úsalo solo si nada más pasa por ese puerto.
+- El preset que ya está sonando
+  Descripción: Por USB DEVICE, el PC del preset que ya está sonando no hace nada. Así el DAW puede
+             repetir el PC al comienzo de cada parte sin recargar el preset.
+Ejemplos:
+- Una canción en Reaper, canal 16: al inicio, PC 6 (preset B1) y CC 85 = 127 (entra en LIVE). En el
+   estribillo, CC 108 = 127 enciende el FS1. Al final del estribillo, CC 108 = 0 lo apaga.
+Observaciones:
+- Con un Kemper en el Modo Amigable, esta función queda parada: el puerto USB es de él.
+
+11.3. USB HOST y Bluetooth: otro equipo controlando la BFMiDi
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+Objetivo: Un teclado, una pedalera o un controlador MIDI llama los presets y acciona los
+          footswitches, sin ordenador.
+Cómo hacerlo:
+1. Conecta el equipo USB MIDI al puerto HOST, o conéctalo por Bluetooth en la función MIDI o PEDAL.
+2. En CONFIGURACIÓN › HOST, abre la pestaña MIDI.
+3. Activa MIDI Control Host BFMiDi.
+4. En el equipo, envía PC 1 para probar: la controladora va al A2.
+Campos e ítems:
+- Los mismos números
+  Descripción: Los comandos son los mismos que por USB DEVICE. Mira la Tabla de mensajes.
+- Canal
+  Descripción: Aquí no hay canal que elegir: la controladora obedece a los equipos del puerto HOST
+             en cualquier canal.
+             Por Bluetooth, solo pasa el canal elegido en BLUETOOTH › FILTRO.
+- El preset que ya está sonando
+  Descripción: Por aquí, el PC del preset que ya está sonando vuelve a llamar el preset, con todo su
+             MIDI. Por USB DEVICE, se ignora.
+Observaciones:
+- Con esta opción activada, un pedal que avise su propio cambio de preset con un PC también cambia
+   el preset de la BFMiDi. Si pasa sin que lo quieras, desactiva el envío de PC en ese pedal.
+
+11.4. MIDI inverso: del USB HOST al ordenador y al MIDI OUT
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+Objetivo: El MIDI que envían los equipos del puerto HOST sale por las salidas de la controladora.
+          Sirve para grabar un teclado en el DAW o para que un equipo USB controle un pedal con MIDI
+          IN.
+Cómo hacerlo:
+1. Conecta el equipo que envía MIDI al puerto HOST (o por Bluetooth).
+2. En CONFIGURACIÓN › HOST › MIDI, activa Habilitar MIDI inverso.
+3. En el ordenador, elige la entrada MIDI BFMiDi. En el otro caso, conecta el pedal al MIDI OUT.
+Campos e ítems:
+- Por dónde sale
+  Descripción: Por USB DEVICE y por MIDI OUT (DIN5/TRS), al mismo tiempo.
+             No vuelve a los otros equipos del puerto HOST. Para que un teclado USB toque un
+             sintetizador USB, usa Enviar a los otros aparatos, en HOST › APARATOS.
+- Qué pasa
+  Descripción: Pasan notas, CC, PC, pitch bend, aftertouch y clock. SysEx no pasa.
+             Mucho MIDI de golpe puede llenar la conexión. En ese caso la controladora descarta
+             primero pitch bend, aftertouch y perillas, para que lleguen las notas.
+- Canal
+  Descripción: Con el filtro del equipo desactivado o en OMNI, el MIDI sale en el canal en que
+             llegó. Con el filtro en un canal, sale siempre en ese canal. El filtro está en la
+             tarjeta del equipo, en HOST › APARATOS.
+             Por Bluetooth es diferente: el filtro deja pasar solo el canal elegido.
+- Junto con el MIDI Control Host
+  Descripción: Los dos pueden estar activados. Lo que controla la BFMiDi (PC 0 a 59 y los CC de la
+             tabla) se queda en ella y no se reenvía. Todo lo demás pasa.
+Observaciones:
+- Si el DAW devuelve por la salida BFMiDi lo que recibe de ella, y USB a MIDI OUT también está
+   activado, los mensajes salen duplicados. En la pista de grabación, deja la salida MIDI
+   desactivada.
+
+11.5. USB a MIDI OUT: del ordenador a los pedales
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+Objetivo: El camino contrario al MIDI inverso: lo que el DAW envía por USB DEVICE llega a tus
+          pedales, y la controladora se vuelve la interfaz MIDI del ordenador.
+Cómo hacerlo:
+1. En CONFIGURACIÓN › HARDWARE › TIEMPOS, en la tarjeta USB a MIDI OUT, activa Reenviar el MIDI del
+   ordenador.
+2. En el DAW, envía a la salida BFMiDi en el canal del pedal.
+Campos e ítems:
+- Por dónde sale
+  Descripción: Por MIDI OUT (DIN5/TRS) y a los equipos del puerto HOST, con el filtro de canal de
+             cada uno.
+- Qué pasa
+  Descripción: Pasan notas, CC, PC y clock. SysEx no pasa. Con el Control desde el ordenador
+             activado, lo que controla la BFMiDi en su canal tampoco se reenvía.
+Observaciones:
+- Con un Kemper en el Modo Amigable, esta función queda parada: el puerto USB es de él.
+
+11.6. Tabla de mensajes: los PC y CC que entiende la BFMiDi
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+Objetivo: Los mismos números valen para el Control desde el ordenador (USB DEVICE) y para el MIDI
+          Control Host (USB HOST y Bluetooth).
+Campos e ítems:
+- Llamar un preset (PC 0 a 59)
+  Descripción: Banco | 1 | 2 | 3 | 4 | 5 | 6
+             A | 0 | 1 | 2 | 3 | 4 | 5
+             B | 6 | 7 | 8 | 9 | 10 | 11
+             C | 12 | 13 | 14 | 15 | 16 | 17
+             D | 18 | 19 | 20 | 21 | 22 | 23
+             E | 24 | 25 | 26 | 27 | 28 | 29
+             F | 30 | 31 | 32 | 33 | 34 | 35
+             G | 36 | 37 | 38 | 39 | 40 | 41
+             H | 42 | 43 | 44 | 45 | 46 | 47
+             I | 48 | 49 | 50 | 51 | 52 | 53
+             J | 54 | 55 | 56 | 57 | 58 | 59
+             Algunos DAW cuentan los programas de 1 a 128. En ellos, suma 1: el A1 es el programa 1,
+             y el B1 es el 7. PC 60 a 127 no llaman presets.
+- Moverte por bancos, presets y LIVE (CC 81 a 85)
+  Descripción: CC | Valor | Qué hace
+             81 | 127 | Sube el banco
+             82 | 127 | Baja el banco
+             83 | 127 | Sube el preset
+             84 | 127 | Baja el preset
+             85 | 127 | Entra en LIVE
+             85 | 0 | Sale del LIVE
+             Aquí el valor debe ser exactamente ese.
+- Pisar un footswitch del LIVE (CC 102 a 107)
+  Descripción: FS1 | FS2 | FS3 | FS4 | FS5 | FS6
+             102 | 103 | 104 | 105 | 106 | 107
+             127 pisa y 0 suelta, como tu pie. El tiempo entre los dos decide el gesto: corto es el
+             toque, largo es mantener, y dos toques seguidos son pisar de nuevo. Vale en todos los
+             modos del LIVE.
+             Envía siempre el 0 al final, si no el footswitch queda pisado.
+- Dejar un footswitch encendido o apagado (CC 108 a 113)
+  Descripción: FS1 | FS2 | FS3 | FS4 | FS5 | FS6
+             108 | 109 | 110 | 111 | 112 | 113
+             127 enciende y 0 apaga. Repetir el mismo valor no cambia nada, así que la canción queda
+             bien aunque empieces por la mitad. Es la mejor opción para grabar en el proyecto del
+             DAW.
+             Vale para el toque de STOMP, MACROS, CONTROL (127 es el FX 2, 0 es el FX 1), STEPS y
+             ONDA. No vale con el FAVORITO en el toque.
+- Reglas de los footswitches (CC 102 a 113)
+  Descripción: - De 64 a 127 cuenta como 127. De 0 a 63 cuenta como 0.
+             - En la pantalla PRESET, solo actúan en los modos que encienden y apagan. Para los
+             demás, envía antes CC 85 = 127.
+             - Cambiar de preset, de layer o de modo suelta el footswitch que quedó pisado. El All
+             Notes Off (CC 123) también.
+             - En las controladoras de 4 footswitches, valen solo los números del FS1 al FS4.
+             - El FS GLOBAL y los footswitches externos no tienen número.
+             - Si la tarjeta Control desde el ordenador pide actualizar el firmware, tu controladora
+             aún no conoce los CC 102 a 113. Abre el actualizador online y, si ya aparece al día,
+             usa Reinstalar.
+
+11.7. Envié MIDI y la BFMiDi no respondió
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+Objetivo: Revisa en este orden: casi siempre es el canal o la opción desactivada.
+Cómo hacerlo:
+1. ¿La opción está activada? USB DEVICE: Control desde el ordenador. USB HOST y Bluetooth: MIDI
+   Control Host BFMiDi.
+2. ¿El canal es el mismo en los dos lados? Por USB DEVICE, la controladora escucha el canal 16 de
+   fábrica.
+3. En el DAW, ¿la pista tiene la salida BFMiDi? Muchos DAW piden habilitar esa salida en las
+   preferencias de MIDI.
+4. ¿Hay un Kemper en el Modo Amigable? Se queda con el puerto USB DEVICE, y el control desde el
+   ordenador se detiene.
+Campos e ítems:
+- Salió el preset de al lado
+  Descripción: Tu DAW cuenta los programas de 1 a 128. Suma 1 al número de la tabla: para llamar el
+             A1, envía el programa 1.
+- Los presets cambian, pero los footswitches no
+  Descripción: Mira si la tarjeta Control desde el ordenador pide actualizar el firmware. Después,
+             envía antes CC 85 = 127, para que la controladora esté en LIVE, y revisa que ese
+             footswitch tenga función en el preset.
+- El footswitch quedó pisado
+  Descripción: Faltó el valor 0 después del 127 en los CC 102 a 107. Cambiar de preset también lo
+             suelta. Si solo quieres encender y apagar, usa los CC 108 a 113.
+- Los mensajes salen duplicados
+  Descripción: El DAW está devolviendo a la BFMiDi lo que recibe de ella. Desactiva la salida MIDI
+             en la pista que graba, o desactiva USB a MIDI OUT.
+- El teclado del puerto HOST no llega al DAW
+  Descripción: Activa el MIDI inverso en HOST › MIDI y elige la entrada BFMiDi en el DAW. Con el
+             MIDI Control Host activado, PC 0 a 59 y los CC de la tabla se quedan en la
+             controladora.
+
+========================================================================================
+
+TEMA 12 - AVANZADO Y SOLUCIÓN DE PROBLEMAS
 ----------------------------------------------------------------------------------------
 Página: 6
 Resumen: Comandos que la controladora se envía a sí misma, las integraciones con equipos específicos
@@ -3715,7 +3953,7 @@ Introducción: Nada en esta página es necesario para tocar. Son funciones para 
         básico y quiere sacarle más provecho a la controladora — o necesita resolver un problema
         específico.
 
-11.1. Comandos de navegación (la controladora hablando consigo misma)
+12.1. Comandos de navegación (la controladora hablando consigo misma)
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 Objetivo: Además de enviar MIDI hacia afuera, un footswitch puede enviarle un comando a la propia
           controladora — cambiar de banco, de preset o de capa sin salir del LIVE.
@@ -3758,7 +3996,7 @@ Observaciones:
 - Estos comandos no salen por el cable MIDI: los consume la propia controladora. RAMP, STEPS y ONDA
    no los ofrecen.
 
-11.2. Integraciones con equipos
+12.2. Integraciones con equipos
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 Objetivo: Algunos equipos se comunican con la controladora más allá del MIDI común. Elige el equipo
           en el Modo Amigable para activar estas funciones.
@@ -3824,7 +4062,7 @@ Campos e ítems:
 Observaciones:
 - Los editores de preset se explican en el capítulo Editores de preset de los aparatos.
 
-11.3. Equipos del Modo Amigable
+12.3. Equipos del Modo Amigable
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 Objetivo: Los equipos que ya vienen con los nombres listos. Al elegir uno de ellos, el editor cambia
           números por nombres. ¿El tuyo no está aquí? Crea un aparato personalizado.
@@ -3850,7 +4088,7 @@ Campos e ítems:
              presets. Mira Aparato personalizado. Y recuerda: cualquier equipo con MIDI funciona por
              los números, aunque no esté en esta lista.
 
-11.4. Backup View — leer un backup en el navegador
+12.4. Backup View — leer un backup en el navegador
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 Objetivo: Una página que abre el archivo de backup y muestra los presets, lo que hace cada
           footswitch, los conflictos de MIDI y la salud de la controladora. Nada sale de tu
@@ -3869,7 +4107,7 @@ Campos e ítems:
   Descripción: Memoria, Wi-Fi, bloqueos y lentitud registrados por la controladora, con lo que hay
              que hacer en cada caso.
 
-11.5. Cuando algo no responde
+12.5. Cuando algo no responde
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 Objetivo: Una guía corta para encontrar el problema en el orden correcto, de lo más probable a lo
           más raro.

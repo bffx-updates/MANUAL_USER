@@ -568,7 +568,7 @@ const SETTINGS = [
   ['TELA', 'cfg-tela', null], ['LEDS', 'cfg-leds', 'CORES'], ['IMAGENS', 'cfg-imagens', null],
   ['HARDWARE', 'cfg-hardware', null], ['HARDWARE', 'cfg-tempos', 'TEMPOS'], ['HARDWARE', 'cfg-status', 'STATUS'],
   ['WIFI', 'cfg-wifi', null], ['WIFI', 'cfg-wifi-conectar', 'CONECTAR'], ['WIFI', 'cfg-wifi-redes', 'REDES'],
-  ['HOST', 'cfg-host', null], ['HOST', 'cfg-host-aparelhos', 'APARELHOS'], ['BLUETOOTH', 'cfg-bluetooth', 'FUNÇÃO'], ['EDITOR', 'cfg-editor', null],
+  ['HOST', 'cfg-host', null], ['HOST', 'cfg-host-aparelhos', 'APARELHOS'], ['HOST', 'cfg-host-midi', 'MIDI'], ['BLUETOOTH', 'cfg-bluetooth', 'FUNÇÃO'], ['EDITOR', 'cfg-editor', null],
   ['ATUALIZAR', 'cfg-atualizar', null], ['BACKUP', 'cfg-backup', null], ['TESTES', 'cfg-testes', null],
   ['RESTAURAR', 'cfg-restaurar', null], ['SUPORTE', 'cfg-suporte', null],
 ];
@@ -1312,10 +1312,12 @@ const STEPS = [
       for (const [name, id, tab] of SETTINGS) {
         if (ONLY.length && !ONLY.includes(id) && !(id === 'cfg-atualizar' && ONLY.includes('cfg-atualizar-host'))) continue;
         if (id === 'cfg-perfis') { await c.mockGlobal(PROFILES_DEMO); await c.open('desk'); await c.H(`wait('.bf-np-shortcut', 9000)`); }
+        if (id === 'cfg-tempos') { await c.mockGlobal('dev_ctrl_enabled=1'); await c.open('desk'); await c.H(`wait('.bf-np-shortcut', 9000)`); }   // ligado, mostra os números dos CCs
         if (!await settingsOpen(c, name)) { console.log('  ! opcao ausente: ' + name); continue; }
         await c.sleep(900);
         if (!await settingsTab(c, tab)) { console.log('  ! aba ausente: ' + name + ' › ' + tab); continue; }
         await c.shoot(id, '.bf-content', { children: true, tall: true, pad: 14 });
+        if (id === 'cfg-tempos') { await c.mockGlobal('dev_ctrl_enabled=0'); await c.open('desk'); await c.H(`wait('.bf-np-shortcut', 9000)`); }
         if (id === 'cfg-perfis') { await c.mockGlobal('profiles=0'); await c.open('desk'); await c.H(`wait('.bf-np-shortcut', 9000)`); }
         if (id === 'cfg-atualizar' && (!ONLY.length || ONLY.includes('cfg-atualizar-host'))) {
           if (await c.H(`click('.bf-updx-tab', 'USB HOST')`) || await c.H(`click('.bf-updx-tab:nth-child(2)')`)) {
