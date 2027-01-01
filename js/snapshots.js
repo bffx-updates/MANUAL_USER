@@ -1239,21 +1239,14 @@ const MN_SHOTS = {
  "cfg-hardware": {
   "img": "img/shots/cfg-hardware.webp",
   "w": 696,
-  "h": 653,
+  "h": 656,
   "hot": {},
   "light": "img/shots/cfg-hardware.light.webp"
- },
- "cfg-tempos": {
-  "img": "img/shots/cfg-tempos.webp",
-  "w": 696,
-  "h": 1401,
-  "hot": {},
-  "light": "img/shots/cfg-tempos.light.webp"
  },
  "cfg-status": {
   "img": "img/shots/cfg-status.webp",
   "w": 696,
-  "h": 1154,
+  "h": 1161,
   "hot": {},
   "light": "img/shots/cfg-status.light.webp"
  },
@@ -1600,11 +1593,18 @@ const MN_SHOTS = {
   "hot": {},
   "light": "img/shots/miniloop-lista.light.webp"
  },
- "cfg-host-midi": {
-  "img": "img/shots/cfg-host-midi.webp",
+ "cfg-midi-in": {
+  "img": "img/shots/cfg-midi-in.webp",
   "w": 696,
-  "h": 528,
+  "h": 1010,
   "hot": {},
-  "light": "img/shots/cfg-host-midi.light.webp"
+  "light": "img/shots/cfg-midi-in.light.webp"
+ },
+ "cfg-midi-out": {
+  "img": "img/shots/cfg-midi-out.webp",
+  "w": 696,
+  "h": 1139,
+  "hot": {},
+  "light": "img/shots/cfg-midi-out.light.webp"
  }
 };

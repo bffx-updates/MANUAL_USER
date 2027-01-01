@@ -7,6 +7,10 @@
   "en": "FOOTSWITCHES OVER MIDI: the computer, or a device on the USB HOST port, can now operate the LIVE footswitches. CC 102 to 107 press them, CC 108 to 113 turn them on and off.",
   "es": "FOOTSWITCHES POR MIDI: el ordenador, o un aparato en el puerto USB HOST, ahora acciona los footswitches del LIVE. CC 102 a 107 los pisan, CC 108 a 113 los encienden y apagan."
  },
+ "IN E OUT: em CONFIGURAÇÕES, HARDWARE, as opções de MIDI agora ficam separadas em IN, o que entra e comanda a controladora, e OUT, o que sai dela.": {
+  "en": "IN AND OUT: in SETTINGS, HARDWARE, the MIDI options are now split into IN, what comes in and controls the controller, and OUT, what goes out of it.",
+  "es": "IN Y OUT: en CONFIGURACIÓN, HARDWARE, las opciones de MIDI ahora están separadas en IN, lo que entra y controla la controladora, y OUT, lo que sale de ella."
+ },
  "BFX MiniLoop sem fio e USB Host mais protegido": {
   "en": "Wireless BFX MiniLoop and a better protected USB Host",
   "es": "BFX MiniLoop inalámbrico y USB Host más protegido"

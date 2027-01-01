@@ -16,6 +16,11 @@ const MN_RELEASES = [
     "es": "FOOTSWITCHES POR MIDI: el ordenador, o un aparato en el puerto USB HOST, ahora acciona los footswitches del LIVE. CC 102 a 107 los pisan, CC 108 a 113 los encienden y apagan."
    },
    {
+    "pt": "IN E OUT: em CONFIGURAÇÕES, HARDWARE, as opções de MIDI agora ficam separadas em IN, o que entra e comanda a controladora, e OUT, o que sai dela.",
+    "en": "IN AND OUT: in SETTINGS, HARDWARE, the MIDI options are now split into IN, what comes in and controls the controller, and OUT, what goes out of it.",
+    "es": "IN Y OUT: en CONFIGURACIÓN, HARDWARE, las opciones de MIDI ahora están separadas en IN, lo que entra y controla la controladora, y OUT, lo que sale de ella."
+   },
+   {
     "pt": "BFX MINILOOP: entrou no Modo Amigável, com 16 combinações de loops prontas, escolhidas pelo nome. Precisa do MiniLoop 1.5.0.",
     "en": "BFX MINILOOP: now in Friendly Mode, with 16 ready-made loop combinations, chosen by name. Requires MiniLoop 1.5.0.",
     "es": "BFX MINILOOP: entró en el Modo Amigable, con 16 combinaciones de loops listas, que se eligen por el nombre. Necesita el MiniLoop 1.5.0."
@@ -33,6 +38,7 @@ const MN_RELEASES = [
   ],
   "l": [
    "midi-in-mensagens",
+   "cfg-tempos",
    "midi-in-visao",
    "cfg-host",
    "cfg-amigavel",

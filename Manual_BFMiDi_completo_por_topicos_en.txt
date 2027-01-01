@@ -109,7 +109,7 @@ CONTENTS
    10.14. LEDS — brightness and ring colors
    10.15. IMAGES — your own backgrounds and icons
    10.16. HARDWARE — board model and memory
-   10.17. TIMING and computer — sending, DAW and USB
+   10.17. IN and OUT — MIDI coming in and going out
    10.18. STATUS — health and recent changes
    10.19. WIFI — network and connection
    10.20. HOST — the USB Host and plugged-in devices
@@ -739,7 +739,7 @@ Fields and items:
 - The sending order (detail)
   Description: When the preset is called up, the PC and the extras go out first; then the initial
              state of the LIVE footswitches; and only then the LED and the screen. Slow devices that
-             miss the first messages can get a pause in SETTINGS › HARDWARE › TIMING.
+             miss the first messages can get a pause in SETTINGS › HARDWARE › OUT.
 
 5.8. The pedal screen and the preset's look
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
@@ -2761,8 +2761,8 @@ Fields and items:
              IMAGES (IMAGES · ICONS · MEMORY) — your own backgrounds and icons and the memory they
              take up.
 - Machine and connections (group)
-  Description: HARDWARE (MODEL · TIMING · MEMORY · STATUS) — the board, send timing, the computer
-             and the controller's health.
+  Description: HARDWARE (MODEL · IN · OUT · MEMORY · STATUS) — the board, the MIDI coming in, the
+             MIDI going out and the controller's health.
              WIFI (STATUS · CONNECT · NETWORKS), HOST (STATUS · DEVICES · MIDI) and BLUETOOTH
              (STATUS · FUNCTION · FILTER) — each connection with its own screen.
 - Maintenance (group)
@@ -3207,31 +3207,12 @@ Fields and items:
              settings live in a separate memory and aren't part of the bar (the card's INFO says how
              much they take).
 
-10.17. TIMING and computer — sending, DAW and USB
-~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
-Purpose: The pace of MIDI sending for slow devices, and the two ways to connect the controller to
-          the computer: pass its MIDI along and let it change the presets.
+10.17. IN and OUT — MIDI coming in and going out
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+Purpose: The IN tab gathers what controls the controller: the computer and other MIDI devices. The
+          OUT tab gathers what goes out of it: the sending pace and the MIDI it passes along.
 Fields and items:
-- SEND TIMING (TIMING tab)
-  Description: For devices that miss messages arriving too fast. Pause between HEADER and LIVE: a
-             wait between the preset's PC/extras and the initial state of the footswitches.
-             Per-channel pause: the minimum interval between two messages to one channel (a Bank
-             Select + PC counts as one).
-             Use the smallest value that fixes it: during the pause the controller waits, and an
-             expression pedal on that channel becomes “steppy”.
-- USB TO MIDI OUT (TIMING tab)
-  Description: When on, the MIDI the computer sends through the controller's USB port (Reaper,
-             Ableton or another DAW) goes out on MIDI OUT (TRS/DIN5) and also reaches the USB HOST
-             pedals, through each pedal's channel filter. PC, CC, notes and clock pass; SysEx does
-             not. It is off by default. A burst of up to about 300 messages sent at once goes out
-             whole and in order; if the computer keeps sending faster than the MIDI cable carries
-             (about 1,000 per second), the rest waits on the USB itself, and the controller keeps
-             answering the footswitches.
-             Here the controller only passes it along. For the computer to change its preset, use
-             CONTROL FROM THE COMPUTER, right below. In the DAW, do not send back to the BFMiDi what
-             it sends itself, or messages go out twice. With a Kemper in FRIENDLY MODE the
-             pass-through is paused, because the USB port belongs to the Kemper.
-- CONTROL FROM THE COMPUTER (TIMING tab)
+- CONTROL FROM THE COMPUTER (IN tab)
   Description: The DAW (Reaper, Ableton…) calls the controller's presets through the USB port. Turn
              on The computer controls the BFMiDi and choose the channel it listens to; the factory
              setting is 16. It is off by default.
@@ -3245,7 +3226,39 @@ Fields and items:
              off (STOMP, MACROS, CONTROL…); for the others, enter LIVE first with CC 85.
              Keep one channel just for the DAW: the controller sends the presets' MIDI through the
              same port.
+- CONTROL FROM ANOTHER DEVICE (IN tab)
+  Description: Turn on BFMiDi MIDI Control Host so a keyboard, a pedalboard or a controller on the
+             USB HOST port, or over Bluetooth, can call presets and work the footswitches. The
+             numbers are the same as for CONTROL FROM THE COMPUTER, on any channel. It is off by
+             default. Step by step in USB HOST and Bluetooth.
+- SEND TIMING (OUT tab)
+  Description: For devices that miss messages arriving too fast. Pause between HEADER and LIVE: a
+             wait between the preset's PC/extras and the initial state of the footswitches.
+             Per-channel pause: the minimum interval between two messages to one channel (a Bank
+             Select + PC counts as one).
+             Use the smallest value that fixes it: during the pause the controller waits, and an
+             expression pedal on that channel becomes “steppy”.
+- USB TO MIDI OUT (OUT tab)
+  Description: When on, the MIDI the computer sends through the controller's USB port (Reaper,
+             Ableton or another DAW) goes out on MIDI OUT (TRS/DIN5) and also reaches the USB HOST
+             pedals, through each pedal's channel filter. PC, CC, notes and clock pass; SysEx does
+             not. It is off by default. A burst of up to about 300 messages sent at once goes out
+             whole and in order; if the computer keeps sending faster than the MIDI cable carries
+             (about 1,000 per second), the rest waits on the USB itself, and the controller keeps
+             answering the footswitches.
+             Here the controller only passes it along. For the computer to change its preset, use
+             CONTROL FROM THE COMPUTER, on the IN tab. In the DAW, do not send back to the BFMiDi
+             what it sends itself, or messages go out twice. With a Kemper in FRIENDLY MODE the
+             pass-through is paused, because the USB port belongs to the Kemper.
+- REVERSE MIDI (OUT tab)
+  Description: When on, the MIDI from the devices on the USB HOST port and over Bluetooth also goes
+             out through USB DEVICE and MIDI OUT. Use it to record a keyboard in the DAW. It is off
+             by default. See Reverse MIDI.
 Notes:
+- CONTROL FROM ANOTHER DEVICE and REVERSE MIDI only show up on models with USB Host: BFMIDI-3 and
+   BFMIDI-S3.
+- Does your app still show TIMING instead of IN and OUT? It is an earlier version: the computer
+   options are in HARDWARE › TIMING, and the device ones in HOST › MIDI.
 - With a Kemper in Friendly Mode, both computer features are paused: the USB port belongs to it.
 
 10.18. STATUS — health and recent changes
@@ -3364,12 +3377,10 @@ Fields and items:
              commands. To control each one separately, set a different MIDI channel on each
              MiniLoop's page. To use more than one, the USB Host must be 4.19 or newer; an older one
              connects one at a time.
-- BFMiDi MIDI (host → controller) (MIDI tab)
-  Description: Enable reverse MIDI repeats the MIDI coming from the plugged-in devices on the
-             controller’s outputs (USB DEVICE and DIN5), like a thru/merge. BFMIDI MIDI Control Host
-             lets a plugged-in device control the BFMiDi (call presets and banks, enter LIVE, work
-             the footswitches), with the same numbers as CONTROL FROM THE COMPUTER. Both are
-             explained in the MIDI IN chapter.
+- USB HOST MIDI (MIDI tab)
+  Description: Shows whether the two options for MIDI coming from the devices are on, and takes you
+             to them, in HARDWARE › IN and OUT: Control from another device (IN) and Reverse MIDI
+             (OUT). Both are explained in the MIDI IN chapter.
 Notes:
 - The HOST screen only works on models with USB Host: BFMIDI-3 and BFMIDI-S3.
 - The Nano Cortex works on its own on the USB Host: it doesn't fit on a hub alongside another
@@ -3670,9 +3681,11 @@ Fields and items:
              MIDI OUT connector (DIN5/TRS) is output only: no MIDI comes in through it.
 - Control or pass through?
   Description: I want to… | Through USB DEVICE | Through USB HOST or Bluetooth
-             Control the BFMiDi | Control from the computer | BFMiDi MIDI Control Host
+             Control the BFMiDi | Control from the computer | Control from another device (MIDI
+             Control Host)
              Pass the MIDI along | USB to MIDI OUT | Reverse MIDI
-             All four options are off by default, and each has its own page in this chapter. You can
+             The two control options are in HARDWARE › IN, and the two pass-through ones in HARDWARE
+             › OUT. They are all off by default, and each has its own page in this chapter. You can
              turn both kinds on together: what the BFMiDi uses stays with it, and the rest goes on.
 
 11.2. USB DEVICE: the computer controlling the BFMiDi
@@ -3681,8 +3694,8 @@ Purpose: The DAW calls presets, enters LIVE and works the footswitches at the ri
           song, over the USB cable.
 How to:
 1. Connect the USB cable between the controller’s DEVICE port and the computer.
-2. In SETTINGS › HARDWARE › TIMING, on the Control from the computer card, turn on The computer
-   controls the BFMiDi.
+2. In SETTINGS › HARDWARE › IN, on the Control from the computer card, turn on The computer controls
+   the BFMiDi.
 3. Choose the Channel the controller listens to. The factory setting is 16.
 4. In the DAW, create a MIDI track with BFMiDi as the output, on that same channel.
 5. To test it, send PC 1: the controller goes to A2.
@@ -3710,8 +3723,8 @@ Purpose: A keyboard, a pedalboard or a MIDI controller calls presets and works t
 How to:
 1. Connect the USB MIDI device to the HOST port, or connect over Bluetooth in the MIDI or PEDAL
    function.
-2. In SETTINGS › HOST, open the MIDI tab.
-3. Turn on BFMiDi MIDI Control Host.
+2. In SETTINGS › HARDWARE, open the IN tab.
+3. On the Control from another device card, turn on BFMiDi MIDI Control Host.
 4. On the device, send PC 1 to test it: the controller goes to A2.
 Fields and items:
 - The same numbers
@@ -3733,7 +3746,7 @@ Purpose: The MIDI sent by devices on the HOST port goes out through the controll
           to record a keyboard in the DAW or to let a USB device control a pedal with MIDI IN.
 How to:
 1. Connect the device that sends MIDI to the HOST port (or over Bluetooth).
-2. In SETTINGS › HOST › MIDI, turn on Enable reverse MIDI.
+2. In SETTINGS › HARDWARE › OUT, turn on Enable reverse MIDI.
 3. On the computer, choose the BFMiDi MIDI input. Otherwise, connect the pedal to MIDI OUT.
 Fields and items:
 - Where it goes out
@@ -3761,7 +3774,7 @@ Notes:
 Purpose: The opposite of reverse MIDI: what the DAW sends over USB DEVICE reaches your pedals, and
           the controller becomes the computer’s MIDI interface.
 How to:
-1. In SETTINGS › HARDWARE › TIMING, on the USB to MIDI OUT card, turn on Pass computer MIDI through.
+1. In SETTINGS › HARDWARE › OUT, on the USB to MIDI OUT card, turn on Pass computer MIDI through.
 2. In the DAW, send to the BFMiDi output on the pedal’s channel.
 Fields and items:
 - Where it goes out
@@ -3855,8 +3868,8 @@ Fields and items:
   Description: The DAW is sending back to the BFMiDi what it receives from it. Turn off the MIDI
              output on the track that records, or turn off USB to MIDI OUT.
 - The keyboard on the HOST port doesn’t reach the DAW
-  Description: Turn on reverse MIDI in HOST › MIDI and choose the BFMiDi input in the DAW. With MIDI
-             Control Host on, PC 0 to 59 and the CCs in the table stay with the controller.
+  Description: Turn on reverse MIDI in HARDWARE › OUT and choose the BFMiDi input in the DAW. With
+             MIDI Control Host on, PC 0 to 59 and the CCs in the table stay with the controller.
 
 ========================================================================================
 
@@ -3969,7 +3982,7 @@ Fields and items:
              screen.
 - A DAW on the computer (integration)
   Description: Pass the computer's MIDI along to the pedals and let the DAW change the presets: see
-             TIMING and computer.
+             IN and OUT.
 Notes:
 - The preset editors are explained in the Device preset editors chapter.
 
@@ -4029,7 +4042,7 @@ Fields and items:
              preset; if it doesn't work even there, it's the cable or the device. TRS cable? On
              boards with an EXT SW input, test the cable in SETTINGS › TESTS › HARDWARE › CABLE.
              4. Does the effects unit miss the first messages after a preset change? Use SEND TIMING
-             in SETTINGS › HARDWARE › TIMING.
+             in SETTINGS › HARDWARE › OUT.
              5. Effects unit plugged into the USB HOST? Check the device card in SETTINGS › HOST ›
              DEVICES and, if it doesn't obey, the ADVANCED button.
 - I can't open the editor (checklist)
